@@ -205,7 +205,8 @@ const note = m => console.log('  ' + m);
     'Formula_Reference.html': 12000,
     'Laboratory_Sheets.html': 18000
   };
-  for (const f of Object.keys(FLOOR)) {
+  /* The laboratory sheets are published only when the build produced them. */
+  for (const f of Object.keys(FLOOR).filter(f => f !== 'Laboratory_Sheets.html' || fs.existsSync(path.join(SITE, f)))) {
     const page = await browser.newPage({ viewport: { width: 1200, height: 900 } });
     const errors = [];
     page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });

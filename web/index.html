@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Probability and Random Variables</title>
-<meta name="description" content="Probability and Random Variables: an undergraduate course in seven modules, with lecture notes, a student workbook, a formula reference and laboratory sheets.">
+<meta name="description" content="Probability and Random Variables: an undergraduate course in eight modules, with lecture notes, a student workbook and a formula reference.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <meta property="og:title" content="Probability and Random Variables">
-<meta property="og:description" content="An undergraduate course in seven modules, with lecture notes, a student workbook, a formula reference and laboratory sheets.">
+<meta property="og:description" content="An undergraduate course in eight modules, with lecture notes, a student workbook and a formula reference.">
 <meta property="og:type" content="website">
 <style>
 /* The cover page. One pinned frame tells Figure 1 (web/fig.js) in three steps while the title, the
@@ -76,6 +76,8 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--coral); outline-o
   transition:opacity .7s var(--ease), transform .9s var(--ease), filter .7s var(--ease);
 }
 .titles em{ font-style:italic; }
+/* the course name is longer than the step titles, so the opening title is set smaller to keep two lines */
+.titles h1{ font-size:clamp(40px, 4.4vw, 70px); }
 .titles .on{ opacity:1; transform:none; filter:none; }
 .rule{ width:64px; height:1px; margin:30px 0 22px; background:var(--hair-2); }
 .caps{ position:relative; min-height:6.6em; max-width:26em; }
@@ -160,6 +162,7 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--coral); outline-o
   .body{ grid-template-columns:1fr; gap:8px; align-content:center; }
   .titles{ height:clamp(110px, 26vw, 170px); }
   .titles h1, .titles h2{ font-size:clamp(44px, 11vw, 76px); }
+  .titles h1{ font-size:clamp(28px, 8.4vw, 64px); }
   .chapter{ margin-bottom:14px; }
   .rule, .caps{ display:none; }
   .actions{ margin-top:10px; }
@@ -177,6 +180,8 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--coral); outline-o
 @media (max-width:560px){
   .frame{ inset:10px; } .inner{ inset:10px; padding:16px 14px 14px; }
   .actions .link{ display:none; }
+  .chapter{ display:none; }
+  .brand{ gap:8px; } .brand .label{ font-size:9.5px; letter-spacing:.1em; white-space:nowrap; }
   .line__head .label:first-child{ display:none; }
   .line__head{ justify-content:flex-end; }
   .line__marks button{ display:none; }
@@ -201,24 +206,24 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--coral); outline-o
         <header class="top">
           <a class="brand" href="#track"><img src="icon.svg" alt="" width="26" height="26"><span class="label">Probability and Random Variables</span></a>
           <nav class="nav" aria-label="Site">
-            <a class="label dot" href="#modules">Seven modules</a>
+            <a class="label dot" href="#modules">Eight modules</a>
             <a class="label dot" href="#documents">Documents</a>
           </nav>
         </header>
 
         <div class="body">
           <div class="copy">
-            <p class="chapter label">Figure 1 · section 2.4</p>
+            <p class="chapter label">Figure 1 · Modules 0, 5 and 6</p>
             <div class="titles">
-              <h1 data-s="0">Digital<br><em>Communications.</em></h1>
-              <h2 data-s="1" aria-hidden="true">Through<br><em>the noise.</em></h2>
-              <h2 data-s="2" aria-hidden="true">How often<br><em>it is wrong.</em></h2>
+              <h1 data-s="0">Probability and<br><em>Random Variables.</em></h1>
+              <h2 data-s="1" aria-hidden="true">Add<br><em>them up.</em></h2>
+              <h2 data-s="2" aria-hidden="true">The variances<br><em>add too.</em></h2>
             </div>
             <div class="rule" aria-hidden="true"></div>
             <div class="caps" aria-live="polite">
-              <p data-s="0">Each bit leaves as a Manchester pulse: a 1 rises in the middle of its cell, a 0 falls. Scroll to send them.</p>
-              <p data-s="1">The channel adds white Gaussian noise. As E<sub>b</sub>/N<sub>0</sub> falls, the received waveform gets rough and the bits get harder to read back.</p>
-              <p data-s="2">For antipodal signals the bit error probability is P<sub>b</sub> = Q(&radic;(2E<sub>b</sub>/N<sub>0</sub>)). From 4 dB to 10 dB it falls by more than three orders of magnitude.</p>
+              <p data-s="0">Roll a fair die and follow the share of sixes. It wanders at first, then settles near 1/6: a probability read as a long-run share. Scroll to keep rolling.</p>
+              <p data-s="1">Now add n dice. The PMF of the sum W is a convolution: each new die spreads the previous PMF over six shifts. Every bar here is exact, up to n = 8.</p>
+              <p data-s="2">Means add, and for independent dice so do variances: E[W] = 3.5n and Var[W] = 35n/12. The spread of the sum grows only like &radic;n.</p>
             </div>
             <div class="actions">
               <a class="btn" href="Probability_and_Random_Variables.html" data-goatcounter-click="/probability-and-random-variables/open/Probability_and_Random_Variables">Open the course
@@ -229,9 +234,9 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--coral); outline-o
 
           <figure class="fig">
             <canvas id="plot" data-pad="40,16,24,40" data-glow role="img"
-              aria-label="Twelve bits as a Manchester waveform, the same waveform with Gaussian noise added, then the bit error probability against Eb/N0."></canvas>
+              aria-label="The running share of sixes in 600 rolls of a fair die, settling near one sixth; then the PMF of the sum of one to eight dice; then its mean and standard deviation."></canvas>
             <figcaption class="tag"><span class="plus" aria-hidden="true">+</span>
-              <span class="label"><b id="tag-t">s(t)</b><small id="tag-s">Manchester code · 1 of 12 bits</small></span></figcaption>
+              <span class="label"><b id="tag-t">n<sub>6</sub>/n</b><small id="tag-s">share of sixes · 30 rolls</small></span></figcaption>
           </figure>
         </div>
 
@@ -241,40 +246,41 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--coral); outline-o
             <div class="line__head"><span class="label">Probability and Random Variables · Figure 1</span><span class="label" id="pct">0%</span></div>
             <div class="line__track"><div class="line__fill" id="fill"></div><div class="line__knob" id="knob"></div></div>
             <div class="line__marks">
-              <button class="label" data-go="0" style="left:0%">Symbols</button>
-              <button class="label" data-go=".36" style="left:36%">Channel</button>
-              <button class="label" data-go=".68" style="left:68%">Error rate</button>
+              <button class="label" data-go="0" style="left:0%">Long-run share</button>
+              <button class="label" data-go=".36" style="left:36%">Sums</button>
+              <button class="label" data-go=".68" style="left:68%">Mean and spread</button>
               <button class="label" data-go="1" style="left:100%">Documents</button>
             </div>
           </div>
           <a class="gh" href="https://github.com/huguryildiz/probability-and-random-variables" target="_blank" rel="noopener" aria-label="The course on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
         </footer>
       </div>
-      <span class="side label" aria-hidden="true">Seven modules · 2026</span>
+      <span class="side label" aria-hidden="true">Eight modules · 2026</span>
     </div>
   </section>
 
   <div class="wrap">
     <div class="facts">
-      <div><b data-fact="modules">7</b><span class="label">modules</span></div>
-      <div><b data-fact="scenes">350</b><span class="label">scenes</span></div>
-      <div><b data-fact="labs">30</b><span class="label">laboratories</span></div>
-      <div><b data-fact="questions">180</b><span class="label">worked questions</span></div>
+      <div><b data-fact="modules">8</b><span class="label">modules</span></div>
+      <div><b data-fact="scenes">367</b><span class="label">scenes</span></div>
+      <div><b data-fact="labs">38</b><span class="label">laboratories</span></div>
+      <div><b data-fact="questions">210</b><span class="label">worked questions</span></div>
     </div>
 
     <section class="sec" id="modules" aria-labelledby="mods-h">
       <div class="sec__head">
-        <div><p class="label">The course</p><h2 id="mods-h">Seven <em>modules.</em></h2></div>
-        <p>A transmitter is given a symbol and sends a waveform. A channel adds noise to it. A receiver observes the sum and decides which symbol was sent. Each module is about one part of that chain.</p>
+        <div><p class="label">The course</p><h2 id="mods-h">Eight <em>modules.</em></h2></div>
+        <p>An experiment can be repeated, but its outcome cannot be predicted. A probability model says how often each outcome occurs in the long run. The modules build that model, from events to random variables and the distributions of their functions.</p>
       </div>
       <ol class="mods">
-        <li><span class="n">0</span><div><h3>Why digital communications?</h3><p>What the whole subject asks, why digits are sent at all, and what that costs.</p></div></li>
-        <li><span class="n">1</span><div><h3>The transition from analog to digital</h3><p>Sampling, quantization and PCM: turning a continuous signal into a finite alphabet, and what the rounding costs.</p></div></li>
-        <li><span class="n">2</span><div><h3>Baseband transmission of digital signals</h3><p>The matched filter, the decision and its error, intersymbol interference, and the Nyquist pulse.</p></div></li>
-        <li><span class="n">3</span><div><h3>Geometric representation of signal waveforms</h3><p>Signals as vectors and constellations. Once distance means something, the receiver follows.</p></div></li>
-        <li><span class="n">4</span><div><h3>The optimal receiver in AWGN</h3><p>The observation, the decision rule, decision regions and the union bound on the error probability.</p></div></li>
-        <li><span class="n">5</span><div><h3>Digital modulation methods</h3><p>The binary schemes, PSK, QAM and FSK, each measured by the same distance as the last module.</p></div></li>
-        <li><span class="n">6</span><div><h3>An introduction to information theory</h3><p>Entropy, source coding and channel capacity: the limit that no scheme above can pass.</p></div></li>
+        <li><span class="n">0</span><div><h3>Why probability?</h3><p>Uncertainty in engineering, the probability model, and probability read as a relative frequency.</p></div></li>
+        <li><span class="n">1</span><div><h3>Experiments, models and probabilities</h3><p>Sample spaces, events and the axioms; conditional probability, total probability, Bayes' rule and independence.</p></div></li>
+        <li><span class="n">2</span><div><h3>Sequential experiments</h3><p>Tree diagrams, counting methods and independent trials.</p></div></li>
+        <li><span class="n">3</span><div><h3>Discrete random variables</h3><p>The PMF and the CDF, the families of discrete random variables, expected value and variance.</p></div></li>
+        <li><span class="n">4</span><div><h3>Continuous random variables</h3><p>The CDF and the PDF, expected values, the continuous families, the Gaussian, and mixed random variables.</p></div></li>
+        <li><span class="n">5</span><div><h3>Multiple random variables</h3><p>Joint and marginal distributions, independence, covariance and correlation, and the bivariate Gaussian.</p></div></li>
+        <li><span class="n">6</span><div><h3>Probability models of derived random variables</h3><p>Functions of two random variables, continuous, discrete or mixed, and the PDF of a sum.</p></div></li>
+        <li><span class="n">7</span><div><h3>Conditional probability models</h3><p>Conditioning on an event and on a random variable, conditional expected value, and the bivariate Gaussian.</p></div></li>
       </ol>
     </section>
 
@@ -287,7 +293,7 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--coral); outline-o
         <li><a class="doc" href="Lecture_Notes.pdf" data-goatcounter-click="/probability-and-random-variables/open/Lecture_Notes" download>
           <div class="doc__img"><img class="page" src="img/ln_page.jpg" alt=""><img class="cover" src="img/ln_cover.jpg" alt=""></div>
           <span class="label">PDF · 255 pp · 13.6 MB</span><h3>Lecture notes</h3>
-          <p>The six chapters written out as a book, in the order the lectures take them.</p>
+          <p>The seven chapters written out as a book, in the order the lectures take them.</p>
           <span class="doc__go">Download</span></a></li>
         <li><a class="doc" href="Student_Workbook.pdf" data-goatcounter-click="/probability-and-random-variables/open/Student_Workbook" download>
           <div class="doc__img"><img class="page" src="img/wb_page.jpg" alt="" loading="lazy"><img class="cover" src="img/wb_cover.jpg" alt="" loading="lazy"></div>
@@ -317,16 +323,10 @@ window.onFig = function (f) {
   document.getElementById('fill').style.width = pc;
   document.getElementById('knob').style.left = pc;
   document.querySelectorAll('.line__marks button').forEach(function (b, i) { b.classList.toggle('on', i === f.s); });
-  document.getElementById('tag-t').textContent = ['s(t)', 'r(t)', 'Pb'][f.s];
-  var sup = { '-': '\u207b', 0: '\u2070', 1: '\u00b9', 2: '\u00b2', 3: '\u00b3', 4: '\u2074', 5: '\u2075', 6: '\u2076', 7: '\u2077', 8: '\u2078', 9: '\u2079' };
-  function sci(x) {
-    var e = Math.floor(Math.log10(x)), m = x / Math.pow(10, e);
-    if (m >= 9.995) { m = 1; e++; }
-    return m.toFixed(2) + ' \u00d7 10' + String(e).split('').map(function (c) { return sup[c]; }).join('');
-  }
-  document.getElementById('tag-s').textContent = f.s === 0 ? 'Manchester code \u00b7 ' + f.bits + ' of ' + f.nbits + ' bits'
-    : f.s === 1 ? 'white Gaussian noise \u00b7 Eb/N\u2080 = ' + f.db.toFixed(1) + ' dB'
-    : 'antipodal \u00b7 ' + sci(f.pb) + ' at ' + f.db.toFixed(1) + ' dB';
+  document.getElementById('tag-t').innerHTML = ['n<sub>6</sub>/n', 'P<sub>W</sub>(w)', 'E[W] and &sigma;<sub>W</sub>'][f.s];
+  document.getElementById('tag-s').innerHTML = f.s === 0 ? 'share of sixes &middot; ' + f.share.toFixed(3) + ' after ' + f.rolls + ' rolls'
+    : f.s === 1 ? 'sum of n dice &middot; n = ' + f.n
+    : 'n = ' + f.n + ' &middot; E[W] = ' + f.mean.toFixed(0) + ' &middot; &sigma;<sub>W</sub> = ' + f.sd.toFixed(2);
 };
 document.querySelectorAll('.line__marks button').forEach(function (b) {
   b.addEventListener('click', function () {

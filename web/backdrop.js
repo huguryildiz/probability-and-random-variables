@@ -8,9 +8,9 @@
        is where the licence asks for it.
 
    Ten tracks of clean waveforms, each degrading along its length — phase
-   distortion, clipping, quantisation, and finally noise. It is the course's
-   own chain seen end to end: a transmitted waveform, a channel that damages
-   it, and a receiver left to decide what was sent.
+   distortion, clipping, quantisation, and finally noise. On this cover it
+   stands for the course's subject: a trace that can be predicted at one end
+   and is random at the other.
 
    The code is the Signals and Systems cover's, line for line; only this
    comment differs. It sits behind the left of the pinned stage, masked out towards the

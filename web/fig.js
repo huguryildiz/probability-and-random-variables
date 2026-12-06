@@ -1,22 +1,19 @@
 /* ==========================================================================
    web/fig.js — Figure 1 on the cover page, drawn from the scroll position.
 
-   Section 2.4 of the course, the decision and its error, in three steps:
-     1. twelve bits leave the transmitter as a Manchester waveform s(t)
-        (IEEE 802.3: a 1 rises in the middle of its cell, a 0 falls),
-        drawn over a dashed trace of the whole word; three are sent when
-        the page opens, the rest follow the scroll;
-     2. the channel adds white Gaussian noise, r(t) = s(t) + n(t), while
-        Eb/N0 falls from 16 dB to 4 dB;
-     3. the bit error probability of antipodal signalling,
-        Pb = Q(sqrt(2 Eb/N0)), with the operating point moving from 4 dB
-        (1.25e-2) to 10 dB (3.87e-6).
-   Manchester is antipodal (the two cell waveforms are negatives of each
-   other), so step 3 is the curve that step 2's waveform lives on.
+   Three steps of the course, from a single die to the sum of eight:
+     1. a fair die is rolled again and again, and the running share of
+        sixes n6/n wanders, then settles near 1/6 (Module 0, probability
+        as a long-run share); thirty rolls are made when the page opens,
+        the rest follow the scroll;
+     2. n dice are added, and the PMF of the sum W is built exactly by
+        convolution, one die at a time, from n = 1 to n = 8 (section 6.5);
+     3. the mean and the spread of W are marked on the n = 8 PMF:
+        E[W] = 3.5n and Var[W] = 35n/12, because means add and, for
+        independent dice, so do variances.
 
-   The noise is one fixed Gaussian realisation, seeded, so every reader sees
-   the same trace. Its drawn standard deviation is 0.55/sqrt(Eb/N0) of the
-   pulse height: proportional to the true one, scaled for the eye.
+   The rolls are one fixed realisation, seeded, so every reader sees the
+   same trace. The PMFs and the moments are exact.
 
    The drawing is a pure function of how far the reader has scrolled through
    #track, so it never runs on its own and needs no reduced-motion branch.
@@ -28,40 +25,44 @@
 (function () {
   var cv = document.getElementById('plot'), ctx = cv.getContext('2d');
   var track = document.getElementById('track'), fig = document.getElementById('fig');
-  var BITS = [0,1,1,0,1,0,1,1,0,1,0,0];   // the first twelve bits of the earlier scope's pattern
-  var NB = BITS.length, SPB = 40;         // samples per bit for the noisy trace
-  var DB_HI = 16, DB_LO = 4, DB_END = 10;
-  var UP0 = 3;                            // bits already sent when the page opens
+  var NR = 600, UP0 = 30;                 // rolls in all, rolls made when the page opens
+  var NMAX = 8;                           // dice in the largest sum
   var W = 0, H = 0, dpr = 1, C = {};
   var pad = (cv.dataset.pad || '40,16,24,40').split(',').map(Number);
   var L = pad[0], R = pad[1], T = pad[2], B = pad[3];
   var GLOW = cv.hasAttribute('data-glow');
 
-  /* one fixed noise realisation: mulberry32 into Box-Muller */
-  var NOISE = (function () {
-    var a = 20260923, out = [];
+  /* one fixed run of die rolls: mulberry32, faces 1..6 */
+  var ROLLS = (function () {
+    var a = 20261206, out = [];
     function rnd() {
       a |= 0; a = a + 0x6D2B79F5 | 0;
       var t = Math.imul(a ^ a >>> 15, 1 | a);
       t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
       return ((t ^ t >>> 14) >>> 0) / 4294967296;
     }
-    for (var i = 0; i <= NB * SPB; i++) {
-      var u = rnd() || 1e-12, v = rnd();
-      out.push(Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v));
-    }
+    for (var i = 0; i < NR; i++) out.push(1 + Math.floor(6 * rnd()));
+    return out;
+  })();
+  /* SHARE[k] = share of sixes in the first k+1 rolls */
+  var SHARE = (function () {
+    var c = 0, out = [];
+    for (var i = 0; i < NR; i++) { if (ROLLS[i] === 6) c++; out.push(c / (i + 1)); }
     return out;
   })();
 
-  /* Q(x) = ½ erfc(x/√2), Chebyshev erfc, fractional error below 1.2e-7 */
-  function erfc(x) {
-    var z = Math.abs(x), t = 1 / (1 + 0.5 * z);
-    var ans = t * Math.exp(-z * z - 1.26551223 + t * (1.00002368 + t * (0.37409196 +
-      t * (0.09678418 + t * (-0.18628806 + t * (0.27886807 + t * (-1.13520398 +
-      t * (1.48851587 + t * (-0.82215223 + t * 0.17087277)))))))));
-    return x >= 0 ? ans : 2 - ans;
-  }
-  function pb(db) { return 0.5 * erfc(Math.sqrt(2 * Math.pow(10, db / 10)) / Math.SQRT2); }
+  /* PMF[n][w] = P[W = w] for the sum of n fair dice, by repeated convolution */
+  var PMF = (function () {
+    var out = [[1]];                      // n = 0: W = 0 with probability 1
+    for (var n = 1; n <= NMAX; n++) {
+      var prev = out[n - 1], next = [];
+      for (var w = 0; w <= 6 * n; w++) next.push(0);
+      for (var v = 0; v < prev.length; v++)
+        for (var f = 1; f <= 6; f++) next[v + f] += prev[v] / 6;   // each face shifts the old PMF by f
+      out.push(next);
+    }
+    return out;
+  })();
 
   function clamp(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
   function ease(v) { return v * v * (3 - 2 * v); }
@@ -95,93 +96,92 @@
     ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = color; ctx.textAlign = align || 'left';
     ctx.font = font || 'italic 15px "Iowan Old Style", Palatino, Georgia, serif'; ctx.fillText(txt, x, y); ctx.restore();
   }
-
-  /* Manchester: a 1 is low then high, a 0 is high then low */
-  function level(pos) {
-    var k = Math.min(NB - 1, Math.floor(pos)), second = pos - k >= 0.5;
-    return (BITS[k] === 1 ? second : !second) ? 1 : -1;
-  }
-  function wavePts(upto, lo, hi) {        // exact edges, up to bit position `upto`
-    var pts = [], k;
-    for (k = 0; k < NB && k < upto; k++) {
-      var halves = [[k, k + .5], [k + .5, k + 1]];
-      for (var h = 0; h < 2; h++) {
-        var a = halves[h][0], b = Math.min(halves[h][1], upto);
-        if (a >= upto) break;
-        var y = fy(level(a + .01), lo, hi);
-        pts.push([fx(a / NB), y], [fx(b / NB), y]);
-      }
-    }
-    return pts;
-  }
-
-  function drawTime(st, alpha) {
-    var lo = -2.2, hi = 2.9, y0 = fy(0, lo, hi);
+  function axes(alpha) {                  // the left axis and the baseline
     ctx.save(); ctx.globalAlpha = alpha; ctx.strokeStyle = C.axis; ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.moveTo(L, y0); ctx.lineTo(W - R, y0); ctx.moveTo(L, T); ctx.lineTo(L, H - B); ctx.stroke();
-    ctx.setLineDash([2, 5]); ctx.beginPath();
-    for (var k = 1; k < NB; k++) { var x = Math.round(fx(k / NB)) + .5; ctx.moveTo(x, fy(1.3, lo, hi)); ctx.lineTo(x, fy(-1.3, lo, hi)); }
-    ctx.stroke(); ctx.restore();
-    text('t', W - R, y0 + 20, 'right', C.text, alpha);
+    ctx.beginPath(); ctx.moveTo(L, T); ctx.lineTo(L, H - B); ctx.lineTo(W - R, H - B); ctx.stroke(); ctx.restore();
+  }
+  function ticks(list, xOf, yOf, align, alpha) {   // small sans tick labels
+    ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = C.text; ctx.font = '12px Inter, -apple-system, sans-serif';
+    ctx.textAlign = align;
+    list.forEach(function (t) { ctx.fillText(t[1], xOf(t[0]), yOf(t[0])); });
+    ctx.restore();
+  }
 
-    var shown = st.stage === 0 ? st.upto : NB;
-    for (var i = 0; i < NB; i++)
-      text(String(BITS[i]), fx((i + .5) / NB), fy(2.4, lo, hi), 'center', C.text,
-           alpha * (.25 + .75 * clamp(shown - i)), '500 13px Inter, -apple-system, sans-serif');
-
-    if (st.stage === 0) {
-      stroke(wavePts(NB, lo, hi), C.text, 1, .35 * alpha, false, [4, 5]);
-      stroke(wavePts(st.upto, lo, hi), C.cyan, 2.2, alpha, true);
-      text('s(t)', L + 8, T + 2, 'left', C.cyan, alpha);
-    } else {
-      stroke(wavePts(NB, lo, hi), C.cyan, 1.3, .4 * alpha);
-      var sig = 0.55 / Math.sqrt(Math.pow(10, st.db / 10)), pts = [];
-      for (var j = 0; j <= NB * SPB; j++) {
-        var pos = j / SPB;
-        pts.push([fx(pos / NB), fy(level(Math.min(pos, NB - 1e-6)) + sig * NOISE[j], lo, hi)]);
-      }
-      stroke(pts, C.green, 1.6, alpha, true);
-      text('r(t)', L + 8, T + 2, 'left', C.green, alpha);
+  /* step 1: the running share of sixes against the number of rolls */
+  function drawShare(upto, alpha) {
+    var lo = 0, hi = 0.5, k = Math.max(1, Math.floor(upto));
+    function ux(i) { return i / (NR - 1); }
+    axes(alpha);
+    // the limit 1/6 as a dashed guide
+    var y6 = fy(1 / 6, lo, hi);
+    stroke([[L, y6], [W - R, y6]], C.text, 1, .45 * alpha, false, [4, 5]);
+    text('1/6', W - R, y6 - 8, 'right', C.text, alpha);
+    ticks([[0, '0'], [.25, '0.25'], [.5, '0.5']], function () { return L - 8; },
+          function (v) { return fy(v, lo, hi) + 4; }, 'right', alpha);
+    ticks([[1, '1'], [200, '200'], [400, '400'], [600, '600']], function (i) { return fx(ux(i - 1)); },
+          function () { return H - B + 16; }, 'center', alpha);
+    text('rolls n', W - R, H - B + 34, 'right', C.text, alpha);
+    // the trace of n6/n up to the current roll
+    var pts = [];
+    for (var i = 0; i < k; i++) pts.push([fx(ux(i)), fy(SHARE[i], lo, hi)]);
+    stroke(pts, C.cyan, 2, alpha, true);
+    ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = C.cyan;
+    if (GLOW) { ctx.shadowColor = C.cyan; ctx.shadowBlur = 12; }
+    ctx.beginPath(); ctx.arc(pts[k - 1][0], pts[k - 1][1], 4.5, 0, 7); ctx.fill(); ctx.restore();
+    text('n₆/n', L + 8, T + 2, 'left', C.cyan, alpha);
+    // the last twelve faces along the top, the sixes lit
+    var from = Math.max(0, k - 12), cell = (W - L - R - 56) / 12;   // clear of the n6/n label
+    for (var j = from; j < k; j++) {
+      var x = W - R - (k - j - .5) * cell;
+      text(String(ROLLS[j]), x, T + 2, 'center', ROLLS[j] === 6 ? C.cyan : C.text,
+           alpha * (ROLLS[j] === 6 ? 1 : .55), '500 13px Inter, -apple-system, sans-serif');
     }
   }
 
-  function drawBer(sc, op, alpha) {
-    var lo = -7, hi = 0, dbMax = 12;
-    function ux(db) { return db / dbMax; }
-    function ly(p) { return fy(Math.max(lo, Math.log10(p)), lo, hi); }
-    ctx.save(); ctx.globalAlpha = alpha;
-    ctx.strokeStyle = C.grid; ctx.lineWidth = 1; ctx.beginPath();
-    for (var d = -1; d >= lo; d--) { var y = Math.round(fy(d, lo, hi)) + .5; ctx.moveTo(L, y); ctx.lineTo(W - R, y); }
-    ctx.stroke();
-    ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(L, T); ctx.lineTo(L, H - B); ctx.lineTo(W - R, H - B); ctx.stroke();
-    ctx.fillStyle = C.text; ctx.font = '12px Inter, -apple-system, sans-serif';
-    ctx.textAlign = 'center';
-    for (var x = 0; x <= dbMax; x += 2) ctx.fillText(x, fx(ux(x)), H - B + 16);
-    ctx.textAlign = 'right';
-    var sup = { '-1': '⁻¹', '-3': '⁻³', '-5': '⁻⁵', '-7': '⁻⁷' };
-    [-1, -3, -5, -7].forEach(function (e) { ctx.fillText('10' + sup[e], L - 8, fy(e, lo, hi) + 4); });
+  /* steps 2 and 3: the PMF of the sum of n dice, n possibly fractional */
+  var WMAX = 6 * NMAX, PHI = 0.18;
+  function wx(w) { return fx((w + .5) / (WMAX + 1)); }
+  function pmfAt(nf, w) {                 // blend of the two neighbouring PMFs
+    var a = Math.floor(nf), b = Math.min(NMAX, a + 1), t = nf - a;
+    var pa = PMF[a][w] || 0, pb = PMF[b][w] || 0;
+    return pa + (pb - pa) * t;
+  }
+  function drawSum(nf, alpha) {
+    var lo = 0, hi = PHI, bw = (W - L - R) / (WMAX + 1);
+    // faint grid at every 0.05
+    ctx.save(); ctx.globalAlpha = alpha; ctx.strokeStyle = C.grid; ctx.lineWidth = 1; ctx.beginPath();
+    for (var g = .05; g < hi; g += .05) { var gy = Math.round(fy(g, lo, hi)) + .5; ctx.moveTo(L, gy); ctx.lineTo(W - R, gy); }
+    ctx.stroke(); ctx.restore();
+    axes(alpha);
+    ticks([[0, '0'], [.05, '0.05'], [.1, '0.10'], [.15, '0.15']], function () { return L - 8; },
+          function (v) { return fy(v, lo, hi) + 4; }, 'right', alpha);
+    var wt = []; for (var w0 = 0; w0 <= WMAX; w0 += 8) wt.push([w0, String(w0)]);
+    ticks(wt, wx, function () { return H - B + 16; }, 'center', alpha);
+    text('w', W - R, H - B + 34, 'right', C.text, alpha);
+    // the bars
+    ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = C.green;
+    if (GLOW) { ctx.shadowColor = C.green; ctx.shadowBlur = 8; }
+    for (var w = 0; w <= WMAX; w++) {
+      var p = pmfAt(nf, w); if (p <= 0) continue;
+      var y = fy(p, lo, hi);
+      ctx.fillRect(wx(w) - bw * .36, y, bw * .72, H - B - y);
+    }
     ctx.restore();
-    text('Eb/N₀ (dB)', W - R, H - B + 34, 'right', C.text, alpha);
-    text('Pb', L + 8, T + 12, 'left', C.red, alpha);
-
-    var draw = ease(clamp((sc - .2) / .45));
-    if (draw > 0) {
-      var pts = [];
-      for (var i = 0; i <= 240; i++) { var db = dbMax * i / 240; if (pb(db) < 1e-7) break; pts.push([fx(ux(db)), ly(pb(db))]); }
-      ctx.save(); ctx.beginPath(); ctx.rect(L, 0, (W - L - R) * draw + 1, H); ctx.clip();
-      stroke(pts, C.red, 2.2, alpha, true);
-      ctx.restore();
-      text('Pb = Q(√(2Eb/N₀))', fx(ux(6.4)), ly(pb(6.4)) - 16, 'left', C.red, alpha * draw);
-    }
-    var g = clamp((sc - .45) / .1);
-    if (g > 0) {
-      var px = fx(ux(op)), py = ly(pb(op));
-      ctx.save(); ctx.globalAlpha = alpha * g; ctx.strokeStyle = C.text; ctx.setLineDash([3, 4]); ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.moveTo(px, H - B); ctx.lineTo(px, py); ctx.lineTo(L, py); ctx.stroke();
-      ctx.setLineDash([]); ctx.fillStyle = C.green;
-      if (GLOW) { ctx.shadowColor = C.green; ctx.shadowBlur = 12; }
-      ctx.beginPath(); ctx.arc(px, py, 5, 0, 7); ctx.fill(); ctx.restore();
-    }
+    // P_W(w), with the subscript set small and low
+    text('P', L + 8, T + 12, 'left', C.green, alpha);
+    text('W', L + 18, T + 16, 'left', C.green, alpha, 'italic 11px "Iowan Old Style", Palatino, Georgia, serif');
+    text('(w)', L + 29, T + 12, 'left', C.green, alpha);
+  }
+  function drawMoments(n, g, alpha) {     // E[W] and the ±σ bracket on the n-dice PMF
+    var lo = 0, hi = PHI, mu = 3.5 * n, sd = Math.sqrt(35 * n / 12);
+    var x0 = wx(mu), top = fy(PMF[n][Math.round(mu)] * 1.25, lo, hi);
+    ctx.save(); ctx.globalAlpha = alpha * g; ctx.strokeStyle = C.red; ctx.lineWidth = 1.4; ctx.setLineDash([3, 4]);
+    ctx.beginPath(); ctx.moveTo(x0, H - B); ctx.lineTo(x0, top); ctx.stroke(); ctx.restore();
+    // the bracket from μ − σ to μ + σ, opening out from the mean
+    var o = ease(clamp((g - .3) / .7)), xa = wx(mu - sd * o), xb = wx(mu + sd * o), yb = top + 18;
+    stroke([[xa, yb - 5], [xa, yb], [xb, yb], [xb, yb - 5]], C.red, 1.8, alpha * clamp(g / .3), true);
+    text('E[W]', x0, top - 8, 'center', C.red, alpha * g);
+    if (o > .6) text('±σ', xb + 8, yb + 4, 'left', C.red, alpha * (o - .6) / .4);
   }
 
   function render() {
@@ -189,17 +189,19 @@
     var p = progress();
     var sa = clamp(p / .34), sb = clamp((p - .36) / .28), sc = clamp((p - .68) / .3);
     var s = p < .35 ? 0 : p < .67 ? 1 : 2;
-    var upto = UP0 + ease(sa) * (NB - UP0);
-    var db = DB_HI - (DB_HI - DB_LO) * ease(sb);
-    var op = DB_LO + (DB_END - DB_LO) * ease(clamp((sc - .5) / .5));
+    var upto = UP0 + ease(sa) * (NR - UP0);
+    var nf = 1 + ease(sb) * (NMAX - 1);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
-    var tA = 1 - ease(clamp(sc / .3)), fA = ease(clamp((sc - .12) / .3));
-    if (tA > 0) drawTime({ stage: s === 0 ? 0 : 1, upto: upto, db: db }, tA);
-    if (fA > 0) drawBer(sc, op, fA);
+    var aA = 1 - ease(clamp((p - .3) / .08)), bA = ease(clamp((p - .33) / .08));
+    if (aA > 0) drawShare(upto, aA);
+    if (bA > 0) drawSum(nf, bA);
+    var g = ease(clamp(sc / .6));
+    if (g > 0) drawMoments(NMAX, g, 1);
+    var k = Math.floor(upto), n = s === 2 ? NMAX : Math.round(nf);
     if (window.onFig) window.onFig({
       p: p, s: s, sa: sa, sb: sb, sc: sc,
-      bits: Math.min(NB, Math.floor(upto + .001)), nbits: NB,
-      db: s === 2 ? op : db, pb: pb(s === 2 ? op : db)
+      rolls: k, share: SHARE[k - 1],
+      n: n, mean: 3.5 * n, sd: Math.sqrt(35 * n / 12)
     });
   }
 

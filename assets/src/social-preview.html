@@ -9,7 +9,7 @@
   html, body { width: 1280px; height: 640px; margin: 0; overflow: hidden; }
   body { background: #05090d; color: #f4f6f6; -webkit-font-smoothing: antialiased; }
   .card { position: relative; width: 1280px; height: 640px; overflow: hidden; font-family: Arial, Helvetica, sans-serif; }
-  .photo { position: absolute; inset: 0; background: url('./social-bg.png') center / cover no-repeat; }
+  .probability { position: absolute; inset: 0; width: 1280px; height: 640px; }
   .veil { position: absolute; inset: 0; background: linear-gradient(90deg, #05090d 0%, #05090d 25%, rgba(5,9,13,.98) 36%, rgba(5,9,13,.86) 48%, rgba(5,9,13,.32) 67%, rgba(5,9,13,.04) 85%); }
   .brand { position: absolute; left: 64px; top: 62px; display: flex; align-items: center; gap: 22px; }
   .tile { width: 76px; height: 76px; border: 1px solid #294047; border-radius: 21px; background: #04050f; display: grid; place-items: center; overflow: hidden; }
@@ -29,30 +29,53 @@
   .chip:nth-child(3) .dot { background: #85b9fc; }
   .chip:nth-child(4) .dot { background: #b1a0e0; }
   .footer { position: absolute; bottom: 46px; color: #96aab7; font-size: 13px; font-weight: 600; letter-spacing: .14em; white-space: nowrap; }
-  .footer.left { left: 260px; }
+  .footer.left { left: 64px; }
   .footer.right { right: 64px; }
   .bottom-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: linear-gradient(90deg, #39ff85, #5b8cff 55%, #ff9f45); }
 </style>
 </head>
 <body>
 <main class="card">
-  <div class="photo"></div><div class="veil"></div>
+  <!-- Decorative probability motif under the original text veil. -->
+  <svg class="probability" viewBox="0 0 1280 640" aria-hidden="true">
+    <g id="histogram" fill="#4fbece" fill-opacity=".13" stroke="#4fbece" stroke-opacity=".24"></g>
+    <path id="density" fill="none" stroke="#73c7a2" stroke-opacity=".62" stroke-width="3"/>
+    <path d="M720 460H1250" stroke="#8199a7" stroke-opacity=".22"/>
+  </svg><div class="veil"></div>
   <div class="brand">
     <div class="tile"><img src="../icon.svg" alt=""></div>
-    <div class="brand-copy"><span class="brand-name">DIGITAL-COMMUNICATIONS</span><span class="brand-sub">INTERACTIVE COURSE MATERIAL</span></div>
+    <div class="brand-copy"><span class="brand-name">PROBABILITY &amp; RANDOM VARIABLES</span><span class="brand-sub">INTERACTIVE COURSE MATERIAL</span></div>
   </div>
-  <h1>Digital<br>Communications</h1>
+  <h1>Probability and<br>Random Variables</h1>
   <div class="rule"></div>
-  <p class="subtitle">Send symbols through a noisy channel<br>and count how often the receiver errs.<br>Lectures, laboratories and practice.</p>
+  <p class="subtitle">Outcomes, distributions and random variables.<br>Step-by-step derivations and worked problems.<br>Run Python in the browser.</p>
   <div class="chips">
-    <span class="chip"><i class="dot"></i>LECTURE DECK</span>
+    <span class="chip"><i class="dot"></i>INTERACTIVE COURSE</span>
     <span class="chip"><i class="dot"></i>LABORATORIES</span>
-    <span class="chip"><i class="dot"></i>PRACTICE QUESTIONS</span>
+    <span class="chip"><i class="dot"></i>WORKED QUESTIONS</span>
     <span class="chip"><i class="dot"></i>LECTURE NOTES</span>
   </div>
   <div class="footer left">OPEN · BROWSER-BASED · STATIC</div>
   <div class="footer right">ELECTRICAL ENGINEERING</div>
   <div class="bottom-bar"></div>
 </main>
+<script>
+  // Draw an illustrative histogram with a Gaussian-shaped density.
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const density = x => 220 * Math.exp(-0.5 * ((x - 1010) / 86) ** 2);
+  const variation = [0.8, 1.15, 0.92, 1.1, 0.86, 1.03, 0.94, 1.08, 0.97, 1.02, 0.9, 1.12];
+  for (let i = 0; i < 24; i++) {
+    const x = 730 + i * 21;
+    const height = density(x + 10) * variation[i % variation.length];
+    const bar = document.createElementNS(svgNS, 'rect');
+    for (const [key, value] of Object.entries({x, y: 460 - height, width: 18, height})) bar.setAttribute(key, value);
+    document.getElementById('histogram').appendChild(bar);
+  }
+  // Sample the curve densely for a smooth exported outline.
+  document.getElementById('density').setAttribute('d', Array.from({length: 531}, (_, i) => {
+    const x = 720 + i;
+    return `${i ? 'L' : 'M'}${x},${460 - density(x)}`;
+  }).join(' '));
+</script>
 </body>
 </html>

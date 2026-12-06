@@ -26,11 +26,11 @@ function makeIco(entries) {
 }
 
 (async () => {
-  const browser = await chromium.launch({headless: true, executablePath: process.env.CHROME || undefined});
+  const browser = await chromium.launch({headless: true, ...(process.env.CHROME ? {executablePath: process.env.CHROME} : {})});
   try {
     const page = await browser.newPage({viewport: {width: 1280, height: 640}, deviceScaleFactor: 1, reducedMotion: 'reduce'});
     await page.goto(pathToFileURL(path.join(__dirname, 'social-preview.html')).href);
-    await page.locator('.photo').evaluate(async el => { await el.style.backgroundImage; });
+    await page.evaluate(() => document.fonts.ready);
     await page.evaluate(() => Promise.all([...document.images].map(img => img.decode())));
     const boxes = await page.locator('.chip').evaluateAll(els => els.map(el => {
       const r = el.getBoundingClientRect();
@@ -40,6 +40,9 @@ function makeIco(entries) {
       throw new Error('Chip clipping or overlap: ' + JSON.stringify(boxes));
     }
     await page.screenshot({path: path.join(assets, 'social-preview.png')});
+
+    // Leave icons untouched when exporting only the social card.
+    if (process.argv.includes('--social-only')) return;
 
     const svg = fs.readFileSync(path.join(assets, 'icon.svg'), 'utf8');
     const outputs = [

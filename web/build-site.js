@@ -174,10 +174,10 @@ art = art.replace(MODULE_RE, (whole, open, name, mid, body, close) => {
 
 /* The floors sit a little under the counts at the time of writing, so a
    transform that silently stops matching is caught. No scene carries an
-   instructor block yet; the transform is kept for the first one that does. */
+   instructor block and no question carries a teaching note yet; both
+   transforms are kept for the first one that does. */
 if (seen < 20) fail('found only ' + seen + ' content modules in the built artifact');
 if (srcFields < 200) fail('found only ' + srcFields + ' src fields');
-if (teachFields < 100) fail('found only ' + teachFields + ' teaching notes');
 
 /* The edition. The artifact has no edition control any more: it is built as
    the instructor copy and the one line that fixes that is turned over here,
@@ -254,7 +254,9 @@ log('  · Probability_and_Random_Variables.html  ' + (art.length / 1048576).toFi
 copy(path.join(DIST, 'Lecture_Notes.html'), 'Lecture_Notes.html');
 copy(path.join(DIST, 'Student_Workbook.html'), 'Student_Workbook.html');
 copy(path.join(DIST, 'Formula_Reference.html'), 'Formula_Reference.html');
-copy(path.join(DIST, 'Laboratory_Sheets.html'), 'Laboratory_Sheets.html');
+/* The laboratory sheets exist only when notes/src/cb.js does; editions.js skips them otherwise. */
+if (fs.existsSync(path.join(DIST, 'Laboratory_Sheets.html')))
+  copy(path.join(DIST, 'Laboratory_Sheets.html'), 'Laboratory_Sheets.html');
 
 /* The lecture notes, student workbook and formula reference PDFs are published
    as tracked deliverables. The instructor edition and the laboratory sheets PDF
