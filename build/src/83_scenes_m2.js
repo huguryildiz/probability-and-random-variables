@@ -378,7 +378,7 @@ const SC = [
       caption:'A part fails. The amber and green leaves make up $F$. The green leaf is the part of $F$ that came from $M_3$.'}
   ], right:[
     {t:'eq', label:'Posterior from the leaves · $P(F)>0$', tex:'P(M_3\\mid F)=\\frac{P(M_3\\cap F)}{P(F)}=\\frac{0.04}{0.025+0.03+0.04}'},
-    {t:'note', kind:'def', head:'The rule', html:'The denominator adds the leaves in the observed event. The numerator adds those leaves that also lie in the event asked about. This is Bayes’ rule from Module 1, read off the tree.'},
+    {t:'note', kind:'def', head:'Bayes’ rule on a tree', html:'The denominator adds the leaves in the observed event. The numerator adds those leaves that also lie in the event asked about. This is Bayes’ rule from Module 1, read off the tree.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'warn', head:'Undefined case', html:'If the leaves of the observed event add to $0$, the conditional probability is not defined.'}]},
     {t:'reveal', at:2, items:[
@@ -641,7 +641,7 @@ codeScene('m2-code-count', 'Counting', E22,
     {t:'note', kind:'def', head:'Definition', html:'<b>Independent trials</b> repeat one subexperiment. Each trial succeeds with the same probability $p$, and the trials are mutually independent.'},
     {t:'eq', label:'One sequence', tex:'P(\\text{a given sequence with } n_1 \\text{ successes and } n_0 \\text{ failures})=p^{n_1}(1-p)^{n_0}'},
     {t:'reveal', at:1, items:[
-      {t:'note', kind:'warn', head:'Why a product', html:'Mutual independence turns the probability of the whole sequence into a product, one factor for each trial.'}]},
+      {t:'note', kind:'warn', head:'Product of trial probabilities', html:'Mutual independence turns the probability of the whole sequence into a product, one factor for each trial.'}]},
     {t:'reveal', at:2, items:[
       {t:'note', kind:'def', head:'Given', html:'Each trial succeeds with probability $p=0.6$.<div class="nsep"></div>What is the probability of the sequence $10110$?',
         ask:{key:'m2-trials', choices:['$0.03456$','$0.6$','$0.3456$'], answer:0,

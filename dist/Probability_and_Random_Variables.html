@@ -19870,7 +19870,7 @@ const SC = [
       caption:'A part fails. The amber and green leaves make up $F$. The green leaf is the part of $F$ that came from $M_3$.'}
   ], right:[
     {t:'eq', label:'Posterior from the leaves · $P(F)>0$', tex:'P(M_3\\mid F)=\\frac{P(M_3\\cap F)}{P(F)}=\\frac{0.04}{0.025+0.03+0.04}'},
-    {t:'note', kind:'def', head:'The rule', html:'The denominator adds the leaves in the observed event. The numerator adds those leaves that also lie in the event asked about. This is Bayes’ rule from Module 1, read off the tree.'},
+    {t:'note', kind:'def', head:'Bayes’ rule on a tree', html:'The denominator adds the leaves in the observed event. The numerator adds those leaves that also lie in the event asked about. This is Bayes’ rule from Module 1, read off the tree.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'warn', head:'Undefined case', html:'If the leaves of the observed event add to $0$, the conditional probability is not defined.'}]},
     {t:'reveal', at:2, items:[
@@ -20133,7 +20133,7 @@ codeScene('m2-code-count', 'Counting', E22,
     {t:'note', kind:'def', head:'Definition', html:'<b>Independent trials</b> repeat one subexperiment. Each trial succeeds with the same probability $p$, and the trials are mutually independent.'},
     {t:'eq', label:'One sequence', tex:'P(\\text{a given sequence with } n_1 \\text{ successes and } n_0 \\text{ failures})=p^{n_1}(1-p)^{n_0}'},
     {t:'reveal', at:1, items:[
-      {t:'note', kind:'warn', head:'Why a product', html:'Mutual independence turns the probability of the whole sequence into a product, one factor for each trial.'}]},
+      {t:'note', kind:'warn', head:'Product of trial probabilities', html:'Mutual independence turns the probability of the whole sequence into a product, one factor for each trial.'}]},
     {t:'reveal', at:2, items:[
       {t:'note', kind:'def', head:'Given', html:'Each trial succeeds with probability $p=0.6$.<div class="nsep"></div>What is the probability of the sequence $10110$?',
         ask:{key:'m2-trials', choices:['$0.03456$','$0.6$','$0.3456$'], answer:0,
@@ -27526,7 +27526,7 @@ function figBars(o){
    ====================================================================== */
 CONTENT.DRILLTYPES.M2 = [
   { k:'tree', name:'Tree diagrams of sequential experiments',
-    asks:'An experiment runs in stages, and the probabilities of a later stage depend on what happened before. Draw the tree, find the probability of an outcome or an event, and read the tree backwards to find the probability of an earlier stage given a later observation.',
+    asks:'An experiment runs in stages, and the probabilities of a later stage depend on what happened before. Draw the tree and find the probability of an outcome or an event. Then read the tree backwards to find the probability of an earlier stage given a later observation.',
     method:['Draw one level per stage. Each branch carries the conditional probability of its event given the path that leads to it, and the branches leaving a node add to $1$.',
             'The probability of a leaf is the product of the branch probabilities on its path. The probability of an event is the sum of its leaves.',
             'A posterior is the sum of the leaves in the intersection over the sum of the leaves in the observed event.'],
@@ -27540,7 +27540,7 @@ CONTENT.DRILLTYPES.M2 = [
     go:'m2-comb' },
 
   { k:'binomial', name:'Independent trials and the binomial formula',
-    asks:'A trial is repeated, each time with the same probability of success and independently of the others. Find the probability of a given sequence, of a number of successes, of at least one success, or the number of trials needed to reach a target.',
+    asks:'A trial is repeated, each time with the same probability of success and independently of the others. Find the probability of a given sequence, of a number of successes or of at least one success. Also find the number of trials needed to reach a target.',
     method:['One sequence with $k$ successes in $n$ trials has probability $p^{k}(1-p)^{n-k}$, and $\\binom{n}{k}$ sequences have $k$ successes.',
             'The binomial formula needs a fixed $n$, mutually independent trials and one common $p$. Check all three before using it.',
             'At least one success in $n$ trials has probability $1-(1-p)^{n}$. With more than two outcomes a trial, use the multinomial coefficient.'],
@@ -27557,7 +27557,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
 { id:'D2-01', module:'M2', type:'tree', src:'MT1 Q1 (sequential)',
   stem:'Answer the four short parts. Every die is fair, and every roll and every ping is independent of every other.',
   parts:['Two ten-sided dice, with faces $1$ to $10$, are rolled. Find the probability that the larger of the two numbers is at least $8$.',
-         'A six-sided die is rolled. If it shows $1$, $2$ or $3$, it is rolled once more and the experiment stops; otherwise the experiment stops at once. Find the probability that the sum of the rolls is at least $6$.',
+         'A six-sided die is rolled. If it shows $1$, $2$ or $3$, it is rolled once more and the experiment stops. Otherwise the experiment stops at once. Find the probability that the sum of the rolls is at least $6$.',
          'In the experiment of (b), the sum is at least $6$. Find the probability that the die was rolled twice.',
          'A sonar ping detects a target with probability $0.15$. Find the smallest number of pings for which the probability of at least one detection is at least $0.99$.'],
   sol:'<b>Given.</b> (a) Two rolls, each with $10$ equally likely faces. (b), (c) A second roll only after a $1$, $2$ or $3$. (d) Independent pings, each detecting with probability $0.15$, and the target $0.99$.<br>'
@@ -27565,7 +27565,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'<b>Method.</b> (a) Use the complement: the larger number is at most $7$ only when both are. (b) Draw a tree whose second stage grows only from the low first rolls, and add the leaves of the event. (c) Read the tree backwards. (d) “At least one” is the complement of “none”, and independent pings multiply.<br>'
      +'<b>Solution — (a).</b> Both dice show at most $7$ with probability $\\left(\\tfrac{7}{10}\\right)^{2}=\\tfrac{49}{100}$. So'
      +'$$P(\\max\\ge 8)=1-\\frac{49}{100}=\\frac{51}{100}$$<br>'
-     +'<b>Solution — (b).</b> A first roll of $6$ already gives sum $6$. A $4$ or a $5$ stops below $6$. After a $1$ the second roll must be at least $5$ (probability $\\tfrac26$), after a $2$ at least $4$ ($\\tfrac36$), after a $3$ at least $3$ ($\\tfrac46$). Add the four leaves:'
+     +'<b>Solution — (b).</b> A first roll of $6$ already gives sum $6$. A $4$ or a $5$ stops below $6$. After a $1$ the second roll must be at least $5$ (probability $\\tfrac26$). After a $2$ it must be at least $4$ ($\\tfrac36$), and after a $3$ at least $3$ ($\\tfrac46$). Add the four leaves:'
      +'$$P(\\text{sum}\\ge 6)=\\frac16+\\frac16\\cdot\\frac26+\\frac16\\cdot\\frac36+\\frac16\\cdot\\frac46=\\frac{6}{36}+\\frac{9}{36}=\\frac{15}{36}=\\frac{5}{12}$$<br>'
      +'<b>Solution — (c).</b> The leaves with two rolls inside the event add to $9/36$. Divide by the whole event:'
      +'$$P(\\text{two rolls}\\mid\\text{sum}\\ge 6)=\\frac{9/36}{15/36}=\\frac35$$<br>'
@@ -27583,7 +27583,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
       { lab:'6', p:'\\tfrac13', leaf:'\\tfrac{6}{36}', hi:'h' }] }] }, labW:70 }) },
 
 { id:'D2-02', module:'M2', type:'tree', src:'YG P2.1.3',
-  stem:'A delivery drone gets two attempts at landing on a narrow pad, and the mission is flagged for review when exactly one of the two landings succeeds. The first landing succeeds with probability $\\tfrac35$. After a successful first landing, the second succeeds with probability $\\tfrac56$. After a failed first landing the operator is under more pressure, and the second succeeds with probability $\\tfrac13$. Let $S_i$ and $F_i$ be the events that landing $i$ succeeds or fails.',
+  stem:'A delivery drone gets two attempts at landing on a narrow pad. The mission is flagged for review when exactly one of the two landings succeeds. The first landing succeeds with probability $\\tfrac35$. After a successful first landing, the second succeeds with probability $\\tfrac56$. After a failed first landing the operator is under more pressure, and the second succeeds with probability $\\tfrac13$. Let $S_i$ and $F_i$ be the events that landing $i$ succeeds or fails.',
   parts:['Draw the tree of the experiment and write the probability of each of its four outcomes.',
          'Find the probability that the mission is flagged for review.',
          'Find $P(S_2)$. Are $S_1$ and $S_2$ independent? Name the test you use.',
@@ -27623,7 +27623,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'<b>Solution — (c).</b> $P(0)=\\tfrac{6}{15}$, and'
      +'$$P(G_b\\mid 0)=\\frac{1/15}{6/15}=\\frac16$$'
      +'The biased generator rarely outputs a $0$, so a $0$ points towards a fair generator and lowers the probability of $G_b$.<br>'
-     +'<b>Solution — (d).</b> Grow a third stage. Given $G_b$, two $1$s have probability $\\tfrac{16}{25}$; given a fair generator, $\\tfrac14$. The two leaves are $\\tfrac13\\cdot\\tfrac{16}{25}=\\tfrac{16}{75}$ and $\\tfrac23\\cdot\\tfrac14=\\tfrac16$:'
+     +'<b>Solution — (d).</b> Grow a third stage. Given $G_b$, two $1$s have probability $\\tfrac{16}{25}$. Given a fair generator, they have probability $\\tfrac14$. The two leaves are $\\tfrac13\\cdot\\tfrac{16}{25}=\\tfrac{16}{75}$ and $\\tfrac23\\cdot\\tfrac14=\\tfrac16$:'
      +'$$P(G_b\\mid 11)=\\frac{16/75}{16/75+1/6}=\\frac{32}{57}$$<br>'
      +'<b>Check.</b> Update one bit at a time. After the first $1$ the prior is $\\tfrac49$. A second $1$ gives $\\dfrac{\\tfrac49\\cdot\\tfrac45}{\\tfrac49\\cdot\\tfrac45+\\tfrac59\\cdot\\tfrac12}=\\dfrac{32/90}{57/90}=\\tfrac{32}{57}$, as in (d).',
   err:'Answering (b) with $\\tfrac45$. That is $P(1\\mid G_b)$, a branch of the tree. The question asks for $P(G_b\\mid 1)$, one leaf over the sum of the leaves with a $1$.',
@@ -27632,14 +27632,14 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
     { lab:'\\text{fair}', p:'\\tfrac23', kids:[{ lab:'1', p:'\\tfrac12', leaf:'\\tfrac{5}{15}', hi:'h' }, { lab:'0', p:'\\tfrac12', leaf:'\\tfrac{5}{15}' }] }] }, labW:70 }) },
 
 { id:'D2-04', module:'M2', type:'tree', src:'YG P2.1.6',
-  stem:'One chip in $2000$ from a production line carries a hidden defect. A test gives a positive ($+$) or a negative ($-$) result, and it gives the correct result $98\\%$ of the time, both for defective chips and for good ones. Let $D$ be the event that a chip is defective.',
+  stem:'One chip in $2000$ from a production line carries a hidden defect. A test gives a positive ($+$) or a negative ($-$) result. It gives the correct result $98\\%$ of the time, both for defective chips and for good ones. Let $D$ be the event that a chip is defective.',
   parts:['Find $P(-\\mid D)$, the probability that a defective chip tests negative.',
          'Find the probability that a chip chosen at random tests positive. Name the rule you use and the partition it rests on.',
          'A chip tests positive. Find $P(D\\mid +)$, and explain in one sentence why it is so small.',
          'A chip that tested positive is tested again and is positive again. Given the state of the chip, the two results are independent. Find the probability that the chip is defective.'],
   sol:'<b>Given.</b> $P(D)=\\tfrac{1}{2000}=0.0005$, $P(+\\mid D)=0.98$ and $P(-\\mid D^{c})=0.98$.<br>'
      +'<b>Find.</b> $P(-\\mid D)$, $P(+)$, $P(D\\mid +)$ and $P(D\\mid ++)$.<br>'
-     +'<b>Method.</b> A two-stage tree: the state of the chip, then the result. Total probability adds the leaves with a $+$; the posterior divides the defective leaf by that sum.<br>'
+     +'<b>Method.</b> A two-stage tree: the state of the chip, then the result. Total probability adds the leaves with a $+$. The posterior divides the defective leaf by that sum.<br>'
      +'<b>Solution — (a).</b> The branches leaving $D$ add to $1$:'
      +'$$P(-\\mid D)=1-0.98=0.02$$<br>'
      +'<b>Solution — (b).</b> The law of total probability over the partition $\\{D,D^{c}\\}$ adds the two leaves with a positive result:'
@@ -27649,7 +27649,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'Good chips are so much more common that their $2\\%$ false positives outnumber the true positives about $41$ to $1$.<br>'
      +'<b>Solution — (d).</b> Two positives in a row: the defective leaf is $0.0005\\cdot0.98^{2}=0.0004802$ and the good leaf is $0.9995\\cdot0.02^{2}=0.0003998$. So'
      +'$$P(D\\mid ++)=\\frac{0.0004802}{0.0004802+0.0003998}=\\frac{0.0004802}{0.00088}=0.5457$$<br>'
-     +'<b>Check.</b> Count $100000$ chips. $50$ are defective and $49$ of them test positive; $99950$ are good and $1999$ of them test positive. That is $2048$ positives, and $49/2048=0.02393$, as in (c).',
+     +'<b>Check.</b> Count $100000$ chips. $50$ are defective and $49$ of them test positive. Of the $99950$ good chips, $1999$ test positive. That is $2048$ positives, and $49/2048=0.02393$, as in (c).',
   err:'Answering (c) with $0.98$, which is $P(+\\mid D)$. The posterior also weighs the prior $P(D)=0.0005$, and that is what makes it small.',
   figSol:()=>figTree({ root:{ kids:[
     { lab:'D', p:'0.0005', kids:[{ lab:'+', p:'0.98', leaf:'0.00049', hi:'out' }, { lab:'-', p:'0.02', leaf:'0.00001' }] },
@@ -27687,7 +27687,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
          'Explain why the answers to (b) and (c) differ, naming the event each one conditions on.'],
   sol:'<b>Given.</b> $P(\\text{forgot})=0.25$, $P(F\\mid\\text{forgot})=0.75$ and $P(F\\mid\\text{swapped})=0.1$.<br>'
      +'<b>Find.</b> $P(F^{c})$, $P(\\text{forgot}\\mid F)$ and $P(F\\mid\\text{forgot})$.<br>'
-     +'<b>Method.</b> A two-stage tree: the colleague, then the station. A forward question reads a branch; a backward question divides leaves.<br>'
+     +'<b>Method.</b> A two-stage tree: the colleague, then the station. A forward question reads a branch. A backward question divides leaves.<br>'
      +'<b>Solution — (a).</b> The four leaves are $0.25\\cdot0.75=0.1875$ (forgot, failed), $0.25\\cdot0.25=0.0625$ (forgot, working), $0.75\\cdot0.1=0.075$ (swapped, failed) and $0.75\\cdot0.9=0.675$ (swapped, working). Add the working leaves:'
      +'$$P(F^{c})=0.675+0.0625=0.7375$$<br>'
      +'<b>Solution — (b).</b> $P(F)=0.1875+0.075=0.2625$. The forgot leaf over the failed leaves:'
@@ -27696,7 +27696,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'$$P(F\\mid\\text{forgot})=0.75$$<br>'
      +'<b>Solution — (d).</b> Part (c) conditions on the first stage, the colleague forgetting, and reads the branch that leaves it. Part (b) conditions on the last stage, the failure, which also happens after a swap. The swapped-and-failed leaf enters the denominator of (b), so (b) is smaller.<br>'
      +'<b>Check.</b> Count $80$ months. The colleague forgets in $20$, and the station fails in $15$ of them. A swap happens in $60$, with $6$ failures. Of the $21$ failures, $15$ follow a forgotten swap: $15/21=5/7$.',
-  err:'Taking (b) and (c) to be the same number. $P(F\\mid\\text{forgot})$ is a branch; $P(\\text{forgot}\\mid F)$ divides one leaf by the sum of the failure leaves.',
+  err:'Taking (b) and (c) to be the same number. $P(F\\mid\\text{forgot})$ is a branch. The other, $P(\\text{forgot}\\mid F)$, divides one leaf by the sum of the failure leaves.',
   figSol:()=>figTree({ root:{ kids:[
     { lab:'\\text{forgot}', p:'0.25', kids:[{ lab:'F', p:'0.75', leaf:'0.1875', hi:'out' }, { lab:'F^{c}', p:'0.25', leaf:'0.0625' }] },
     { lab:'\\text{swapped}', p:'0.75', kids:[{ lab:'F', p:'0.1', leaf:'0.075', hi:'h' }, { lab:'F^{c}', p:'0.9', leaf:'0.675' }] }] }, labW:120 }) },
@@ -27710,7 +27710,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
   sol:'<b>Given.</b> Tests pass with probability $\\tfrac23$, independently. Acceptance after $G_1$, or after $B_1$ and two passes among tests $2$, $3$, $4$, with testing stopped once the result is known.<br>'
      +'<b>Find.</b> The leaf probabilities, $P(G_3)$, $P(B_3)$, $P(A)$, $P(G_1\\mid A)$, and an independence test.<br>'
      +'<b>Method.</b> Draw the tree and stop each path where the decision is known. Multiply along paths. An event about test $3$ also needs test $3$ to happen, which only some paths allow.<br>'
-     +'<b>Solution — (a).</b> In units of $\\tfrac{1}{81}$ the leaves are: $G_1$: $54$; $B_1G_2G_3$: $12$; $B_1G_2B_3G_4$: $4$; $B_1G_2B_3B_4$: $2$; $B_1B_2G_3G_4$: $4$; $B_1B_2G_3B_4$: $2$; $B_1B_2B_3$: $3$. For example $P(B_1G_2B_3G_4)=\\tfrac13\\cdot\\tfrac23\\cdot\\tfrac13\\cdot\\tfrac23=\\tfrac{4}{81}$.<br>'
+     +'<b>Solution — (a).</b> In units of $\\tfrac{1}{81}$ the leaves are: $G_1$: $54$, $B_1G_2G_3$: $12$, $B_1G_2B_3G_4$: $4$, $B_1G_2B_3B_4$: $2$, $B_1B_2G_3G_4$: $4$, $B_1B_2G_3B_4$: $2$ and $B_1B_2B_3$: $3$. For example $P(B_1G_2B_3G_4)=\\tfrac13\\cdot\\tfrac23\\cdot\\tfrac13\\cdot\\tfrac23=\\tfrac{4}{81}$.<br>'
      +'<b>Solution — (b).</b> Test $3$ happens after every failed first test, whatever test $2$ shows, because one retest cannot yet decide two of three. So'
      +'$$P(G_3)=\\frac13\\cdot\\frac23=\\frac29,\\qquad P(B_3)=\\frac13\\cdot\\frac13=\\frac19$$'
      +'They add to $\\tfrac13=P(B_1)$, the probability that test $3$ is carried out at all. The missing $\\tfrac23$ is the path $G_1$, where test $3$ never happens.<br>'
@@ -27759,7 +27759,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
       { lab:'H_1^{c}', p:'\\tfrac16', kids:[{ lab:'H_2', p:'\\tfrac13', leaf:'\\tfrac{1}{36}' }, { lab:'H_2^{c}', p:'\\tfrac23', leaf:'\\tfrac{2}{36}' }] }] }] } }) },
 
 { id:'D2-09', module:'M2', type:'tree', src:'YG P2.1.9',
-  stem:'A wind-turbine gearbox has a hidden crack with probability $0.002$. An acoustic monitor raises an alarm with probability $0.95$ when the gearbox is cracked and with probability $0.04$ when it is sound. Only after an alarm does a technician run an ultrasound test. Given the state of the gearbox, the test is independent of the alarm: it is positive ($+$) with probability $0.98$ for a cracked gearbox and negative ($-$) with probability $0.97$ for a sound one. A positive test leads to the gearbox being replaced. Let $D$ be the event that the gearbox is cracked, $A$ the event of an alarm and $R$ the event of a replacement.',
+  stem:'A wind-turbine gearbox has a hidden crack with probability $0.002$. An acoustic monitor raises an alarm with probability $0.95$ when the gearbox is cracked and with probability $0.04$ when it is sound. Only after an alarm does a technician run an ultrasound test. Given the state of the gearbox, the test is independent of the alarm. It is positive ($+$) with probability $0.98$ for a cracked gearbox and negative ($-$) with probability $0.97$ for a sound one. A positive test leads to the gearbox being replaced. Let $D$ be the event that the gearbox is cracked, $A$ the event of an alarm and $R$ the event of a replacement.',
   parts:['An alarm is raised. Find $P(D\\mid A)$.',
          'Find $P(R\\mid D)$ and $P(R\\mid D^{c})$.',
          'Find $P(R)$, and name the rule you use.',
@@ -27787,21 +27787,21 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
       { lab:'A^{c}', p:'0.96', leaf:'0.95808' }] }] } }) },
 
 { id:'D2-10', module:'M2', type:'tree', src:'YG P2.1.4',
-  stem:'A technician has two unlabelled spools of optical fibre. A length cut from spool $A$ passes a loss test with probability $\\tfrac15$, and a length cut from spool $B$ passes with probability $\\tfrac23$. She picks one spool at random, each equally likely, cuts one length and tests it. Her rule: if the length passes, she declares the spool to be $B$; if it fails, she declares it to be $A$. Let $A$ and $B$ be the events that she picks spool $A$ or spool $B$, $T$ the event that the length passes and $C$ the event that her declaration is correct.',
+  stem:'A technician has two unlabelled spools of optical fibre. A length cut from spool $A$ passes a loss test with probability $\\tfrac15$, and a length cut from spool $B$ passes with probability $\\tfrac23$. She picks one spool at random, each equally likely, cuts one length and tests it. Her rule: a length that passes makes her declare spool $B$, and a length that fails makes her declare spool $A$. Let $A$ and $B$ be the events that she picks spool $A$ or spool $B$. Let $T$ be the event that the length passes and $C$ the event that her declaration is correct.',
   parts:['Draw the tree with the spool as its first stage, and find $P(T)$.',
          'Find $P(C)$.',
          'Find $P(C\\mid T)$ and $P(C\\mid T^{c})$.',
          'She changes the rule: she tests two lengths from the same spool and declares $B$ if at least one passes. Given the spool, the two results are independent. Find $P(C)$ under the new rule, and say which rule is better.'],
   sol:'<b>Given.</b> $P(A)=P(B)=\\tfrac12$, $P(T\\mid A)=\\tfrac15$ and $P(T\\mid B)=\\tfrac23$. The rule declares $B$ after a pass and $A$ after a failure.<br>'
      +'<b>Find.</b> $P(T)$, $P(C)$, $P(C\\mid T)$, $P(C\\mid T^{c})$, and $P(C)$ under the two-length rule.<br>'
-     +'<b>Method.</b> A two-stage tree: the spool, then the test. The declaration is fixed by the test result, so $C$ is a set of leaves: spool $B$ with a pass, and spool $A$ with a failure.<br>'
-     +'<b>Solution — (a).</b> In units of $\\tfrac{1}{30}$ the leaves are $A\\cap T$: $3$; $A\\cap T^{c}$: $12$; $B\\cap T$: $10$; $B\\cap T^{c}$: $5$. For example $P(A\\cap T^{c})=\\tfrac12\\cdot\\tfrac45=\\tfrac{12}{30}$. So'
+     +'<b>Method.</b> A two-stage tree: the spool, then the test. The declaration is fixed by the test result. So $C$ is a set of leaves: spool $B$ with a pass, and spool $A$ with a failure.<br>'
+     +'<b>Solution — (a).</b> In units of $\\tfrac{1}{30}$ the leaves are $A\\cap T$: $3$, $A\\cap T^{c}$: $12$, $B\\cap T$: $10$ and $B\\cap T^{c}$: $5$. For example $P(A\\cap T^{c})=\\tfrac12\\cdot\\tfrac45=\\tfrac{12}{30}$. So'
      +'$$P(T)=\\frac{3}{30}+\\frac{10}{30}=\\frac{13}{30}$$<br>'
      +'<b>Solution — (b).</b> The correct leaves are $B\\cap T$ and $A\\cap T^{c}$:'
      +'$$P(C)=\\frac{10}{30}+\\frac{12}{30}=\\frac{22}{30}=\\frac{11}{15}$$<br>'
      +'<b>Solution — (c).</b> After a pass she declares $B$, so $C\\cap T=B\\cap T$. After a failure she declares $A$, so $C\\cap T^{c}=A\\cap T^{c}$:'
      +'$$P(C\\mid T)=\\frac{10/30}{13/30}=\\frac{10}{13},\\qquad P(C\\mid T^{c})=\\frac{12/30}{17/30}=\\frac{12}{17}$$<br>'
-     +'<b>Solution — (d).</b> Under the new rule she is correct when the spool is $B$ and at least one length passes, or when the spool is $A$ and both lengths fail:'
+     +'<b>Solution — (d).</b> Under the new rule she is correct in two cases. The spool is $B$ and at least one length passes, or the spool is $A$ and both lengths fail:'
      +'$$P(C)=\\frac12\\left(1-\\left(\\tfrac13\\right)^{2}\\right)+\\frac12\\left(\\tfrac45\\right)^{2}=\\frac49+\\frac{8}{25}=\\frac{172}{225}=0.7644$$'
      +'This beats $\\tfrac{11}{15}=\\tfrac{165}{225}=0.7333$, so the two-length rule is better.<br>'
      +'<b>Check.</b> The wrong leaves of (b) are $A\\cap T$ and $B\\cap T^{c}$, with probability $\\tfrac{3+5}{30}=\\tfrac{8}{30}$, and $1-\\tfrac{8}{30}=\\tfrac{11}{15}$. Weighting (c) by the test result gives (b) again: $\\tfrac{13}{30}\\cdot\\tfrac{10}{13}+\\tfrac{17}{30}\\cdot\\tfrac{12}{17}=\\tfrac{22}{30}$.',
@@ -27820,16 +27820,16 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
          'She then recalls that the three other keys are $*$, $\\#$ and $5$. She tries codes that fit, at random and never repeating one. Find the probability that the door opens within her first three tries.'],
   sol:'<b>Given.</b> $12$ keys, codes of length $5$ with repetition allowed, all $12^{5}$ sequences equally likely.<br>'
      +'<b>Find.</b> $P(\\text{five different keys})$, $P(\\text{at least one }\\#)$, the chance of one guess in (c), and the chance of three guesses in (d).<br>'
-     +'<b>Method.</b> The order of the presses counts, so count sequences. With repetition the count is $12^{5}$; without it, $(12)_5$. “At least one” is the complement of “none”. In (c) and (d), count the codes that fit the memory and use one over that count per guess.<br>'
+     +'<b>Method.</b> The order of the presses counts, so count sequences. With repetition the count is $12^{5}$. Without repetition it is $(12)_5$. “At least one” is the complement of “none”. In (c) and (d), count the codes that fit the memory and use one over that count per guess.<br>'
      +'<b>Solution — (a).</b> $|S|=12^{5}=248832$. A code with five different keys has $12$ choices for the first press, $11$ for the second, and so on:'
      +'$$P=\\frac{(12)_5}{12^{5}}=\\frac{12\\cdot11\\cdot10\\cdot9\\cdot8}{248832}=\\frac{95040}{248832}=\\frac{55}{144}=0.3819$$<br>'
      +'<b>Solution — (b).</b> A code with no $\\#$ uses $11$ keys in each position, $11^{5}=161051$ codes:'
      +'$$P(\\text{at least one }\\#)=1-\\frac{161051}{248832}=\\frac{87781}{248832}=0.3528$$<br>'
-     +'<b>Solution — (c).</b> Choose the positions of the two $0$s: $\\binom52=10$ ways. The three remaining positions, read left to right, take a key from the $11$ others, then one of the $10$ left, then one of the $9$ left. That gives $10\\cdot11\\cdot10\\cdot9=9900$ codes that fit, so one guess opens the door with probability $\\tfrac{1}{9900}$.<br>'
+     +'<b>Solution — (c).</b> Choose the positions of the two $0$s: $\\binom52=10$ ways. Read the three remaining positions left to right. They take a key from the $11$ others, then one of the $10$ left, then one of the $9$ left. That gives $10\\cdot11\\cdot10\\cdot9=9900$ codes that fit, so one guess opens the door with probability $\\tfrac{1}{9900}$.<br>'
      +'<b>Solution — (d).</b> Now the code is an arrangement of $0,0,*,\\#,5$: $\\dfrac{5!}{2!}=60$ codes. Three different guesses cover three of the $60$ equally likely codes:'
      +'$$P(\\text{open within three tries})=\\frac{3}{60}=\\frac{1}{20}$$<br>'
      +'<b>Check.</b> In (d), the door stays shut after three tries with probability $\\tfrac{59}{60}\\cdot\\tfrac{58}{59}\\cdot\\tfrac{57}{58}=\\tfrac{57}{60}$, and $1-\\tfrac{57}{60}=\\tfrac{1}{20}$. In (a), a tree gives $1\\cdot\\tfrac{11}{12}\\cdot\\tfrac{10}{12}\\cdot\\tfrac{9}{12}\\cdot\\tfrac{8}{12}=\\tfrac{55}{144}$.',
-  err:'Answering (b) with $5\\cdot\\tfrac{1}{12}=\\tfrac{5}{12}$. That adds the events “$\\#$ in position $i$” as if they were mutually exclusive, so codes with two or more $\\#$ keys are counted more than once.',
+  err:'Answering (b) with $5\\cdot\\tfrac{1}{12}=\\tfrac{5}{12}$. That adds the events “$\\#$ in position $i$” as if they were mutually exclusive. Codes with two or more $\\#$ keys are then counted more than once.',
   figSol:()=>figSlots({ rows:[
     { name:'\\text{all codes}', cells:[['12'],['12'],['12'],['12'],['12']], res:'=12^{5}=248832' },
     { name:'\\text{five different keys}', cells:[['12'],['11'],['10'],['9'],['8']], res:'=(12)_5=95040', c:'out' },
@@ -27841,7 +27841,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
          'Find the probability that the panel has exactly two mechanical engineers.',
          'Find the probability that the panel has exactly one civil engineer.',
          'Suppose the six seats were different roles instead, so that the order counts. How many panels would keep the rule, and would the answer to (b) change?'],
-  sol:'<b>Given.</b> $10$ mechanical, $8$ electrical, $5$ civil, $4$ chemical; unordered sets of $6$; the rule (two mechanical, no electrical) or (two electrical, no mechanical); every allowed panel equally likely.<br>'
+  sol:'<b>Given.</b> $10$ mechanical, $8$ electrical, $5$ civil and $4$ chemical engineers. Panels are unordered sets of $6$. The rule is (two mechanical, no electrical) or (two electrical, no mechanical). Every allowed panel is equally likely.<br>'
      +'<b>Find.</b> The number of allowed panels, $P(\\text{two mechanical})$, $P(\\text{one civil})$, and the ordered count.<br>'
      +'<b>Method.</b> Split by the case of the rule. The two cases cannot happen together, so their counts add. In each case the other four members come from the $5+4=9$ civil and chemical engineers.<br>'
      +'<b>Solution — (a).</b> Two mechanical and no electrical: $\\binom{10}{2}=45$ pairs and $\\binom94=126$ choices of the other four, so $45\\cdot126=5670$. Two electrical and no mechanical: $\\binom82=28$ and again $126$, so $28\\cdot126=3528$. In all,'
@@ -27851,7 +27851,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'<b>Solution — (c).</b> One civil and three chemical among the other four: $\\binom51\\binom43=20$ ways. This gives $45\\cdot20=900$ panels in the mechanical case and $28\\cdot20=560$ in the electrical case:'
      +'$$P(\\text{one civil})=\\frac{900+560}{9198}=\\frac{1460}{9198}=\\frac{10}{63}$$<br>'
      +'<b>Solution — (d).</b> Each set of $6$ people fills the six roles in $6!=720$ ways, so there are $9198\\cdot720=6622560$ ordered panels. The answer to (b) does not change: numerator and denominator both gain the factor $720$.<br>'
-     +'<b>Check.</b> In both cases the other four members are any $4$ of the $9$ civil and chemical engineers, and $20$ of those $126$ choices hold one civil engineer: $\\tfrac{20}{126}=\\tfrac{10}{63}$, as in (c).',
+     +'<b>Check.</b> In both cases the other four members are any $4$ of the $9$ civil and chemical engineers. Of those $126$ choices, $20$ hold one civil engineer: $\\tfrac{20}{126}=\\tfrac{10}{63}$, as in (c).',
   err:'Choosing the other four members of the mechanical case as $\\binom{17}{4}$, from every engineer who is not mechanical. That lets electrical engineers in, which the rule forbids when two mechanical engineers are chosen.',
   figSol:()=>figTree({ labW:150, leafW:220, root:{ kids:[
     { lab:'\\text{2 mech.}', p:'5670', kids:[{ lab:'\\text{1 civil}', p:'45\\cdot 20', leaf:'900', hi:'out' }, { lab:'\\text{other}', p:null, leaf:'4770' }] },
@@ -27874,7 +27874,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'A full house is $6$ times as likely as a four of a kind.<br>'
      +'<b>Solution — (d).</b> The student’s value is $\\tfrac{288\\cdot120}{376992}=\\tfrac{34560}{376992}=\\tfrac{120}{1309}=0.09167$. The numerator counts ordered deals and the denominator unordered hands, so every hand is counted $5!$ times on top and once below. With ordered deals on both sides, $(36)_5=36\\cdot35\\cdot34\\cdot33\\cdot32=45239040$ and'
      +'$$\\frac{34560}{45239040}=\\frac{1}{1309}$$<br>'
-     +'<b>Check.</b> The corrected ordered count in (d) gives the same $\\tfrac{1}{1309}$ as the unordered count in (b), as it must: both sides of a ratio counted the same way.',
+     +'<b>Check.</b> The corrected ordered count in (d) gives the same $\\tfrac{1}{1309}$ as the unordered count in (b). It must, because both sides of the ratio are counted the same way.',
   err:'Choosing the fifth card as one of the $8$ other ranks, which gives $72$ hands. The fifth card also has a suit, so it is one of $8\\cdot4=32$ cards.',
   figSol:()=>figSlots({ rows:[
     { name:'\\text{four of a kind}', cells:[['9','\\text{rank}'],['1','\\binom44'],['32','\\text{fifth card}']], res:'=288', c:'out' },
@@ -27908,7 +27908,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
   parts:['Find the probability that the four capacitors all have the same rating.',
          'Find the probability that they have four different ratings.',
          'Find the probability that they are two of one rating and two of another.',
-         'Find the answer to (b) a second way, as a without-replacement tree in the order the capacitors are taken, and say why the two routes must agree.'],
+         'Find the answer to (b) a second way, as a without-replacement tree in the order the capacitors are taken. Say why the two routes must agree.'],
   sol:'<b>Given.</b> $16$ capacitors, $4$ ratings of $4$ each, a random set of $4$.<br>'
      +'<b>Find.</b> The probabilities of three patterns of ratings, and a second route to (b).<br>'
      +'<b>Method.</b> All $\\binom{16}{4}=1820$ sets are equally likely. Count the sets of each pattern: choose the ratings, then the capacitors of each rating.<br>'
@@ -27918,11 +27918,11 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'$$P=\\frac{4^{4}}{1820}=\\frac{256}{1820}=\\frac{64}{455}$$<br>'
      +'<b>Solution — (c).</b> Choose the two ratings ($\\binom42=6$) and two capacitors of each ($\\binom42^{2}=36$):'
      +'$$P=\\frac{6\\cdot36}{1820}=\\frac{216}{1820}=\\frac{54}{455}$$<br>'
-     +'<b>Solution — (d).</b> The first capacitor can be anything. The second must avoid its rating, $12$ of the $15$ left; the third, $8$ of $14$; the fourth, $4$ of $13$:'
+     +'<b>Solution — (d).</b> The first capacitor can be anything. The second must avoid its rating, $12$ of the $15$ left. The third has $8$ of $14$ and the fourth $4$ of $13$:'
      +'$$\\frac{16}{16}\\cdot\\frac{12}{15}\\cdot\\frac{8}{14}\\cdot\\frac{4}{13}=\\frac{384}{2730}=\\frac{64}{455}$$'
      +'Both routes describe the same random draw: the ordered tree counts each set $4!$ times on top and on the bottom.<br>'
-     +'<b>Check.</b> The five patterns account for every set: four alike $4$, three and one $192$, two and two $216$, two, one and one $1152$, all different $256$. They add to $1820$.',
-  err:'Writing $\\tfrac{4}{16}\\cdot\\tfrac{3}{15}\\cdot\\tfrac{2}{14}\\cdot\\tfrac{1}{13}$ $=\\tfrac{1}{1820}$ for (a). That is the probability of four of one named rating; any of the four ratings will do, so multiply by $4$.',
+     +'<b>Check.</b> The five patterns account for every set. Four alike give $4$, three and one $192$, two and two $216$, two, one and one $1152$, and all different $256$. They add to $1820$.',
+  err:'Writing $\\tfrac{4}{16}\\cdot\\tfrac{3}{15}\\cdot\\tfrac{2}{14}\\cdot\\tfrac{1}{13}$ $=\\tfrac{1}{1820}$ for (a). That is the probability of four of one named rating. Any of the four ratings will do, so multiply by $4$.',
   figSol:()=>figBars({ ks:[1,2,3,4,5], ps:[4,192,216,1152,256], ymax:1300, yticks:[0,400,800], ytickfmt:v=>String(v), yname:'\\text{sets}', xname:'',
     names:['4','3+1','2+2','2+1+1','1+1+1+1'], key:k=>({1:'in',3:'h',5:'out'})[k]||null,
     lab:k=>['4','192','216','1152','256'][k-1], legend:[['in','(a) all alike'],['h','(c) two and two'],['out','(b) all different']] }) },
@@ -27933,7 +27933,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
          'Find $P(F)$.',
          'Find $P(R\\mid F)$, the probability that a hand of only face cards has only red cards.',
          'Are $R$ and $F$ independent? Give the test.'],
-  sol:'<b>Given.</b> Hands of $6$ from $52$, all $\\binom{52}{6}=20358520$ equally likely; $26$ red cards, $12$ face cards, $6$ red face cards.<br>'
+  sol:'<b>Given.</b> Hands of $6$ from $52$, all $\\binom{52}{6}=20358520$ equally likely. The deck has $26$ red cards, $12$ face cards and $6$ red face cards.<br>'
      +'<b>Find.</b> $P(R)$, $P(F)$, $P(R\\mid F)$ and an independence test.<br>'
      +'<b>Method.</b> Count the hands of each event with combinations and divide by $\\binom{52}{6}$. A conditional probability counts inside the condition.<br>'
      +'<b>Solution — (a).</b> All six cards from the $26$ red ones:'
@@ -27957,9 +27957,9 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
          'How many tags have exactly three $1$s? Explain why the count is a combination and not a permutation.',
          'A tag with exactly three $1$s is chosen at random, all such tags equally likely. Find the probability that its first bit is $1$.',
          'A newer tag stores $7$ symbols, each $0$, $1$ or $2$. How many such tags have exactly three $0$s, two $1$s and two $2$s?'],
-  sol:'<b>Given.</b> Words of length $7$; binary in (a)–(c), ternary in (d).<br>'
+  sol:'<b>Given.</b> Words of length $7$, binary in (a)–(c) and ternary in (d).<br>'
      +'<b>Find.</b> Four counts and one probability.<br>'
-     +'<b>Method.</b> A word is fixed by the positions of its symbols. Choosing the positions of identical symbols is a combination; with three kinds of symbol it is the multinomial coefficient.<br>'
+     +'<b>Method.</b> A word is fixed by the positions of its symbols. Choosing the positions of identical symbols is a combination. With three kinds of symbol it is the multinomial coefficient.<br>'
      +'<b>Solution — (a).</b> Each bit has $2$ values: $2^{7}=128$ tags.<br>'
      +'<b>Solution — (b).</b> Choose the $3$ positions that hold a $1$:'
      +'$$\\binom73=35$$'
@@ -27969,7 +27969,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'<b>Solution — (d).</b> The multinomial coefficient:'
      +'$$\\frac{7!}{3!\\,2!\\,2!}=\\frac{5040}{24}=210$$<br>'
      +'<b>Check.</b> In (d), place the $0$s ($\\binom73=35$ ways), then the $1$s among the $4$ positions left ($\\binom42=6$): $35\\cdot6=210$. In (c), the three $1$s spread evenly over the $7$ positions by symmetry, so each position holds a $1$ with probability $\\tfrac37$.',
-  err:'Answering (b) with $(7)_3=210$. That counts ordered choices of three positions; the three $1$s are identical, so each tag is counted $3!=6$ times.',
+  err:'Answering (b) with $(7)_3=210$. That counts ordered choices of three positions. The three $1$s are identical, so each tag is counted $3!=6$ times.',
   figSol:()=>figBars({ ks:[0,1,2,3,4,5,6,7], ps:[1,7,21,35,35,21,7,1], ymax:42, yticks:[0,10,20,30,40], ytickfmt:v=>String(v),
     yname:'\\text{tags}', xname:'\\text{number of 1s}', key:k=>k===3 ? 'out' : null, lab:k=>k===3 ? '\\binom73=35' : null,
     legend:[['out','tags with three ones']] }) },
@@ -27998,7 +27998,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
     { name:'\\text{rule (b)}', cells:[['10'],['9'],['8'],['7'],['6'],['11','\\text{standby}']], res:'=332640', c:'h' }], bw:58, gap:26, nameW:170 }) },
 
 { id:'D2-19', module:'M2', type:'comb', src:'YG P2.2.11',
-  stem:'A flight crew needs one pilot, two navigators and two mechanics. The pool has $2$ pilots, $5$ navigators, $4$ mechanics, and one cross-trained member $X$ who can serve as a navigator or as a mechanic, but not as both. Two navigators do the same job, and so do two mechanics, so their order does not count.',
+  stem:'A flight crew needs one pilot, two navigators and two mechanics. The pool has $2$ pilots, $5$ navigators, $4$ mechanics and one cross-trained member $X$. Member $X$ can serve as a navigator or as a mechanic, but not as both. Two navigators do the same job, and so do two mechanics, so their order does not count.',
   parts:['How many crews leave $X$ out?',
          'How many crews are possible in all? Split the count by the job $X$ does.',
          'A student treats $X$ as a sixth navigator and a fifth mechanic, and gets $2\\binom62\\binom52=300$. How many of those $300$ selections are not real crews, and why?',
@@ -28053,7 +28053,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
          'Find the most likely number of $1$s and its probability, and compare it with $np$.'],
   sol:'<b>Given.</b> $n=6$ independent bits, each $1$ with probability $p=\\tfrac13$.<br>'
      +'<b>Find.</b> $P(001010)$, $P(K=3)$, $P(K\\ge1)$ and the most likely value of $K$, the number of $1$s.<br>'
-     +'<b>Method.</b> One sequence with $k$ ones has probability $p^{k}(1-p)^{n-k}$; $\\binom nk$ sequences have $k$ ones. “At least one” is the complement of “none”.<br>'
+     +'<b>Method.</b> One sequence with $k$ ones has probability $p^{k}(1-p)^{n-k}$, and $\\binom nk$ sequences have $k$ ones. “At least one” is the complement of “none”.<br>'
      +'<b>Solution — (a).</b> The word has two $1$s and four $0$s:'
      +'$$P(001010)=\\left(\\tfrac13\\right)^{2}\\left(\\tfrac23\\right)^{4}=\\frac{16}{729}$$<br>'
      +'<b>Solution — (b).</b> The binomial formula needs a fixed number of trials ($6$ bits), mutually independent trials (given), and one common $p$ (every bit has $\\tfrac13$). All three hold:'
@@ -28083,7 +28083,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'<b>Solution — (b).</b> Add the terms for $7$ and $8$ wins:'
      +'$$P(K\\ge7)=\\binom87\\left(\\tfrac14\\right)^{7}\\tfrac34+\\left(\\tfrac14\\right)^{8}=\\frac{24}{65536}+\\frac{1}{65536}=\\frac{25}{65536}=0.0003815$$<br>'
      +'<b>Solution — (c).</b> $$P(K=0)=\\left(\\tfrac34\\right)^{8}=\\frac{6561}{65536}=0.1001$$<br>'
-     +'<b>Solution — (d).</b> Under the model, $7$ or more titles in $8$ seasons has probability $0.0003815$. That casts doubt on one common $p$, since a club’s strength changes with its squad, and on independence, since a strong squad stays strong for several seasons. The data do not prove the model wrong, but they make it hard to believe.<br>'
+     +'<b>Solution — (d).</b> Under the model, $7$ or more titles in $8$ seasons has probability $0.0003815$. That casts doubt on one common $p$, since a club’s strength changes with its squad. It also casts doubt on independence, since a strong squad stays strong for several seasons. The data do not prove the model wrong, but they make it hard to believe.<br>'
      +'<b>Check.</b> The rest of the distribution: $P(K\\le 6)=1-\\tfrac{25}{65536}=\\tfrac{65511}{65536}$.',
   err:'Answering (b) with $(\\tfrac14)^{7}\\tfrac34=\\tfrac{3}{65536}$, a single sequence. There are $\\binom87=8$ sequences with seven wins, and eight wins must be added.',
   figSol:()=>{ const b = [6561,17496,20412,13608,5670,1512,252,24,1];
@@ -28093,7 +28093,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
       legend:[['in','(c) no title'],['out','(b) $k\\ge 7$']] }); } },
 
 { id:'D2-23', module:'M2', type:'binomial', src:'YG P2.3.3',
-  stem:'Each morning a commuter’s bus is early ($E$) with probability $\\tfrac14$, on time ($O$) with probability $\\tfrac58$, or late ($L$) with probability $\\tfrac18$, independently of every other morning. She records $6$ mornings.',
+  stem:'Each morning a commuter’s bus is early ($E$) with probability $\\tfrac14$, on time ($O$) with probability $\\tfrac58$, or late ($L$) with probability $\\tfrac18$. Mornings are independent of each other. She records $6$ mornings.',
   parts:['Find the probability of the record $E\\,O\\,O\\,L\\,O\\,E$, in that order.',
          'Find the probability of $2$ early, $3$ on-time and $1$ late morning in any order. Name the coefficient you use.',
          'Find the probability of exactly one late morning, and explain why the number of late mornings is binomial.',
@@ -28104,9 +28104,9 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'<b>Solution — (a).</b> $$\\left(\\tfrac14\\right)^{2}\\left(\\tfrac58\\right)^{3}\\tfrac18=\\frac{125}{65536}$$<br>'
      +'<b>Solution — (b).</b> The multinomial coefficient counts the sequences: $\\tfrac{6!}{2!\\,3!\\,1!}=60$. So'
      +'$$P=60\\cdot\\frac{125}{65536}=\\frac{7500}{65536}=\\frac{1875}{16384}=0.1144$$<br>'
-     +'<b>Solution — (c).</b> Each morning is late with probability $\\tfrac18$ or not with $\\tfrac78$, with $6$ independent mornings and one common $p$, so the number of late mornings is binomial:'
+     +'<b>Solution — (c).</b> Each morning is late with probability $\\tfrac18$ or not with $\\tfrac78$. With $6$ independent mornings and one common $p$, the number of late mornings is binomial:'
      +'$$P(N_L=1)=6\\cdot\\tfrac18\\left(\\tfrac78\\right)^{5}=\\frac{50421}{131072}=0.3847$$<br>'
-     +'<b>Solution — (d).</b> Add over $k=N_E=N_L=0,1,2,3$, with the rest on time. In units of $\\tfrac{1}{262144}$ the four terms are $15625$, $37500$, $9000$ and $160$; for example $k=1$ gives $\\tfrac{6!}{1!\\,1!\\,4!}\\cdot\\tfrac14\\cdot\\tfrac18\\left(\\tfrac58\\right)^{4}=30\\cdot\\tfrac{625}{131072}$. So'
+     +'<b>Solution — (d).</b> Add over $k=N_E=N_L=0,1,2,3$, with the rest on time. In units of $\\tfrac{1}{262144}$ the four terms are $15625$, $37500$, $9000$ and $160$. For example $k=1$ gives $\\tfrac{6!}{1!\\,1!\\,4!}\\cdot\\tfrac14\\cdot\\tfrac18\\left(\\tfrac58\\right)^{4}=30\\cdot\\tfrac{625}{131072}$. So'
      +'$$P(N_E=N_L)=\\frac{62285}{262144}=0.2376$$<br>'
      +'<b>Check.</b> In (b), place the late morning ($6$ ways) and then the two early ones among the $5$ left ($\\binom52=10$): $6\\cdot10=60$.',
   err:'Using $\\binom62$ alone in (b), which places the early mornings but leaves the late one unplaced. The late morning then has $4$ places: $15\\cdot4=60$.',
@@ -28121,7 +28121,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
          'For $p=\\tfrac23$, find the probability that the series needs all three games.',
          'Show that $P(H)=2p-3p^{2}+2p^{3}$, and that $P(H)<p$ for $\\tfrac12<p<1$. What happens at $p=1$?',
          'Explain why the binomial formula does not give $P(H)$, even though the games are independent.'],
-  sol:'<b>Given.</b> Independent games; the host wins with probability $p$; $H$ hosts games $1$ and $3$.<br>'
+  sol:'<b>Given.</b> Games are independent, and the host wins with probability $p$. Team $H$ hosts games $1$ and $3$.<br>'
      +'<b>Find.</b> $P(H)$ at $p=\\tfrac23$, $P(\\text{three games})$, $P(H)$ for a general $p$ and its endpoint $p=1$, and why the binomial fails.<br>'
      +'<b>Method.</b> A tree of games that stops when a team has two wins. In game $2$ team $H$ is the visitor, so it wins that game with probability $1-p$.<br>'
      +'<b>Solution — (a).</b> $H$ wins game $1$ with probability $\\tfrac23$, game $2$ with $\\tfrac13$ and game $3$ with $\\tfrac23$. Its winning paths are $WW$, $WLW$ and $LWW$:'
@@ -28130,7 +28130,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'$$P(\\text{three games})=\\frac23\\cdot\\frac23+\\frac13\\cdot\\frac13=\\frac59$$<br>'
      +'<b>Solution — (c).</b> The same three paths with a general $p$:'
      +'$$P(H)=p(1-p)+p\\cdot p\\cdot p+(1-p)(1-p)p=2p-3p^{2}+2p^{3}$$'
-     +'Then $P(H)-p=p-3p^{2}+2p^{3}=p(1-p)(1-2p)$. For $\\tfrac12<p<1$ the factors $p$ and $1-p$ are positive and $1-2p$ is negative, so $P(H)<p$: the series gives $H$ less of an edge than one home game. At $p=1$ the factor $1-p$ is zero and $P(H)=p=1$: the host always wins, so $H$ takes games $1$ and $3$.<br>'
+     +'Then $P(H)-p=p-3p^{2}+2p^{3}=p(1-p)(1-2p)$. For $\\tfrac12<p<1$ the factors $p$ and $1-p$ are positive and $1-2p$ is negative, so $P(H)<p$. The series gives $H$ less of an edge than one home game. At $p=1$ the factor $1-p$ is zero and $P(H)=p=1$: the host always wins, so $H$ takes games $1$ and $3$.<br>'
      +'<b>Solution — (d).</b> The binomial formula needs one common $p$. Here $H$ wins a game with probability $p$, then $1-p$, then $p$. The number of games is not fixed either, because the series can stop after two.<br>'
      +'<b>Check.</b> Put $p=\\tfrac23$ in the formula of (c): $\\tfrac43-\\tfrac43+\\tfrac{16}{27}=\\tfrac{16}{27}$, as in (a).',
   err:'Writing $P(H)=p^{2}+2p^{2}(1-p)$, the binomial answer with one common $p$, which gives $\\tfrac{20}{27}$ at $p=\\tfrac23$. In game $2$ team $H$ is the visitor and wins with probability $1-p$.',
@@ -28143,12 +28143,12 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
       { lab:'L', p:'\\tfrac23', leaf:'\\tfrac{6}{27}' }] }] } }) },
 
 { id:'D2-25', module:'M2', type:'binomial', src:'YG P2.3.5',
-  stem:'A lab has $10$ sensors from two batches. Each of the $4$ sensors of batch $1$ gives a correct reading with probability $\\tfrac12$; each of the $6$ sensors of batch $2$, with probability $\\tfrac34$. Given the sensor, its readings are independent of each other and of other sensors’ readings.',
+  stem:'A lab has $10$ sensors from two batches. Each of the $4$ sensors of batch $1$ gives a correct reading with probability $\\tfrac12$. Each of the $6$ sensors of batch $2$ gives one with probability $\\tfrac34$. Given the sensor, its readings are independent of each other and of other sensors’ readings.',
   parts:['A sensor is picked at random from the $10$ and read once. Find the probability $P(K)$ that the reading is correct.',
          'Two different sensors are picked at random and each is read once. Let $K_1$ and $K_2$ be the events that the readings are correct. Find $P(K_1\\cap K_2)$, and decide whether $K_1$ and $K_2$ are independent.',
          'A sensor is picked at random and read $8$ times. Let $M$ be the number of incorrect readings. Find $P(M=2)$.',
          'Is $M$ binomial? Say which condition of the binomial formula fails, and what holds instead.'],
-  sol:'<b>Given.</b> $P(\\text{batch }1)=\\tfrac{4}{10}$ with $p_1=\\tfrac12$, $P(\\text{batch }2)=\\tfrac{6}{10}$ with $p_2=\\tfrac34$; readings independent given the sensor.<br>'
+  sol:'<b>Given.</b> $P(\\text{batch }1)=\\tfrac{4}{10}$ with $p_1=\\tfrac12$, $P(\\text{batch }2)=\\tfrac{6}{10}$ with $p_2=\\tfrac34$. Readings are independent given the sensor.<br>'
      +'<b>Find.</b> $P(K)$, $P(K_1\\cap K_2)$ with an independence test, $P(M=2)$, and whether $M$ is binomial.<br>'
      +'<b>Method.</b> Condition on the batch first, use independence inside a batch, then add over the batches by total probability.<br>'
      +'<b>Solution — (a).</b> $$P(K)=\\frac{4}{10}\\cdot\\frac12+\\frac{6}{10}\\cdot\\frac34=\\frac{13}{20}$$<br>'
@@ -28157,7 +28157,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'By symmetry $P(K_1)=P(K_2)=\\tfrac{13}{20}$, and $P(K_1)P(K_2)=\\tfrac{169}{400}=0.4225$. The product rule fails, so $K_1$ and $K_2$ are not independent.<br>'
      +'<b>Solution — (c).</b> Given the batch, $M$ is binomial with $n=8$ and failure probability $\\tfrac12$ or $\\tfrac14$:'
      +'$$P(M=2)=\\frac{4}{10}\\binom82\\left(\\tfrac12\\right)^{8}+\\frac{6}{10}\\binom82\\left(\\tfrac14\\right)^{2}\\left(\\tfrac34\\right)^{6}=\\frac{18893}{81920}=0.2306$$<br>'
-     +'<b>Solution — (d).</b> No, but not for lack of a common $p$: each reading on its own is incorrect with probability $1-\\tfrac{13}{20}=0.35$, as in (a). What fails is independence. The eight readings share the unknown batch, so an incorrect reading makes batch $1$ more likely and raises the chance that the next reading is incorrect too:'
+     +'<b>Solution — (d).</b> No, but not for lack of a common $p$. Each reading on its own is incorrect with probability $1-\\tfrac{13}{20}=0.35$, as in (a). What fails is independence. The eight readings share the unknown batch. An incorrect reading therefore makes batch $1$ more likely and raises the chance that the next reading is incorrect too:'
      +'$$P(\\text{2nd incorrect}\\mid\\text{1st incorrect})=\\frac{\\tfrac{4}{10}\\cdot\\tfrac14+\\tfrac{6}{10}\\cdot\\tfrac{1}{16}}{\\tfrac{7}{20}}=\\frac{11}{28}=0.3929\\ne0.35$$'
      +'What holds is that $M$ is binomial given the batch, and its PMF is a mixture of two binomial PMFs with weights $\\tfrac{4}{10}$ and $\\tfrac{6}{10}$.<br>'
      +'<b>Check.</b> The two conditional values are $\\tfrac{28}{256}=0.109375$ and $28\\cdot\\tfrac{729}{65536}=0.311462$, and $0.4\\cdot0.109375+0.6\\cdot0.311462=0.2306$.',
@@ -28170,7 +28170,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
       legend:[['out','mixture, $P(M=2)$'],['mid','binomial, $p=0.35$','dot']] }); } },
 
 { id:'D2-26', module:'M2', type:'binomial', src:'YG P2.1.11',
-  stem:'A machine makes lenses in pairs. The first lens of a pair is good with probability $\\tfrac23$. If it is good, the second is good with probability $\\tfrac34$; if it is bad, the second is good with probability $\\tfrac14$. Different pairs are independent of each other.',
+  stem:'A machine makes lenses in pairs. The first lens of a pair is good with probability $\\tfrac23$. If it is good, the second is good with probability $\\tfrac34$. If it is bad, the second is good with probability $\\tfrac14$. Different pairs are independent of each other.',
   parts:['Find the probability that both lenses of one pair are bad.',
          'Find the probability that $3$ pairs contain no good lens.',
          'Find the smallest number of pairs $n$ for which the probability of at least one good lens is at least $0.999$.',
@@ -28184,7 +28184,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'<b>Solution — (c).</b> At least one good lens in $n$ pairs has probability $1-(\\tfrac14)^{n}$. The target needs $4^{n}\\ge1000$:'
      +'$$n\\ge\\frac{\\ln 1000}{\\ln 4}=4.983,\\qquad n=5$$<br>'
      +'<b>Solution — (d).</b> The statement makes different pairs independent, so their probabilities multiply. Inside a pair the second lens depends on the first. Its unconditional probability of being bad is $\\tfrac23\\cdot\\tfrac14+\\tfrac13\\cdot\\tfrac34=\\tfrac{5}{12}$, and $\\tfrac13\\cdot\\tfrac{5}{12}=\\tfrac{5}{36}$ is not $\\tfrac14$.<br>'
-     +'<b>Check.</b> Four pairs leave $(\\tfrac14)^{4}=\\tfrac{1}{256}=0.003906$, above $0.001$; five pairs leave $\\tfrac{1}{1024}=0.0009766$, below it.',
+     +'<b>Check.</b> Four pairs leave $(\\tfrac14)^{4}=\\tfrac{1}{256}=0.003906$, above $0.001$. Five pairs leave $\\tfrac{1}{1024}=0.0009766$, below it.',
   err:'Rounding $n\\ge4.983$ to $n=4$. With $4$ pairs the probability of no good lens is $0.003906$, still above $0.001$.',
   figSol:()=>figTree({ root:{ kids:[
     { lab:'G_1', p:'\\tfrac23', kids:[{ lab:'G_2', p:'\\tfrac34', leaf:'\\tfrac{6}{12}' }, { lab:'G_2^{c}', p:'\\tfrac14', leaf:'\\tfrac{2}{12}' }] },
@@ -28257,7 +28257,7 @@ CONTENT.DRILL = CONTENT.DRILL.concat([
      +'$$P(L_1\\mid K=2)=\\frac{0.1\\cdot\\binom71\\,0.1\\cdot0.9^{6}}{\\binom82\\,0.1^{2}\\,0.9^{6}}=\\frac{7}{28}=\\frac14$$<br>'
      +'<b>Solution — (d).</b> Given $L_2$ and $K=2$, exactly one of the other $7$ frames is lost, and $L_1$ asks that it be frame $1$:'
      +'$$P(L_1\\mid L_2\\cap\\{K=2\\})=\\frac{0.1^{2}\\,0.9^{6}}{0.1\\cdot\\binom71\\,0.1\\cdot0.9^{6}}=\\frac17$$'
-     +'Without the count, $L_2$ leaves $L_1$ at $0.1$, as in (a). Given $K=2$, the loss of frame $2$ uses up one of the two losses, and the probability of $L_1$ drops from $\\tfrac14$ in (c) to $\\tfrac17$. So $L_1$ and $L_2$ are independent, but not once $K$ is known.<br>'
+     +'Without the count, $L_2$ leaves $L_1$ at $0.1$, as in (a). Given $K=2$, the loss of frame $2$ uses up one of the two losses. The probability of $L_1$ then drops from $\\tfrac14$ in (c) to $\\tfrac17$. So $L_1$ and $L_2$ are independent, but not once $K$ is known.<br>'
      +'<b>Check.</b> Given $K=2$, the $\\binom82=28$ pairs of lost frames are equally likely, since every sequence with two losses has probability $0.1^{2}\\,0.9^{6}$. Frame $1$ is in $7$ of the pairs, so (c) is $\\tfrac{7}{28}$. Of the $7$ pairs that hold frame $2$, one also holds frame $1$, so (d) is $\\tfrac17$.',
   err:'Answering (c) with $0.1$, as if the frames stayed independent once $K$ is known. Given $K=2$, the $28$ pairs of lost frames are equally likely, and frame $1$ is in $7$ of them.',
   figSol:()=>{ const pm = [0,1,2,3,4,5,6,7,8].map(k=>{ let c = 1; for(let j=0;j<k;j++) c = c*(8-j)/(j+1);
@@ -28306,7 +28306,7 @@ window.DRILL_M2 = [
   steps:0, blocks:[
   {t:'eyebrow', text:'Module 2 · Practice D2-01 … D2-30'},
   {t:'title', text:'Practice questions'},
-  {t:'small', html:'Work each question before opening its solution. Decide first which tool fits: a tree for stages that depend on each other, a count for equally likely outcomes, or the binomial formula for independent trials with one common probability.'},
+  {t:'small', html:'Work each question before opening its solution. Decide first which tool fits. Use a tree for stages that depend on each other and a count for equally likely outcomes. Use the binomial formula for independent trials with one common probability.'},
   {t:'rule', short:true},
   {t:'drill', module:'M2'}
 ]}

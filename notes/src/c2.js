@@ -327,7 +327,7 @@ window.C2 = [
 {t:'p', text:'Start from the definition of conditional probability. The numerator is one leaf. The denominator is the sum of the leaves in the observed event.'},
 {t:'eqbox', cap:'Posterior from the leaves', tex:'\\begin{aligned}P(M_3\\mid F)&=\\frac{P(M_3\\cap F)}{P(F)}\\\\&=\\frac{0.04}{0.025+0.03+0.04}=\\frac{0.04}{0.095}\\end{aligned}',
  after:'It needs $P(F)>0$.'},
-{t:'box', kind:'def', hd:'The rule', html:'The denominator adds the leaves in the observed event. The numerator adds those leaves that also lie in the event asked about. This is Bayes’ rule from Chapter 1, read off the tree.'},
+{t:'box', kind:'def', hd:'Bayes’ rule on a tree', html:'The denominator adds the leaves in the observed event. The numerator adds those leaves that also lie in the event asked about. This is Bayes’ rule from Chapter 1, read off the tree.'},
 {t:'fig', svg:()=>narrow(figMachines('fail'),66), cap:'A part fails. The amber and green leaves make up $F$. The green leaf is the part of $F$ that came from $M_3$.', short:'The failure leaves of the machine tree.'},
 {t:'box', kind:'warn', hd:'Undefined case', html:'If the leaves of the observed event add to $0$, the conditional probability is not defined.'},
 {t:'p', text:'For example, a part from the machine tree fails. Then $P(M_3\\mid F)=0.04/0.095=8/19\\approx0.4211$. Machine $M_3$ makes only $20\\%$ of the parts but $42\\%$ of the failures.'},
@@ -360,7 +360,7 @@ window.C2 = [
 {t:'p', text:'The tree of the experiment shows why. The root has $n_1$ branches. Every node at stage $i$ has $n_i$ branches, so the number of leaves is the product.'},
 {t:'fig', svg:()=>narrow(figProduct(),66), cap:'Three frequency bands ($b$) and four power levels ($p$) give $3\\times4=12$ settings. The setting $b_2p_3$ is marked.', short:'Twelve settings of a transmitter.'},
 {t:'p', text:'For example, each setting also chooses one of $2$ antennas. The number of settings is $3\\times4\\times2=24$.'},
-{t:'box', kind:'warn', hd:'Whatever happened before', html:'The count at a stage must not depend on earlier outcomes. The choices themselves may change, as long as their number does not.'},
+{t:'box', kind:'warn', hd:'Counts independent of earlier outcomes', html:'The count at a stage must not depend on earlier outcomes. The choices themselves may change, as long as their number does not.'},
 
 {t:'h3', text:'Permutations'},
 {t:'p', text:'An ordered sample takes objects one at a time and records the order. Without replacement, a chosen object cannot be chosen again.'},
