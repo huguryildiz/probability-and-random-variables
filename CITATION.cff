@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this course material, please cite it as below."
+title: "Probability and Random Variables"
+type: software
+authors:
+  - family-names: "Yıldız"
+    given-names: "Hüseyin Uğur"
+repository-code: "https://github.com/huguryildiz/probability-and-random-variables"
+license: CC-BY-NC-SA-4.0
+version: "0.1"
+keywords:
+  - probability
+  - random variables
+  - engineering education
+  - open educational resources
+  - interactive lecture
