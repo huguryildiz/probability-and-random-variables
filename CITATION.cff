@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: "Yıldız"
     given-names: "Hüseyin Uğur"
+url: "https://probability-and-random-variables.huguryildiz.com/"
 repository-code: "https://github.com/huguryildiz/probability-and-random-variables"
 license: CC-BY-NC-SA-4.0
 version: "0.1"

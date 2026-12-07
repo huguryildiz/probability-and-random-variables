@@ -160,7 +160,21 @@ or redistributed.
 
 If you use this material in teaching or research, please cite it. The citation metadata is in
 [`CITATION.cff`](CITATION.cff), and GitHub's **Cite this repository** button in the repository sidebar
-gives it in APA and BibTeX.
+gives it in APA and BibTeX. In BibTeX:
+
+```bibtex
+@misc{yildiz_probability_random_variables,
+  author       = {Y{\i}ld{\i}z, H{\"u}seyin U{\u{g}}ur},
+  title        = {Probability and Random Variables: An Interactive Lecture Artifact},
+  year         = {2026},
+  version      = {0.1},
+  howpublished = {\url{https://probability-and-random-variables.huguryildiz.com/}},
+  note         = {Source: \url{https://github.com/huguryildiz/probability-and-random-variables}}
+}
+```
+
+Please cite the version you used. When a new version is released, the version number in
+`CITATION.cff` changes with it.
 
 ## License
 
@@ -177,3 +191,7 @@ The repository separates original course content from original software.
 KaTeX, the grid shader on the public page and the Pyodide runtime keep their upstream licenses; see
 `THIRD_PARTY_NOTICES.md`. Material in `source/` is third-party and is covered by neither project
 license.
+
+Suggested attribution:
+
+> Hüseyin Uğur Yıldız, *Probability and Random Variables*, https://huguryildiz.com/
