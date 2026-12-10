@@ -17,6 +17,8 @@
   <img src="https://img.shields.io/badge/Pyodide-0b1220?style=for-the-badge&logo=python&logoColor=3776AB" alt="Pyodide">
   <img src="https://img.shields.io/badge/NumPy_%C2%B7_SciPy_%C2%B7_SymPy-0b1220?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy, SciPy and SymPy">
   <img src="https://img.shields.io/badge/Playwright-0b1220?style=for-the-badge&logo=playwright&logoColor=45BA4B" alt="Playwright">
+  <a href="https://probability-and-random-variables.huguryildiz.com/"><img src="https://img.shields.io/badge/probability--and--random--variables.huguryildiz.com-0b1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
+  <a href="https://github.com/huguryildiz/probability-and-random-variables/actions/workflows/checks.yml"><img src="https://img.shields.io/github/actions/workflow/status/huguryildiz/probability-and-random-variables/checks.yml?branch=main&style=for-the-badge&label=checks" alt="Checks"></a>
 </p>
 
 <h3 align="center">
@@ -67,6 +69,20 @@ with the questions only, and a formula reference.
 | 6 | Probability models of derived random variables | Functions of two discrete random variables · functions yielding continuous, discrete or mixed random variables · the PDF of a sum |
 | 7 | Conditional probability models | Conditioning a random variable by an event · conditional expected value · conditioning two random variables · conditioning by a random variable · bivariate Gaussian conditional PDFs |
 
+## How students use it
+
+Students open the course at its site address and work there; the artifact is not handed out as a
+download. The PDF editions are available from the same site. Reading progress is kept in the reader's
+own browser and is not sent anywhere. The site has no sign-in. Its cover page counts visits and
+clicks on its links with GoatCounter, which sets no cookies and stores no personal data; the
+artifact and the notes send nothing.
+
+The artifact is built as the instructor copy. The published site carries the student one: the site
+build removes presenter notes, source references and teaching notes from the file, instead of just
+hiding them. The instructor solutions are not published.
+
+Press `?` inside the artifact for the keyboard shortcuts.
+
 ## Repository layout
 
 ```text
@@ -110,11 +126,24 @@ installation is present.
 
 ## Python on the site
 
-The code pages run Python in the reader's browser through [Pyodide](https://pyodide.org), a build of
-CPython compiled to WebAssembly. The site build downloads a pinned Pyodide release with NumPy and
-Matplotlib, checks every file against a pinned SHA-256 and publishes the files on the course site
-itself, so a reader's browser never contacts a third-party server. Nothing is loaded when the page
-opens; the first press of **Run** loads the runtime. For an offline local build, set `SKIP_PYODIDE=1`.
+The site is hosted on Vercel as static files. Vercel runs no Python: the code pages run Python in the
+reader's browser through [Pyodide](https://pyodide.org), a build of CPython compiled to WebAssembly.
+
+1. On Vercel, the build command runs `web/build-site.js`, which calls `web/pyodide.js`. That script
+   downloads Pyodide 0.29.3 from jsDelivr, together with NumPy, Matplotlib and their dependencies, and
+   checks every file against a pinned SHA-256. A mismatch stops the build. This is the one step that
+   uses the network; the artifact and the notes still build offline.
+2. The files are published under `pyodide/v0.29.3/` on the course site itself, so a reader's browser
+   never contacts a third-party server. `vercel.json` serves them with a one-year immutable cache and
+   the `application/wasm` content type.
+3. Nothing is loaded when the page opens. The first press of **Run** loads the runtime and the two
+   packages, which takes a few seconds; later runs reuse it.
+4. Each program runs in a fresh namespace. Printed output appears under the code, and Matplotlib
+   figures are drawn to PNG and shown in place of a window.
+
+The code sent to Python never leaves the reader's browser. A copy of the artifact opened as a local
+file (`file://`) makes no request and offers Copy only. For an offline local build, set
+`SKIP_PYODIDE=1`; the site then has no runtime, and Run reports that Python could not be loaded.
 
 ## Checks
 
@@ -123,7 +152,7 @@ overflow, damaged mathematics and labels that collide with a drawn figure, and t
 laboratory control in both themes. Python scripts recompute every probability the course states, by
 exact enumeration with fractions where possible. Text checks enforce the wording rules. The browser
 checks run through `build/pw.js`, which locates the local Playwright install (set `PW_PATH` if it is
-elsewhere).
+elsewhere). Report the result a run actually printed, not a remembered one.
 
 ## Reporting errors
 
