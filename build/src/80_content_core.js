@@ -110,7 +110,7 @@ const CONTENT = {
     /* Chapter 7 */
     PXB:{ s:'P_{X|B}(x),\\;f_{X|B}(x),\\;F_{X|B}(x)', d:'The conditional PMF, PDF and CDF of $X$ given an event $B$ with $P(B)>0$: the model cut down to $B$ and divided by $P(B)$.', go:'m7-event' },
     EXB:{ s:'E[X\\mid B],\\;\\operatorname{Var}[X\\mid B]', d:'The mean and variance of $X$ computed with the conditional model given $B$. The standard deviation is $\\sigma_{X|B}$.', go:'m7-ev-def' },
-    PXY:{ s:'P_{X|Y}(x\\mid y),\\;f_{X|Y}(x\\mid y)', d:'The model of $X$ given that $Y=y$: the joint model along $Y=y$ divided by $P_Y(y)$ or $f_Y(y)$.', go:'m7-by-rv' },
+    PXgY:{ s:'P_{X|Y}(x\\mid y),\\;f_{X|Y}(x\\mid y)', d:'The model of $X$ given that $Y=y$: the joint model along $Y=y$ divided by $P_Y(y)$ or $f_Y(y)$.', go:'m7-by-rv' },
     EXY:{ s:'E[X\\mid Y=y],\\;E[X\\mid Y]', d:'The mean of $X$ given $Y=y$ is a function of $y$. Written with the random $Y$ in place of $y$ it is the random variable $E[X\\mid Y]$, and $E[E[X\\mid Y]]=E[X]$.', go:'m7-ev-given-rv' }
   },
 

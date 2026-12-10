@@ -62,8 +62,11 @@ const doc = (title, builder, extra = '') => `<!DOCTYPE html><html lang="en"><hea
 .qcard .key{ border-left:2px solid var(--accent); padding-left:8pt; margin-top:6pt; }
 .qcard .why{ margin-top:4pt; }
 .workspace{ border:1px dashed var(--rule2); height:58pt; margin-top:6pt; border-radius:2px; }
-.gloss dt{ font-family:var(--mono); font-size:9pt; margin-top:5pt; }
-.gloss dd{ margin:0 0 0 22pt; }
+/* the notation table: symbol column sized to its widest entry, chapter column narrow */
+.gloss td{ vertical-align:baseline; }
+.gloss td.s{ white-space:nowrap; padding-right:14pt; }
+.gloss td.c, .gloss th:last-child{ text-align:right; padding-right:0; font-family:var(--mono); font-size:8.6pt; color:var(--muted); }
+.gloss tr{ break-inside:avoid; }
 </style></head><body><div id="doc"></div>
 <script>${g(R('30_katex.js'))}</script>
 <script>${g(R('60_plot.js'))}</script>
@@ -182,10 +185,12 @@ B.push.apply(B, APP.filter(b=>b.t!=='title'));
 B.push({t:'page'});
 B.push({t:'h1', num:'PART 3', text:'Notation'});
 B.push({t:'p', lead:true, text:'Every symbol the course defines, with the chapter that defines it. A symbol is never reused for a second meaning.'});
-B.push({t:'raw', html:'<dl class="gloss">' + Object.keys(CONTENT.GLOSS).map(k=>{
+/* one row a symbol: the symbol, its meaning, and the chapter its scene belongs to */
+B.push({t:'raw', html:'<table class="gloss"><thead><tr><th>Symbol</th><th>Meaning</th><th>Ch.</th></tr></thead><tbody>' + Object.keys(CONTENT.GLOSS).map(k=>{
   const e = CONTENT.GLOSS[k];
-  return '<dt>' + renderInline('$' + (e.s||'').replace(/\\$/g,'') + '$') + '</dt><dd>' + renderInline(e.d||'') + '</dd>';
-}).join('') + '</dl>'});
+  const ch = ((e.go||'').match(/^m(\\d+)-/)||[])[1] || '';
+  return '<tr><td class="s">' + renderInline('$' + (e.s||'').replace(/\\$/g,'') + '$') + '</td><td>' + renderInline(e.d||'') + '</td><td class="c">' + ch + '</td></tr>';
+}).join('') + '</tbody></table>'});
 B.push({t:'colophon', doc:'Formula and Notation Reference'});
 renderNotes(B, document.getElementById('doc'));`;
 
