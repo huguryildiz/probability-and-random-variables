@@ -1,0 +1,341 @@
+<section class="slide dark" data-p="102–106">
+ <div class="hd"><p class="eb" style="display:none">Functions Yielding Continuous RVs</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 6 &nbsp;•&nbsp; Probability Models of Derived Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 2</p>
+   <p class="op-t" style="margin-top:20px">Functions Yielding Continuous RVs</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">W = g(X)</span><span class="gv">CDF first, then PDF</span><span class="gv">W = aX</span><span class="gv">W = X²</span></div>
+  </div>
+  <p class="bignum">2</p>
+ </div>
+ <aside>Notes p.102–106: the CDF method for W = g(X), the scaling theorem and two examples.</aside>
+</section>
+
+<section class="slide" data-p="102">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>The CDF method for W = g(X)</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="M" style="font-size:64px;margin:10px 0 0">W=g(X)</div>
+  <div class="f" style="display:grid;grid-template-columns:90px auto;gap:48px 30px;align-items:center;margin-top:56px">
+   <p class="lead" style="color:#1F5FBF">(1)</p><div class="result M" style="font-size:64px;margin:0;padding:24px 44px;justify-self:start;background:#FFF1A6">F_W(w)=P(W\le w)</div>
+   <p class="lead" style="color:#1F5FBF">(2)</p><div class="result M" style="font-size:64px;margin:0;padding:24px 44px;justify-self:start;background:#FFF1A6">f_W(w)=\frac{d}{dw}F_W(w)</div>
+  </div>
+ </div>
+ <aside>Notes p.102: first the CDF of W, then its derivative.</aside>
+</section>
+
+<section class="slide tint" data-p="102">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Scaling a uniform RV: W = 100X</h2><p class="st">Example · step 1, the CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">Let <i>X</i> be a continuous random variable with the cumulative distribution function,</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>F<sub>X</sub></i>(<i>x</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35">0, &nbsp;<i>x</i> &lt; 0<br><i>x</i>, &nbsp;0 ≤ <i>x</i> ≤ 1<br>1, &nbsp;<i>x</i> &gt; 1</span></p><p class="gx">Find the probability density function of <span class="hlg"><i>W</i> = 100<i>X</i></span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>STEP 1</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:50px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=P(W\le w)\\ &amp;=P(100X\le w)\\ &amp;=P\!\left(X\le \tfrac{w}{100}\right)\\ &amp;=F_X\!\left(\tfrac{w}{100}\right)\end{aligned}</div><div class="M" style="font-size:36px;margin:24px 0 0">\B{F_X(x)=P(X\le x)\ \Rightarrow\ F_X\!\left(\tfrac{w}{100}\right)=P\!\left(X\le\tfrac{w}{100}\right)}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.102, step 1.</aside>
+</section>
+
+<section class="slide tint" data-p="102">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Scaling a uniform RV: W = 100X</h2><p class="st">Example · step 1, the CDF in w</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">Let <i>X</i> be a continuous random variable with the cumulative distribution function,</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>F<sub>X</sub></i>(<i>x</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35">0, &nbsp;<i>x</i> &lt; 0<br><i>x</i>, &nbsp;0 ≤ <i>x</i> ≤ 1<br>1, &nbsp;<i>x</i> &gt; 1</span></p><p class="gx">Find the probability density function of <span class="hlg"><i>W</i> = 100<i>X</i></span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>STEP 1</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0px 0 0">F_W(w)=F_X\!\left(\tfrac{w}{100}\right)=\begin{cases}0, &amp; \frac{w}{100}&lt;0\\[4pt] \frac{w}{100}, &amp; 0\le\frac{w}{100}\le 1\\[4pt] 1, &amp; \frac{w}{100}&gt;1\end{cases}</div></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{F_W(w)=\begin{cases}0, &amp; w&lt;0\\ w/100, &amp; 0\le w\le 100\\ 1, &amp; w&gt;100\end{cases}}</div><p class="ann" style="margin-top:6px">multiply each condition by 100</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.102.</aside>
+</section>
+
+<section class="slide tint" data-p="103">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Scaling a uniform RV: W = 100X</h2><p class="st">Example · step 2, the PDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">Let <i>X</i> be a continuous random variable with the cumulative distribution function,</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>F<sub>X</sub></i>(<i>x</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35">0, &nbsp;<i>x</i> &lt; 0<br><i>x</i>, &nbsp;0 ≤ <i>x</i> ≤ 1<br>1, &nbsp;<i>x</i> &gt; 1</span></p><p class="gx">Find the probability density function of <span class="hlg"><i>W</i> = 100<i>X</i></span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>STEP 2</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\begin{aligned}f_W(w)&amp;=\frac{d}{dw}F_W(w)=\frac{d}{dw}\left\{\frac{w}{100}\right\}\\ &amp;=\frac{1}{100},\ \ 0&lt;w&lt;100\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">5</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{f_W(w)=\begin{cases}1/100, &amp; 0&lt;w&lt;100\\ 0, &amp; \text{o.w.}\end{cases}}</div><div class="M" style="font-size:40px;margin:18px 0 0">\G{\longrightarrow\ W\sim\mathcal{U}(0,100)}\qquad\B{\textstyle\int f_W(w)\,dw=1\ \checkmark}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.103.</aside>
+</section>
+
+<section class="slide" data-p="103">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Theorem: W = aX</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead"><span class="term">Theorem:</span> &nbsp;<span class="m">W=aX</span>, &nbsp;<span class="m">a&gt;0</span> (constant)</p>
+   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">F_W(w)=P(W\le w)=P(aX\le w)=P\!\left(X\le\tfrac{w}{a}\right)=F_X\!\left(\tfrac{w}{a}\right)</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0px 0 0">f_W(w)=\frac{d}{dw}F_W(w)=\frac{d}{dw}F_X\!\left(\tfrac{w}{a}\right)=\underbrace{\frac{d}{dw}\left\{\tfrac{w}{a}\right\}}_{\B{=1/a}}\,f_X\!\left(\tfrac{w}{a}\right)</div><p class="ann" style="margin-top:6px">chain rule: the derivative of <i>F<sub>X</sub></i> is <i>f<sub>X</sub></i></p></div></div>
+  <div class="result M f" style="font-size:60px;margin:30px 0 0;align-self:flex-start;padding:20px 44px">f_W(w)=\R{\frac{1}{a}\,f_X\!\left(\frac{w}{a}\right)}</div>
+
+ </div>
+ <aside>Notes p.103.</aside>
+</section>
+
+<section class="slide tint" data-p="104">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Triangular PDF scaled by a</h2><p class="st">Example 6.3 · (1) the CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.3</p></div>
+   <p class="gx">The triangular PDF of <i>X</i> is</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>f<sub>X</sub></i>(<i>x</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35">2<i>x</i>, &nbsp;0 ≤ <i>x</i> ≤ 1,<br>0, &nbsp;otherwise.</span></p><p class="gx">Find the PDF of <span class="hlg"><i>W</i> = <i>aX</i></span>. Sketch the PDF of <i>W</i> for <span class="hlg"><i>a</i> = 1/2, 1, 2</span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (1)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=P(W\le w)=P(aX\le w)\\ &amp;=P(X\le w/a)=\R{\cancel{F_X(w/a)}}\end{aligned}</div><p class="ann" style="margin-top:6px;color:#C8102E">I do not know F<sub>X</sub>(x) ??</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}&amp;=P(\R{0&lt;}X&lt;w/a)=\int_0^{w/a}\underbrace{f_X(x)}_{\B{2x}}\,dx\\ &amp;=2\left[\frac{x^2}{2}\right]_0^{w/a}=\frac{w^2}{a^2},\quad \G{0\le w\le a}\end{aligned}</div><div class="M" style="font-size:34px;margin:8px 0 0">\G{0&lt;x&lt;1\ \Rightarrow\ 0&lt;\underbrace{ax}_{=w}&lt;a}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.104. F_X is not given, so the CDF is found by integrating f_X.</aside>
+</section>
+
+<section class="slide tint" data-p="104">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Triangular PDF scaled by a</h2><p class="st">Example 6.3 · (2) the PDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.3</p></div>
+   <p class="gx">The triangular PDF of <i>X</i> is</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>f<sub>X</sub></i>(<i>x</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35">2<i>x</i>, &nbsp;0 ≤ <i>x</i> ≤ 1,<br>0, &nbsp;otherwise.</span></p><p class="gx">Find the PDF of <span class="hlg"><i>W</i> = <i>aX</i></span>. Sketch the PDF of <i>W</i> for <span class="hlg"><i>a</i> = 1/2, 1, 2</span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (2)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{F_W(w)=\begin{cases}0, &amp; w&lt;0\\ w^2/a^2, &amp; 0\le w\le a\\ 1, &amp; w&gt;a\end{cases}}</div></div></div>
+   <div class="nstep f" style="margin-top:18px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0px 0 0">f_W(w)=\frac{d}{dw}F_W(w)=\frac{2w}{a^2}\ \ \text{for } 0&lt;w&lt;a</div></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\R{f_W(w)=\begin{cases}\dfrac{2w}{a^2}, &amp; 0&lt;w&lt;a\\[7pt] 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">∫ f<sub>W</sub>(w) dw = 1 ✓</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.104.</aside>
+</section>
+
+<section class="slide" data-p="104">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Triangular PDF scaled by a</h2><p class="st">Example 6.3 · sketch for a = 1/2, 1, 2</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;gap:70px;align-items:center">
+   <svg width="900" height="600" viewBox="0 0 900 600" aria-label="Plot of f_W(w) = 2w/a^2 on 0 to a for a = 0.5, 1 and 2: straight lines from the origin to (0.5, 4), (1, 2) and (2, 1)" style="flex:none;overflow:visible"><rect x="110" y="24" width="760" height="480" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="504" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="538" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="300.0" y1="24" x2="300.0" y2="504" stroke="#E4E8F2" stroke-width="1.5"/><text x="300.0" y="538" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.5</text><line x1="490.0" y1="24" x2="490.0" y2="504" stroke="#E4E8F2" stroke-width="1.5"/><text x="490.0" y="538" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><line x1="680.0" y1="24" x2="680.0" y2="504" stroke="#E4E8F2" stroke-width="1.5"/><text x="680.0" y="538" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1.5</text><line x1="870.0" y1="24" x2="870.0" y2="504" stroke="#E4E8F2" stroke-width="1.5"/><text x="870.0" y="538" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><line x1="110" y1="504.0" x2="870" y2="504.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="514.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="384.0" x2="870" y2="384.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="394.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><line x1="110" y1="264.0" x2="870" y2="264.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="274.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><line x1="110" y1="144.0" x2="870" y2="144.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="154.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><line x1="110" y1="24.0" x2="870" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">4</text><rect x="110" y="24" width="760" height="480" fill="none" stroke="#23264A" stroke-width="2"/><polyline points="110.0,504.0 300.0,24.0" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><polyline points="110.0,504.0 490.0,264.0" fill="none" stroke="#C8102E" stroke-width="4" stroke-linejoin="round"/><polyline points="110.0,504.0 870.0,384.0" fill="none" stroke="#23264A" stroke-width="4" stroke-linejoin="round"/><text x="490.0" y="588" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 264.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">f<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text><rect x="680" y="44" width="176" height="136" fill="#FFFFFF" stroke="#8A8FA8" stroke-width="1.5"/><line x1="692" y1="69" x2="736" y2="69" stroke="#1F5FBF" stroke-width="4"/><text x="746" y="78" style="font:italic 400 28px 'Times New Roman',serif;fill:#23264A">a = 0.5</text><line x1="692" y1="109" x2="736" y2="109" stroke="#C8102E" stroke-width="4"/><text x="746" y="118" style="font:italic 400 28px 'Times New Roman',serif;fill:#23264A">a = 1</text><line x1="692" y1="149" x2="736" y2="149" stroke="#23264A" stroke-width="4"/><text x="746" y="158" style="font:italic 400 28px 'Times New Roman',serif;fill:#23264A">a = 2</text></svg>
+   <div><div class="M" style="font-size:48px;margin:0px 0 0">f_W(w)=\frac{2w}{a^2},\ \ 0&lt;w&lt;a</div><p class="ann" style="margin-top:26px;font-size:34px">a larger a stretches the PDF<br>over a wider range and<br>lowers its peak 2/a</p></div>
+  </div>
+ </div>
+ <aside>Notes p.104: the PDF of W for a = 1/2, 1, 2.</aside>
+</section>
+
+<section class="slide tint" data-p="105">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Square of a uniform RV</h2><p class="st">Example 6.4 · the range of W</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.4</p></div>
+   <p class="gx">Suppose <i>X</i> is the continuous uniform (−1, 3) random variable and <span class="hlg"><i>W</i> = <i>X</i><sup>2</sup></span>. Find the CDF <i>F<sub>W</sub></i>(<i>w</i>) and PDF <i>f<sub>W</sub></i>(<i>w</i>).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">-1\le x\le 3\ \Rightarrow\ \colorbox{#FFF1A6}{$0$}\le \underbrace{X^2}_{\B{w}}\le 9</div></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">F_W(w)=\begin{cases}0, &amp; w&lt;0\\ ?, &amp; ?\\ 1, &amp; w&gt;9\end{cases}</div></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=P(W\le w)=P(X^2\le w)\\ &amp;=P(-\sqrt{w}\le X\le\sqrt{w})\end{aligned}</div><p class="ann" style="margin-top:6px;color:#C8102E">the window [−√w, √w] meets [−1, 3]; for √w &gt; 3, i.e. w &gt; 9, it covers it all</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.105.</aside>
+</section>
+
+<section class="slide" data-p="105">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Square of a uniform RV</h2><p class="st">Example 6.4 · case 1</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:640px 1fr;gap:60px;align-items:start">
+   <div><p class="lead" style="color:#1F5FBF;font-weight:700">CASE 1</p><svg width="640" height="300" viewBox="0 0 640 300" aria-label="Uniform PDF of X on minus 1 to 3 with height 1/4; the interval from minus root w to root w is marked, case 1" style="flex:none"><rect x="201.1" y="90" width="89.1" height="130" fill="#8FE8F2"/><rect x="171.4" y="90" width="297.1" height="130" fill="none" stroke="#23264A" stroke-width="3"/><line x1="201.1" y1="220" x2="201.1" y2="90" stroke="#1F5FBF" stroke-width="3"/><line x1="290.3" y1="220" x2="290.3" y2="90" stroke="#1F5FBF" stroke-width="3"/><line x1="30" y1="220" x2="600" y2="220" stroke="#23264A" stroke-width="3"/><path d="M600,211 L618,220 L600,229" fill="#23264A"/><text x="622" y="258" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">x</text><text x="296.0" y="76" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1/4</text><text x="67.4" y="60" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">f<tspan baseline-shift="sub" font-size="22">X</tspan>(x)</text><text x="171.4" y="262" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">−1</text><text x="245.7" y="262" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><text x="468.6" y="262" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><text x="290.3" y="262" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#1F5FBF">√w</text><text x="201.1" y="296" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#1F5FBF">−√w</text></svg>
+    <div class="f"><div class="M" style="font-size:46px;margin:10px 0 0">F_W(w)=\int_{-\sqrt{w}}^{\sqrt{w}}\frac14\,dx=\frac{\sqrt{w}}{2}</div></div></div>
+   <div>
+    <div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}&amp;-1\le-\sqrt{w}\le 0 &amp;&amp; 0\le\sqrt{w}\le 3\\ &amp;\ \ 0\le\sqrt{w}\le 1 &amp;&amp; \boxed{0\le w\le 9}\\ &amp;\ \ \boxed{0\le w\le 1}\end{aligned}</div>
+    <div class="M" style="font-size:46px;margin:20px 0 0">\cap\ \Rightarrow\ \colorbox{#FFF1A6}{$0\le w\le 1$}</div>
+    <div class="f" style="margin-top:40px"><div class="tbox"><div class="tab"><p>Result</p></div><div class="tbody"><p>When <span class="m">0\le w\le 1</span>, &nbsp;<span class="m">F_W(w)=\R{\sqrt{w}/2}</span></p></div></div></div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.105, case 1: the whole window lies inside the support.</aside>
+</section>
+
+<section class="slide" data-p="105">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Square of a uniform RV</h2><p class="st">Example 6.4 · case 2</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:640px 1fr;gap:60px;align-items:start">
+   <div><p class="lead" style="color:#1F5FBF;font-weight:700">CASE 2</p><svg width="640" height="300" viewBox="0 0 640 300" aria-label="Uniform PDF of X on minus 1 to 3 with height 1/4; the interval from minus root w to root w is marked, case 2" style="flex:none"><rect x="171.4" y="90" width="222.9" height="130" fill="#8FE8F2"/><rect x="171.4" y="90" width="297.1" height="130" fill="none" stroke="#23264A" stroke-width="3"/><polyline points="97.1,220 97.1,90 171.4,90" fill="none" stroke="#1F5FBF" stroke-width="3"/><line x1="97.1" y1="220" x2="97.1" y2="90" stroke="#1F5FBF" stroke-width="3"/><line x1="394.3" y1="220" x2="394.3" y2="90" stroke="#1F5FBF" stroke-width="3"/><line x1="30" y1="220" x2="600" y2="220" stroke="#23264A" stroke-width="3"/><path d="M600,211 L618,220 L600,229" fill="#23264A"/><text x="622" y="258" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">x</text><text x="296.0" y="76" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1/4</text><text x="67.4" y="60" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">f<tspan baseline-shift="sub" font-size="22">X</tspan>(x)</text><text x="171.4" y="262" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">−1</text><text x="245.7" y="262" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><text x="468.6" y="262" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><text x="394.3" y="262" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#1F5FBF">√w</text><text x="97.1" y="262" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#1F5FBF">−√w</text></svg>
+    <div class="f"><div class="M" style="font-size:46px;margin:10px 0 0">F_W(w)=\int_{-1}^{\sqrt{w}}\frac14\,dx=\boxed{\frac{\sqrt{w}+1}{4}}</div></div></div>
+   <div>
+    <div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}&amp;-\sqrt{w}&lt;-1\ \ \&amp;&amp;&amp; 0\le\sqrt{w}\le 3\\ &amp;\ \ \sqrt{w}&gt;1 &amp;&amp; \boxed{0\le w\le 9}\\ &amp;\ \ \boxed{w&gt;1}\end{aligned}</div>
+    <div class="M" style="font-size:46px;margin:20px 0 0">\cap\ \Rightarrow\ \colorbox{#FFF1A6}{$1&lt;w\le 9$}</div>
+    <p class="ann f" style="margin-top:36px;font-size:34px">−√w falls left of −1: the integral starts at −1</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.105, case 2: the window sticks out on the left.</aside>
+</section>
+
+<section class="slide tint" data-p="105">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Square of a uniform RV</h2><p class="st">Example 6.4 · the CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.4</p></div>
+   <p class="gx">Suppose <i>X</i> is the continuous uniform (−1, 3) random variable and <span class="hlg"><i>W</i> = <i>X</i><sup>2</sup></span>. Find the CDF <i>F<sub>W</sub></i>(<i>w</i>) and PDF <i>f<sub>W</sub></i>(<i>w</i>).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{F_W(w)=\begin{cases}0, &amp; w&lt;0\\[7pt] \sqrt{w}/2, &amp; 0\le w\le 1\\[7pt] \dfrac{\sqrt{w}+1}{4}, &amp; 1&lt;w\le 9\\[7pt] 1, &amp; w&gt;9\end{cases}}</div><p class="ann" style="margin-top:6px">Do the cont. check!</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.105.</aside>
+</section>
+
+<section class="slide tint" data-p="106">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Square of a uniform RV</h2><p class="st">Example 6.4 · the PDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.4</p></div>
+   <p class="gx">Suppose <i>X</i> is the continuous uniform (−1, 3) random variable and <span class="hlg"><i>W</i> = <i>X</i><sup>2</sup></span>. Find the CDF <i>F<sub>W</sub></i>(<i>w</i>) and PDF <i>f<sub>W</sub></i>(<i>w</i>).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">5</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{f_W(w)=\frac{d}{dw}F_W(w)=\begin{cases}\dfrac{1}{4\sqrt{w}}, &amp; 0&lt;w&lt;1\\[7pt] \dfrac{1}{8\sqrt{w}}, &amp; 1&lt;w&lt;9\\[7pt] 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">∫ f<sub>W</sub>(w) dw =? 1 &nbsp;Validity check</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.106.</aside>
+</section>
+
+<section class="slide" data-p="106">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Square of a uniform RV</h2><p class="st">Example 6.4 · CDF and PDF of W</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;gap:80px;justify-content:center"><svg width="760" height="560" viewBox="0 0 760 560" aria-label="CDF of W = X squared: rises like root w to 1/2 at w = 1, then to 1 at w = 9" style="flex:none;overflow:visible"><rect x="110" y="24" width="620" height="440" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="420.0" y1="24" x2="420.0" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="420.0" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">5</text><line x1="730.0" y1="24" x2="730.0" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="730.0" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">10</text><line x1="110" y1="464.0" x2="730" y2="464.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="474.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="376.0" x2="730" y2="376.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="386.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.2</text><line x1="110" y1="288.0" x2="730" y2="288.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="298.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.4</text><line x1="110" y1="200.0" x2="730" y2="200.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="210.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.6</text><line x1="110" y1="112.0" x2="730" y2="112.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="122.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.8</text><line x1="110" y1="24.0" x2="730" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><rect x="110" y="24" width="620" height="440" fill="none" stroke="#23264A" stroke-width="2"/><polyline points="110.0,464.0 110.0,459.6 113.5,411.6 117.0,390.1 120.5,373.5 124.0,359.6 127.5,347.2 130.9,336.1 134.4,325.9 137.9,316.4 141.4,307.4 144.9,298.9 148.4,290.9 151.9,283.2 155.4,275.8 158.8,268.7 162.3,261.9 165.8,255.2 169.3,248.8 172.8,243.3 176.3,240.3 179.8,237.3 183.3,234.4 186.7,231.6 190.2,228.9 193.7,226.2 197.2,223.5 200.7,221.0 204.2,218.4 207.7,215.9 211.2,213.5 214.6,211.1 218.1,208.7 221.6,206.4 225.1,204.1 228.6,201.9 232.1,199.6 235.6,197.5 239.1,195.3 242.5,193.2 246.0,191.1 249.5,189.0 253.0,186.9 256.5,184.9 260.0,182.9 263.5,180.9 267.0,179.0 270.4,177.0 273.9,175.1 277.4,173.2 280.9,171.4 284.4,169.5 287.9,167.7 291.4,165.9 294.9,164.1 298.3,162.3 301.8,160.5 305.3,158.8 308.8,157.0 312.3,155.3 315.8,153.6 319.3,151.9 322.8,150.2 326.2,148.6 329.7,146.9 333.2,145.3 336.7,143.7 340.2,142.0 343.7,140.4 347.2,138.9 350.7,137.3 354.1,135.7 357.6,134.2 361.1,132.6 364.6,131.1 368.1,129.6 371.6,128.1 375.1,126.6 378.6,125.1 382.0,123.6 385.5,122.1 389.0,120.6 392.5,119.2 396.0,117.8 399.5,116.3 403.0,114.9 406.4,113.5 409.9,112.1 413.4,110.7 416.9,109.3 420.4,107.9 423.9,106.5 427.4,105.1 430.9,103.8 434.3,102.4 437.8,101.1 441.3,99.7 444.8,98.4 448.3,97.1 451.8,95.7 455.3,94.4 458.8,93.1 462.2,91.8 465.7,90.5 469.2,89.2 472.7,87.9 476.2,86.7 479.7,85.4 483.2,84.1 486.7,82.9 490.1,81.6 493.6,80.4 497.1,79.1 500.6,77.9 504.1,76.7 507.6,75.4 511.1,74.2 514.6,73.0 518.0,71.8 521.5,70.6 525.0,69.4 528.5,68.2 532.0,67.0 535.5,65.8 539.0,64.7 542.5,63.5 545.9,62.3 549.4,61.2 552.9,60.0 556.4,58.8 559.9,57.7 563.4,56.5 566.9,55.4 570.4,54.3 573.8,53.1 577.3,52.0 580.8,50.9 584.3,49.8 587.8,48.6 591.3,47.5 594.8,46.4 598.3,45.3 601.7,44.2 605.2,43.1 608.7,42.0 612.2,40.9 615.7,39.8 619.2,38.8 622.7,37.7 626.2,36.6 629.6,35.5 633.1,34.5 636.6,33.4 640.1,32.4 643.6,31.3 647.1,30.2 650.6,29.2 654.1,28.2 657.5,27.1 661.0,26.1 664.5,25.0 668.0,24.0 730.0,24.0" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><text x="420.0" y="548" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 244.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">F<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text></svg><svg width="760" height="560" viewBox="0 0 760 560" aria-label="PDF of W = X squared: very large near w = 0, a drop at w = 1, small up to w = 9" style="flex:none;overflow:visible"><rect x="110" y="24" width="620" height="440" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="420.0" y1="24" x2="420.0" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="420.0" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">5</text><line x1="730.0" y1="24" x2="730.0" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="730.0" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">10</text><line x1="110" y1="464.0" x2="730" y2="464.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="474.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="376.0" x2="730" y2="376.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="386.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.5</text><line x1="110" y1="288.0" x2="730" y2="288.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="298.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><line x1="110" y1="200.0" x2="730" y2="200.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="210.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1.5</text><line x1="110" y1="112.0" x2="730" y2="112.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="122.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><line x1="110" y1="24.0" x2="730" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2.5</text><rect x="110" y="24" width="620" height="440" fill="none" stroke="#23264A" stroke-width="2"/><polyline points="110.6,24.0 111.6,193.7 112.7,251.8 113.7,283.6 114.7,304.4 115.7,319.3 116.8,330.7 117.8,339.8 118.8,347.2 119.8,353.5 120.8,358.8 121.9,363.5 122.9,367.5 123.9,371.1 124.9,374.4 126.0,377.3 127.0,379.9 128.0,382.4 129.0,384.6 130.1,386.6 131.1,388.5 132.1,390.3 133.1,392.0 134.1,393.5 135.2,394.9 136.2,396.3 137.2,397.6 138.2,398.8 139.3,400.0 140.3,401.0 141.3,402.1 142.3,403.1 143.4,404.0 144.4,404.9 145.4,405.8 146.4,406.6 147.4,407.4 148.5,408.1 149.5,408.9 150.5,409.6 151.5,410.2 152.6,410.9 153.6,411.5 154.6,412.1 155.6,412.7 156.7,413.3 157.7,413.8 158.7,414.4 159.7,414.9 160.7,415.4 161.8,415.8 162.8,416.3 163.8,416.8 164.8,417.2 165.9,417.6 166.9,418.1 167.9,418.5 168.9,418.9 170.0,419.3 171.0,419.6 172.0,442.0 172.0,442.0 172.0,442.0 178.2,443.0 184.4,443.9 190.6,444.7 196.8,445.4 203.0,446.0 209.2,446.6 215.4,447.1 221.6,447.6 227.8,448.0 234.0,448.4 240.2,448.8 246.4,449.2 252.6,449.5 258.8,449.8 265.0,450.1 271.2,450.4 277.4,450.6 283.6,450.9 289.8,451.1 296.0,451.3 302.2,451.5 308.4,451.7 314.6,451.9 320.8,452.1 327.0,452.2 333.2,452.4 339.4,452.6 345.6,452.7 351.8,452.9 358.0,453.0 364.2,453.1 370.4,453.3 376.6,453.4 382.8,453.5 389.0,453.6 395.2,453.7 401.4,453.9 407.6,454.0 413.8,454.1 420.0,454.2 426.2,454.3 432.4,454.4 438.6,454.4 444.8,454.5 451.0,454.6 457.2,454.7 463.4,454.8 469.6,454.9 475.8,454.9 482.0,455.0 488.2,455.1 494.4,455.2 500.6,455.2 506.8,455.3 513.0,455.4 519.2,455.4 525.4,455.5 531.6,455.6 537.8,455.6 544.0,455.7 550.2,455.7 556.4,455.8 562.6,455.9 568.8,455.9 575.0,456.0 581.2,456.0 587.4,456.1 593.6,456.1 599.8,456.2 606.0,456.2 612.2,456.3 618.4,456.3 624.6,456.4 630.8,456.4 637.0,456.5 643.2,456.5 649.4,456.5 655.6,456.6 661.8,456.6 668.0,464.0 668.0,464.0 730.0,464.0" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><text x="420.0" y="548" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 244.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">f<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text></svg></div>
+ </div>
+ <aside>Notes p.106: the CDF and PDF of W. The PDF is drawn up to 2.5 as in the notes.</aside>
+</section>
+
+<section class="slide" data-p="105–106">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Square of a uniform RV</h2><p class="st">Derivation · continuity and validity checks</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\lim_{w\to 1}\frac{\sqrt{w}}{2}=\frac12,\qquad \lim_{w\to 1}\frac{\sqrt{w}+1}{4}=\frac{2}{4}=\frac12</div><p class="ann" style="margin-top:6px">continuity at w = 1: both pieces meet at 1/2</p></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">F_W(0)=\frac{0}{2}=0,\qquad F_W(9)=\frac{3+1}{4}=1</div><p class="ann" style="margin-top:6px">continuity at w = 0 and w = 9: the CDF joins 0 and 1</p></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\int_0^1\frac{dw}{4\sqrt{w}}=\left[\frac{\sqrt{w}}{2}\right]_0^1=\frac12,\qquad \int_1^9\frac{dw}{8\sqrt{w}}=\left[\frac{\sqrt{w}}{4}\right]_1^9=\frac{3-1}{4}=\frac12</div><p class="ann" style="margin-top:6px">antiderivative of 1/√w is 2√w</p></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\int f_W(w)\,dw=\frac12+\frac12=\R{1}\ \checkmark</div><p class="ann" style="margin-top:6px">the PDF is valid</p></div></div>
+
+ </div>
+ <aside>Derivation, added: the continuity and validity checks the notes ask for.</aside>
+</section>
+
+<section class="slide tint" data-p="103">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Scaling an exponential RV</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">The time <i>X</i> (in hours) to repair a server is exponential with PDF <i>f<sub>X</sub></i>(<i>x</i>) = 2<i>e</i><sup>−2<i>x</i></sup>, <i>x</i> ≥ 0. The repair is billed in units of 20 minutes, so the bill counts <i>W</i> = 3<i>X</i> units.</p>
+   <p class="q on"><b>(a)</b> Find the PDF of <i>W</i>.</p>
+   <p class="q on"><b>(b)</b> Find <i>P</i>[<i>W</i> &gt; 3].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">f_W(w)=\frac{1}{3}\,f_X\!\left(\frac{w}{3}\right)=\frac13\cdot 2e^{-2w/3}</div><p class="ann" style="margin-top:6px">theorem W = aX with a = 3 &gt; 0</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{f_W(w)=\begin{cases}\dfrac23\,e^{-2w/3}, &amp; w\ge 0\\[7pt] 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">W is exponential with λ = 2/3</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0px 0 0">P[W&gt;3]=\int_3^\infty\tfrac23 e^{-2w/3}dw=e^{-2}=\R{0.1353}</div><p class="ann" style="margin-top:6px">same as P[X &gt; 1] = e<sup>−2</sup>: W &gt; 3 means X &gt; 1</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="105">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Area of a random square</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A square tile has side <i>X</i> (in metres), uniform on (0, 2). Its area is <i>W</i> = <i>X</i><sup>2</sup>.</p>
+   <p class="q on"><b>(a)</b> Find the CDF <i>F<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q"><b>(b)</b> Find the PDF <i>f<sub>W</sub></i>(<i>w</i>) and check it.</p>
+   <p class="q"><b>(c)</b> Find <i>P</i>[<i>W</i> ≤ 1].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">0&lt;X&lt;2\ \Rightarrow\ 0&lt;W&lt;4</div><p class="ann" style="margin-top:6px">range of W</p></div></div>
+   <div class="nstep f" style="margin-top:10px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=P(X^2\le w)=P(X\le\sqrt{w})\\ &amp;=\int_0^{\sqrt{w}}\tfrac12\,dx=\frac{\sqrt{w}}{2}\end{aligned}</div><p class="ann" style="margin-top:6px">X &gt; 0, so X² ≤ w means X ≤ √w; f<sub>X</sub> = 1/2 on (0, 2)</p></div></div>
+   <div class="nstep f" style="margin-top:10px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\R{F_W(w)=\begin{cases}0, &amp; w&lt;0\\ \sqrt{w}/2, &amp; 0\le w\le 4\\ 1, &amp; w&gt;4\end{cases}}</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="105">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Area of a random square</h2><p class="st">Extra example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A square tile has side <i>X</i> (in metres), uniform on (0, 2). Its area is <i>W</i> = <i>X</i><sup>2</sup>.</p>
+   <p class="q"><b>(a)</b> Find the CDF <i>F<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q on"><b>(b)</b> Find the PDF <i>f<sub>W</sub></i>(<i>w</i>) and check it.</p>
+   <p class="q on"><b>(c)</b> Find <i>P</i>[<i>W</i> ≤ 1].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{f_W(w)=\begin{cases}\dfrac{1}{4\sqrt{w}}, &amp; 0&lt;w&lt;4\\[7pt] 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">derivative of √w/2</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">5</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\int_0^4\frac{dw}{4\sqrt{w}}=\left[\frac{\sqrt{w}}{2}\right]_0^4=\frac{2}{2}=1\ \checkmark</div></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">6</span><div><div class="M" style="font-size:48px;margin:0px 0 0">P[W\le 1]=F_W(1)=\R{\tfrac12}</div><p class="ann" style="margin-top:6px">area ≤ 1 m² means side ≤ 1 m: half of (0, 2)</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="105">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Square of a non-symmetric uniform RV</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Let <i>X</i> be uniform on (−1, 2), so <i>f<sub>X</sub></i>(<i>x</i>) = 1/3 there, and <i>W</i> = <i>X</i><sup>2</sup>.</p>
+   <p class="q on"><b>(a)</b> Find <i>F<sub>W</sub></i>(<i>w</i>), treating 0 ≤ <i>w</i> ≤ 1 and 1 &lt; <i>w</i> ≤ 4 apart.</p>
+   <p class="q"><b>(b)</b> Find <i>f<sub>W</sub></i>(<i>w</i>) and check it.</p>
+   <p class="q"><b>(c)</b> Find <i>P</i>[<i>W</i> ≤ 1/4].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">F_W(w)=P(-\sqrt{w}\le X\le\sqrt{w}),\quad 0\le W\le 4</div><p class="ann" style="margin-top:6px">range: X² runs from 0 to 2² = 4</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">0\le w\le 1:\ \ F_W(w)=\int_{-\sqrt{w}}^{\sqrt{w}}\tfrac13\,dx=\frac{2\sqrt{w}}{3}</div><p class="ann" style="margin-top:6px">−√w ≥ −1: the whole window lies in (−1, 2)</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">1&lt;w\le 4:\ \ F_W(w)=\int_{-1}^{\sqrt{w}}\tfrac13\,dx=\frac{\sqrt{w}+1}{3}</div><p class="ann" style="margin-top:6px">−√w &lt; −1: the integral starts at −1</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="105">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Square of a non-symmetric uniform RV</h2><p class="st">Extra example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Let <i>X</i> be uniform on (−1, 2), so <i>f<sub>X</sub></i>(<i>x</i>) = 1/3 there, and <i>W</i> = <i>X</i><sup>2</sup>.</p>
+   <p class="q"><b>(a)</b> Find <i>F<sub>W</sub></i>(<i>w</i>), treating 0 ≤ <i>w</i> ≤ 1 and 1 &lt; <i>w</i> ≤ 4 apart.</p>
+   <p class="q on"><b>(b)</b> Find <i>f<sub>W</sub></i>(<i>w</i>) and check it.</p>
+   <p class="q on"><b>(c)</b> Find <i>P</i>[<i>W</i> ≤ 1/4].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\R{f_W(w)=\begin{cases}\dfrac{1}{3\sqrt{w}}, &amp; 0&lt;w&lt;1\\[7pt] \dfrac{1}{6\sqrt{w}}, &amp; 1&lt;w&lt;4\\[7pt] 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">continuity at 1: 2/3 = (1 + 1)/3</p></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">5</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\int_0^1\frac{dw}{3\sqrt{w}}+\int_1^4\frac{dw}{6\sqrt{w}}=\frac23+\frac{2-1}{3}=1\ \checkmark</div></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0px 0 0">P[W\le\tfrac14]=F_W(\tfrac14)=\frac{2\cdot\frac12}{3}=\R{\tfrac13}</div><p class="ann" style="margin-top:6px">W ≤ 1/4 means −1/2 ≤ X ≤ 1/2: length 1 out of 3</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="102–106">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Summary</h2><p class="st">The CDF method</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+   <div class="card"><h3>Two steps</h3><div class="M" style="font-size:46px;margin:0px 0 0">F_W(w)=P(W\le w)</div><div class="M" style="font-size:46px;margin:10px 0 0">f_W(w)=\tfrac{d}{dw}F_W(w)</div></div>
+   <div class="card red"><h3>Theorem: W = aX, a > 0</h3><div class="M" style="font-size:46px;margin:0px 0 0">f_W(w)=\frac{1}{a}f_X\!\left(\frac{w}{a}\right)</div></div>
+   <div class="card gold"><h3>Example 6.3</h3><div class="M" style="font-size:44px;margin:0px 0 0">f_W(w)=\frac{2w}{a^2},\ 0&lt;w&lt;a</div></div>
+   <div class="card"><h3>Example 6.4: W = X²</h3><div class="M" style="font-size:40px;margin:0px 0 0">f_W(w)=\begin{cases}\dfrac{1}{4\sqrt{w}}, &amp; 0&lt;w&lt;1\\[7pt] \dfrac{1}{8\sqrt{w}}, &amp; 1&lt;w&lt;9\end{cases}</div></div>
+  </div>
+ </div>
+ <aside>Summary of the section.</aside>
+</section>
+

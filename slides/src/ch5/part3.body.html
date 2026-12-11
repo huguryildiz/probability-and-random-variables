@@ -1,0 +1,716 @@
+<section class="slide dark" data-p="89">
+ <div class="hd"><p class="eb" style="display:none">Independent RVs</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 5 &nbsp;•&nbsp; Multiple Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 5</p>
+   <p class="op-t" style="margin-top:20px">Independent RVs</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Discrete</span><span class="gv">Continuous</span><span class="gv">Factorisation test</span></div>
+  </div>
+  <p class="bignum">5</p>
+ </div>
+ <aside>Notes p.89–90: independence of two random variables, with Problem 5.5.2.</aside>
+</section>
+
+<section class="slide" data-p="89">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Independent RVs</p></div><h2>Independent random variables</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <p class="lead"><span class="m">P(A\cap B)=P(A)\,P(B)</span> &nbsp;then <span class="m">A</span> and <span class="m">B</span> are independent</p>
+  <div class="f" style="display:grid;grid-template-columns:330px 1fr;gap:50px 30px;align-items:center;margin-top:60px">
+   <p class="lead" style="color:#C8102E;font-weight:600">DISCRETE:</p>
+   <div style="display:flex;gap:30px;align-items:center"><div class="result M" style="font-size:54px;margin:0">p_{X,Y}(x,y)=p_X(x)\,p_Y(y)</div><div class="M" style="font-size:50px;margin:0;">\forall x,y</div></div>
+   <p class="lead" style="color:#C8102E;font-weight:600">CONTINUOUS:</p>
+   <div class="result M" style="font-size:54px;margin:0;justify-self:start">f_{X,Y}(x,y)=f_X(x)\,f_Y(y)</div>
+  </div>
+ </div>
+ <aside>Notes p.89.</aside>
+</section>
+
+<section class="slide tint" data-p="89">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Independent RVs</p></div><h2>Testing independence of two RVs</h2><p class="st">Example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · PROBLEM 5.5.2</p></div>
+   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint PDF <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <span class="hlg"><i>cx</i></span> for 0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 1, and 0 otherwise.</p>
+   <p class="q on"><b>(a)</b> Find the constant <i>c</i>.</p>
+   <p class="q on"><b>(b)</b> Find the marginal PDF <i>f</i><sub><i>X</i></sub>(<i>x</i>).</p>
+   <p class="q"><b>(c)</b> Are <i>X</i> and <i>Y</i> independent? Justify your answer.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}&amp;\int\!\!\int f_{X,Y}(x,y)\,dx\,dy=\int_0^1\!\!\int_0^1 cx\,dx\,dy=1\\ &amp;\Rightarrow\ \R{c=2}\end{aligned}</div><p class="ann" style="margin-top:6px">∫∫ cx dx dy = c/2 over the unit square</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}f_X(x)&amp;=\int f_{X,Y}(x,y)\,dy=\int_0^1 2x\,dy\\ &amp;=2x\,[y]_0^1=2x\end{aligned}</div><p class="ann" style="margin-top:6px">for a fixed x, y runs from y = 0 to y = 1 &nbsp;·&nbsp; ∫₀¹ 2x dx = 2[x²/2]₀¹ = 1 ✓</p></div></div>
+   <div class="nstep f" style="margin-top:8px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0;">f_X(x)=\begin{cases}\R{2x}, &amp; 0&lt;x&lt;1\\ 0, &amp; \text{o.w.}\end{cases}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.89, Problem 5.5.2, parts (a) and (b).</aside>
+</section>
+
+<section class="slide tint" data-p="90">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Independent RVs</p></div><h2>Testing independence of two RVs</h2><p class="st">Example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · PROBLEM 5.5.2</p></div>
+   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint PDF <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <span class="hlg"><i>cx</i></span> for 0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 1, and 0 otherwise.</p>
+   <p class="q"><b>(a)</b> Find the constant <i>c</i>.</p>
+   <p class="q"><b>(b)</b> Find the marginal PDF <i>f</i><sub><i>X</i></sub>(<i>x</i>).</p>
+   <p class="q on"><b>(c)</b> Are <i>X</i> and <i>Y</i> independent? Justify your answer.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
+   <div class="nstep f"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}&amp;f_Y(y)=\int_0^1 2x\,dx=2\Big[\tfrac{x^2}{2}\Big]_0^1=1\\ &amp;f_Y(y)=\begin{cases}1, &amp; 0&lt;y&lt;1\\ 0, &amp; \text{o.w.}\end{cases}\end{aligned}</div><p class="ann" style="margin-top:6px">for a fixed y, x runs from x = 0 to x = 1 &nbsp;·&nbsp; Y ~ U(0, 1), ∫₀¹ 1 dy = 1</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">5</span><div><div class="M" style="font-size:38px;margin:0;">\underbrace{f_{X,Y}(x,y)}_{\B{2x,\ 0&lt;x&lt;1,\ 0&lt;y&lt;1}}\overset{?}{=}\underbrace{f_X(x)}_{\B{2x,\ 0&lt;x&lt;1}}\cdot\underbrace{f_Y(y)}_{\B{1,\ 0&lt;y&lt;1}}\ \ \checkmark</div></div></div>
+   <p class="lead f" style="margin-top:18px"><span class="term">X and Y are independent RVs.</span></p>
+  </div>
+ </div>
+ <aside>Notes p.90, Problem 5.5.2, part (c).</aside>
+</section>
+
+<section class="slide tint" data-p="89">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Independent RVs</p></div><h2>Independence from a table</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Random variables <i>X</i> ∈ {0, 1, 2} and <i>Y</i> ∈ {0, 1} have the joint PMF in the table (marginals <i>p</i><sub><i>X</i></sub> = 0.15, 0.50, 0.35 and <i>p</i><sub><i>Y</i></sub> = 0.45, 0.55).</p>
+   <p class="q on">Are <i>X</i> and <i>Y</i> independent?</p>
+   <table class="tbl" style="font-size:30px;line-height:1.8;background:#FFFFFF;margin-top:14px">
+    <tr><th></th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th><i>x</i> = 2</th></tr>
+    <tr><td><i>y</i> = 0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr>
+    <tr><td><i>y</i> = 1</td><td>0.05</td><td>0.30</td><td>0.20</td></tr>
+   </table>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0;">p_{X,Y}(0,0)\overset{?}{=}p_X(0)\,p_Y(0)</div><p class="ann" style="margin-top:6px">test one cell; one failure is enough</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0;">0.10\ \ne\ 0.15\times0.45=0.0675</div></div></div>
+   <p class="lead f" style="margin-top:24px"><span class="term">X and Y are not independent.</span></p>
+   <p class="ann f" style="margin-top:10px">the product rule must hold for every pair (x, y)</p>
+  </div>
+ </div>
+ <aside>Extra example, added. Same table as in the Joint PMF section.</aside>
+</section>
+
+<section class="slide tint" data-p="90">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Independent RVs</p></div><h2>Independence of continuous RVs</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Two joint PDFs: <br><b>(i)</b> <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = 6<i>e</i><sup>−2<i>x</i>−3<i>y</i></sup> for <i>x</i>, <i>y</i> ≥ 0; <br><b>(ii)</b> <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = 2 for 0 ≤ <i>y</i> ≤ <i>x</i> ≤ 1. Both are 0 otherwise.</p>
+   <p class="q on"><b>(a)</b> Are <i>X</i> and <i>Y</i> independent in (i)?</p>
+   <p class="q on"><b>(b)</b> Are <i>X</i> and <i>Y</i> independent in (ii)?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;6e^{-2x-3y}=\underbrace{2e^{-2x}}_{\B{f_X(x),\ x\ge0}}\cdot\underbrace{3e^{-3y}}_{\B{f_Y(y),\ y\ge0}}\\ &amp;\Rightarrow\ \R{\text{independent}}\end{aligned}</div><p class="ann" style="margin-top:6px">each factor integrates to 1, so each one is a marginal PDF</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;f_X(x)\,f_Y(y)=2x\cdot2(1-y)\ne 2\\ &amp;\Rightarrow\ \R{\text{not independent}}\end{aligned}</div><p class="ann" style="margin-top:6px">marginals from the Marginal PDFs section: f<sub>X</sub> = 2x, f<sub>Y</sub> = 2(1 − y) on [0, 1]</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">(0.2,\,0.8):\ \ f_{X,Y}=0\ne f_X\,f_Y=0.16</div><p class="ann" style="margin-top:6px">a triangular support is not a rectangle: knowing X limits the values of Y</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="89–90">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Independent RVs</p></div><h2>Summary</h2><p class="st">Independence of random variables</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:32px">
+   <div class="card"><h3>Discrete</h3><div class="M" style="font-size:44px;margin:0;">p_{X,Y}(x,y)=p_X(x)\,p_Y(y)\ \ \forall x,y</div></div>
+   <div class="card red"><h3>Continuous</h3><div class="M" style="font-size:44px;margin:0;">f_{X,Y}(x,y)=f_X(x)\,f_Y(y)</div></div>
+   <div class="card gold"><h3>Problem 5.5.2</h3><div class="M" style="font-size:44px;margin:0;">2x=2x\cdot1\ \Rightarrow\ \text{independent}</div></div>
+   <div class="card"><h3>Triangle support</h3><div class="M" style="font-size:44px;margin:0;">2\ne 2x\cdot2(1-y)\ \Rightarrow\ \text{dependent}</div></div>
+  </div>
+ </div>
+ <aside>Summary of the section “Independent RVs”.</aside>
+</section>
+
+<section class="slide dark" data-p="90">
+ <div class="hd"><p class="eb" style="display:none">Expected Value of a Function of Two RVs</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 5 &nbsp;•&nbsp; Multiple Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 6</p>
+   <p class="op-t" style="margin-top:20px">Expected Value of a Function of Two RVs</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">W = g(X, Y)</span><span class="gv">Double sum</span><span class="gv">Double integral</span><span class="gv">E[g] ≠ g(E)</span></div>
+  </div>
+  <p class="bignum">6</p>
+ </div>
+ <aside>Notes p.90–92: expected value of a function of two random variables, with Example 5.15.</aside>
+</section>
+
+<section class="slide" data-p="90">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Expected value of a function of two RVs</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div class="M" style="font-size:56px;margin:0;margin:0 0 50px">W=g(X,Y)</div>
+  <div style="display:grid;grid-template-columns:330px 1fr;gap:50px 30px;align-items:center">
+   <p class="lead" style="color:#C8102E;font-weight:600">DISCRETE:</p>
+   <div class="result M" style="font-size:54px;margin:0;justify-self:start">E[W]=\sum_{x}\sum_{y}g(x,y)\,p_{X,Y}(x,y)</div>
+   <p class="lead f" style="color:#C8102E;font-weight:600">CONTINUOUS:</p>
+   <div class="result M f" style="font-size:54px;margin:0;justify-self:start">E[W]=\iint g(x,y)\,f_{X,Y}(x,y)\,dx\,dy</div>
+  </div>
+ </div>
+ <aside>Notes p.90.</aside>
+</section>
+
+<section class="slide" data-p="90">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Linearity of expectation for two RVs</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0;">E[aX+bY]=\sum_x\sum_y(ax+by)\,p_{X,Y}(x,y)</div><p class="ann" style="margin-top:6px">the discrete formula with g(x, y) = ax + by</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0;">=a\sum_x x\underbrace{\sum_y p_{X,Y}(x,y)}_{\B{p_X(x)}}+b\sum_y y\underbrace{\sum_x p_{X,Y}(x,y)}_{\B{p_Y(y)}}</div><p class="ann" style="margin-top:6px">split the sum; the inner sums are the marginal PMFs</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0;">=\R{a\,E[X]+b\,E[Y]}</div><p class="ann" style="margin-top:6px">the same holds with integrals in the continuous case; no independence is needed</p></div></div>
+
+ </div>
+ <aside>Derivation, added. Used in the covariance derivation of the next section.</aside>
+</section>
+
+<section class="slide tint" data-p="90–91">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Web page transmission time</h2><p class="st">Example · the transmission time</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:20px 28px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 5.15</p></div>
+   <p class="gx" style="font-size:28px;line-height:1.2">A company website has three pages. They require <span class="hlg">750 kilobytes, 1500 kilobytes</span>, and <span class="hlg">2500 kilobytes for</span> transmission. The transmission speed can <span class="hlg">be 5 Mb/s</span> for external requests or <span class="hlg">10 Mb/s</span> for internal requests. Requests arrive randomly from inside and outside the company <span class="hlg">independently of page</span> length, which is also random. The probability models for transmission speed, <i>R</i>, and page length, <i>L</i>, are: <i>P</i><sub><i>R</i></sub>(<i>r</i>) = 0.4 (<i>r</i> = 5 Mbps), 0.6 (<i>r</i> = 10 Mbps), 0 otherwise; <i>P</i><sub><i>L</i></sub>(<i>l</i>) = 0.3 (<i>l</i> = 750 KB), 0.5 (<i>l</i> = 1500), 0.2 (<i>l</i> = 2500), 0 otherwise.</p>
+   <p class="q">Write an expression for the transmission time <i>g</i>(<i>R</i>, <i>L</i>) seconds. Derive the expected transmission time E[<i>g</i>(<i>R</i>, <i>L</i>)]. Does E[<i>g</i>(<i>R</i>, <i>L</i>)] = <i>g</i>(E[<i>R</i>], E[<i>L</i>])?</p>
+  </div>
+  <div class="solv">
+   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0;">T\,(\text{s})=\frac{\text{page size (bits)}}{\text{TX. speed (bits/s)}}</div></div></div>
+   <p class="ann f" style="margin:14px 0 0 80px;font-size:32px">1 byte = 8 bits &nbsp;·&nbsp; 1 Kbyte = 8000 bits &nbsp;·&nbsp; (1 kilobit = 1000 bits) &nbsp;·&nbsp; 1 Mb/s → 10<sup>6</sup> bits/s (mega)</p>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:50px;margin:0;">T=\frac{L\times8000}{R\cdot10^6}\quad\Rightarrow\quad \R{T=\frac{8L}{1000R}}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.90–91, Example 5.15. L in kilobytes and R in Mb/s give T in seconds.</aside>
+</section>
+
+<section class="slide" data-p="91">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Web page transmission time</h2><p class="st">Example · E[T]</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div class="M" style="font-size:46px;margin:0;">E[T]=\sum_{l}\sum_{r}t\cdot\underbrace{p_{L,R}(l,r)}_{\B{=p_L(l)\,p_R(r)}}=\sum_{l}\sum_{r}\frac{8l}{1000r}\,p_L(l)\,p_R(r)</div>
+  <div class="M f" style="font-size:34px;margin:0;margin-top:20px">\begin{aligned}=\;&amp;\frac{8\times750}{1000\times5}\underbrace{p_L(750)}_{\B{0.3}}\underbrace{p_R(5)}_{\B{0.4}}+\frac{8\times1500}{1000\times5}\underbrace{p_L(1500)}_{\B{0.5}}\underbrace{p_R(5)}_{\B{0.4}}+\frac{8\times2500}{1000\times5}\underbrace{p_L(2500)}_{\B{0.2}}\underbrace{p_R(5)}_{\B{0.4}}\\ +\;&amp;\frac{8\times750}{1000\times10}\underbrace{p_L(750)}_{\B{0.3}}\underbrace{p_R(10)}_{\B{0.6}}+\frac{8\times1500}{1000\times10}\underbrace{p_L(1500)}_{\B{0.5}}\underbrace{p_R(10)}_{\B{0.6}}+\frac{8\times2500}{1000\times10}\underbrace{p_L(2500)}_{\B{0.2}}\underbrace{p_R(10)}_{\B{0.6}}\end{aligned}</div>
+  <div class="result M f" style="font-size:56px;margin:30px 0 0;align-self:center">E[T]=\R{1.652}\ \text{seconds}</div>
+ </div>
+ <aside>Notes p.91, Example 5.15. The six terms are 0.144, 0.48, 0.32, 0.108, 0.36 and 0.24 s; L and R are independent.</aside>
+</section>
+
+<section class="slide" data-p="91–92">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Web page transmission time</h2><p class="st">Example · E[g] versus g(E)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px">
+   <div class="M" style="font-size:40px;margin:0;">\begin{aligned}E[R]&amp;=\sum_r r\,p_R(r)=5\times0.4+10\times0.6\\ &amp;=\R{8\ \text{Mbps}}\end{aligned}</div>
+   <div class="M" style="font-size:36px;margin:0;">\begin{aligned}E[L]&amp;=\sum_l l\,p_L(l)\\ &amp;=750\times0.3+1500\times0.5+2500\times0.2\\ &amp;=\R{1475\ \text{KB}}\end{aligned}</div>
+  </div>
+  <div class="M f" style="font-size:42px;margin:0;margin-top:40px">T=g(R,L)=\frac{8L}{1000R}\ \Rightarrow\ g(E[R],E[L])=g(8,1475)=\frac{\cancel{8}\cdot1475}{1000\,\cancel{8}}=\R{1.475\ \text{sec.}}</div>
+  <div class="f" style="display:flex;gap:80px;align-items:center;margin-top:44px;justify-content:center">
+   <div class="result M" style="font-size:52px;margin:0">E[g(R,L)]\ne g(E[R],E[L])</div>
+   <div class="M" style="font-size:52px;margin:0;">1.652\ne1.475</div>
+  </div>
+ </div>
+ <aside>Notes p.91–92, Example 5.15. The expected time is not the time at the expected speed and length.</aside>
+</section>
+
+<section class="slide tint" data-p="90">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Expected values from a joint PMF</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Random variables <i>X</i> ∈ {0, 1, 2} and <i>Y</i> ∈ {0, 1} have the joint PMF in the table (marginals <i>p</i><sub><i>X</i></sub> = 0.15, 0.50, 0.35 and <i>p</i><sub><i>Y</i></sub> = 0.45, 0.55).</p>
+   <p class="q on"><b>(a)</b> Find E[<i>X</i> + <i>Y</i>] from the double sum.</p>
+   <p class="q on"><b>(b)</b> Find E[<i>XY</i>].</p>
+   <table class="tbl" style="font-size:30px;line-height:1.8;background:#FFFFFF;margin-top:14px">
+    <tr><th></th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th><i>x</i> = 2</th></tr>
+    <tr><td><i>y</i> = 0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr>
+    <tr><td><i>y</i> = 1</td><td>0.05</td><td>0.30</td><td>0.20</td></tr>
+   </table>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}E[X+Y]&amp;=0(0.10)+1(0.20)+2(0.15)\\ &amp;\quad+1(0.05)+2(0.30)+3(0.20)\\ &amp;=\R{1.75}\end{aligned}</div><p class="ann" style="margin-top:6px">g(x, y) = x + y in each cell, times its probability</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0;">E[X]+E[Y]=1.2+0.55=1.75\ \ \checkmark</div><p class="ann" style="margin-top:6px">linearity: E[X] = 0(0.15) + 1(0.50) + 2(0.35), E[Y] = 0.55</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0;">E[XY]=1\cdot1\,(0.30)+2\cdot1\,(0.20)=\R{0.70}</div><p class="ann" style="margin-top:6px">every cell with x = 0 or y = 0 gives xy = 0</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="92">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Download time</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A file of <i>L</i> megabytes is downloaded at <i>R</i> Mb/s, so the time is <i>T</i> = 8<i>L</i>/<i>R</i> seconds. <i>L</i> = 1 or 3 with probabilities 0.7 and 0.3; <i>R</i> = 2 or 4 with probability 0.5 each; <i>L</i> and <i>R</i> are independent.</p>
+   <p class="q on"><b>(a)</b> Find E[<i>T</i>].</p>
+   <p class="q on"><b>(b)</b> Compare it with <i>g</i>(E[<i>R</i>], E[<i>L</i>]).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}E[T]&amp;=\tfrac{8\cdot1}{2}(0.35)+\tfrac{8\cdot1}{4}(0.35)\\ &amp;\quad+\tfrac{8\cdot3}{2}(0.15)+\tfrac{8\cdot3}{4}(0.15)\\ &amp;=1.4+0.7+1.8+0.9=\R{4.8\ \text{s}}\end{aligned}</div><p class="ann" style="margin-top:6px">p<sub>L,R</sub>(l, r) = p<sub>L</sub>(l) p<sub>R</sub>(r): 0.7 × 0.5 = 0.35 and 0.3 × 0.5 = 0.15</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}E[L]&amp;=1(0.7)+3(0.3)=1.6\\ E[R]&amp;=2(0.5)+4(0.5)=3\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0;">g(E[R],E[L])=\frac{8\times1.6}{3}=\tfrac{64}{15}\approx\R{4.27\ \text{s}}\ \ne\ 4.8\ \text{s}</div><p class="ann" style="margin-top:6px">the expected time is longer: slow downloads weigh more</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="90–92">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Summary</h2><p class="st">Expected value of g(X, Y)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:32px">
+   <div class="card"><h3>Discrete</h3><div class="M" style="font-size:42px;margin:0;">E[W]=\sum_x\sum_y g(x,y)\,p_{X,Y}(x,y)</div></div>
+   <div class="card red"><h3>Continuous</h3><div class="M" style="font-size:42px;margin:0;">E[W]=\iint g(x,y)\,f_{X,Y}(x,y)\,dx\,dy</div></div>
+   <div class="card gold"><h3>Linearity</h3><div class="M" style="font-size:44px;margin:0;">E[aX+bY]=a\,E[X]+b\,E[Y]</div></div>
+   <div class="card"><h3>Example 5.15</h3><div class="M" style="font-size:42px;margin:0;">E[T]=1.652\ne g(E[R],E[L])=1.475</div></div>
+  </div>
+ </div>
+ <aside>Summary of the section “Expected Value of a Function of Two RVs”.</aside>
+</section>
+
+<section class="slide dark" data-p="92">
+ <div class="hd"><p class="eb" style="display:none">Covariance, Correlation and Independence</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 5 &nbsp;•&nbsp; Multiple Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 7</p>
+   <p class="op-t" style="margin-top:20px">Covariance, Correlation and Independence</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Covariance</span><span class="gv">Correlation coefficient</span><span class="gv">Uncorrelated</span><span class="gv">Orthogonal</span><span class="gv">Independent</span></div>
+  </div>
+  <p class="bignum">7</p>
+ </div>
+ <aside>Notes p.92–100: covariance, correlation, the correlation coefficient, and how uncorrelated and independent RVs are related.</aside>
+</section>
+
+<section class="slide" data-p="92">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:flex;gap:50px;align-items:center"><p class="lead"><span class="term">Covariance:</span></p><div class="result M" style="font-size:56px;margin:0">\text{Cov}(X,Y)=E[(X-\mu_X)(Y-\mu_Y)]</div></div>
+  <div class="M f" style="font-size:48px;margin:0;margin:50px 0 0 300px">\begin{aligned}\text{Cov}(X,X)=\text{Var}(X)&amp;=E[(X-\mu_X)(X-\mu_X)]\\ &amp;=E[(X-\mu_X)^2]\end{aligned}</div>
+  <div class="M f" style="font-size:48px;margin:0;margin:40px 0 0 300px">E[X]=\mu_X\qquad E[Y]=\mu_Y</div>
+ </div>
+ <aside>Notes p.92.</aside>
+</section>
+
+<section class="slide" data-p="92–93">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Correlation coefficient</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <p class="lead"><span class="term">Correlation Coefficient:</span></p>
+  <div style="display:flex;gap:70px;align-items:center;margin-top:24px">
+   <div class="result M" style="font-size:60px;margin:0">\rho_{X,Y}=\frac{\text{Cov}(X,Y)}{\sqrt{\text{Var}(X)\,\text{Var}(Y)}}</div>
+   <div class="M" style="font-size:50px;margin:0;">-1\le\rho_{X,Y}\le1</div>
+  </div>
+  <div class="f" style="margin-top:40px">
+   <p class="lead">•&nbsp; <span class="m">\rho_{X,Y}&gt;0</span> &nbsp;⇒&nbsp; X and Y are “positively” correlated.</p>
+   <p class="lead" style="margin-top:12px">•&nbsp; <span class="m">\rho_{X,Y}&lt;0</span> &nbsp;⇒&nbsp; X and Y are “negatively” correlated.</p>
+   <p class="lead" style="margin-top:12px">•&nbsp; <span class="m">|\rho_{X,Y}|\to1</span> &nbsp;:&nbsp; X and Y are highly correlated.</p>
+   <p class="lead" style="margin-top:12px">•&nbsp; <span class="m">|\rho_{X,Y}|=1</span> &nbsp;:&nbsp; Linear relationship btwn. X and Y. &nbsp;<span class="m">(Y=aX+b)</span></p>
+  </div>
+ </div>
+ <aside>Notes p.92–93.</aside>
+</section>
+
+<section class="slide" data-p="93">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Scatter plots for five correlation coefficients</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:flex;gap:24px;justify-content:center"><div style="display:flex;flex-direction:column;align-items:center"><div class="M" style="font-size:36px;margin:0;">\rho_{X_1,X_2}=-1</div><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Scatter plot of 130 samples of X1 and X2 with correlation coefficient -1" style="flex:none;"><rect x="20" y="20" width="260" height="260" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="150.0" y1="20" x2="150.0" y2="280" stroke="#D5D9E6" stroke-width="1.5"/><line x1="20" y1="150.0" x2="280" y2="150.0" stroke="#D5D9E6" stroke-width="1.5"/><g fill="#1F5FBF" fill-opacity="0.75"><circle cx="124" cy="124" r="4.5"/><circle cx="134" cy="134" r="4.5"/><circle cx="65" cy="65" r="4.5"/><circle cx="174" cy="174" r="4.5"/><circle cx="144" cy="144" r="4.5"/><circle cx="185" cy="185" r="4.5"/><circle cx="178" cy="178" r="4.5"/><circle cx="183" cy="183" r="4.5"/><circle cx="129" cy="129" r="4.5"/><circle cx="114" cy="114" r="4.5"/><circle cx="222" cy="222" r="4.5"/><circle cx="129" cy="129" r="4.5"/><circle cx="163" cy="163" r="4.5"/><circle cx="129" cy="129" r="4.5"/><circle cx="142" cy="142" r="4.5"/><circle cx="145" cy="145" r="4.5"/><circle cx="172" cy="172" r="4.5"/><circle cx="137" cy="137" r="4.5"/><circle cx="147" cy="147" r="4.5"/><circle cx="121" cy="121" r="4.5"/><circle cx="114" cy="114" r="4.5"/><circle cx="177" cy="177" r="4.5"/><circle cx="90" cy="90" r="4.5"/><circle cx="82" cy="82" r="4.5"/><circle cx="174" cy="174" r="4.5"/><circle cx="180" cy="180" r="4.5"/><circle cx="136" cy="136" r="4.5"/><circle cx="124" cy="124" r="4.5"/><circle cx="154" cy="154" r="4.5"/><circle cx="121" cy="121" r="4.5"/><circle cx="213" cy="213" r="4.5"/><circle cx="178" cy="178" r="4.5"/><circle cx="158" cy="158" r="4.5"/><circle cx="164" cy="164" r="4.5"/><circle cx="133" cy="133" r="4.5"/><circle cx="188" cy="188" r="4.5"/><circle cx="163" cy="163" r="4.5"/><circle cx="156" cy="156" r="4.5"/><circle cx="114" cy="114" r="4.5"/><circle cx="97" cy="97" r="4.5"/><circle cx="118" cy="118" r="4.5"/><circle cx="114" cy="114" r="4.5"/><circle cx="185" cy="185" r="4.5"/><circle cx="147" cy="147" r="4.5"/><circle cx="138" cy="138" r="4.5"/><circle cx="126" cy="126" r="4.5"/><circle cx="122" cy="122" r="4.5"/><circle cx="83" cy="83" r="4.5"/><circle cx="161" cy="161" r="4.5"/><circle cx="156" cy="156" r="4.5"/><circle cx="167" cy="167" r="4.5"/><circle cx="144" cy="144" r="4.5"/><circle cx="188" cy="188" r="4.5"/><circle cx="154" cy="154" r="4.5"/><circle cx="200" cy="200" r="4.5"/><circle cx="187" cy="187" r="4.5"/><circle cx="113" cy="113" r="4.5"/><circle cx="151" cy="151" r="4.5"/><circle cx="102" cy="102" r="4.5"/><circle cx="134" cy="134" r="4.5"/><circle cx="189" cy="189" r="4.5"/><circle cx="165" cy="165" r="4.5"/><circle cx="161" cy="161" r="4.5"/><circle cx="180" cy="180" r="4.5"/><circle cx="149" cy="149" r="4.5"/><circle cx="180" cy="180" r="4.5"/><circle cx="177" cy="177" r="4.5"/><circle cx="114" cy="114" r="4.5"/><circle cx="137" cy="137" r="4.5"/><circle cx="151" cy="151" r="4.5"/><circle cx="171" cy="171" r="4.5"/><circle cx="174" cy="174" r="4.5"/><circle cx="160" cy="160" r="4.5"/><circle cx="131" cy="131" r="4.5"/><circle cx="170" cy="170" r="4.5"/><circle cx="149" cy="149" r="4.5"/><circle cx="135" cy="135" r="4.5"/><circle cx="166" cy="166" r="4.5"/><circle cx="187" cy="187" r="4.5"/><circle cx="153" cy="153" r="4.5"/><circle cx="112" cy="112" r="4.5"/><circle cx="192" cy="192" r="4.5"/><circle cx="139" cy="139" r="4.5"/><circle cx="157" cy="157" r="4.5"/><circle cx="138" cy="138" r="4.5"/><circle cx="99" cy="99" r="4.5"/><circle cx="182" cy="182" r="4.5"/><circle cx="152" cy="152" r="4.5"/><circle cx="171" cy="171" r="4.5"/><circle cx="166" cy="166" r="4.5"/><circle cx="140" cy="140" r="4.5"/><circle cx="148" cy="148" r="4.5"/><circle cx="157" cy="157" r="4.5"/><circle cx="141" cy="141" r="4.5"/><circle cx="214" cy="214" r="4.5"/><circle cx="121" cy="121" r="4.5"/><circle cx="181" cy="181" r="4.5"/><circle cx="122" cy="122" r="4.5"/><circle cx="178" cy="178" r="4.5"/><circle cx="151" cy="151" r="4.5"/><circle cx="135" cy="135" r="4.5"/><circle cx="187" cy="187" r="4.5"/><circle cx="215" cy="215" r="4.5"/><circle cx="129" cy="129" r="4.5"/><circle cx="92" cy="92" r="4.5"/><circle cx="135" cy="135" r="4.5"/><circle cx="118" cy="118" r="4.5"/><circle cx="119" cy="119" r="4.5"/><circle cx="142" cy="142" r="4.5"/><circle cx="156" cy="156" r="4.5"/><circle cx="134" cy="134" r="4.5"/><circle cx="140" cy="140" r="4.5"/><circle cx="131" cy="131" r="4.5"/><circle cx="204" cy="204" r="4.5"/><circle cx="118" cy="118" r="4.5"/><circle cx="115" cy="115" r="4.5"/><circle cx="117" cy="117" r="4.5"/><circle cx="172" cy="172" r="4.5"/><circle cx="112" cy="112" r="4.5"/><circle cx="130" cy="130" r="4.5"/><circle cx="145" cy="145" r="4.5"/><circle cx="153" cy="153" r="4.5"/><circle cx="148" cy="148" r="4.5"/><circle cx="135" cy="135" r="4.5"/><circle cx="212" cy="212" r="4.5"/><circle cx="110" cy="110" r="4.5"/><circle cx="115" cy="115" r="4.5"/><circle cx="126" cy="126" r="4.5"/><circle cx="135" cy="135" r="4.5"/><circle cx="95" cy="95" r="4.5"/></g></svg></div><div style="display:flex;flex-direction:column;align-items:center"><div class="M" style="font-size:36px;margin:0;">\rho_{X_1,X_2}=-0.8</div><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Scatter plot of 130 samples of X1 and X2 with correlation coefficient -0.8" style="flex:none;"><rect x="20" y="20" width="260" height="260" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="150.0" y1="20" x2="150.0" y2="280" stroke="#D5D9E6" stroke-width="1.5"/><line x1="20" y1="150.0" x2="280" y2="150.0" stroke="#D5D9E6" stroke-width="1.5"/><g fill="#1F5FBF" fill-opacity="0.75"><circle cx="152" cy="128" r="4.5"/><circle cx="182" cy="145" r="4.5"/><circle cx="155" cy="129" r="4.5"/><circle cx="179" cy="182" r="4.5"/><circle cx="202" cy="198" r="4.5"/><circle cx="106" cy="123" r="4.5"/><circle cx="124" cy="138" r="4.5"/><circle cx="183" cy="177" r="4.5"/><circle cx="213" cy="204" r="4.5"/><circle cx="175" cy="167" r="4.5"/><circle cx="91" cy="98" r="4.5"/><circle cx="170" cy="142" r="4.5"/><circle cx="112" cy="94" r="4.5"/><circle cx="199" cy="204" r="4.5"/><circle cx="169" cy="134" r="4.5"/><circle cx="93" cy="90" r="4.5"/><circle cx="80" cy="86" r="4.5"/><circle cx="210" cy="201" r="4.5"/><circle cx="178" cy="204" r="4.5"/><circle cx="133" cy="143" r="4.5"/><circle cx="186" cy="181" r="4.5"/><circle cx="185" cy="176" r="4.5"/><circle cx="131" cy="128" r="4.5"/><circle cx="165" cy="165" r="4.5"/><circle cx="184" cy="191" r="4.5"/><circle cx="163" cy="144" r="4.5"/><circle cx="135" cy="135" r="4.5"/><circle cx="154" cy="181" r="4.5"/><circle cx="211" cy="203" r="4.5"/><circle cx="175" cy="234" r="4.5"/><circle cx="192" cy="196" r="4.5"/><circle cx="112" cy="125" r="4.5"/><circle cx="179" cy="214" r="4.5"/><circle cx="180" cy="207" r="4.5"/><circle cx="183" cy="173" r="4.5"/><circle cx="187" cy="166" r="4.5"/><circle cx="113" cy="133" r="4.5"/><circle cx="165" cy="172" r="4.5"/><circle cx="144" cy="171" r="4.5"/><circle cx="171" cy="114" r="4.5"/><circle cx="184" cy="170" r="4.5"/><circle cx="107" cy="122" r="4.5"/><circle cx="191" cy="185" r="4.5"/><circle cx="171" cy="177" r="4.5"/><circle cx="132" cy="134" r="4.5"/><circle cx="128" cy="148" r="4.5"/><circle cx="153" cy="162" r="4.5"/><circle cx="70" cy="75" r="4.5"/><circle cx="198" cy="186" r="4.5"/><circle cx="127" cy="160" r="4.5"/><circle cx="114" cy="129" r="4.5"/><circle cx="176" cy="175" r="4.5"/><circle cx="136" cy="167" r="4.5"/><circle cx="145" cy="168" r="4.5"/><circle cx="206" cy="191" r="4.5"/><circle cx="140" cy="108" r="4.5"/><circle cx="206" cy="198" r="4.5"/><circle cx="97" cy="86" r="4.5"/><circle cx="128" cy="122" r="4.5"/><circle cx="107" cy="128" r="4.5"/><circle cx="134" cy="160" r="4.5"/><circle cx="105" cy="97" r="4.5"/><circle cx="130" cy="110" r="4.5"/><circle cx="167" cy="163" r="4.5"/><circle cx="165" cy="172" r="4.5"/><circle cx="141" cy="139" r="4.5"/><circle cx="153" cy="170" r="4.5"/><circle cx="175" cy="165" r="4.5"/><circle cx="199" cy="203" r="4.5"/><circle cx="231" cy="213" r="4.5"/><circle cx="184" cy="167" r="4.5"/><circle cx="94" cy="113" r="4.5"/><circle cx="188" cy="152" r="4.5"/><circle cx="142" cy="112" r="4.5"/><circle cx="189" cy="193" r="4.5"/><circle cx="198" cy="188" r="4.5"/><circle cx="102" cy="99" r="4.5"/><circle cx="153" cy="162" r="4.5"/><circle cx="107" cy="128" r="4.5"/><circle cx="190" cy="194" r="4.5"/><circle cx="108" cy="139" r="4.5"/><circle cx="185" cy="145" r="4.5"/><circle cx="110" cy="131" r="4.5"/><circle cx="172" cy="148" r="4.5"/><circle cx="131" cy="128" r="4.5"/><circle cx="209" cy="211" r="4.5"/><circle cx="138" cy="138" r="4.5"/><circle cx="166" cy="164" r="4.5"/><circle cx="108" cy="118" r="4.5"/><circle cx="179" cy="196" r="4.5"/><circle cx="119" cy="139" r="4.5"/><circle cx="210" cy="203" r="4.5"/><circle cx="114" cy="94" r="4.5"/><circle cx="185" cy="186" r="4.5"/><circle cx="160" cy="155" r="4.5"/><circle cx="172" cy="170" r="4.5"/><circle cx="157" cy="168" r="4.5"/><circle cx="153" cy="141" r="4.5"/><circle cx="156" cy="162" r="4.5"/><circle cx="92" cy="97" r="4.5"/><circle cx="146" cy="147" r="4.5"/><circle cx="211" cy="195" r="4.5"/><circle cx="146" cy="139" r="4.5"/><circle cx="94" cy="110" r="4.5"/><circle cx="144" cy="136" r="4.5"/><circle cx="165" cy="141" r="4.5"/><circle cx="153" cy="160" r="4.5"/><circle cx="153" cy="182" r="4.5"/><circle cx="120" cy="133" r="4.5"/><circle cx="188" cy="176" r="4.5"/><circle cx="108" cy="101" r="4.5"/><circle cx="168" cy="160" r="4.5"/><circle cx="187" cy="177" r="4.5"/><circle cx="187" cy="171" r="4.5"/><circle cx="123" cy="122" r="4.5"/><circle cx="177" cy="131" r="4.5"/><circle cx="135" cy="137" r="4.5"/><circle cx="101" cy="127" r="4.5"/><circle cx="82" cy="92" r="4.5"/><circle cx="176" cy="196" r="4.5"/><circle cx="183" cy="173" r="4.5"/><circle cx="130" cy="135" r="4.5"/><circle cx="102" cy="111" r="4.5"/><circle cx="151" cy="184" r="4.5"/><circle cx="150" cy="166" r="4.5"/><circle cx="121" cy="142" r="4.5"/><circle cx="151" cy="161" r="4.5"/><circle cx="173" cy="141" r="4.5"/><circle cx="146" cy="161" r="4.5"/><circle cx="156" cy="189" r="4.5"/></g></svg></div><div style="display:flex;flex-direction:column;align-items:center"><div class="M" style="font-size:36px;margin:0;">\rho_{X_1,X_2}=0</div><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Scatter plot of 130 samples of X1 and X2 with correlation coefficient 0" style="flex:none;"><rect x="20" y="20" width="260" height="260" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="150.0" y1="20" x2="150.0" y2="280" stroke="#D5D9E6" stroke-width="1.5"/><line x1="20" y1="150.0" x2="280" y2="150.0" stroke="#D5D9E6" stroke-width="1.5"/><g fill="#1F5FBF" fill-opacity="0.75"><circle cx="161" cy="151" r="4.5"/><circle cx="144" cy="187" r="4.5"/><circle cx="181" cy="162" r="4.5"/><circle cx="167" cy="159" r="4.5"/><circle cx="184" cy="151" r="4.5"/><circle cx="162" cy="123" r="4.5"/><circle cx="144" cy="156" r="4.5"/><circle cx="146" cy="147" r="4.5"/><circle cx="168" cy="142" r="4.5"/><circle cx="153" cy="124" r="4.5"/><circle cx="156" cy="183" r="4.5"/><circle cx="193" cy="204" r="4.5"/><circle cx="212" cy="198" r="4.5"/><circle cx="107" cy="172" r="4.5"/><circle cx="180" cy="178" r="4.5"/><circle cx="175" cy="119" r="4.5"/><circle cx="130" cy="154" r="4.5"/><circle cx="167" cy="139" r="4.5"/><circle cx="131" cy="206" r="4.5"/><circle cx="131" cy="179" r="4.5"/><circle cx="153" cy="149" r="4.5"/><circle cx="128" cy="183" r="4.5"/><circle cx="131" cy="145" r="4.5"/><circle cx="165" cy="136" r="4.5"/><circle cx="180" cy="118" r="4.5"/><circle cx="135" cy="111" r="4.5"/><circle cx="113" cy="132" r="4.5"/><circle cx="148" cy="207" r="4.5"/><circle cx="199" cy="83" r="4.5"/><circle cx="186" cy="198" r="4.5"/><circle cx="73" cy="127" r="4.5"/><circle cx="159" cy="172" r="4.5"/><circle cx="126" cy="208" r="4.5"/><circle cx="151" cy="220" r="4.5"/><circle cx="102" cy="159" r="4.5"/><circle cx="193" cy="128" r="4.5"/><circle cx="182" cy="109" r="4.5"/><circle cx="176" cy="168" r="4.5"/><circle cx="159" cy="146" r="4.5"/><circle cx="131" cy="152" r="4.5"/><circle cx="147" cy="194" r="4.5"/><circle cx="102" cy="150" r="4.5"/><circle cx="171" cy="121" r="4.5"/><circle cx="189" cy="138" r="4.5"/><circle cx="155" cy="168" r="4.5"/><circle cx="111" cy="246" r="4.5"/><circle cx="140" cy="130" r="4.5"/><circle cx="149" cy="88" r="4.5"/><circle cx="199" cy="123" r="4.5"/><circle cx="146" cy="96" r="4.5"/><circle cx="198" cy="191" r="4.5"/><circle cx="165" cy="112" r="4.5"/><circle cx="123" cy="89" r="4.5"/><circle cx="144" cy="131" r="4.5"/><circle cx="139" cy="142" r="4.5"/><circle cx="159" cy="100" r="4.5"/><circle cx="140" cy="132" r="4.5"/><circle cx="173" cy="160" r="4.5"/><circle cx="164" cy="197" r="4.5"/><circle cx="106" cy="166" r="4.5"/><circle cx="96" cy="180" r="4.5"/><circle cx="141" cy="174" r="4.5"/><circle cx="128" cy="182" r="4.5"/><circle cx="164" cy="158" r="4.5"/><circle cx="69" cy="125" r="4.5"/><circle cx="198" cy="128" r="4.5"/><circle cx="186" cy="176" r="4.5"/><circle cx="203" cy="130" r="4.5"/><circle cx="147" cy="111" r="4.5"/><circle cx="162" cy="176" r="4.5"/><circle cx="151" cy="134" r="4.5"/><circle cx="142" cy="137" r="4.5"/><circle cx="129" cy="207" r="4.5"/><circle cx="187" cy="136" r="4.5"/><circle cx="165" cy="204" r="4.5"/><circle cx="146" cy="110" r="4.5"/><circle cx="134" cy="186" r="4.5"/><circle cx="221" cy="150" r="4.5"/><circle cx="166" cy="154" r="4.5"/><circle cx="193" cy="143" r="4.5"/><circle cx="128" cy="162" r="4.5"/><circle cx="152" cy="93" r="4.5"/><circle cx="152" cy="155" r="4.5"/><circle cx="187" cy="114" r="4.5"/><circle cx="133" cy="141" r="4.5"/><circle cx="178" cy="159" r="4.5"/><circle cx="180" cy="134" r="4.5"/><circle cx="111" cy="124" r="4.5"/><circle cx="151" cy="163" r="4.5"/><circle cx="81" cy="138" r="4.5"/><circle cx="82" cy="144" r="4.5"/><circle cx="198" cy="184" r="4.5"/><circle cx="141" cy="163" r="4.5"/><circle cx="177" cy="153" r="4.5"/><circle cx="137" cy="114" r="4.5"/><circle cx="96" cy="162" r="4.5"/><circle cx="79" cy="168" r="4.5"/><circle cx="160" cy="196" r="4.5"/><circle cx="143" cy="104" r="4.5"/><circle cx="95" cy="150" r="4.5"/><circle cx="141" cy="93" r="4.5"/><circle cx="145" cy="170" r="4.5"/><circle cx="185" cy="164" r="4.5"/><circle cx="122" cy="139" r="4.5"/><circle cx="106" cy="112" r="4.5"/><circle cx="182" cy="167" r="4.5"/><circle cx="114" cy="157" r="4.5"/><circle cx="199" cy="103" r="4.5"/><circle cx="143" cy="146" r="4.5"/><circle cx="153" cy="123" r="4.5"/><circle cx="155" cy="170" r="4.5"/><circle cx="189" cy="91" r="4.5"/><circle cx="124" cy="79" r="4.5"/><circle cx="164" cy="149" r="4.5"/><circle cx="158" cy="119" r="4.5"/><circle cx="122" cy="157" r="4.5"/><circle cx="226" cy="168" r="4.5"/><circle cx="64" cy="189" r="4.5"/><circle cx="207" cy="218" r="4.5"/><circle cx="137" cy="158" r="4.5"/><circle cx="141" cy="154" r="4.5"/><circle cx="62" cy="93" r="4.5"/><circle cx="111" cy="120" r="4.5"/><circle cx="199" cy="166" r="4.5"/><circle cx="121" cy="124" r="4.5"/><circle cx="191" cy="110" r="4.5"/><circle cx="133" cy="173" r="4.5"/><circle cx="92" cy="124" r="4.5"/><circle cx="172" cy="143" r="4.5"/><circle cx="110" cy="191" r="4.5"/></g></svg></div><div style="display:flex;flex-direction:column;align-items:center"><div class="M" style="font-size:36px;margin:0;">\rho_{X_1,X_2}=0.8</div><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Scatter plot of 130 samples of X1 and X2 with correlation coefficient 0.8" style="flex:none;"><rect x="20" y="20" width="260" height="260" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="150.0" y1="20" x2="150.0" y2="280" stroke="#D5D9E6" stroke-width="1.5"/><line x1="20" y1="150.0" x2="280" y2="150.0" stroke="#D5D9E6" stroke-width="1.5"/><g fill="#1F5FBF" fill-opacity="0.75"><circle cx="99" cy="218" r="4.5"/><circle cx="101" cy="181" r="4.5"/><circle cx="186" cy="130" r="4.5"/><circle cx="145" cy="186" r="4.5"/><circle cx="156" cy="150" r="4.5"/><circle cx="204" cy="49" r="4.5"/><circle cx="149" cy="166" r="4.5"/><circle cx="149" cy="163" r="4.5"/><circle cx="128" cy="152" r="4.5"/><circle cx="152" cy="138" r="4.5"/><circle cx="103" cy="189" r="4.5"/><circle cx="130" cy="140" r="4.5"/><circle cx="161" cy="142" r="4.5"/><circle cx="147" cy="144" r="4.5"/><circle cx="135" cy="180" r="4.5"/><circle cx="127" cy="163" r="4.5"/><circle cx="159" cy="175" r="4.5"/><circle cx="93" cy="184" r="4.5"/><circle cx="154" cy="129" r="4.5"/><circle cx="173" cy="136" r="4.5"/><circle cx="155" cy="142" r="4.5"/><circle cx="122" cy="205" r="4.5"/><circle cx="185" cy="115" r="4.5"/><circle cx="127" cy="158" r="4.5"/><circle cx="153" cy="128" r="4.5"/><circle cx="196" cy="79" r="4.5"/><circle cx="163" cy="117" r="4.5"/><circle cx="120" cy="196" r="4.5"/><circle cx="111" cy="177" r="4.5"/><circle cx="168" cy="140" r="4.5"/><circle cx="158" cy="128" r="4.5"/><circle cx="148" cy="172" r="4.5"/><circle cx="140" cy="153" r="4.5"/><circle cx="183" cy="103" r="4.5"/><circle cx="155" cy="125" r="4.5"/><circle cx="152" cy="131" r="4.5"/><circle cx="176" cy="90" r="4.5"/><circle cx="123" cy="187" r="4.5"/><circle cx="158" cy="107" r="4.5"/><circle cx="134" cy="167" r="4.5"/><circle cx="184" cy="80" r="4.5"/><circle cx="135" cy="144" r="4.5"/><circle cx="204" cy="84" r="4.5"/><circle cx="151" cy="124" r="4.5"/><circle cx="143" cy="179" r="4.5"/><circle cx="132" cy="154" r="4.5"/><circle cx="141" cy="171" r="4.5"/><circle cx="89" cy="231" r="4.5"/><circle cx="193" cy="129" r="4.5"/><circle cx="134" cy="169" r="4.5"/><circle cx="178" cy="167" r="4.5"/><circle cx="143" cy="150" r="4.5"/><circle cx="116" cy="181" r="4.5"/><circle cx="182" cy="151" r="4.5"/><circle cx="114" cy="169" r="4.5"/><circle cx="103" cy="184" r="4.5"/><circle cx="120" cy="196" r="4.5"/><circle cx="162" cy="106" r="4.5"/><circle cx="174" cy="126" r="4.5"/><circle cx="143" cy="157" r="4.5"/><circle cx="127" cy="179" r="4.5"/><circle cx="143" cy="149" r="4.5"/><circle cx="119" cy="157" r="4.5"/><circle cx="209" cy="92" r="4.5"/><circle cx="189" cy="121" r="4.5"/><circle cx="93" cy="207" r="4.5"/><circle cx="123" cy="196" r="4.5"/><circle cx="111" cy="177" r="4.5"/><circle cx="140" cy="151" r="4.5"/><circle cx="158" cy="172" r="4.5"/><circle cx="206" cy="104" r="4.5"/><circle cx="183" cy="125" r="4.5"/><circle cx="170" cy="141" r="4.5"/><circle cx="111" cy="207" r="4.5"/><circle cx="128" cy="159" r="4.5"/><circle cx="177" cy="110" r="4.5"/><circle cx="137" cy="140" r="4.5"/><circle cx="132" cy="174" r="4.5"/><circle cx="142" cy="153" r="4.5"/><circle cx="123" cy="199" r="4.5"/><circle cx="144" cy="142" r="4.5"/><circle cx="126" cy="185" r="4.5"/><circle cx="172" cy="162" r="4.5"/><circle cx="117" cy="170" r="4.5"/><circle cx="112" cy="194" r="4.5"/><circle cx="110" cy="179" r="4.5"/><circle cx="116" cy="156" r="4.5"/><circle cx="133" cy="163" r="4.5"/><circle cx="131" cy="178" r="4.5"/><circle cx="127" cy="146" r="4.5"/><circle cx="173" cy="146" r="4.5"/><circle cx="112" cy="164" r="4.5"/><circle cx="185" cy="151" r="4.5"/><circle cx="162" cy="141" r="4.5"/><circle cx="120" cy="178" r="4.5"/><circle cx="131" cy="152" r="4.5"/><circle cx="104" cy="205" r="4.5"/><circle cx="143" cy="162" r="4.5"/><circle cx="90" cy="190" r="4.5"/><circle cx="130" cy="156" r="4.5"/><circle cx="122" cy="151" r="4.5"/><circle cx="143" cy="144" r="4.5"/><circle cx="167" cy="135" r="4.5"/><circle cx="145" cy="161" r="4.5"/><circle cx="138" cy="146" r="4.5"/><circle cx="173" cy="166" r="4.5"/><circle cx="167" cy="134" r="4.5"/><circle cx="149" cy="139" r="4.5"/><circle cx="73" cy="205" r="4.5"/><circle cx="110" cy="165" r="4.5"/><circle cx="77" cy="211" r="4.5"/><circle cx="113" cy="162" r="4.5"/><circle cx="173" cy="119" r="4.5"/><circle cx="188" cy="114" r="4.5"/><circle cx="136" cy="171" r="4.5"/><circle cx="101" cy="186" r="4.5"/><circle cx="116" cy="137" r="4.5"/><circle cx="177" cy="120" r="4.5"/><circle cx="235" cy="89" r="4.5"/><circle cx="130" cy="166" r="4.5"/><circle cx="134" cy="146" r="4.5"/><circle cx="128" cy="151" r="4.5"/><circle cx="107" cy="153" r="4.5"/><circle cx="211" cy="92" r="4.5"/><circle cx="85" cy="164" r="4.5"/><circle cx="207" cy="129" r="4.5"/><circle cx="87" cy="207" r="4.5"/><circle cx="169" cy="121" r="4.5"/><circle cx="157" cy="140" r="4.5"/><circle cx="178" cy="136" r="4.5"/></g></svg></div><div style="display:flex;flex-direction:column;align-items:center"><div class="M" style="font-size:36px;margin:0;">\rho_{X_1,X_2}=1</div><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Scatter plot of 130 samples of X1 and X2 with correlation coefficient 1" style="flex:none;"><rect x="20" y="20" width="260" height="260" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="150.0" y1="20" x2="150.0" y2="280" stroke="#D5D9E6" stroke-width="1.5"/><line x1="20" y1="150.0" x2="280" y2="150.0" stroke="#D5D9E6" stroke-width="1.5"/><g fill="#1F5FBF" fill-opacity="0.75"><circle cx="165" cy="135" r="4.5"/><circle cx="115" cy="185" r="4.5"/><circle cx="181" cy="119" r="4.5"/><circle cx="110" cy="190" r="4.5"/><circle cx="97" cy="203" r="4.5"/><circle cx="188" cy="112" r="4.5"/><circle cx="242" cy="58" r="4.5"/><circle cx="108" cy="192" r="4.5"/><circle cx="112" cy="188" r="4.5"/><circle cx="174" cy="126" r="4.5"/><circle cx="231" cy="69" r="4.5"/><circle cx="148" cy="152" r="4.5"/><circle cx="86" cy="214" r="4.5"/><circle cx="146" cy="154" r="4.5"/><circle cx="148" cy="152" r="4.5"/><circle cx="218" cy="82" r="4.5"/><circle cx="148" cy="152" r="4.5"/><circle cx="154" cy="146" r="4.5"/><circle cx="139" cy="161" r="4.5"/><circle cx="69" cy="231" r="4.5"/><circle cx="153" cy="147" r="4.5"/><circle cx="187" cy="113" r="4.5"/><circle cx="153" cy="147" r="4.5"/><circle cx="123" cy="177" r="4.5"/><circle cx="174" cy="126" r="4.5"/><circle cx="211" cy="89" r="4.5"/><circle cx="205" cy="95" r="4.5"/><circle cx="142" cy="158" r="4.5"/><circle cx="151" cy="149" r="4.5"/><circle cx="186" cy="114" r="4.5"/><circle cx="155" cy="145" r="4.5"/><circle cx="194" cy="106" r="4.5"/><circle cx="120" cy="180" r="4.5"/><circle cx="141" cy="159" r="4.5"/><circle cx="162" cy="138" r="4.5"/><circle cx="169" cy="131" r="4.5"/><circle cx="125" cy="175" r="4.5"/><circle cx="135" cy="165" r="4.5"/><circle cx="125" cy="175" r="4.5"/><circle cx="178" cy="122" r="4.5"/><circle cx="183" cy="117" r="4.5"/><circle cx="119" cy="181" r="4.5"/><circle cx="173" cy="127" r="4.5"/><circle cx="131" cy="169" r="4.5"/><circle cx="139" cy="161" r="4.5"/><circle cx="156" cy="144" r="4.5"/><circle cx="204" cy="96" r="4.5"/><circle cx="145" cy="155" r="4.5"/><circle cx="164" cy="136" r="4.5"/><circle cx="155" cy="145" r="4.5"/><circle cx="172" cy="128" r="4.5"/><circle cx="134" cy="166" r="4.5"/><circle cx="166" cy="134" r="4.5"/><circle cx="141" cy="159" r="4.5"/><circle cx="158" cy="142" r="4.5"/><circle cx="184" cy="116" r="4.5"/><circle cx="150" cy="150" r="4.5"/><circle cx="136" cy="164" r="4.5"/><circle cx="175" cy="125" r="4.5"/><circle cx="134" cy="166" r="4.5"/><circle cx="158" cy="142" r="4.5"/><circle cx="112" cy="188" r="4.5"/><circle cx="159" cy="141" r="4.5"/><circle cx="81" cy="219" r="4.5"/><circle cx="195" cy="105" r="4.5"/><circle cx="175" cy="125" r="4.5"/><circle cx="122" cy="178" r="4.5"/><circle cx="151" cy="149" r="4.5"/><circle cx="191" cy="109" r="4.5"/><circle cx="90" cy="210" r="4.5"/><circle cx="176" cy="124" r="4.5"/><circle cx="154" cy="146" r="4.5"/><circle cx="147" cy="153" r="4.5"/><circle cx="209" cy="91" r="4.5"/><circle cx="185" cy="115" r="4.5"/><circle cx="146" cy="154" r="4.5"/><circle cx="123" cy="177" r="4.5"/><circle cx="127" cy="173" r="4.5"/><circle cx="141" cy="159" r="4.5"/><circle cx="175" cy="125" r="4.5"/><circle cx="139" cy="161" r="4.5"/><circle cx="143" cy="157" r="4.5"/><circle cx="137" cy="163" r="4.5"/><circle cx="185" cy="115" r="4.5"/><circle cx="107" cy="193" r="4.5"/><circle cx="115" cy="185" r="4.5"/><circle cx="130" cy="170" r="4.5"/><circle cx="146" cy="154" r="4.5"/><circle cx="161" cy="139" r="4.5"/><circle cx="143" cy="157" r="4.5"/><circle cx="163" cy="137" r="4.5"/><circle cx="142" cy="158" r="4.5"/><circle cx="143" cy="157" r="4.5"/><circle cx="139" cy="161" r="4.5"/><circle cx="147" cy="153" r="4.5"/><circle cx="138" cy="162" r="4.5"/><circle cx="171" cy="129" r="4.5"/><circle cx="131" cy="169" r="4.5"/><circle cx="165" cy="135" r="4.5"/><circle cx="215" cy="85" r="4.5"/><circle cx="162" cy="138" r="4.5"/><circle cx="195" cy="105" r="4.5"/><circle cx="101" cy="199" r="4.5"/><circle cx="132" cy="168" r="4.5"/><circle cx="158" cy="142" r="4.5"/><circle cx="145" cy="155" r="4.5"/><circle cx="170" cy="130" r="4.5"/><circle cx="185" cy="115" r="4.5"/><circle cx="107" cy="193" r="4.5"/><circle cx="173" cy="127" r="4.5"/><circle cx="156" cy="144" r="4.5"/><circle cx="180" cy="120" r="4.5"/><circle cx="178" cy="122" r="4.5"/><circle cx="138" cy="162" r="4.5"/><circle cx="173" cy="127" r="4.5"/><circle cx="89" cy="211" r="4.5"/><circle cx="103" cy="197" r="4.5"/><circle cx="112" cy="188" r="4.5"/><circle cx="145" cy="155" r="4.5"/><circle cx="143" cy="157" r="4.5"/><circle cx="172" cy="128" r="4.5"/><circle cx="185" cy="115" r="4.5"/><circle cx="86" cy="214" r="4.5"/><circle cx="69" cy="231" r="4.5"/><circle cx="116" cy="184" r="4.5"/><circle cx="212" cy="88" r="4.5"/><circle cx="158" cy="142" r="4.5"/><circle cx="140" cy="160" r="4.5"/><circle cx="169" cy="131" r="4.5"/><circle cx="209" cy="91" r="4.5"/></g></svg></div></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:30px;align-items:center">
+   <div class="M" style="font-size:42px;margin:0;">\begin{aligned}X_1&amp;\sim N(\mu_{X_1},\sigma_{X_1}^2)\\ X_2&amp;\sim N(\mu_{X_2},\sigma_{X_2}^2)\end{aligned}</div>
+   <p class="ann" style="font-size:36px">ρ = 0: X<sub>1</sub> and X<sub>2</sub> are uncorrelated! &nbsp;·&nbsp; ρ = 0.8: curve fitting &nbsp;·&nbsp; ρ = ±1: X<sub>2</sub> = aX<sub>1</sub> + b</p>
+  </div>
+ </div>
+ <aside>Notes p.93. Each panel shows 130 Gaussian samples drawn for this slide; axes run from −4 to 4.</aside>
+</section>
+
+<section class="slide" data-p="93">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Bivariate Gaussian random variables</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:flex;gap:24px;justify-content:center"><div style="display:flex;flex-direction:column;align-items:center"><div class="M" style="font-size:36px;margin:0;">\rho_{X_1,X_2}=-1</div><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Contour lines of the bivariate Gaussian PDF with correlation coefficient -1" style="flex:none;"><rect x="20" y="20" width="260" height="260" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="150.0" y1="20" x2="150.0" y2="280" stroke="#D5D9E6" stroke-width="1.5"/><line x1="20" y1="150.0" x2="280" y2="150.0" stroke="#D5D9E6" stroke-width="1.5"/><line x1="33.0" y1="33.0" x2="267.0" y2="267.0" stroke="#C8102E" stroke-width="5"/></svg></div><div style="display:flex;flex-direction:column;align-items:center"><div class="M" style="font-size:36px;margin:0;">\rho_{X_1,X_2}=-0.8</div><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Contour lines of the bivariate Gaussian PDF with correlation coefficient -0.8" style="flex:none;"><rect x="20" y="20" width="260" height="260" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="150.0" y1="20" x2="150.0" y2="280" stroke="#D5D9E6" stroke-width="1.5"/><line x1="20" y1="150.0" x2="280" y2="150.0" stroke="#D5D9E6" stroke-width="1.5"/><ellipse cx="150.0" cy="150.0" rx="34.9" ry="104.6" transform="rotate(-45 150.0 150.0)" fill="none" stroke="#9AA6D6" stroke-width="4"/><ellipse cx="150.0" cy="150.0" rx="23.3" ry="69.8" transform="rotate(-45 150.0 150.0)" fill="none" stroke="#5C6BB5" stroke-width="4"/><ellipse cx="150.0" cy="150.0" rx="11.6" ry="34.9" transform="rotate(-45 150.0 150.0)" fill="none" stroke="#C8102E" stroke-width="4"/></svg></div><div style="display:flex;flex-direction:column;align-items:center"><div class="M" style="font-size:36px;margin:0;">\rho_{X_1,X_2}=0</div><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Contour lines of the bivariate Gaussian PDF with correlation coefficient 0" style="flex:none;"><rect x="20" y="20" width="260" height="260" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="150.0" y1="20" x2="150.0" y2="280" stroke="#D5D9E6" stroke-width="1.5"/><line x1="20" y1="150.0" x2="280" y2="150.0" stroke="#D5D9E6" stroke-width="1.5"/><ellipse cx="150.0" cy="150.0" rx="78.0" ry="78.0" transform="rotate(-45 150.0 150.0)" fill="none" stroke="#9AA6D6" stroke-width="4"/><ellipse cx="150.0" cy="150.0" rx="52.0" ry="52.0" transform="rotate(-45 150.0 150.0)" fill="none" stroke="#5C6BB5" stroke-width="4"/><ellipse cx="150.0" cy="150.0" rx="26.0" ry="26.0" transform="rotate(-45 150.0 150.0)" fill="none" stroke="#C8102E" stroke-width="4"/></svg></div><div style="display:flex;flex-direction:column;align-items:center"><div class="M" style="font-size:36px;margin:0;">\rho_{X_1,X_2}=0.8</div><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Contour lines of the bivariate Gaussian PDF with correlation coefficient 0.8" style="flex:none;"><rect x="20" y="20" width="260" height="260" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="150.0" y1="20" x2="150.0" y2="280" stroke="#D5D9E6" stroke-width="1.5"/><line x1="20" y1="150.0" x2="280" y2="150.0" stroke="#D5D9E6" stroke-width="1.5"/><ellipse cx="150.0" cy="150.0" rx="104.6" ry="34.9" transform="rotate(-45 150.0 150.0)" fill="none" stroke="#9AA6D6" stroke-width="4"/><ellipse cx="150.0" cy="150.0" rx="69.8" ry="23.3" transform="rotate(-45 150.0 150.0)" fill="none" stroke="#5C6BB5" stroke-width="4"/><ellipse cx="150.0" cy="150.0" rx="34.9" ry="11.6" transform="rotate(-45 150.0 150.0)" fill="none" stroke="#C8102E" stroke-width="4"/></svg></div><div style="display:flex;flex-direction:column;align-items:center"><div class="M" style="font-size:36px;margin:0;">\rho_{X_1,X_2}=1</div><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Contour lines of the bivariate Gaussian PDF with correlation coefficient 1" style="flex:none;"><rect x="20" y="20" width="260" height="260" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="150.0" y1="20" x2="150.0" y2="280" stroke="#D5D9E6" stroke-width="1.5"/><line x1="20" y1="150.0" x2="280" y2="150.0" stroke="#D5D9E6" stroke-width="1.5"/><line x1="33.0" y1="267.0" x2="267.0" y2="33.0" stroke="#C8102E" stroke-width="5"/></svg></div></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:30px;align-items:center">
+   <p class="lead" style="font-size:38px"><span class="term">Bivariate Gaussian RVs</span></p>
+   <p class="ann" style="font-size:34px">ρ = 0: x<sub>1</sub> &amp; x<sub>2</sub> are uncorrelated, Cov(x<sub>1</sub>, x<sub>2</sub>) = 0 &nbsp;·&nbsp; the marginals f<sub>X<sub>1</sub></sub>(x<sub>1</sub>), f<sub>X<sub>2</sub></sub>(x<sub>2</sub>) are the same bell curve in every case &nbsp;·&nbsp; ρ = ±1: all mass lies on a line, so there is no joint PDF</p>
+  </div>
+ </div>
+ <aside>Notes p.93. The notes show 3D surfaces, density maps and the two marginal PDFs for each ρ; here each joint PDF is drawn as contour lines.</aside>
+</section>
+
+<section class="slide" data-p="94">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance in terms of E[XY]</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div class="M" style="font-size:46px;margin:0;margin:0 0 30px">\begin{aligned}\text{Var}(X)&amp;=E[(X-\mu_X)^2]\\ &amp;=E[X^2]-(E[X])^2\end{aligned}</div>
+  <div class="M f" style="font-size:44px;margin:0;">\begin{aligned}\text{Cov}(X,Y)&amp;=E[(X-\mu_X)(Y-\mu_Y)]=E[XY-X\mu_Y-Y\mu_X+\mu_X\mu_Y]\\ &amp;=E[XY]-E[X]\underbrace{\mu_Y}_{\B{=E[Y]}}-E[Y]\underbrace{\mu_X}_{\B{=E[X]}}+\underbrace{\mu_X\mu_Y}_{\B{=E[X]E[Y]}}\\ &amp;=E[XY]-E[X]E[Y]\end{aligned}</div>
+ </div>
+ <aside>Notes p.94. Linearity of expectation term by term.</aside>
+</section>
+
+<section class="slide" data-p="94">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Correlation and the variance of a sum</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center">
+   <div class="result M" style="font-size:42px;margin:0">\text{Cov}(X,Y)=\underbrace{E[XY]}_{\R{\text{correlation}}}-E[X]E[Y]</div>
+   <div style="display:flex;gap:30px;align-items:center"><p class="lead" style="color:#1F5FBF">Correlation:</p><div class="result M" style="font-size:52px;margin:0">r_{X,Y}=E[XY]</div></div>
+  </div>
+  <div class="M f" style="font-size:48px;margin:0;margin-top:44px">\begin{aligned}\text{Cov}(X,Y)&amp;=E[XY]-E[X]E[Y]\\ &amp;=r_{X,Y}-\mu_X\mu_Y\end{aligned}</div>
+  <p class="lead f" style="margin-top:40px">•&nbsp; <span class="m">\text{Var}(X+Y)=\text{Var}(X)+\text{Var}(Y)+2\,\text{Cov}(X,Y)</span></p>
+ </div>
+ <aside>Notes p.94.</aside>
+</section>
+
+<section class="slide" data-p="94">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Variance of a sum</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0;">\text{Var}(X+Y)=E\big[\big((X+Y)-(\mu_X+\mu_Y)\big)^2\big]</div><p class="ann" style="margin-top:6px">definition of variance; E[X + Y] = μ<sub>X</sub> + μ<sub>Y</sub> by linearity</p></div></div>
+   <div class="nstep f" style="margin-top:18px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0;">=E\big[(X-\mu_X)^2+(Y-\mu_Y)^2+2(X-\mu_X)(Y-\mu_Y)\big]</div><p class="ann" style="margin-top:6px">regroup and expand the square (a + b)²</p></div></div>
+   <div class="nstep f" style="margin-top:18px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0;">=\R{\text{Var}(X)+\text{Var}(Y)+2\,\text{Cov}(X,Y)}</div><p class="ann" style="margin-top:6px">linearity of expectation, term by term</p></div></div>
+   <div class="nstep f" style="margin-top:18px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0;">\text{Cov}(X,Y)=0\ \Rightarrow\ \text{Var}(X+Y)=\text{Var}(X)+\text{Var}(Y)</div><p class="ann" style="margin-top:6px">for uncorrelated (and so for independent) X and Y</p></div></div>
+
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="95">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance of a random variable with itself</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <p class="lead">•&nbsp; If <span class="m">X=Y</span>,</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:20px">
+   <div class="M" style="font-size:44px;margin:0;">\begin{aligned}\text{Cov}(X,\R{X})&amp;=E[X\R{X}]-E[X]E[\R{X}]\\ &amp;=\text{Var}(X)\end{aligned}</div>
+   <div class="M" style="font-size:44px;margin:0;">\begin{aligned}\text{Cov}(\R{Y},Y)&amp;=E[\R{Y}Y]-E[\R{Y}]E[Y]\\ &amp;=\text{Var}(Y)\end{aligned}</div>
+  </div>
+  <div class="M f" style="font-size:46px;margin:0;margin-top:36px">\text{Cov}(X,Y)=\text{Var}(X)=\text{Var}(Y)\quad\text{if}\ X=Y\ \checkmark</div>
+  <div class="f" style="display:flex;gap:40px;align-items:center;margin-top:30px"><div class="M" style="font-size:46px;margin:0;">r_{X,Y}=E[X^2]=E[Y^2]</div><p class="ann" style="font-size:36px">: Avg. power of a random signal.</p></div>
+ </div>
+ <aside>Notes p.95. In Cov(X, Y) put Y → X, or X → Y.</aside>
+</section>
+
+<section class="slide" data-p="95">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Computing the correlation; uncorrelated RVs</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <p class="lead" style="color:#1F5FBF">How can we compute the correlation?</p>
+  <div style="display:grid;grid-template-columns:330px 1fr;gap:26px 30px;align-items:center;margin-top:24px">
+   <p class="lead" style="color:#C8102E;font-weight:600">DISCRETE:</p>
+   <div class="result M" style="font-size:48px;margin:0;justify-self:start">E[XY]=\sum_x\sum_y xy\,p_{X,Y}(x,y)</div>
+   <p class="lead" style="color:#C8102E;font-weight:600">CONTINUOUS:</p>
+   <div class="result M" style="font-size:48px;margin:0;justify-self:start">E[XY]=\iint xy\,f_{X,Y}(x,y)\,dx\,dy</div>
+  </div>
+  <div class="f" style="margin-top:28px">
+   <p class="lead"><span class="term">(1) Uncorrelated:</span> RVs X and Y are “uncorrelated” if <span class="m">\text{Cov}(X,Y)=0</span></p>
+   <div style="display:flex;gap:60px;align-items:center;margin-top:20px">
+    <div class="result M" style="font-size:42px;margin:0">\text{Cov}(X,Y)=E[XY]-E[X]E[Y]=0</div>
+    <div class="M" style="font-size:46px;margin:0;">r_{X,Y}=E[XY]=E[X]E[Y]</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.95.</aside>
+</section>
+
+<section class="slide" data-p="96">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Orthogonal random variables</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:flex;gap:40px;align-items:center"><p class="lead"><span class="term">(2) Orthogonality:</span> RVs X and Y are “orthogonal” if</p><div class="result M" style="font-size:52px;margin:0">r_{X,Y}=E[XY]=0</div></div>
+  <div class="f" style="display:grid;grid-template-columns:160px 1fr 1fr;gap:40px;align-items:center;margin-top:60px">
+   <svg width="150" height="140" viewBox="0 0 150 140" aria-label="Two perpendicular arrows: orthogonal directions" style="flex:none;"><defs><marker id="c5e1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23264A"/></marker></defs><line x1="20" y1="120" x2="20" y2="14" stroke="#1F5FBF" stroke-width="5" marker-end="url(#c5e1)"/><line x1="20" y1="120" x2="130" y2="120" stroke="#1F5FBF" stroke-width="5" marker-end="url(#c5e1)"/></svg>
+   <div><div class="M" style="font-size:48px;margin:0;">\underbrace{\int_0^T x_1(t)\,x_2(t)\,dt}_{\B{\text{Dot Product}}}=0</div><div class="M" style="font-size:44px;margin:0;margin-top:24px">\begin{aligned}x_1(t)&amp;=\cos(2\pi ft)\\ x_2(t)&amp;=\sin(2\pi ft)\end{aligned}</div></div>
+   <p class="lead" style="font-size:40px">⇒ &nbsp;<span class="m">x_1(t)</span> and <span class="m">x_2(t)</span> signals are orthogonal.</p>
+  </div>
+ </div>
+ <aside>Notes p.96. The signal case: cos and sin over a whole number of periods T have zero inner product.</aside>
+</section>
+
+<section class="slide" data-p="96">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Independent RVs: correlation factorises</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <p class="lead">•&nbsp; For independent RVs X and Y: &nbsp;<span class="m">r_{X,Y}=E[XY]=E[X]\,E[Y]</span></p>
+  <p class="lead f" style="margin-top:30px"><span class="term" style="color:#1F5FBF">Proof:</span></p>
+  <div class="M f" style="font-size:46px;margin:0;margin-top:14px">\begin{aligned}E[XY]&amp;=\iint xy\underbrace{f_{X,Y}(x,y)}_{\B{=f_X(x)f_Y(y)}}\,dx\,dy=\iint xy\,f_X(x)\,dx\;f_Y(y)\,dy\\ &amp;=\underbrace{\int x\,f_X(x)\,dx}_{\B{=E[X]}}\;\underbrace{\int y\,f_Y(y)\,dy}_{\B{=E[Y]}}\end{aligned}</div>
+ </div>
+ <aside>Notes p.96. Independence lets the double integral split into a product of two single integrals.</aside>
+</section>
+
+<section class="slide" data-p="96">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Independent RVs are uncorrelated</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:1fr 320px;gap:50px;align-items:center">
+   <div>
+    <p class="lead">•&nbsp; For independent RVs X and Y: &nbsp;<span class="result M" style="display:inline-block;font-size:44px;padding:8px 24px">\text{Cov}(X,Y)=0</span></p>
+    <p class="lead f" style="margin-top:30px"><span class="term" style="color:#1F5FBF">Proof:</span> Since</p>
+    <div class="M f" style="font-size:46px;margin:0;margin:14px 0 0 40px">\text{Cov}(X,Y)=\underbrace{E[XY]}_{\B{=E[X]E[Y]}}-E[X]E[Y]=0</div>
+    <p class="lead f" style="margin-top:20px">X and Y are also uncorrelated!</p>
+   </div>
+   <div class="f"><svg width="300" height="300" viewBox="0 0 300 300" aria-label="Venn diagram: the set of independent pairs lies inside the set of uncorrelated pairs" style="flex:none;"><circle cx="150" cy="150" r="130" fill="#FFF1A6" stroke="#C8102E" stroke-width="4"/><circle cx="150" cy="185" r="62" fill="#BFE3C6" stroke="#23264A" stroke-width="3"/><text x="150.0" y="72.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:600;fill:#C8102E" >Uncor.</text><text x="150.0" y="196.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:600;fill:#23264A" >Ind.</text></svg></div>
+  </div>
+  <div class="f" style="margin-top:36px;display:flex;justify-content:center"><div class="result M" style="font-size:52px;margin:0">\text{INDEPENDENCE}\ \Rightarrow\ \text{UNCORRELATED}</div></div>
+ </div>
+ <aside>Notes p.96.</aside>
+</section>
+
+<section class="slide" data-p="97">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Uncorrelated does not imply independent</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:flex;justify-content:center"><div class="result M" style="font-size:50px;margin:0">\text{UNCORRELATED}\ \not\Rightarrow\ \text{INDEPENDENCE}</div></div>
+  <div style="display:grid;grid-template-columns:auto 1fr;gap:50px;align-items:center;margin-top:36px">
+   <table class="tbl" style="font-size:34px;line-height:1.8;background:#FFFFFF">
+    <tr><th><i>p</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>)</th><th><i>x</i> = −1</th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th style="background:#FFF1A6"><i>p</i><sub><i>Y</i></sub>(<i>y</i>)</th></tr>
+    <tr><td><i>y</i> = 0</td><td>0</td><td>0.5</td><td>0</td><td style="background:#FFF1A6">0.5</td></tr>
+    <tr><td><i>y</i> = 1</td><td>0.25</td><td>0</td><td>0.25</td><td style="background:#FFF1A6">0.5</td></tr>
+    <tr style="background:#FFF1A6"><td><i>p</i><sub><i>X</i></sub>(<i>x</i>)</td><td>0.25</td><td>0.5</td><td>0.25</td><td></td></tr>
+   </table>
+   <div>
+    <div class="M" style="font-size:38px;margin:0;">\begin{aligned}&amp;\underbrace{p_{X,Y}(0,0)}_{\B{0.5}}\ne\underbrace{p_X(0)}_{\B{0.5}}\,\underbrace{p_Y(0)}_{\B{0.5}}\\[4pt] &amp;\underbrace{p_{X,Y}(-1,0)}_{\B{0}}\ne\underbrace{p_X(-1)}_{\B{0.25}}\,\underbrace{p_Y(0)}_{\B{0.5}}\\[4pt] &amp;\underbrace{p_{X,Y}(-1,1)}_{\B{0.25}}\ne\underbrace{p_X(-1)}_{\B{0.25}}\,\underbrace{p_Y(1)}_{\B{0.5}}\end{aligned}</div>
+   </div>
+  </div>
+  <p class="lead f" style="margin-top:30px">•&nbsp; <span class="m">\text{Var}(X+Y)=\text{Var}(X)+\text{Var}(Y)+2\,\underbrace{\text{Cov}(X,Y)}_{\B{=0\ (\text{if }X\text{ and }Y\text{ are ind.})}}</span></p>
+ </div>
+ <aside>Notes p.97. The table example of the next slide.</aside>
+</section>
+
+<section class="slide" data-p="97">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Uncorrelated does not imply independent</h2><p class="st">Example · covariance and the independence test</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:760px 1fr;gap:40px">
+   <div>
+    <div class="M" style="font-size:34px;margin:0;">\begin{aligned}E[XY]&amp;=\sum_y\sum_x xy\,p_{X,Y}(x,y)\\ &amp;=(-1)(1)\underbrace{p_{X,Y}(-1,1)}_{\B{=0.25}}\\ &amp;\quad+(0)(0)\underbrace{p_{X,Y}(0,0)}_{\B{=0.5}}\\ &amp;\quad+(1)(1)\underbrace{p_{X,Y}(1,1)}_{\B{=0.25}}=0\end{aligned}</div>
+    <div class="M f" style="font-size:34px;margin:0;margin-top:14px">\begin{aligned}E[X]&amp;=(-1)(0.25)+(0)(0.5)+(1)(0.25)=0\\ E[Y]&amp;=(0)(0.5)+(1)(0.5)=1/2\end{aligned}</div>
+   </div>
+   <div class="f">
+    <div class="M" style="font-size:40px;margin:0;">\text{Cov}(X,Y)=\underbrace{E[XY]}_{\B{=0}}-\underbrace{E[X]}_{\B{=0}}\underbrace{E[Y]}_{\B{=1/2}}=0</div>
+    <p class="lead" style="margin:10px 0 0;color:#1F5FBF">X and Y are uncorrelated!</p>
+    <div class="M" style="font-size:40px;margin:0;margin-top:26px">p_{X,Y}(x,y)\overset{?}{=}p_X(x)\,p_Y(y)\quad\forall x,y</div>
+    <p class="lead" style="margin-top:10px;font-size:38px">Assume that <span class="m">x=-1</span> and <span class="m">y=1</span>: &nbsp;<span class="ann">Proof by Contradiction</span></p>
+    <div class="M" style="font-size:38px;margin:0;margin-top:10px">\begin{aligned}&amp;\underbrace{p_{X,Y}(-1,1)}_{\B{=0.25}}\overset{?}{=}\underbrace{p_X(-1)}_{\B{=0.25}}\,\underbrace{p_Y(1)}_{\B{=0.5}}\\ &amp;0.25\ne0.25\times0.5\end{aligned}</div>
+    <p class="lead" style="margin-top:10px"><span class="term">X and Y are not independent!</span></p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.97. Cov(X, Y) = 0, but one cell already breaks the product rule.</aside>
+</section>
+
+<section class="slide" data-p="93">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Linear relation gives ρ = ±1</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0;">Y=aX+b\ \Rightarrow\ \mu_Y=a\mu_X+b,\quad Y-\mu_Y=a(X-\mu_X)</div><p class="ann" style="margin-top:6px">linearity of expectation</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0;">\text{Cov}(X,Y)=E[(X-\mu_X)\,a(X-\mu_X)]=a\,\text{Var}(X)</div><p class="ann" style="margin-top:6px">definition of covariance</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0;">\text{Var}(Y)=E[a^2(X-\mu_X)^2]=a^2\,\text{Var}(X)</div><p class="ann" style="margin-top:6px">definition of variance</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0;">\rho_{X,Y}=\frac{a\,\text{Var}(X)}{\sqrt{\text{Var}(X)\,a^2\,\text{Var}(X)}}=\frac{a}{|a|}=\R{\pm1}</div><p class="ann" style="margin-top:6px">+1 when a &gt; 0, −1 when a &lt; 0 (a ≠ 0, Var(X) &gt; 0)</p></div></div>
+
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="98">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance from a joint PMF</h2><p class="st">Example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · QUIZ 5.8 (A)</p></div>
+   <p class="gx">(A) Random variables <i>L</i> and <i>T</i> have joint PMF <i>P</i><sub><i>L,T</i></sub>(<i>l</i>, <i>t</i>) (<i>l</i> in pages, <i>t</i> in sec). Find:</p>
+   <p class="q on"><b>(a)</b> E[<i>L</i>] and Var[<i>L</i>]</p>
+   <p class="q on"><b>(b)</b> E[<i>T</i>] and Var[<i>T</i>]</p>
+   <p class="q"><b>(c)</b> The covariance Cov[<i>L</i>, <i>T</i>]</p>
+   <p class="q"><b>(d)</b> The correlation coefficient ρ<sub><i>L,T</i></sub></p>
+   <table class="tbl" style="font-size:28px;line-height:1.25;background:#FFFFFF;margin-top:10px">
+    <tr><th><i>P</i><sub><i>L,T</i></sub></th><th><i>t</i> = 40</th><th><i>t</i> = 60</th></tr>
+    <tr><td><i>l</i> = 1</td><td>0.15</td><td>0.1</td></tr>
+    <tr><td><i>l</i> = 2</td><td>0.30</td><td>0.2</td></tr>
+    <tr><td><i>l</i> = 3</td><td>0.15</td><td>0.1</td></tr>
+   </table>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}&amp;p_L=(0.25,\,0.5,\,0.25)\\ &amp;p_T(40)=0.6,\ \ p_T(60)=0.4\end{aligned}</div><p class="ann" style="margin-top:6px">row sums and column sums of the table</p></div></div>
+   <div class="nstep f" style="margin-top:10px"><span class="n">2</span><div><div class="M" style="font-size:36px;margin:0;">\begin{aligned}E[L]&amp;=1\times0.25+2\times0.5+3\times0.25=\R{2}\\ E[L^2]&amp;=1^2\times0.25+2^2\times0.5+3^2\times0.25=4.5\\ \text{Var}(L)&amp;=E[L^2]-(E[L])^2=\R{0.5}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:10px"><span class="n">3</span><div><div class="M" style="font-size:36px;margin:0;">\begin{aligned}E[T]&amp;=40\times0.6+60\times0.4=\R{48}\\ E[T^2]&amp;=40^2\times0.6+60^2\times0.4=2400\\ \text{Var}(T)&amp;=E[T^2]-(E[T])^2=\R{96}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.98, Quiz 5.8 (A), parts (a) and (b).</aside>
+</section>
+
+<section class="slide tint" data-p="98–99">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance from a joint PMF</h2><p class="st">Example · parts (c) and (d)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · QUIZ 5.8 (A)</p></div>
+   <p class="gx">(A) Random variables <i>L</i> and <i>T</i> have joint PMF <i>P</i><sub><i>L,T</i></sub>(<i>l</i>, <i>t</i>) (<i>l</i> in pages, <i>t</i> in sec). Find:</p>
+   <p class="q"><b>(a)</b> E[<i>L</i>] and Var[<i>L</i>]</p>
+   <p class="q"><b>(b)</b> E[<i>T</i>] and Var[<i>T</i>]</p>
+   <p class="q on"><b>(c)</b> The covariance Cov[<i>L</i>, <i>T</i>]</p>
+   <p class="q on"><b>(d)</b> The correlation coefficient ρ<sub><i>L,T</i></sub></p>
+   <table class="tbl" style="font-size:28px;line-height:1.25;background:#FFFFFF;margin-top:10px">
+    <tr><th><i>P</i><sub><i>L,T</i></sub></th><th><i>t</i> = 40</th><th><i>t</i> = 60</th></tr>
+    <tr><td><i>l</i> = 1</td><td>0.15</td><td>0.1</td></tr>
+    <tr><td><i>l</i> = 2</td><td>0.30</td><td>0.2</td></tr>
+    <tr><td><i>l</i> = 3</td><td>0.15</td><td>0.1</td></tr>
+   </table>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c), (d)</p></div>
+   <div class="nstep f"><span class="n">4</span><div><div class="M" style="font-size:34px;margin:0;">\begin{aligned}E[LT]&amp;=\textstyle\sum_l\sum_t lt\,p_{L,T}(l,t)\\ &amp;=(1)(40)(0.15)+(1)(60)(0.1)\\ &amp;\quad+(2)(40)(0.30)+(2)(60)(0.2)\\ &amp;\quad+(3)(40)(0.15)+(3)(60)(0.1)=96\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">5</span><div><div class="M" style="font-size:36px;margin:0;">\text{Cov}(L,T)=\underbrace{E[LT]}_{\B{=96}}-\underbrace{E[L]}_{\B{=2}}\underbrace{E[T]}_{\B{=48}}=\R{0}</div><p class="ann" style="margin-top:6px">L and T are UNCORRELATED!</p></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">6</span><div><div class="M" style="font-size:36px;margin:0;">\rho_{L,T}=\frac{\overbrace{\text{Cov}(L,T)}^{\B{=0}}}{\sqrt{\text{Var}(L)\,\text{Var}(T)}}=\R{0}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.98–99, Quiz 5.8 (A), parts (c) and (d).</aside>
+</section>
+
+<section class="slide tint" data-p="98">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance from a joint PMF</h2><p class="st">Example · independence check</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · QUIZ 5.8 (A)</p></div>
+   <p class="gx">(A) Random variables <i>L</i> and <i>T</i> have joint PMF <i>P</i><sub><i>L,T</i></sub>(<i>l</i>, <i>t</i>) (<i>l</i> in pages, <i>t</i> in sec). Find:</p>
+   <p class="q"><b>(a)</b> E[<i>L</i>] and Var[<i>L</i>]</p>
+   <p class="q"><b>(b)</b> E[<i>T</i>] and Var[<i>T</i>]</p>
+   <p class="q"><b>(c)</b> The covariance Cov[<i>L</i>, <i>T</i>]</p>
+   <p class="q"><b>(d)</b> The correlation coefficient ρ<sub><i>L,T</i></sub></p>
+   <table class="tbl" style="font-size:28px;line-height:1.25;background:#FFFFFF;margin-top:10px">
+    <tr><th><i>P</i><sub><i>L,T</i></sub></th><th><i>t</i> = 40</th><th><i>t</i> = 60</th></tr>
+    <tr><td><i>l</i> = 1</td><td>0.15</td><td>0.1</td></tr>
+    <tr><td><i>l</i> = 2</td><td>0.30</td><td>0.2</td></tr>
+    <tr><td><i>l</i> = 3</td><td>0.15</td><td>0.1</td></tr>
+   </table>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>ARE L AND T INDEPENDENT?</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0;">p_{L,T}(l,t)\overset{?}{=}p_L(l)\,p_T(t)</div><p class="ann" style="margin-top:6px">test every cell of the table</p></div></div>
+   <div class="nstep f" style="margin-top:18px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}&amp;0.15=0.25\times0.6\ \checkmark\qquad 0.1=0.25\times0.4\ \checkmark\\ &amp;0.3=0.5\times0.6\ \checkmark\qquad\ \ 0.2=0.5\times0.4\ \checkmark\\ &amp;0.15=0.25\times0.6\ \checkmark\qquad 0.1=0.25\times0.4\ \checkmark\end{aligned}</div></div></div>
+   <p class="lead f" style="margin-top:20px"><span class="term">All six cells pass: L and T are independent.</span></p>
+  </div>
+ </div>
+ <aside>Notes p.98, Quiz 5.8 (A): the checks written beside the quiz in the notes.</aside>
+</section>
+
+<section class="slide tint" data-p="99">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance from a joint PDF</h2><p class="st">Example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · QUIZ 5.8 (B)</p></div>
+   <p class="gx">(B) The joint probability density function of random variables <i>X</i> and <i>Y</i> is <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <i>xy</i> for 0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 2, and 0 otherwise. Find the following quantities.</p>
+   <p class="q on"><b>(a)</b> E[<i>X</i>] and Var[<i>X</i>]</p>
+   <p class="q"><b>(b)</b> E[<i>Y</i>] and Var[<i>Y</i>]</p>
+   <p class="q"><b>(c)</b> The covariance Cov[<i>X</i>, <i>Y</i>]</p>
+   <p class="q"><b>(d)</b> The correlation coefficient ρ<sub><i>X,Y</i></sub></p>
+   <p class="q"><b>(e)</b> Are <i>X</i> and <i>Y</i> independent?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}f_X(x)&amp;=\int f_{X,Y}(x,y)\,dy=\int_0^2 xy\,dy\\ &amp;=2x,\quad 0&lt;x&lt;1\end{aligned}</div><p class="ann" style="margin-top:6px">for a fixed x, y runs from y = 0 to y = 2 &nbsp;·&nbsp; ∫ f<sub>X</sub>(x) dx = 1 ✓</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:36px;margin:0;">\begin{aligned}E[X]&amp;=\int x\,f_X(x)\,dx=\int_0^1 x\,2x\,dx=\R{2/3}\\ E[X^2]&amp;=\int x^2f_X(x)\,dx=\int_0^1x^2\,2x\,dx=1/2\\ \text{Var}(X)&amp;=E[X^2]-(E[X])^2=\R{1/18}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.99, Quiz 5.8 (B), part (a).</aside>
+</section>
+
+<section class="slide tint" data-p="99–100">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance from a joint PDF</h2><p class="st">Example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · QUIZ 5.8 (B)</p></div>
+   <p class="gx">(B) The joint probability density function of random variables <i>X</i> and <i>Y</i> is <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <i>xy</i> for 0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 2, and 0 otherwise. Find the following quantities.</p>
+   <p class="q"><b>(a)</b> E[<i>X</i>] and Var[<i>X</i>]</p>
+   <p class="q on"><b>(b)</b> E[<i>Y</i>] and Var[<i>Y</i>]</p>
+   <p class="q"><b>(c)</b> The covariance Cov[<i>X</i>, <i>Y</i>]</p>
+   <p class="q"><b>(d)</b> The correlation coefficient ρ<sub><i>X,Y</i></sub></p>
+   <p class="q"><b>(e)</b> Are <i>X</i> and <i>Y</i> independent?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}f_Y(y)&amp;=\int f_{X,Y}(x,y)\,dx=\int_0^1 xy\,dx\\ &amp;=\frac{y}{2},\quad 0&lt;y&lt;2\end{aligned}</div><p class="ann" style="margin-top:6px">for a fixed y, x runs from x = 0 to x = 1 &nbsp;·&nbsp; ∫ f<sub>Y</sub>(y) dy = 1 ✓</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">4</span><div><div class="M" style="font-size:36px;margin:0;">\begin{aligned}E[Y]&amp;=\int y\,f_Y(y)\,dy=\int_0^2 y\,\tfrac{y}{2}\,dy=\R{4/3}\\ E[Y^2]&amp;=\int y^2f_Y(y)\,dy=\int_0^2y^2\,\tfrac{y}{2}\,dy=2\\ \text{Var}(Y)&amp;=E[Y^2]-(E[Y])^2=\R{2/9}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.99–100, Quiz 5.8 (B), part (b).</aside>
+</section>
+
+<section class="slide tint" data-p="100">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance from a joint PDF</h2><p class="st">Example · parts (c), (d) and (e)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · QUIZ 5.8 (B)</p></div>
+   <p class="gx">(B) The joint probability density function of random variables <i>X</i> and <i>Y</i> is <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <i>xy</i> for 0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 2, and 0 otherwise. Find the following quantities.</p>
+   <p class="q"><b>(a)</b> E[<i>X</i>] and Var[<i>X</i>]</p>
+   <p class="q"><b>(b)</b> E[<i>Y</i>] and Var[<i>Y</i>]</p>
+   <p class="q on"><b>(c)</b> The covariance Cov[<i>X</i>, <i>Y</i>]</p>
+   <p class="q on"><b>(d)</b> The correlation coefficient ρ<sub><i>X,Y</i></sub></p>
+   <p class="q on"><b>(e)</b> Are <i>X</i> and <i>Y</i> independent?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c), (d), (e)</p></div>
+   <div class="nstep f"><span class="n">5</span><div><div class="M" style="font-size:40px;margin:0;">E[XY]=\int_0^2\!\int_0^1 xy\underbrace{f_{X,Y}(x,y)}_{\B{=xy}}\,dx\,dy=\frac89</div></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">6</span><div><div class="M" style="font-size:38px;margin:0;">\text{Cov}(X,Y)=\underbrace{E[XY]}_{\B{=8/9}}-\underbrace{E[X]}_{\B{=2/3}}\underbrace{E[Y]}_{\B{=4/3}}=\R{0}</div><p class="ann" style="margin-top:6px">X and Y are uncorrelated! &nbsp;·&nbsp; (d) ρ<sub>X,Y</sub> = Cov(X, Y)/√(Var(X) Var(Y)) = 0</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">7</span><div><div class="M" style="font-size:40px;margin:0;">\underbrace{f_{X,Y}(x,y)}_{\B{=xy}}=\underbrace{f_X(x)}_{\B{=2x}}\;\underbrace{f_Y(y)}_{\B{=y/2}}</div><p class="ann" style="margin-top:6px">0 &lt; x &lt; 1, 0 &lt; y &lt; 2 for all three</p></div></div>
+   <p class="lead f" style="margin-top:12px;color:#C8102E">X and Y are independent!</p>
+  </div>
+ </div>
+ <aside>Notes p.100, Quiz 5.8 (B), parts (c), (d) and (e).</aside>
+</section>
+
+<section class="slide tint" data-p="94">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Correlation coefficient from a table</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Random variables <i>X</i> ∈ {0, 1, 2} and <i>Y</i> ∈ {0, 1} have the joint PMF in the table (marginals <i>p</i><sub><i>X</i></sub> = 0.15, 0.50, 0.35 and <i>p</i><sub><i>Y</i></sub> = 0.45, 0.55).</p>
+   <p class="q on"><b>(a)</b> Find Cov(<i>X</i>, <i>Y</i>) and ρ<sub><i>X,Y</i></sub>.</p>
+   <p class="q on"><b>(b)</b> Find Var(<i>X</i> + <i>Y</i>).</p>
+   <table class="tbl" style="font-size:30px;line-height:1.8;background:#FFFFFF;margin-top:14px">
+    <tr><th></th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th><i>x</i> = 2</th></tr>
+    <tr><td><i>y</i> = 0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr>
+    <tr><td><i>y</i> = 1</td><td>0.05</td><td>0.30</td><td>0.20</td></tr>
+   </table>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}\text{Cov}(X,Y)&amp;=E[XY]-E[X]E[Y]\\ &amp;=0.70-1.2\times0.55=\R{0.04}\end{aligned}</div><p class="ann" style="margin-top:6px">E[XY] = 0.70, E[X] = 1.2 and E[Y] = 0.55 from the previous section</p></div></div>
+   <div class="nstep f" style="margin-top:16px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}\text{Var}(X)&amp;=1.9-1.2^2=0.46\\ \text{Var}(Y)&amp;=0.55-0.55^2=0.2475\\ \rho_{X,Y}&amp;=\frac{0.04}{\sqrt{0.46\times0.2475}}\approx\R{0.119}\end{aligned}</div><p class="ann" style="margin-top:6px">E[X²] = 1(0.50) + 4(0.35) = 1.9; E[Y²] = E[Y] since y² = y</p></div></div>
+   <div class="nstep f" style="margin-top:16px"><span class="n">3</span><div><div class="M" style="font-size:36px;margin:0;">\text{Var}(X+Y)=0.46+0.2475+2(0.04)=\R{0.7875}</div><p class="ann" style="margin-top:6px">variance of a sum; weakly positively correlated</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="95">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Negatively correlated RVs</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint PDF <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <i>x</i> + <i>y</i> for 0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 1, and 0 otherwise.</p>
+   <p class="q on"><b>(a)</b> Find E[<i>X</i>], E[<i>Y</i>] and E[<i>XY</i>].</p>
+   <p class="q"><b>(b)</b> Find Cov(<i>X</i>, <i>Y</i>) and ρ<sub><i>X,Y</i></sub>.</p>
+   <p class="q"><b>(c)</b> Are <i>X</i> and <i>Y</i> independent?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">f_X(x)=\int_0^1(x+y)\,dy=x+\tfrac12,\ \ 0\le x\le1</div><p class="ann" style="margin-top:6px">by symmetry f<sub>Y</sub>(y) = y + 1/2 on [0, 1]</p></div></div>
+   <div class="nstep f" style="margin-top:16px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">E[X]=\int_0^1 x\big(x+\tfrac12\big)dx=\R{\tfrac{7}{12}}=E[Y]</div><p class="ann" style="margin-top:6px">1/3 + 1/4 = 7/12</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}E[XY]&amp;=\int_0^1\!\!\int_0^1 xy(x+y)\,dx\,dy\\ &amp;=\tfrac13\cdot\tfrac12+\tfrac12\cdot\tfrac13=\R{\tfrac13}\end{aligned}</div><p class="ann" style="margin-top:6px">∫∫ x²y dx dy = (1/3)(1/2), and the same for xy²</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="96">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Negatively correlated RVs</h2><p class="st">Extra example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint PDF <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <i>x</i> + <i>y</i> for 0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 1, and 0 otherwise.</p>
+   <p class="q"><b>(a)</b> Find E[<i>X</i>], E[<i>Y</i>] and E[<i>XY</i>].</p>
+   <p class="q on"><b>(b)</b> Find Cov(<i>X</i>, <i>Y</i>) and ρ<sub><i>X,Y</i></sub>.</p>
+   <p class="q on"><b>(c)</b> Are <i>X</i> and <i>Y</i> independent?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
+   <div class="nstep f"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0;">\text{Cov}(X,Y)=\tfrac13-\Big(\tfrac{7}{12}\Big)^2=\tfrac{48-49}{144}=\R{-\tfrac{1}{144}}</div></div></div>
+   <div class="nstep f" style="margin-top:18px"><span class="n">5</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}E[X^2]&amp;=\int_0^1x^2\big(x+\tfrac12\big)dx=\tfrac14+\tfrac16=\tfrac{5}{12}\\ \text{Var}(X)&amp;=\tfrac{5}{12}-\tfrac{49}{144}=\tfrac{11}{144}=\text{Var}(Y)\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:18px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0;">\rho_{X,Y}=\frac{-1/144}{11/144}=\R{-\tfrac{1}{11}}</div><p class="ann" style="margin-top:6px">(c) not independent: independent RVs are uncorrelated, so Cov ≠ 0 rules out independence</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="92–100">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Summary</h2><p class="st">Covariance, correlation and independence</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:32px">
+   <div class="card"><h3>Covariance</h3><div class="M" style="font-size:44px;margin:0;">\text{Cov}(X,Y)=E[XY]-E[X]E[Y]</div></div>
+   <div class="card red"><h3>Correlation coefficient</h3><div class="M" style="font-size:40px;margin:0;">\rho_{X,Y}=\frac{\text{Cov}(X,Y)}{\sqrt{\text{Var}(X)\text{Var}(Y)}},\ \ |\rho|\le1</div></div>
+   <div class="card gold"><h3>Uncorrelated · orthogonal</h3><div class="M" style="font-size:40px;margin:0;">\text{Cov}(X,Y)=0\ \ \cdot\ \ r_{X,Y}=E[XY]=0</div></div>
+   <div class="card"><h3>Independence</h3><div class="M" style="font-size:40px;margin:0;">\text{IND.}\Rightarrow\text{UNCOR.},\ \ \text{UNCOR.}\not\Rightarrow\text{IND.}</div></div>
+  </div>
+ </div>
+ <aside>Summary of the section “Covariance, Correlation and Independence”.</aside>
+</section>
+

@@ -1,0 +1,224 @@
+<section class="slide dark" data-p="39–43">
+ <div class="hd"><p class="eb" style="display:none">Expected Value</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 3 &nbsp;•&nbsp; Discrete Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 5</p>
+   <p class="op-t" style="margin-top:20px">Expected Value</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">E[X] as a weighted average</span><span class="gv">Sample average</span><span class="gv">Law of large numbers</span><span class="gv">E[g(X)]</span><span class="gv">Quiz 3.6</span></div>
+  </div>
+  <p class="bignum">5</p>
+ </div>
+ <aside>Notes p.39–43: expected value, the sample average and the expected value of a function of a random variable.</aside>
+</section>
+
+<section class="slide" data-p="39–40">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Expected value</h2><p class="st">Each value weighted by its probability</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;flex-direction:column;align-items:center">
+   <p class="lead">Expectation ≡ Expected Value ≡ Mean ≡ Average</p>
+   <div class="result M f" style="font-size:76px;margin:60px 0 0;padding:34px 70px">\mu_X=E[X]=\sum_{x\in S_X}x\,p_X(x)</div>
+   <p class="ann f" style="margin-top:30px;font-size:38px">weighted average: each value is weighted by its probability</p>
+  </div>
+ </div>
+ <aside>Notes p.39–40.</aside>
+</section>
+
+<section class="slide" data-p="40–41">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Sample average and the law of large numbers</h2><p class="st">The average of many observations approaches E[X]</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 760px;gap:50px;align-items:center">
+   <div>
+    <p class="lead" style="color:#1F5FBF">Sample Average (Arithmetic Mean):</p>
+    <div class="M" style="font-size:60px;margin:24px 0 0 30px">m_n=\frac1n\sum_{i=1}^{n}x_i</div>
+    <p class="ann" style="margin:8px 0 0 30px"><i>n</i>: number of observations</p>
+    <p class="lead f" style="margin-top:50px;color:#1F5FBF">Law of Large Numbers:</p>
+    <div class="f"><div class="M" style="font-size:60px;margin:24px 0 0 30px">\lim_{n\to\infty}m_n=\R{E[X]}</div></div>
+   </div>
+   <div class="f" style="text-align:center"><svg width="760" height="420" viewBox="0 0 760 420" aria-label="Sample average of simulated die rolls against the number of rolls: 3.68 for 100 rolls, 3.52 for 1000 rolls, 3.50 for one million rolls; the dashed line is E[X] = 3.5" style="flex:none"><text x="180" y="400" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">100</text><text x="380" y="400" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">1000</text><text x="640" y="400" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">10<tspan dy="-12" style="font-size:20px">6</tspan></text><line x1="90" y1="360" x2="720" y2="360" stroke="#23264A" stroke-width="3"/><line x1="90" y1="360" x2="90" y2="30" stroke="#23264A" stroke-width="3"/><line x1="84" y1="300" x2="720" y2="300" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="76" y="310" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">3.4</text><line x1="84" y1="200" x2="720" y2="200" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="76" y="210" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">3.6</text><line x1="84" y1="100" x2="720" y2="100" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="76" y="110" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">3.8</text><line x1="90" y1="250" x2="720" y2="250" stroke="#C8102E" stroke-width="3" stroke-dasharray="12 8"/><text x="100" y="288" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#C8102E">E[X] = 3.5</text><polyline points="180,160 380,240 640,250" fill="none" stroke="#1F5FBF" stroke-width="3"/><circle cx="180" cy="160" r="10" fill="#1F5FBF"/><text x="196" y="144" style="font-size:30px;font-weight:700;font-family:'Source Sans 3',Arial,sans-serif" fill="#1F5FBF">3.68</text><circle cx="380" cy="240" r="10" fill="#1F5FBF"/><text x="396" y="224" style="font-size:30px;font-weight:700;font-family:'Source Sans 3',Arial,sans-serif" fill="#1F5FBF">3.52</text><circle cx="640" cy="250" r="10" fill="#1F5FBF"/><text x="656" y="234" style="font-size:30px;font-weight:700;font-family:'Source Sans 3',Arial,sans-serif" fill="#1F5FBF">3.50</text><text x="405" y="440" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A"># of rolls</text></svg><p class="ann" style="margin-top:10px">die roll simulation: the sample average approaches 3.5</p></div>
+  </div>
+ </div>
+ <aside>Notes p.40–41. The simulation in the notes rolls a fair die 100, 1000 and 10^6 times; its histograms give sample averages 3.68, 3.52 and 3.50.</aside>
+</section>
+
+<section class="slide tint" data-p="40">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Expected free-throw points</h2><p class="st">Example 3.18</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 3.18</p></div>
+   <p class="gx">Random variable <i>X</i> in Example 3.5 has PMF</p><p class="gx" style="margin-top:12px"><i>P<sub>X</sub></i>(<i>x</i>) = 1/4 for <i>x</i> = 0, 1/2 for <i>x</i> = 1, 1/4 for <i>x</i> = 2, and 0 otherwise.</p>
+   <p class="q">What is E[<i>X</i>]?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">E[X]=\sum_{x}x\,p_X(x)</div><p class="ann" style="margin-top:6px">definition: weighted average of the values 0, 1, 2</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">=0\times\tfrac14+1\times\tfrac12+2\times\tfrac14=\R{1}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.40.</aside>
+</section>
+
+<section class="slide tint" data-p="40">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Expected value of a die roll</h2><p class="st">Example · fair die</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">We roll <span class="hlg">a fair six-sided die</span>. Let <i>X</i> be the face value of the die roll.</p>
+   <p class="q">Calculate E[<i>X</i>].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">p_X(x)=\begin{cases}\tfrac16, &amp; x=1,2,3,4,5,6\\ 0, &amp; \text{o.w.}\end{cases}</div><p class="ann" style="margin-top:6px">discrete uniform on 1, …, 6</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}E[X]&amp;=\sum_{x}x\,p_X(x)\\&amp;=\tfrac16\big[1+2+3+4+5+6\big]=\R{3.5}\end{aligned}</div><p class="ann" style="margin-top:6px">3.5 is not a face value: E[X] need not be a possible value</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.40.</aside>
+</section>
+
+<section class="slide" data-p="41">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Expectation of functions of RVs</h2><p class="st">Y = g(X) is a random variable too</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;flex-direction:column;align-items:center">
+   <p class="lead"><i>X</i> : RV &nbsp;→&nbsp; <i>Y</i> = <i>g</i>(<i>X</i>)</p>
+   <div style="display:flex;gap:60px;margin-top:50px;align-items:center">
+    <div class="result M f" style="font-size:56px;margin:0;padding:26px 40px">p_Y(y)=\sum_{x:\,g(x)=y}p_X(x)</div>
+    <div class="result M f" style="font-size:56px;margin:0;padding:26px 40px">E[Y]=\mu_Y=\sum_{x\in S_X}g(x)\,p_X(x)</div>
+   </div>
+   <p class="ann f" style="margin-top:36px">E[Y] can be found without first finding the PMF of Y</p>
+  </div>
+ </div>
+ <aside>Notes p.41.</aside>
+</section>
+
+<section class="slide" data-p="41">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Expected value of g(X)</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">E[Y]=\sum_{y\in S_Y}y\,p_Y(y)=\sum_{y\in S_Y}y\sum_{x:\,g(x)=y}p_X(x)</div><p class="ann" style="margin-top:6px">definition of E[Y], then the PMF of Y from the previous slide</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">=\sum_{y\in S_Y}\ \sum_{x:\,g(x)=y}g(x)\,p_X(x)</div><p class="ann" style="margin-top:6px">inside the inner sum g(x) = y, so y can be written as g(x)</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">=\R{\sum_{x\in S_X}g(x)\,p_X(x)}</div><p class="ann" style="margin-top:6px">each x belongs to exactly one group {x : g(x) = y}, so the double sum visits every x once</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="42">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Money paid for phones</h2><p class="st">Quiz 3.6 · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:22px 30px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.6</p></div>
+   <p class="gx">Monitor three customers purchasing smartphones at the Phonesmart store and observe whether each buys an <span class="hlg">Apricot phone for $450</span> or a <span class="hlg">Banana phone for $300</span>. The random variable <i>N</i> is the number of customers purchasing an Apricot phone. Assume <i>N</i> has PMF</p><p class="gx" style="margin-top:12px"><i>P<sub>N</sub></i>(<i>n</i>) = 0.4 for <i>n</i> = 0; 0.2 for <i>n</i> = 1, 2, 3; 0 otherwise.</p><p class="gx" style="margin-top:12px"><span class="hlg"><i>M</i> dollars is the amount of money paid by three customers.</span></p>
+   <p class="q on" style="margin-top:4px"><b>(a)</b> Express <i>M</i> as a function of <i>N</i>.</p><p class="q" style="margin-top:4px"><b>(b)</b> Find <i>P<sub>M</sub></i>(<i>m</i>) and E[<i>M</i>].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><p class="lead" style="font-size:40px"><i>N</i>: # of customers buying an Apricot phone</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><p class="lead" style="font-size:40px">3 − <i>N</i>: # of customers buying a Banana phone</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">g(N)=\boxed{M=\$450\,N+\$300\,(3-N)}</div></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">4</span><div><div class="M" style="font-size:34px;margin:0">E[N]=0(0.4)+1(0.2)+2(0.2)+3(0.2)=1.2</div><p class="ann" style="margin-top:6px">margin: the expected number of Apricot buyers</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.42.</aside>
+</section>
+
+<section class="slide tint" data-p="42">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Money paid for phones</h2><p class="st">Quiz 3.6 · part (b), the values of M</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:22px 30px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.6</p></div>
+   <p class="gx">Monitor three customers purchasing smartphones at the Phonesmart store and observe whether each buys an <span class="hlg">Apricot phone for $450</span> or a <span class="hlg">Banana phone for $300</span>. The random variable <i>N</i> is the number of customers purchasing an Apricot phone. Assume <i>N</i> has PMF</p><p class="gx" style="margin-top:12px"><i>P<sub>N</sub></i>(<i>n</i>) = 0.4 for <i>n</i> = 0; 0.2 for <i>n</i> = 1, 2, 3; 0 otherwise.</p><p class="gx" style="margin-top:12px"><span class="hlg"><i>M</i> dollars is the amount of money paid by three customers.</span></p>
+   <p class="q" style="margin-top:4px"><b>(a)</b> Express <i>M</i> as a function of <i>N</i>.</p><p class="q on" style="margin-top:4px"><b>(b)</b> Find <i>P<sub>M</sub></i>(<i>m</i>) and E[<i>M</i>].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">5</span><div><div class="M" style="font-size:34px;margin:0">\begin{aligned}N=0&amp;\Rightarrow M=450\times0+300\,(3-0)\\&amp;\phantom{\Rightarrow M}=\$900\ \to p=0.4\\ N=1&amp;\Rightarrow M=450\times1+300\,(3-1)\\&amp;\phantom{\Rightarrow M}=\$1050\ \to p=0.2\\ N=2&amp;\Rightarrow M=450\times2+300\,(3-2)\\&amp;\phantom{\Rightarrow M}=\$1200\ \to p=0.2\\ N=3&amp;\Rightarrow M=450\times3+300\,(3-3)\\&amp;\phantom{\Rightarrow M}=\$1350\ \to p=0.2\end{aligned}</div><p class="ann" style="margin-top:6px">each value of N gives one value of M</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.42.</aside>
+</section>
+
+<section class="slide tint" data-p="42">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Money paid for phones</h2><p class="st">Quiz 3.6 · part (b), PMF and E[M]</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:22px 30px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.6</p></div>
+   <p class="gx">Monitor three customers purchasing smartphones at the Phonesmart store and observe whether each buys an <span class="hlg">Apricot phone for $450</span> or a <span class="hlg">Banana phone for $300</span>. The random variable <i>N</i> is the number of customers purchasing an Apricot phone. Assume <i>N</i> has PMF</p><p class="gx" style="margin-top:12px"><i>P<sub>N</sub></i>(<i>n</i>) = 0.4 for <i>n</i> = 0; 0.2 for <i>n</i> = 1, 2, 3; 0 otherwise.</p><p class="gx" style="margin-top:12px"><span class="hlg"><i>M</i> dollars is the amount of money paid by three customers.</span></p>
+   <p class="q" style="margin-top:4px"><b>(a)</b> Express <i>M</i> as a function of <i>N</i>.</p><p class="q on" style="margin-top:4px"><b>(b)</b> Find <i>P<sub>M</sub></i>(<i>m</i>) and E[<i>M</i>].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0">P_M(m)=\begin{cases}0.4, &amp; m=900\\ 0.2, &amp; m=1050,\,1200,\,1350\\ 0, &amp; \text{o.w.}\end{cases}</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">7</span><div><div class="M" style="font-size:38px;margin:0">\begin{aligned}E[M]&amp;=\sum_{m}m\,p_M(m)\\&amp;=900\times0.4\\&amp;\quad+(1050+1200+1350)\times0.2\\&amp;=\R{\$1080}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.42.</aside>
+</section>
+
+<section class="slide" data-p="43">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Money paid for phones: alternative way</h2><p class="st">Quiz 3.6 · E[M] = Σ g(n) p<sub>N</sub>(n)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;flex-direction:column;align-items:center">
+   <div class="M" style="font-size:40px;margin:0">\begin{aligned}E[M]&amp;=\sum_{n}g(n)\,p_N(n)\\&amp;=\overbrace{[450\cdot0+300\,(3-0)]}^{\R{=900}}\times\overbrace{p_N(0)}^{\R{0.4}}\\&amp;+\overbrace{[450\cdot1+300\,(3-1)]}^{\R{=1050}}\times\overbrace{p_N(1)}^{\R{0.2}}\\&amp;+\overbrace{[450\cdot2+300\,(3-2)]}^{\R{=1200}}\times\overbrace{p_N(2)}^{\R{0.2}}\\&amp;+\overbrace{[450\cdot3+300\,(3-3)]}^{\R{=1350}}\times\overbrace{p_N(3)}^{\R{0.2}}=\R{\$1080}\end{aligned}</div>
+   <p class="ann f" style="margin-top:20px">no PMF of <i>M</i> needed: E[<i>g</i>(<i>N</i>)] = Σ <i>g</i>(<i>n</i>) <i>p<sub>N</sub></i>(<i>n</i>)</p>
+  </div>
+ </div>
+ <aside>Notes p.43.</aside>
+</section>
+
+<section class="slide tint" data-p="39–40">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>A dice game</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">You pay $3 to roll a fair die. You win $10 if a 6 appears, $2 if a 4 or a 5 appears, and nothing otherwise. Let <i>W</i> be your net gain in dollars.</p>
+   <p class="q on"><b>(a)</b> Find the PMF of <i>W</i>.</p><p class="q on"><b>(b)</b> Find E[<i>W</i>]. Is the game fair?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">p_W(w)=\begin{cases}3/6, &amp; w=-3\ \ (\text{faces }1,2,3)\\ 2/6, &amp; w=-1\ \ (\text{faces }4,5)\\ 1/6, &amp; w=7\ \ \ \ (\text{face }6)\\ 0, &amp; \text{o.w.}\end{cases}</div><p class="ann" style="margin-top:6px">net gain = prize − 3</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}E[W]&amp;=(-3)\tfrac36+(-1)\tfrac26+7\cdot\tfrac16\\&amp;=\tfrac{-4}{6}=\R{-0.67}\end{aligned}</div><p class="ann" style="margin-top:6px">on average you lose about 67 cents per game: not fair</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="41">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>The square of a random variable</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx"><i>X</i> is uniform on {−2, −1, 0, 1, 2}, and <i>Y</i> = <i>X</i><sup>2</sup>.</p>
+   <p class="q on"><b>(a)</b> Find the PMF of <i>Y</i>.</p><p class="q"><b>(b)</b> Find E[<i>Y</i>] in two ways.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}p_Y(0)&amp;=p_X(0)=\R{0.2}\\ p_Y(1)&amp;=p_X(-1)+p_X(1)=\R{0.4}\\ p_Y(4)&amp;=p_X(-2)+p_X(2)=\R{0.4}\end{aligned}</div><p class="ann" style="margin-top:6px">p<sub>Y</sub>(y) = Σ p<sub>X</sub>(x) over x with x² = y</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="41">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>The square of a random variable</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx"><i>X</i> is uniform on {−2, −1, 0, 1, 2}, and <i>Y</i> = <i>X</i><sup>2</sup>.</p>
+   <p class="q"><b>(a)</b> Find the PMF of <i>Y</i>.</p><p class="q on"><b>(b)</b> Find E[<i>Y</i>] in two ways.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}E[Y]&amp;=\sum_y y\,p_Y(y)\\&amp;=0(0.2)+1(0.4)+4(0.4)=\R{2}\end{aligned}</div><p class="ann" style="margin-top:6px">first way: from the PMF of Y</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0">E[Y]=\sum_x x^{2}p_X(x)=\tfrac15(4+1+0+1+4)=\R{2}</div><p class="ann" style="margin-top:6px">second way: E[g(X)] directly</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="39–43">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Summary</h2><p class="st">Expected value</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px"><div class="card"><h3>Expected value</h3><div class="M" style="font-size:46px;margin:0">E[X]=\sum_{x\in S_X}x\,p_X(x)</div></div><div class="card red"><h3>Law of large numbers</h3><div class="M" style="font-size:46px;margin:0">\lim_{n\to\infty}m_n=E[X]</div></div><div class="card gold"><h3>Function of X</h3><div class="M" style="font-size:46px;margin:0">E[g(X)]=\sum_{x\in S_X}g(x)\,p_X(x)</div></div><div class="card"><h3>Examples</h3><div class="M" style="font-size:44px;margin:0">E[X]=1,\ \ 3.5,\ \ E[M]=\$1080</div></div></div>
+ </div>
+ <aside>Section summary.</aside>
+</section>
+

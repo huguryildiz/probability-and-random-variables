@@ -1,0 +1,376 @@
+<section class="slide dark" data-p="106–111">
+ <div class="hd"><p class="eb" style="display:none">Continuous Functions of Two Continuous RVs</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 6 &nbsp;•&nbsp; Probability Models of Derived Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 3</p>
+   <p class="op-t" style="margin-top:20px">Continuous Functions of Two Continuous RVs</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">W = g(X, Y)</span><span class="gv">W = max{X, Y}</span><span class="gv">W = min{X, Y}</span><span class="gv">W = Y/X</span></div>
+  </div>
+  <p class="bignum">3</p>
+ </div>
+ <aside>Notes p.106–111: the CDF of W = g(X, Y), the max and min theorems and two examples.</aside>
+</section>
+
+<section class="slide" data-p="106">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>CDF of W = g(X, Y)</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="M" style="font-size:64px;margin:20px 0 0">W=g(X,Y)</div>
+  <div class="result M f" style="font-size:62px;margin:70px 0 0;align-self:flex-start;padding:30px 48px">F_W(w)=P(W\le w)=\iint_{g(x,y)\le w} f_{X,Y}(x,y)\,dx\,dy</div>
+  <p class="ann f" style="margin:40px 0 0;font-size:36px">integrate the joint PDF over the region of the (x, y) plane where g(x, y) ≤ w</p>
+ </div>
+ <aside>Notes p.106.</aside>
+</section>
+
+<section class="slide" data-p="106–107">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Theorem: W = max{X, Y}</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr;gap:40px;align-items:start">
+   <div>
+    <div class="M" style="font-size:50px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=P(W\le w)=P(\max\{X,Y\}\le w)\\ &amp;=P(X\le w\ \cap\ Y\le w)\\ &amp;=\R{\int_{-\infty}^{w}\int_{-\infty}^{w}f_{X,Y}(x,y)\,dx\,dy}\end{aligned}</div>
+   </div>
+   <div class="f" style="border:3px solid #8B5A1E;background:#FBF6EE;padding:24px 36px;justify-self:start">
+    <div class="M" style="font-size:40px;margin:0px 0 0;color:#8B5A1E">\begin{aligned}&amp;\max\{3,4\}\le 5\ \Rightarrow\ \{3\le 5\}\cap\{4\le 5\}\\ &amp;4\le 5\qquad 3\le 5\end{aligned}</div>
+    <p class="ann" style="margin-top:14px;font-size:30px">the larger one is ≤ 5 exactly when both are ≤ 5</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.106–107: the event max ≤ w is the event both ≤ w.</aside>
+</section>
+
+<section class="slide" data-p="107">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Theorem: W = min{X, Y}</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr;gap:40px;align-items:start">
+   <div>
+    <div class="M" style="font-size:50px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=P(W\le w)=1-P(W&gt;w)\\ &amp;=1-P(\min\{X,Y\}&gt;w)\\ &amp;=1-P(X&gt;w\ \cap\ Y&gt;w)\\ &amp;=\R{1-\int_{w}^{\infty}\int_{w}^{\infty}f_{X,Y}(x,y)\,dx\,dy}\end{aligned}</div>
+   </div>
+   <div class="f" style="border:3px solid #8B5A1E;background:#FBF6EE;padding:24px 36px;justify-self:start">
+    <div class="M" style="font-size:40px;margin:0px 0 0;color:#8B5A1E">\begin{aligned}&amp;\min\{4,5\}&gt;3\ \longrightarrow\ \{4&gt;3\}\cap\{5&gt;3\}\\ &amp;4&gt;3\qquad 5&gt;3\end{aligned}</div>
+    <p class="ann" style="margin-top:14px;font-size:30px">the smaller one is &gt; 3 exactly when both are &gt; 3</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.107: work with the complement, min &gt; w means both &gt; w.</aside>
+</section>
+
+<section class="slide" data-p="107">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Max and min of independent X and Y</h2><p class="st">Derivation · independent X and Y</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">f_{X,Y}(x,y)=f_X(x)\,f_Y(y)</div><p class="ann" style="margin-top:6px">independent X and Y: the joint PDF factors</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0px 0 0">F_{\max}(w)=P(X\le w)\,P(Y\le w)=\R{F_X(w)\,F_Y(w)}</div><p class="ann" style="margin-top:6px">max theorem: the double integral splits into two single integrals</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">P(X&gt;w\,\cap\,Y&gt;w)=P(X&gt;w)\,P(Y&gt;w)=[1-F_X(w)]\,[1-F_Y(w)]</div><p class="ann" style="margin-top:6px">the same split for the event in the min theorem</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0px 0 0">F_{\min}(w)=\R{1-[1-F_X(w)]\,[1-F_Y(w)]}</div><p class="ann" style="margin-top:6px">min theorem: F = 1 − P(both &gt; w)</p></div></div>
+
+ </div>
+ <aside>Derivation, added: the two theorems when X and Y are independent.</aside>
+</section>
+
+<section class="slide tint" data-p="107–108">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a rectangle</h2><p class="st">Example 6.9 · range of W</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.9</p></div>
+   <p class="gx">In Examples 5.7 and 5.9, <i>X</i> and <i>Y</i> have joint PDF</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35">1/15, &nbsp;0 ≤ <i>x</i> ≤ 5, 0 ≤ <i>y</i> ≤ 3,<br>0, &nbsp;otherwise.</span></p><p class="gx">Find the PDF of <span class="hlg"><i>W</i> = max(<i>X</i>, <i>Y</i>)</span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\begin{aligned}&amp;w=0\ \text{ when }\ x=0\ \text{ and }\ y=0\\ &amp;w=5\ \text{ when }\ x=5\ \text{ and }\ 0\le y\le 3\end{aligned}</div><div class="M" style="font-size:46px;margin:14px 0 0">\B{\boxed{0\le w\le 5}}</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=P(W\le w)=P(\max\{X,Y\}\le w)\\ &amp;=P(X\le w,\ Y\le w)\end{aligned}</div><p class="ann" style="margin-top:6px">max theorem</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.107–108.</aside>
+</section>
+
+<section class="slide" data-p="108">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a rectangle</h2><p class="st">Example 6.9 · case 1</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:620px 1fr;gap:70px;align-items:center">
+   <div><p class="lead" style="color:#1F5FBF;font-weight:700">CASE 1</p><svg width="620" height="400" viewBox="0 0 620 400" aria-label="Rectangle 0 to 5 by 0 to 3 where the joint PDF is 1/15; the square X at most w, Y at most w is outlined in red, case 1" style="flex:none"><rect x="80" y="76" width="440" height="264" fill="#8FE8F2" stroke="#23264A" stroke-width="2.5"/><rect x="80" y="172.8" width="167.2" height="167.2" fill="#7FE07F"/><rect x="80" y="172.8" width="167.2" height="167.2" fill="none" stroke="#C8102E" stroke-width="3.5"/><line x1="60" y1="340" x2="590" y2="340" stroke="#23264A" stroke-width="3"/><path d="M590,331 L608,340 L590,349" fill="#23264A"/><line x1="80" y1="360" x2="80" y2="30" stroke="#23264A" stroke-width="3"/><path d="M71,30 L80,12 L89,30" fill="#23264A"/><text x="586" y="380" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">X</text><text x="36" y="44" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">Y</text><text x="512" y="376" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">5</text><text x="50" y="86" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><text x="237.2" y="376" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">w</text><text x="48" y="182.8" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">w</text><text x="261.2" y="164.8" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#C8102E">{X ≤ w, Y ≤ w}</text></svg></div>
+   <div>
+    <div class="M" style="font-size:44px;margin:0px 0 0">0\le w\le 3\ \ \&amp;\ \ 0\le w\le 5\ \Rightarrow\ \colorbox{#FBD5D5}{$0\le w\le 3$}</div>
+    <div class="f" style="margin-top:50px"><div class="M" style="font-size:50px;margin:0px 0 0">F_W(w)=\int_0^w\!\!\int_0^w\underbrace{\tfrac{1}{15}}_{\B{f_{X,Y}(x,y)}}\,dx\,dy=\R{\frac{w^2}{15}}</div></div>
+    <p class="ann f" style="margin-top:24px;font-size:34px">the whole square [0, w] × [0, w] lies inside the support</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.108, case 1.</aside>
+</section>
+
+<section class="slide" data-p="108">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a rectangle</h2><p class="st">Example 6.9 · case 2</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:620px 1fr;gap:70px;align-items:center">
+   <div><p class="lead" style="color:#1F5FBF;font-weight:700">CASE 2</p><svg width="620" height="400" viewBox="0 0 620 400" aria-label="Rectangle 0 to 5 by 0 to 3 where the joint PDF is 1/15; the square X at most w, Y at most w is outlined in red, case 2" style="flex:none"><rect x="80" y="76" width="440" height="264" fill="#8FE8F2" stroke="#23264A" stroke-width="2.5"/><rect x="80" y="76.0" width="299.2" height="264.0" fill="#7FE07F"/><rect x="80" y="40.8" width="299.2" height="299.2" fill="none" stroke="#C8102E" stroke-width="3.5"/><line x1="60" y1="340" x2="590" y2="340" stroke="#23264A" stroke-width="3"/><path d="M590,331 L608,340 L590,349" fill="#23264A"/><line x1="80" y1="360" x2="80" y2="30" stroke="#23264A" stroke-width="3"/><path d="M71,30 L80,12 L89,30" fill="#23264A"/><text x="586" y="380" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">X</text><text x="36" y="44" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">Y</text><text x="512" y="376" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">5</text><text x="50" y="86" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><text x="369.2" y="376" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">w</text><text x="48" y="50.8" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">w</text><text x="393.2" y="32.8" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#C8102E">{X ≤ w, Y ≤ w}</text></svg></div>
+   <div>
+    <div class="M" style="font-size:44px;margin:0px 0 0">w&gt;3\ \ \&amp;\ \ 0\le w\le 5\ \Rightarrow\ \colorbox{#FBD5D5}{$3&lt;w\le 5$}</div>
+    <div class="f" style="margin-top:50px"><div class="M" style="font-size:50px;margin:0px 0 0">F_W(w)=\int_0^3\!\!\int_0^w\tfrac{1}{15}\,dx\,dy=\R{\frac{w}{5}}</div></div>
+    <p class="ann f" style="margin-top:24px;font-size:34px">the square sticks out above y = 3, where the PDF is 0: y stops at 3</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.108, case 2.</aside>
+</section>
+
+<section class="slide tint" data-p="108">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a rectangle</h2><p class="st">Example 6.9 · the CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.9</p></div>
+   <p class="gx">In Examples 5.7 and 5.9, <i>X</i> and <i>Y</i> have joint PDF</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35">1/15, &nbsp;0 ≤ <i>x</i> ≤ 5, 0 ≤ <i>y</i> ≤ 3,<br>0, &nbsp;otherwise.</span></p><p class="gx">Find the PDF of <span class="hlg"><i>W</i> = max(<i>X</i>, <i>Y</i>)</span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{F_W(w)=\begin{cases}0, &amp; w&lt;0\\ w^2/15, &amp; 0\le w\le 3\\ w/5, &amp; 3&lt;w\le 5\\ 1, &amp; w&gt;5\end{cases}}</div><p class="ann" style="margin-top:6px">Do the continuity check!</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.108.</aside>
+</section>
+
+<section class="slide tint" data-p="109">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a rectangle</h2><p class="st">Example 6.9 · the PDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.9</p></div>
+   <p class="gx">In Examples 5.7 and 5.9, <i>X</i> and <i>Y</i> have joint PDF</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35">1/15, &nbsp;0 ≤ <i>x</i> ≤ 5, 0 ≤ <i>y</i> ≤ 3,<br>0, &nbsp;otherwise.</span></p><p class="gx">Find the PDF of <span class="hlg"><i>W</i> = max(<i>X</i>, <i>Y</i>)</span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{f_W(w)=\frac{d}{dw}F_W(w)=\begin{cases}\dfrac{2w}{15}, &amp; 0\le w\le 3\\[7pt] 1/5, &amp; 3&lt;w\le 5\\[7pt] 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">∫ f<sub>W</sub>(w) dw =? 1 &nbsp;Validity check.</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.109.</aside>
+</section>
+
+<section class="slide" data-p="109">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a rectangle</h2><p class="st">Example 6.9 · CDF and PDF of W</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;gap:80px;justify-content:center"><svg width="760" height="560" viewBox="0 0 760 560" aria-label="CDF of the maximum: w squared over 15 up to 0.6 at w = 3, then a straight line to 1 at w = 5" style="flex:none;overflow:visible"><rect x="110" y="24" width="620" height="440" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="420.0" y1="24" x2="420.0" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="420.0" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><line x1="626.7" y1="24" x2="626.7" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="626.7" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">5</text><line x1="110" y1="464.0" x2="730" y2="464.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="474.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="376.0" x2="730" y2="376.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="386.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.2</text><line x1="110" y1="288.0" x2="730" y2="288.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="298.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.4</text><line x1="110" y1="200.0" x2="730" y2="200.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="210.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.6</text><line x1="110" y1="112.0" x2="730" y2="112.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="122.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.8</text><line x1="110" y1="24.0" x2="730" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><rect x="110" y="24" width="620" height="440" fill="none" stroke="#23264A" stroke-width="2"/><polyline points="110.0,464.0 115.2,463.9 120.3,463.7 125.5,463.3 130.7,462.8 135.8,462.2 141.0,461.4 146.2,460.4 151.3,459.3 156.5,458.1 161.7,456.7 166.8,455.1 172.0,453.4 177.2,451.6 182.3,449.6 187.5,447.5 192.7,445.2 197.8,442.8 203.0,440.2 208.2,437.5 213.3,434.7 218.5,431.7 223.7,428.5 228.8,425.2 234.0,421.8 239.2,418.2 244.3,414.4 249.5,410.5 254.7,406.5 259.8,402.3 265.0,398.0 270.2,393.5 275.3,388.9 280.5,384.1 285.7,379.2 290.8,374.2 296.0,369.0 301.2,363.6 306.3,358.1 311.5,352.5 316.7,346.7 321.8,340.7 327.0,334.6 332.2,328.4 337.3,322.0 342.5,315.5 347.7,308.8 352.8,302.0 358.0,295.0 363.2,287.9 368.3,280.7 373.5,273.3 378.7,265.7 383.8,258.0 389.0,250.2 394.2,242.2 399.3,234.0 404.5,225.7 409.7,217.3 414.8,208.7 420.0,200.0 425.2,195.6 430.3,191.2 435.5,186.8 440.7,182.4 445.8,178.0 451.0,173.6 456.2,169.2 461.3,164.8 466.5,160.4 471.7,156.0 476.8,151.6 482.0,147.2 487.2,142.8 492.3,138.4 497.5,134.0 502.7,129.6 507.8,125.2 513.0,120.8 518.2,116.4 523.3,112.0 528.5,107.6 533.7,103.2 538.8,98.8 544.0,94.4 549.2,90.0 554.3,85.6 559.5,81.2 564.7,76.8 569.8,72.4 575.0,68.0 580.2,63.6 585.3,59.2 590.5,54.8 595.7,50.4 600.8,46.0 606.0,41.6 611.2,37.2 616.3,32.8 621.5,28.4 626.7,24.0 631.8,24.0 637.0,24.0 642.2,24.0 647.3,24.0 652.5,24.0 657.7,24.0 662.8,24.0 668.0,24.0 673.2,24.0 678.3,24.0 683.5,24.0 688.7,24.0 693.8,24.0 699.0,24.0 704.2,24.0 709.3,24.0 714.5,24.0 719.7,24.0 724.8,24.0 730.0,24.0" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><text x="420.0" y="548" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 244.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">F<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text></svg><svg width="760" height="560" viewBox="0 0 760 560" aria-label="PDF of the maximum: a ramp from 0 to 0.4 at w = 3, then flat at 0.2 up to w = 5, then 0" style="flex:none;overflow:visible"><rect x="110" y="24" width="620" height="440" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="420.0" y1="24" x2="420.0" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="420.0" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><line x1="626.7" y1="24" x2="626.7" y2="464" stroke="#E4E8F2" stroke-width="1.5"/><text x="626.7" y="498" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">5</text><line x1="110" y1="464.0" x2="730" y2="464.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="474.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="354.0" x2="730" y2="354.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="364.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.1</text><line x1="110" y1="244.0" x2="730" y2="244.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="254.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.2</text><line x1="110" y1="134.0" x2="730" y2="134.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="144.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.3</text><line x1="110" y1="24.0" x2="730" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.4</text><rect x="110" y="24" width="620" height="440" fill="none" stroke="#23264A" stroke-width="2"/><polyline points="110.0,464.0 420.0,24.0 420.0,244.0 626.7,244.0 626.7,464.0 730.0,464.0" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><text x="420.0" y="548" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 244.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">f<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text></svg></div>
+ </div>
+ <aside>Notes p.109: the CDF and PDF of W.</aside>
+</section>
+
+<section class="slide" data-p="108–109">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a rectangle</h2><p class="st">Derivation · continuity and validity checks</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">w=3:\quad \frac{3^2}{15}=\frac{9}{15}=\frac35,\qquad \frac{3}{5}=\frac35</div><p class="ann" style="margin-top:6px">continuity at w = 3: both pieces give 3/5</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0px 0 0">w=0:\ \frac{0}{15}=0,\qquad w=5:\ \frac{5}{5}=1</div><p class="ann" style="margin-top:6px">the CDF joins 0 and 1 at the ends of the range</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\int_0^3\frac{2w}{15}\,dw=\left[\frac{w^2}{15}\right]_0^3=\frac{9}{15},\qquad \int_3^5\frac15\,dw=\frac25</div></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0px 0 0">\int f_W(w)\,dw=\frac{9}{15}+\frac{6}{15}=\R{1}\ \checkmark</div><p class="ann" style="margin-top:6px">the PDF is valid</p></div></div>
+
+ </div>
+ <aside>Derivation, added: the continuity and validity checks the notes ask for.</aside>
+</section>
+
+<section class="slide tint" data-p="109">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Ratio of two RVs</h2><p class="st">Example 6.10 · setting up the CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.10</p></div>
+   <p class="gx"><i>X</i> and <i>Y</i> have the joint PDF</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35"><i>λμe</i><sup>−(<i>λx</i>+<i>μy</i>)</sup>, &nbsp;<i>x</i> ≥ 0, <i>y</i> ≥ 0,<br>0, &nbsp;otherwise.</span></p><p class="gx">Find the PDF of <i>W</i> = <i>Y</i>/<i>X</i>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\text{Since } x&gt;0,\ y&gt;0\ \Rightarrow\ w&gt;0</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:50px;margin:0px 0 0">\R{w=\frac{y}{x}\ \Rightarrow\ y=wx}</div><p class="ann" style="margin-top:6px">the boundary of the event {W ≤ w} is the line y = wx</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=P(W\le w)\\ &amp;=P\!\left(\frac{Y}{X}\le w\right)=P(Y\le wX)\end{aligned}</div><p class="ann" style="margin-top:6px">X &gt; 0, so multiplying by X keeps the direction of ≤</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.109.</aside>
+</section>
+
+<section class="slide" data-p="110">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Ratio of two RVs</h2><p class="st">Example 6.10 · the double integral</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:600px 1fr;gap:60px;align-items:center">
+   <svg width="600" height="420" viewBox="0 0 600 420" aria-label="First quadrant where the joint PDF is positive; the line y = w x from the origin; the region below it, Y at most w X, is shaded" style="flex:none"><rect x="70" y="40" width="490" height="300" fill="#8FE8F2"/><polygon points="70,340 560,340 560,36.2" fill="#7FE07F"/><line x1="70" y1="340" x2="560" y2="36.2" stroke="#C8102E" stroke-width="4"/><line x1="320" y1="340" x2="320" y2="191.0" stroke="#7A2A8C" stroke-width="3"/><path d="M311,203.0 L320,187.0 L329,203.0" fill="#7A2A8C"/><line x1="50" y1="340" x2="570" y2="340" stroke="#23264A" stroke-width="3"/><path d="M570,331 L588,340 L570,349" fill="#23264A"/><line x1="70" y1="360" x2="70" y2="30" stroke="#23264A" stroke-width="3"/><path d="M61,30 L70,12 L79,30" fill="#23264A"/><text x="566" y="380" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">X</text><text x="26" y="44" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">Y</text><text x="430" y="22.2" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">y = wx</text><text x="332" y="280" style="font:italic 400 30px 'Times New Roman',serif;fill:#7A2A8C">y = 0 → wx</text><text x="370" y="328" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#C8102E">{Y ≤ wX}</text><text x="80" y="380" style="font:italic 400 30px 'Times New Roman',serif;fill:#7A2A8C">x = 0 → ∞</text></svg>
+   <div>
+    <div class="M" style="font-size:46px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=\int_0^\infty\!\!\int_0^{wx}f_{X,Y}(x,y)\,dy\,dx\\ &amp;=\int_0^\infty\!\!\int_0^{wx}\lambda\mu\,e^{-\lambda x}e^{-\mu y}\,dy\,dx\\ &amp;=\int_0^\infty\lambda e^{-\lambda x}\Big(\underbrace{\int_0^{wx}\mu e^{-\mu y}\,dy}_{\B{1-e^{-\mu wx}}}\Big)\,dx\end{aligned}</div>
+    <p class="ann" style="margin-top:12px;font-size:32px">inner integral: the exponential CDF (notes p.60)</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.110: for each x, y runs from 0 up to the line y = wx.</aside>
+</section>
+
+<section class="slide tint" data-p="110">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Ratio of two RVs</h2><p class="st">Example 6.10 · CDF and PDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.10</p></div>
+   <p class="gx"><i>X</i> and <i>Y</i> have the joint PDF</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35"><i>λμe</i><sup>−(<i>λx</i>+<i>μy</i>)</sup>, &nbsp;<i>x</i> ≥ 0, <i>y</i> ≥ 0,<br>0, &nbsp;otherwise.</span></p><p class="gx">Find the PDF of <i>W</i> = <i>Y</i>/<i>X</i>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{F_W(w)=\begin{cases}1-\dfrac{\lambda}{\lambda+\mu w}, &amp; w\ge 0\\[7pt] 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">Do the cont. check!</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">5</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\R{f_W(w)=\frac{d}{dw}F_W(w)=\begin{cases}\dfrac{\lambda\mu}{(\lambda+\mu w)^2}, &amp; w\ge 0\\[7pt] 0, &amp; \text{o.w.}\end{cases}}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.110.</aside>
+</section>
+
+<section class="slide" data-p="110">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Ratio of two RVs</h2><p class="st">Derivation · the outer integral</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0px 0 0">F_W(w)=\int_0^\infty\lambda e^{-\lambda x}\,dx-\int_0^\infty\lambda e^{-(\lambda+\mu w)x}\,dx</div><p class="ann" style="margin-top:6px">expand λe<sup>−λx</sup>(1 − e<sup>−μwx</sup>) into two terms</p></div></div>
+   <div class="nstep f" style="margin-top:4px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\int_0^\infty\lambda e^{-\lambda x}\,dx=1,\qquad \int_0^\infty\lambda e^{-(\lambda+\mu w)x}\,dx=\frac{\lambda}{\lambda+\mu w}</div><p class="ann" style="margin-top:6px">an exponential PDF integrates to 1; ∫<sub>0</sub><sup>∞</sup> e<sup>−cx</sup>dx = 1/c with c = λ + μw &gt; 0</p></div></div>
+   <div class="nstep f" style="margin-top:4px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0px 0 0">F_W(w)=\R{1-\frac{\lambda}{\lambda+\mu w}},\qquad F_W(0)=1-1=0,\quad \lim_{w\to\infty}F_W(w)=1</div><p class="ann" style="margin-top:6px">continuity at w = 0 and the right limit at ∞</p></div></div>
+   <div class="nstep f" style="margin-top:4px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0px 0 0">f_W(w)=\frac{d}{dw}\left[-\lambda(\lambda+\mu w)^{-1}\right]=\R{\frac{\lambda\mu}{(\lambda+\mu w)^2}}</div><p class="ann" style="margin-top:6px">chain rule: the derivative of (λ + μw) is μ</p></div></div>
+
+ </div>
+ <aside>Derivation, added: the outer integral the notes skip.</aside>
+</section>
+
+<section class="slide" data-p="110">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Ratio of two RVs</h2><p class="st">Example 6.10 · λ = 10, μ = 40</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead" style="text-align:center;margin:0 0 10px"><span class="m">\lambda=10,\ \ \mu=40</span></p>
+  <div style="display:flex;gap:80px;justify-content:center"><svg width="760" height="540" viewBox="0 0 760 540" aria-label="CDF of W = Y/X for lambda 10 and mu 40: rises fast from 0 and approaches 1" style="flex:none;overflow:visible"><rect x="110" y="24" width="620" height="420" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="316.7" y1="24" x2="316.7" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="316.7" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">10</text><line x1="523.3" y1="24" x2="523.3" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="523.3" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">20</text><line x1="730.0" y1="24" x2="730.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="730.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">30</text><line x1="110" y1="444.0" x2="730" y2="444.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="454.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="360.0" x2="730" y2="360.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="370.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.2</text><line x1="110" y1="276.0" x2="730" y2="276.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="286.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.4</text><line x1="110" y1="192.0" x2="730" y2="192.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="202.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.6</text><line x1="110" y1="108.0" x2="730" y2="108.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="118.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.8</text><line x1="110" y1="24.0" x2="730" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><rect x="110" y="24" width="620" height="420" fill="none" stroke="#23264A" stroke-width="2"/><polyline points="110.0,444.0 114.1,257.3 118.3,185.5 122.4,147.5 126.5,124.0 130.7,108.0 134.8,96.4 138.9,87.6 143.1,80.8 147.2,75.2 151.3,70.7 155.5,66.9 159.6,63.6 163.7,60.8 167.9,58.4 172.0,56.3 176.1,54.4 180.3,52.8 184.4,51.3 188.5,49.9 192.7,48.7 196.8,47.6 200.9,46.6 205.1,45.6 209.2,44.8 213.3,44.0 217.5,43.3 221.6,42.6 225.7,41.9 229.9,41.4 234.0,40.8 238.1,40.3 242.3,39.8 246.4,39.3 250.5,38.9 254.7,38.5 258.8,38.1 262.9,37.7 267.1,37.4 271.2,37.0 275.3,36.7 279.5,36.4 283.6,36.1 287.7,35.9 291.9,35.6 296.0,35.4 300.1,35.1 304.3,34.9 308.4,34.7 312.5,34.4 316.7,34.2 320.8,34.0 324.9,33.9 329.1,33.7 333.2,33.5 337.3,33.3 341.5,33.2 345.6,33.0 349.7,32.9 353.9,32.7 358.0,32.6 362.1,32.4 366.3,32.3 370.4,32.2 374.5,32.0 378.7,31.9 382.8,31.8 386.9,31.7 391.1,31.6 395.2,31.5 399.3,31.4 403.5,31.3 407.6,31.2 411.7,31.1 415.9,31.0 420.0,30.9 424.1,30.8 428.3,30.7 432.4,30.6 436.5,30.5 440.7,30.5 444.8,30.4 448.9,30.3 453.1,30.2 457.2,30.2 461.3,30.1 465.5,30.0 469.6,29.9 473.7,29.9 477.9,29.8 482.0,29.8 486.1,29.7 490.3,29.6 494.4,29.6 498.5,29.5 502.7,29.5 506.8,29.4 510.9,29.3 515.1,29.3 519.2,29.2 523.3,29.2 527.5,29.1 531.6,29.1 535.7,29.0 539.9,29.0 544.0,28.9 548.1,28.9 552.3,28.8 556.4,28.8 560.5,28.8 564.7,28.7 568.8,28.7 572.9,28.6 577.1,28.6 581.2,28.6 585.3,28.5 589.5,28.5 593.6,28.4 597.7,28.4 601.9,28.4 606.0,28.3 610.1,28.3 614.3,28.3 618.4,28.2 622.5,28.2 626.7,28.2 630.8,28.1 634.9,28.1 639.1,28.1 643.2,28.0 647.3,28.0 651.5,28.0 655.6,27.9 659.7,27.9 663.9,27.9 668.0,27.9 672.1,27.8 676.3,27.8 680.4,27.8 684.5,27.7 688.7,27.7 692.8,27.7 696.9,27.7 701.1,27.6 705.2,27.6 709.3,27.6 713.5,27.6 717.6,27.5 721.7,27.5 725.9,27.5 730.0,27.5" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><text x="420.0" y="528" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 234.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">F<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text></svg><svg width="760" height="540" viewBox="0 0 760 540" aria-label="PDF of W = Y/X for lambda 10 and mu 40: starts at mu over lambda = 4 and decays toward 0" style="flex:none;overflow:visible"><rect x="110" y="24" width="620" height="420" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="234.0" y1="24" x2="234.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="234.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><line x1="358.0" y1="24" x2="358.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="358.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><line x1="482.0" y1="24" x2="482.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="482.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><line x1="606.0" y1="24" x2="606.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="606.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">4</text><line x1="730.0" y1="24" x2="730.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="730.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">5</text><line x1="110" y1="444.0" x2="730" y2="444.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="454.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="339.0" x2="730" y2="339.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="349.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><line x1="110" y1="234.0" x2="730" y2="234.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="244.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><line x1="110" y1="129.0" x2="730" y2="129.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="139.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><line x1="110" y1="24.0" x2="730" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">4</text><rect x="110" y="24" width="620" height="420" fill="none" stroke="#23264A" stroke-width="2"/><polyline points="110.0,24.0 114.1,117.0 118.3,182.2 122.4,229.7 126.5,265.4 130.7,292.8 134.8,314.4 138.9,331.6 143.1,345.7 147.2,357.2 151.3,366.9 155.5,375.0 159.6,381.9 163.7,387.8 167.9,392.9 172.0,397.3 176.1,401.2 180.3,404.6 184.4,407.7 188.5,410.4 192.7,412.8 196.8,414.9 200.9,416.9 205.1,418.6 209.2,420.2 213.3,421.6 217.5,422.9 221.6,424.2 225.7,425.3 229.9,426.3 234.0,427.2 238.1,428.1 242.3,428.9 246.4,429.6 250.5,430.3 254.7,430.9 258.8,431.5 262.9,432.1 267.1,432.6 271.2,433.1 275.3,433.5 279.5,434.0 283.6,434.4 287.7,434.7 291.9,435.1 296.0,435.4 300.1,435.7 304.3,436.0 308.4,436.3 312.5,436.6 316.7,436.9 320.8,437.1 324.9,437.3 329.1,437.5 333.2,437.8 337.3,438.0 341.5,438.1 345.6,438.3 349.7,438.5 353.9,438.7 358.0,438.8 362.1,439.0 366.3,439.1 370.4,439.2 374.5,439.4 378.7,439.5 382.8,439.6 386.9,439.7 391.1,439.9 395.2,440.0 399.3,440.1 403.5,440.2 407.6,440.3 411.7,440.4 415.9,440.4 420.0,440.5 424.1,440.6 428.3,440.7 432.4,440.8 436.5,440.8 440.7,440.9 444.8,441.0 448.9,441.1 453.1,441.1 457.2,441.2 461.3,441.2 465.5,441.3 469.6,441.4 473.7,441.4 477.9,441.5 482.0,441.5 486.1,441.6 490.3,441.6 494.4,441.7 498.5,441.7 502.7,441.8 506.8,441.8 510.9,441.8 515.1,441.9 519.2,441.9 523.3,442.0 527.5,442.0 531.6,442.0 535.7,442.1 539.9,442.1 544.0,442.1 548.1,442.2 552.3,442.2 556.4,442.2 560.5,442.3 564.7,442.3 568.8,442.3 572.9,442.3 577.1,442.4 581.2,442.4 585.3,442.4 589.5,442.5 593.6,442.5 597.7,442.5 601.9,442.5 606.0,442.5 610.1,442.6 614.3,442.6 618.4,442.6 622.5,442.6 626.7,442.7 630.8,442.7 634.9,442.7 639.1,442.7 643.2,442.7 647.3,442.8 651.5,442.8 655.6,442.8 659.7,442.8 663.9,442.8 668.0,442.8 672.1,442.9 676.3,442.9 680.4,442.9 684.5,442.9 688.7,442.9 692.8,442.9 696.9,442.9 701.1,443.0 705.2,443.0 709.3,443.0 713.5,443.0 717.6,443.0 721.7,443.0 725.9,443.0 730.0,443.0" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><text x="420.0" y="528" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 234.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">f<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text></svg></div>
+ </div>
+ <aside>Notes p.110: the CDF and PDF of W for λ = 10, μ = 40; f<sub>W</sub>(0) = μ/λ = 4.</aside>
+</section>
+
+<section class="slide" data-p="111">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Home exercise</h2><p class="st">Quiz 6.4 · parts (A) and (B)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 560px;gap:40px;align-items:start">
+   <div class="tbox"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Pencil icon"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><p>HOME EXERCISE · QUIZ 6.4</p></div><div class="tbody"><p style="font-size:28px"><b>(A)</b> A smartphone runs a news application that downloads Internet news every 15 minutes. At the start of a download, the radio modems negotiate a connection speed that depends on the radio channel quality. When the negotiated speed is low, the smartphone reduces the amount of news that it transfers to avoid wasting its battery. The number of kilobytes transmitted, <i>L</i>, and the speed <i>B</i> in kb/s, have the joint PMF</p><table class="tbl" style="font-size:28px;line-height:1.15;margin:10px 0;background:#FFFFFF;width:auto"><tr><th><i>P<sub>L,B</sub></i>(<i>l</i>, <i>b</i>)</th><th><i>b</i> = 512</th><th><i>b</i> = 1,024</th><th><i>b</i> = 2,048</th></tr><tr><td><i>l</i> = 256</td><td>0.2</td><td>0.1</td><td>0.05</td></tr><tr><td><i>l</i> = 768</td><td>0.05</td><td>0.1</td><td>0.2</td></tr><tr><td><i>l</i> = 1536</td><td>0</td><td>0.1</td><td>0.2</td></tr></table><p style="font-size:28px"><span class="hlg" style="background:#FFF1A6">Let <i>T</i> denote the number of seconds needed for the transfer. Express <i>T</i> as a function of <i>L</i> and <i>B</i>. What is the PMF of <i>T</i>?</span></p></div></div>
+   <div class="tbox"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Pencil icon"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><p>HOME EXERCISE · QUIZ 6.4</p></div><div class="tbody"><p style="font-size:28px"><b>(B)</b> Find the CDF and the PDF of <span style="background:#FFF1A6"><i>W</i> = <i>XY</i></span> when random variables <i>X</i> and <i>Y</i> have joint PDF</p><p style="font-size:28px;display:flex;align-items:center;gap:10px;margin-top:16px"><span><i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span>1, &nbsp;0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 1,<br>0, &nbsp;otherwise.</span></p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.111: Quiz 6.4, left as a home exercise; the notes give no solution.</aside>
+</section>
+
+<section class="slide tint" data-p="107">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Largest and smallest of two readings</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Two sensors report independent readings <i>X</i> and <i>Y</i>, each uniform on (0, 1), so <i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) = 1 on the unit square. Let <i>W</i> = max{<i>X</i>, <i>Y</i>} and <i>V</i> = min{<i>X</i>, <i>Y</i>}.</p>
+   <p class="q on"><b>(a)</b> Find <i>F<sub>W</sub></i>(<i>w</i>) and <i>f<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q"><b>(b)</b> Find <i>F<sub>V</sub></i>(<i>v</i>) and <i>f<sub>V</sub></i>(<i>v</i>).</p>
+   <p class="q"><b>(c)</b> Find <i>P</i>[<i>W</i> &gt; 0.8].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">F_W(w)=\int_0^w\!\!\int_0^w 1\,dx\,dy=w^2,\quad 0\le w\le 1</div><p class="ann" style="margin-top:6px">max theorem: the square [0, w] × [0, w] lies in the unit square</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\R{F_W(w)=\begin{cases}0, &amp; w&lt;0\\ w^2, &amp; 0\le w\le 1\\ 1, &amp; w&gt;1\end{cases}}</div></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\R{f_W(w)=2w,\ \ 0\le w\le 1}\ \ (0\ \text{o.w.})</div><p class="ann" style="margin-top:6px">check: ∫<sub>0</sub><sup>1</sup> 2w dw = 1</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="107">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Largest and smallest of two readings</h2><p class="st">Extra example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Two sensors report independent readings <i>X</i> and <i>Y</i>, each uniform on (0, 1), so <i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) = 1 on the unit square. Let <i>W</i> = max{<i>X</i>, <i>Y</i>} and <i>V</i> = min{<i>X</i>, <i>Y</i>}.</p>
+   <p class="q"><b>(a)</b> Find <i>F<sub>W</sub></i>(<i>w</i>) and <i>f<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q on"><b>(b)</b> Find <i>F<sub>V</sub></i>(<i>v</i>) and <i>f<sub>V</sub></i>(<i>v</i>).</p>
+   <p class="q on"><b>(c)</b> Find <i>P</i>[<i>W</i> &gt; 0.8].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}F_V(v)&amp;=1-\int_v^1\!\!\int_v^1 1\,dx\,dy\\ &amp;=\R{1-(1-v)^2},\ \ 0\le v\le 1\end{aligned}</div><p class="ann" style="margin-top:6px">min theorem: both readings above v; the PDF is 0 beyond 1</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">5</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\R{f_V(v)=2(1-v),\ \ 0\le v\le 1}</div><p class="ann" style="margin-top:6px">check: ∫<sub>0</sub><sup>1</sup> 2(1 − v) dv = 2 − 1 = 1</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\begin{aligned}P[W&gt;0.8]&amp;=1-F_W(0.8)\\ &amp;=1-0.64=\R{0.36}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="107">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Series and parallel lifetimes</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A link uses two independent parts with lifetimes <i>X</i> and <i>Y</i> (in years): <i>f<sub>X</sub></i>(<i>x</i>) = <i>e</i><sup>−<i>x</i></sup> and <i>f<sub>Y</sub></i>(<i>y</i>) = 2<i>e</i><sup>−2<i>y</i></sup>, <i>x</i>, <i>y</i> ≥ 0.</p>
+   <p class="q on"><b>(a)</b> In series the link fails at <i>W</i> = min{<i>X</i>, <i>Y</i>}. Find <i>f<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q on"><b>(b)</b> Find <i>P</i>[<i>W</i> &gt; 0.5].</p>
+   <p class="q"><b>(c)</b> In parallel it fails at <i>V</i> = max{<i>X</i>, <i>Y</i>}. Find <i>P</i>[<i>V</i> ≤ 1].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">P(X&gt;w)=e^{-w},\quad P(Y&gt;w)=e^{-2w}</div><p class="ann" style="margin-top:6px">integrate each PDF from w to ∞, w ≥ 0</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=1-e^{-w}e^{-2w}=1-e^{-3w}\\ \Rightarrow\ &amp;\R{f_W(w)=3e^{-3w},\ w\ge 0}\end{aligned}</div><p class="ann" style="margin-top:6px">min of independent X, Y: W is exponential with rate 1 + 2 = 3</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0px 0 0">P[W&gt;0.5]=e^{-3(0.5)}=e^{-1.5}=\R{0.2231}</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="107">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Series and parallel lifetimes</h2><p class="st">Extra example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A link uses two independent parts with lifetimes <i>X</i> and <i>Y</i> (in years): <i>f<sub>X</sub></i>(<i>x</i>) = <i>e</i><sup>−<i>x</i></sup> and <i>f<sub>Y</sub></i>(<i>y</i>) = 2<i>e</i><sup>−2<i>y</i></sup>, <i>x</i>, <i>y</i> ≥ 0.</p>
+   <p class="q"><b>(a)</b> In series the link fails at <i>W</i> = min{<i>X</i>, <i>Y</i>}. Find <i>f<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q"><b>(b)</b> Find <i>P</i>[<i>W</i> &gt; 0.5].</p>
+   <p class="q on"><b>(c)</b> In parallel it fails at <i>V</i> = max{<i>X</i>, <i>Y</i>}. Find <i>P</i>[<i>V</i> ≤ 1].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\begin{aligned}F_V(v)&amp;=F_X(v)\,F_Y(v)\\ &amp;=(1-e^{-v})(1-e^{-2v}),\ \ v\ge 0\end{aligned}</div><p class="ann" style="margin-top:6px">max of independent X, Y: both parts have failed by time v</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">5</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\begin{aligned}P[V\le 1]&amp;=(1-e^{-1})(1-e^{-2})\\ &amp;=0.6321\times 0.8647=\R{0.5466}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="108">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a 2 × 1 rectangle</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx"><i>X</i> and <i>Y</i> have joint PDF <i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) = 1/2 for 0 ≤ <i>x</i> ≤ 2, 0 ≤ <i>y</i> ≤ 1, and 0 otherwise. Let <i>W</i> = max(<i>X</i>, <i>Y</i>).</p>
+   <p class="q on"><b>(a)</b> Find <i>F<sub>W</sub></i>(<i>w</i>) for 0 ≤ <i>w</i> ≤ 1 and for 1 &lt; <i>w</i> ≤ 2.</p>
+   <p class="q"><b>(b)</b> Find <i>f<sub>W</sub></i>(<i>w</i>) and check it.</p>
+   <p class="q"><b>(c)</b> Find <i>P</i>[<i>W</i> ≤ 1.5].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">0\le W\le 2,\qquad F_W(w)=P(X\le w,\ Y\le w)</div><p class="ann" style="margin-top:6px">max theorem; the largest value is x = 2</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">0\le w\le 1:\ \ F_W(w)=\int_0^w\!\!\int_0^w\tfrac12\,dx\,dy=\frac{w^2}{2}</div><p class="ann" style="margin-top:6px">the square [0, w] × [0, w] is inside the support</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">1&lt;w\le 2:\ \ F_W(w)=\int_0^1\!\!\int_0^w\tfrac12\,dx\,dy=\frac{w}{2}</div><p class="ann" style="margin-top:6px">y stops at 1, where the support ends</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="108">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a 2 × 1 rectangle</h2><p class="st">Extra example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx"><i>X</i> and <i>Y</i> have joint PDF <i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) = 1/2 for 0 ≤ <i>x</i> ≤ 2, 0 ≤ <i>y</i> ≤ 1, and 0 otherwise. Let <i>W</i> = max(<i>X</i>, <i>Y</i>).</p>
+   <p class="q"><b>(a)</b> Find <i>F<sub>W</sub></i>(<i>w</i>) for 0 ≤ <i>w</i> ≤ 1 and for 1 &lt; <i>w</i> ≤ 2.</p>
+   <p class="q on"><b>(b)</b> Find <i>f<sub>W</sub></i>(<i>w</i>) and check it.</p>
+   <p class="q on"><b>(c)</b> Find <i>P</i>[<i>W</i> ≤ 1.5].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\R{f_W(w)=\begin{cases}w, &amp; 0\le w\le 1\\ 1/2, &amp; 1&lt;w\le 2\\ 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">continuity at 1: 1/2 = 1/2</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">5</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\int_0^1 w\,dw+\int_1^2\tfrac12\,dw=\frac12+\frac12=1\ \checkmark</div></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0px 0 0">P[W\le 1.5]=F_W(1.5)=\frac{1.5}{2}=\R{0.75}</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="106–111">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Summary</h2><p class="st">Maximum, minimum and ratio</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+   <div class="card"><h3>W = max{X, Y}</h3><div class="M" style="font-size:42px;margin:0px 0 0">F_W(w)=\int_{-\infty}^{w}\!\int_{-\infty}^{w}f_{X,Y}\,dx\,dy</div></div>
+   <div class="card red"><h3>W = min{X, Y}</h3><div class="M" style="font-size:42px;margin:0px 0 0">F_W(w)=1-\int_{w}^{\infty}\!\int_{w}^{\infty}f_{X,Y}\,dx\,dy</div></div>
+   <div class="card gold"><h3>Example 6.9</h3><div class="M" style="font-size:40px;margin:0px 0 0">f_W(w)=\begin{cases}2w/15, &amp; 0\le w\le 3\\ 1/5, &amp; 3&lt;w\le 5\end{cases}</div></div>
+   <div class="card"><h3>Example 6.10: W = Y/X</h3><div class="M" style="font-size:42px;margin:0px 0 0">f_W(w)=\frac{\lambda\mu}{(\lambda+\mu w)^2},\ w\ge 0</div></div>
+  </div>
+ </div>
+ <aside>Summary of the section.</aside>
+</section>
+

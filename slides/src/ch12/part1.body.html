@@ -1,0 +1,749 @@
+<section class="slide cover" data-p="">
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="cv-eb">EE 304 &nbsp;•&nbsp; Probability and Random Variables</p>
+   <svg width="200" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 52px"><rect width="200" height="8" fill="#C8102E"/></svg>
+   <p class="cv-ch">CHAPTERS 1–2</p>
+   <p class="cv-t" style="margin-top:18px">Basic Concepts of<br>Probability Theory</p>
+  </div>
+  <p class="bignum">1</p>
+ </div>
+ <div class="cv-band"><p><b>Lecture Notes</b> &nbsp;·&nbsp; following Yates &amp; Goodman, Chapters 1–2</p></div>
+ <aside>Cover of the Chapter 1–2 deck.</aside>
+</section>
+
+<section class="slide" data-p="">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Contents</p></div><h2>What this chapter covers</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="toc" style="display:grid;grid-template-columns:1fr 1fr;gap:0 80px">
+   <div><p><b>1</b>Random Experiments</p><p><b>2</b>Review of Set Theory</p><p><b>3</b>Properties of the Set Operations</p><p><b>4</b>The Axioms of Probability</p><p><b>5</b>Counting Methods</p></div>
+   <div><p><b>6</b>Conditional Probability</p><p><b>7</b>Partitions</p><p><b>8</b>Bayes’ Rule</p><p><b>9</b>Independence of Events</p></div>
+  </div>
+ </div>
+ <aside>Sections of Chapters 1–2, in the order of the notes.</aside>
+</section>
+
+<section class="slide dark" data-p="1">
+ <div class="hd"><p class="eb" style="display:none">Random Experiments</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTERS 1–2 &nbsp;•&nbsp; Basic Concepts of Probability Theory</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 1</p>
+   <p class="op-t" style="margin-top:20px">Random Experiments</p>
+   
+  </div>
+  <p class="bignum">1</p>
+ </div>
+ <aside>Notes p.1: random experiments, sample spaces and events.</aside>
+</section>
+
+<section class="slide" data-p="1">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Random Experiments</p></div><h2>Random and sequential random experiments</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start">
+   <div>
+    <p class="lead"><span class="term">Random Experiments</span></p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px">
+     <div><p class="lead">(i) Coin toss</p><p class="lead" style="margin-left:30px">↳ Heads (H)</p><p class="lead" style="margin-left:30px">↳ Tails (T)</p></div>
+     <div><p class="lead">(ii) die roll (6-sided)</p><div class="M" style="font-size:48px;margin:14px 0 0 30px">\{1,2,3,4,5,6\}</div><p class="ann" style="margin:20px 0 0 30px">dice : plural of die</p></div>
+    </div>
+   </div>
+   <div class="f">
+    <p class="lead"><span class="term">Sequential Random Experiments:</span></p>
+    <p class="lead" style="margin-top:36px">1<sup>st</sup>: toss a coin, &nbsp;&nbsp;2<sup>nd</sup>: roll a die</p>
+    <div class="M" style="font-size:72px;margin:50px 0 0 30px">2\;\times\;6 = \R{12}</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.1.</aside>
+</section>
+
+<section class="slide" data-p="1">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Random Experiments</p></div><h2>Sample space of the coin–die experiment</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="align-items:center">
+  <div class="M" style="font-size:64px;margin:0">\underbrace{S}_{\B{\text{sample space}}}=\left\{\begin{array}{l}H1,\,H2,\,H3,\,H4,\,H5,\,H6,\\ T1,\,T2,\,T3,\,T4,\,T5,\,T6\end{array}\right\}</div>
+  <div class="result M f" style="font-size:72px;margin:60px 0 0">\underbrace{|S|}_{\B{\text{cardinality}}}=\R{12}</div>
+ </div>
+ <aside>Notes p.1.</aside>
+</section>
+
+<section class="slide tint" data-p="1">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Random Experiments</p></div><h2>Three coin tosses</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A fair coin is tossed three times and the sequence of faces is recorded.</p>
+   <p class="q on"><b>(a)</b> List the sample space <i>S</i> and find |<i>S</i>|.</p>
+   <p class="q"><b>(b)</b> List <i>E</i><sub>1</sub> = “exactly two heads” and <i>E</i><sub>2</sub> = “the first toss is heads”.</p>
+   <p class="q"><b>(c)</b> List <i>E</i><sub>1</sub> ∩ <i>E</i><sub>2</sub> and <i>E</i><sub>1</sub> ∪ <i>E</i><sub>2</sub>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">2\times 2\times 2=8\ \text{outcomes}</div><p class="ann" style="margin-top:6px">each toss has 2 faces; multiply, as for the coin–die experiment</p></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}S=\{&amp;HHH,HHT,HTH,HTT,\\ &amp;THH,THT,TTH,TTT\}\\ \longrightarrow\ &amp;\R{|S|=8}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="1">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Random Experiments</p></div><h2>Three coin tosses</h2><p class="st">Extra example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A fair coin is tossed three times and the sequence of faces is recorded.</p>
+   <p class="q"><b>(a)</b> List the sample space <i>S</i> and find |<i>S</i>|.</p>
+   <p class="q on"><b>(b)</b> List <i>E</i><sub>1</sub> = “exactly two heads” and <i>E</i><sub>2</sub> = “the first toss is heads”.</p>
+   <p class="q on"><b>(c)</b> List <i>E</i><sub>1</sub> ∩ <i>E</i><sub>2</sub> and <i>E</i><sub>1</sub> ∪ <i>E</i><sub>2</sub>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;\R{E_1=\{HHT,\,HTH,\,THH\}}\\ &amp;\R{E_2=\{HHH,\,HHT,\,HTH,\,HTT\}}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;\R{E_1\cap E_2=\{HHT,\,HTH\}}\\ &amp;\R{E_1\cup E_2=\{HHH,HHT,HTH,}\\ &amp;\R{\phantom{E_1\cup E_2=\{}HTT,THH\}}\end{aligned}</div><p class="ann" style="margin-top:6px">∩ keeps outcomes in both lists; ∪ keeps outcomes in either list</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide" data-p="1">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Random Experiments</p></div><h2>Finite and infinite sample spaces</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead">The <span class="term">sample space</span> <span class="m">S</span>, of an experiment</p>
+  <p class="lead" style="margin:12px 0 0 40px">↳ Set of all possible outcomes</p>
+  <p class="lead" style="margin:6px 0 0 40px">↳ Outcomes cannot occur simultaneously.</p>
+  <div class="f" style="display:grid;grid-template-columns:440px 440px 1fr;gap:32px;margin-top:44px;align-items:stretch">
+   <div class="card"><h3>Finite</h3><p class="lead" style="font-size:38px">rolling a 6-sided die</p><div class="M" style="font-size:46px;margin:14px 0 0">\{1,2,3,4,5,6\}</div><div class="M" style="font-size:46px;margin:10px 0 0">|S|=6</div></div>
+   <div class="card"><h3>Uncountably Infinite</h3><p class="lead" style="font-size:38px">Choose a real number between 1 and 2.</p><div class="M" style="font-size:46px;margin:14px 0 0">|S|\to\infty</div></div>
+   <div class="card"><h3>Countably Infinite</h3><p class="lead" style="font-size:38px">Continuously toss a coin until we observe the first “heads”.</p><div class="M" style="font-size:46px;margin:14px 0 0">\{H,\ TH,\ TTH,\ TTTH,\ \ldots\}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.1.</aside>
+</section>
+
+<section class="slide" data-p="2">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Random Experiments</p></div><h2>Events as subsets of the sample space</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 640px;gap:50px;align-items:center">
+   <div>
+    <p class="lead"><span class="term">Event:</span> is a subset of sample space <span class="m">S</span> (set of outcomes)</p>
+    <p class="ann" style="margin:36px 0 18px 40px">Rolling a 6-faced die</p>
+    <p class="lead f" style="margin-left:40px"><span class="m">E_1=\{</span> Outcome of die roll is 2 <span class="m">\}</span></p>
+    <p class="lead f" style="margin:14px 0 0 40px"><span class="m">E_2=\{</span> outcome of die roll is even <span class="m">\}</span></p>
+   </div>
+   <svg class="venn" style="flex:none" width="620" height="404" viewBox="0 0 460 300" aria-label="Sample space S of a die roll with outcomes 1 to 6; circle E1 around outcome 2; shaded oval E2 around outcomes 2, 4 and 6">
+  <rect class="o" x="20" y="20" width="360" height="260"/>
+  <text x="396" y="44">S</text>
+  <ellipse cx="280" cy="150" rx="58" ry="128" fill="#F6E3A1" stroke="#23264A" stroke-width="2.5"/>
+  <circle cx="290" cy="62" r="34" fill="none" stroke="#292E6F" stroke-width="3.5" stroke-dasharray="7 5"/>
+  <text x="330" y="50">E<tspan dy="7" style="font-size:24px">1</tspan></text><text x="176" y="58">E<tspan dy="7" style="font-size:24px">2</tspan></text>
+  <g style="fill:#23264A"><circle cx="80" cy="64" r="4"/><circle cx="280" cy="66" r="4"/><circle cx="100" cy="150" r="4"/><circle cx="284" cy="150" r="4"/><circle cx="150" cy="236" r="4"/><circle cx="270" cy="236" r="4"/></g>
+  <text x="90" y="72">1</text><text x="290" y="74">2</text><text x="110" y="158">3</text><text x="294" y="158">4</text><text x="160" y="244">5</text><text x="280" y="244">6</text>
+ </svg>
+  </div>
+ </div>
+ <aside>Notes p.2.</aside>
+</section>
+
+<section class="slide" data-p="2">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Random Experiments</p></div><h2>Certain events and null events</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:stretch">
+   <div class="card" style="padding:44px 48px"><h3 style="font-size:46px">Certain Event (Sure Event)</h3><p class="ann" style="font-size:40px;margin:10px 0 40px">→ always occurs</p><p class="lead" style="font-size:46px"><span class="m">E_3=\{</span> outcome of die roll is <span class="m">\le 6\}.</span></p></div>
+   <div class="card f" style="padding:44px 48px"><h3 style="font-size:46px">Null event</h3><p class="ann" style="font-size:40px;margin:10px 0 40px">→ never occurs</p><p class="lead" style="font-size:46px"><span class="m">E_4=\{</span> outcome of die roll is <span class="m">&gt;6\}.</span></p></div>
+  </div>
+ </div>
+ <aside>Notes p.2. Same die roll as the previous slide.</aside>
+</section>
+
+<section class="slide dark" data-p="2">
+ <div class="hd"><p class="eb" style="display:none">Review of Set Theory</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTERS 1–2 &nbsp;•&nbsp; Basic Concepts of Probability Theory</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 2</p>
+   <p class="op-t" style="margin-top:20px">Review of Set Theory</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Sets</span><span class="gv">Universal set</span><span class="gv">Set operations</span><span class="gv">Disjoint sets</span><span class="gv">Equality</span></div>
+  </div>
+  <p class="bignum">2</p>
+ </div>
+ <aside>Notes p.2–4: sets, the four set operations, disjoint sets and set equality.</aside>
+</section>
+
+<section class="slide" data-p="2">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Review of Set Theory</p></div><h2>Sets, elements and the universal set</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead"><span class="term">Set:</span> collection of objects <span class="m">(A,B,C,\ldots)</span></p>
+  <p class="lead f" style="margin-top:24px"><span class="term">Universal Set</span> <span class="m">(U)\equiv</span> Sample Space <span class="m">(S)</span></p>
+  <div class="f" style="display:flex;gap:120px;align-items:flex-start;margin-top:70px">
+   <div class="M" style="font-size:64px;margin:0">U=\{\underbrace{1,2}_{\B{\text{elements}}},3,4,5,6\}</div>
+   <div class="M" style="font-size:64px;margin:0">\{1\}\underbrace{\in}_{\B{\text{in}}} U\qquad \{2\}\in U</div>
+  </div>
+ </div>
+ <aside>Notes p.2.</aside>
+</section>
+
+<section class="slide" data-p="3">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Review of Set Theory</p></div><h2>Set operations: union and intersection</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:420px 1fr 380px;row-gap:30px;column-gap:40px;align-items:center">
+   <p class="lead"><span class="term">(1) Union:</span></p><p class="lead"><span class="m">A\cup B\longrightarrow A</span> OR <span class="m">B</span></p><svg class="venn" width="380" height="228" viewBox="0 0 200 120" aria-label="Venn diagram: A union B shaded"><text x="34" y="24">A</text><text x="152" y="24">B</text><circle class="rg" cx="75" cy="72" r="42"/><circle class="rg" cx="125" cy="72" r="42"/><circle class="o" cx="75" cy="72" r="42"/><circle class="o" cx="125" cy="72" r="42"/></svg>
+   <p class="lead f"><span class="term">(2) Intersection:</span></p><p class="lead f"><span class="m">A\cap B\longrightarrow A</span> AND <span class="m">B</span></p><div class="f"><svg class="venn" width="380" height="228" viewBox="0 0 200 120" aria-label="Venn diagram: A intersection B shaded"><defs><clipPath id="p1-in"><circle cx="75" cy="72" r="42"/></clipPath></defs><text x="34" y="24">A</text><text x="152" y="24">B</text><circle class="rg" cx="125" cy="72" r="42" clip-path="url(#p1-in)"/><circle class="o" cx="75" cy="72" r="42"/><circle class="o" cx="125" cy="72" r="42"/></svg></div>
+  </div>
+ </div>
+ <aside>Notes p.3.</aside>
+</section>
+
+<section class="slide" data-p="3">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Review of Set Theory</p></div><h2>Set operations: difference and complement</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:420px 1fr 380px;row-gap:30px;column-gap:40px;align-items:center">
+   <p class="lead"><span class="term">(3) Difference:</span></p><p class="lead"><span class="m">A\setminus B</span><br>Outcomes that are in <span class="m">A</span>, but not in <span class="m">B</span>.</p><svg class="venn" width="380" height="228" viewBox="0 0 200 120" aria-label="Venn diagram: A minus B shaded"><defs><mask id="p1-df"><rect width="200" height="120" fill="#fff"/><circle cx="125" cy="72" r="42" fill="#000"/></mask></defs><text x="34" y="24">A</text><text x="152" y="24">B</text><circle class="rg" cx="75" cy="72" r="42" mask="url(#p1-df)"/><circle class="o" cx="75" cy="72" r="42"/><circle class="o" cx="125" cy="72" r="42"/></svg>
+   <p class="lead f"><span class="term">(4) Complement:</span></p><p class="lead f"><span class="m">A^c\longrightarrow</span> “NOT IN” <span class="m">A</span></p><div class="f"><svg class="venn" width="380" height="228" viewBox="0 0 200 120" aria-label="Venn diagram: drawn in the notes for the complement: the part of B outside A shaded"><defs><mask id="p1-cp"><rect width="200" height="120" fill="#fff"/><circle cx="75" cy="72" r="42" fill="#000"/></mask></defs><text x="34" y="24">A</text><text x="152" y="24">B</text><circle class="rg" cx="125" cy="72" r="42" mask="url(#p1-cp)"/><circle class="o" cx="75" cy="72" r="42"/><circle class="o" cx="125" cy="72" r="42"/></svg></div>
+  </div>
+ </div>
+ <aside>Notes p.3.</aside>
+</section>
+
+<section class="slide" data-p="3–4">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Review of Set Theory</p></div><h2>Disjoint sets and set equality</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 420px;gap:40px 60px;align-items:center">
+   <div><p class="lead"><span class="term">(5) Mutually Exclusive (Disjoint):</span></p>
+    <p class="lead" style="margin:20px 0 0 40px">If <span class="m">A\cap B=\underbrace{\emptyset}_{\B{\text{empty set}}}</span>, &nbsp;<span class="m">A</span> and <span class="m">B</span> are disjoint</p></div>
+   <svg class="venn" width="400" height="240" viewBox="0 0 200 120" aria-label="Venn diagram: two disjoint circles A and B"><text x="20" y="24">A</text><text x="166" y="24">B</text><circle class="o" cx="55" cy="72" r="40"/><circle class="o" cx="145" cy="72" r="40"/></svg>
+   <div class="f" style="grid-column:1/3;margin-top:30px"><p class="lead"><span class="term">(6) Equality:</span></p>
+    <p class="lead" style="margin:20px 0 0 40px">If <span class="m">A\underbrace{\subset}_{\B{\text{subset}}}B</span> and <span class="m">B\underbrace{\subset}_{\B{\text{subset}}}A\;\Rightarrow\;A=B</span></p></div>
+  </div>
+ </div>
+ <aside>Notes p.3–4.</aside>
+</section>
+
+<section class="slide tint" data-p="3–4">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Review of Set Theory</p></div><h2>Set operations on small sets</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Let <i>U</i> = {1, 2, …, 10}, <i>A</i> = {1, 2, 3, 4, 5}, <i>B</i> = {2, 4, 6, 8, 10} and <i>C</i> = {7, 9}.</p>
+   <p class="q on"><b>(a)</b> Find <i>A</i> ∪ <i>B</i> and <i>A</i> ∩ <i>B</i>.</p>
+   <p class="q"><b>(b)</b> Find <i>A</i> \ <i>B</i>, <i>B</i> \ <i>A</i> and <i>A</i><sup>c</sup>.</p>
+   <p class="q"><b>(c)</b> Which of the pairs (<i>A</i>, <i>B</i>), (<i>A</i>, <i>C</i>), (<i>B</i>, <i>C</i>) are disjoint?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">\R{A\cup B=\{1,2,3,4,5,6,8,10\}}</div><p class="ann" style="margin-top:6px">union: in A OR in B</p></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">\R{A\cap B=\{2,4\}}</div><p class="ann" style="margin-top:6px">intersection: in A AND in B</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="3–4">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Review of Set Theory</p></div><h2>Set operations on small sets</h2><p class="st">Extra example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Let <i>U</i> = {1, 2, …, 10}, <i>A</i> = {1, 2, 3, 4, 5}, <i>B</i> = {2, 4, 6, 8, 10} and <i>C</i> = {7, 9}.</p>
+   <p class="q"><b>(a)</b> Find <i>A</i> ∪ <i>B</i> and <i>A</i> ∩ <i>B</i>.</p>
+   <p class="q on"><b>(b)</b> Find <i>A</i> \ <i>B</i>, <i>B</i> \ <i>A</i> and <i>A</i><sup>c</sup>.</p>
+   <p class="q on"><b>(c)</b> Which of the pairs (<i>A</i>, <i>B</i>), (<i>A</i>, <i>C</i>), (<i>B</i>, <i>C</i>) are disjoint?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;\R{A\setminus B=\{1,3,5\}},\quad \R{B\setminus A=\{6,8,10\}}\\ &amp;\R{A^c=\{6,7,8,9,10\}}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;A\cap B=\{2,4\}\ne\emptyset\\ &amp;A\cap C=\emptyset,\quad B\cap C=\emptyset\\ &amp;\longrightarrow\ \R{(A,C)\text{ and }(B,C)\text{ are disjoint}}\end{aligned}</div><p class="ann" style="margin-top:6px">(A, B) is not disjoint: 2 and 4 are in both</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="2–4">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Review of Set Theory</p></div><h2>Summary</h2><p class="st">Set operations</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+   <div class="card"><h3>Union and intersection</h3><div class="M" style="font-size:50px;margin:0">A\cup B\to A\text{ OR }B</div><div class="M" style="font-size:50px;margin:10px 0 0">A\cap B\to A\text{ AND }B</div></div>
+   <div class="card red"><h3>Difference and complement</h3><div class="M" style="font-size:50px;margin:0">A\setminus B</div><div class="M" style="font-size:50px;margin:10px 0 0">A^c\to\text{“NOT IN” }A</div></div>
+   <div class="card gold"><h3>Disjoint sets</h3><div class="M" style="font-size:50px;margin:0">A\cap B=\emptyset</div></div>
+   <div class="card"><h3>Equality</h3><div class="M" style="font-size:50px;margin:0">A\subset B,\ B\subset A\Rightarrow A=B</div></div>
+  </div>
+ </div>
+ <aside>Summary of the set-theory review.</aside>
+</section>
+
+<section class="slide dark" data-p="4">
+ <div class="hd"><p class="eb" style="display:none">Properties of the Set Operations</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTERS 1–2 &nbsp;•&nbsp; Basic Concepts of Probability Theory</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 3</p>
+   <p class="op-t" style="margin-top:20px">Properties of the Set Operations</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Commutativity</span><span class="gv">Associativity</span><span class="gv">Distributivity</span><span class="gv">De Morgan’s rule</span></div>
+  </div>
+  <p class="bignum">3</p>
+ </div>
+ <aside>Notes p.4: four properties of union and intersection.</aside>
+</section>
+
+<section class="slide" data-p="4">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Properties of the Set Operations</p></div><h2>Commutativity and associativity</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:560px 1fr;row-gap:70px;align-items:center">
+   <p class="lead"><span class="term">(1) Commutativity:</span></p><div><div class="M" style="font-size:60px;margin:0 0 14px">A\cup B=B\cup A</div><div class="M" style="font-size:60px;margin:0 0 14px">A\cap B=B\cap A</div></div>
+   <p class="lead f"><span class="term">(2) Associativity:</span></p><div class="f"><div class="M" style="font-size:60px;margin:0 0 14px">A\cup(B\cup C)=(A\cup B)\cup C</div><div class="M" style="font-size:60px;margin:0 0 14px">A\cap(B\cap C)=(A\cap B)\cap C</div></div>
+  </div>
+ </div>
+ <aside>Notes p.4.</aside>
+</section>
+
+<section class="slide" data-p="4">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Properties of the Set Operations</p></div><h2>Distributivity and De Morgan’s rule</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:560px 1fr;row-gap:70px;align-items:center">
+   <p class="lead"><span class="term">(3) Distributivity:</span></p><div><div class="M" style="font-size:60px;margin:0 0 14px">A\cup(B\cap C)=(A\cup B)\cap(A\cup C)</div><div class="M" style="font-size:60px;margin:0 0 14px">A\cap(B\cup C)=(A\cap B)\cup(A\cap C)</div></div>
+   <p class="lead f"><span class="term">(4) De Morgan’s Rule:</span></p><div class="f"><div class="M" style="font-size:60px;margin:0 0 14px">(A\cap B)^c=A^c\cup B^c</div><div class="M" style="font-size:60px;margin:0 0 14px">(A\cup B)^c=A^c\cap B^c</div></div>
+  </div>
+ </div>
+ <aside>Notes p.4.</aside>
+</section>
+
+<section class="slide" data-p="4">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Properties of the Set Operations</p></div><h2>De Morgan’s rule, first law</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">x\in(A\cup B)^c\iff x\notin A\cup B</div><p class="ann" style="margin-top:6px">definition of the complement</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\iff x\notin A\ \text{ and }\ x\notin B</div><p class="ann" style="margin-top:6px">x is in A ∪ B when it is in A OR in B, so it is in neither</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">\iff x\in A^c\ \text{ and }\ x\in B^c</div><p class="ann" style="margin-top:6px">definition of the complement, used twice</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">\iff x\in A^c\cap B^c\ \Longrightarrow\ \R{(A\cup B)^c=A^c\cap B^c}</div><p class="ann" style="margin-top:6px">definition of the intersection; each side is a subset of the other, so they are equal (6)</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="4">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Properties of the Set Operations</p></div><h2>De Morgan’s rule, second law</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead" style="font-size:40px">Use the first law, which is already shown.</p>
+   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">(A^c\cup B^c)^c=(A^c)^c\cap(B^c)^c</div><p class="ann" style="margin-top:6px">first law, with A<sup>c</sup> and B<sup>c</sup> in place of A and B</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">=A\cap B</div><p class="ann" style="margin-top:6px">(E<sup>c</sup>)<sup>c</sup> = E: taking the complement twice gives back the set</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">A^c\cup B^c=(A\cap B)^c\ \Longrightarrow\ \R{(A\cap B)^c=A^c\cup B^c}</div><p class="ann" style="margin-top:6px">take the complement of both sides of steps 1–2</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="4">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Properties of the Set Operations</p></div><h2>De Morgan’s rule on small sets</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Let <i>U</i> = {1, 2, …, 8}, <i>A</i> = {1, 2, 3, 4} and <i>B</i> = {3, 4, 5, 6}. Check both De Morgan laws by listing the sets.</p>
+   <p class="q on"><b>(a)</b> Find (<i>A</i> ∪ <i>B</i>)<sup>c</sup> and <i>A</i><sup>c</sup> ∩ <i>B</i><sup>c</sup>.</p>
+   <p class="q"><b>(b)</b> Find (<i>A</i> ∩ <i>B</i>)<sup>c</sup> and <i>A</i><sup>c</sup> ∪ <i>B</i><sup>c</sup>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;A\cup B=\{1,2,3,4,5,6\}\\ &amp;\longrightarrow\ (A\cup B)^c=\{7,8\}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;A^c=\{5,6,7,8\},\quad B^c=\{1,2,7,8\}\\ &amp;\longrightarrow\ A^c\cap B^c=\{7,8\}\ \R{=(A\cup B)^c}\end{aligned}</div><p class="ann" style="margin-top:6px">both sides list the same two elements</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="4">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Properties of the Set Operations</p></div><h2>De Morgan’s rule on small sets</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Let <i>U</i> = {1, 2, …, 8}, <i>A</i> = {1, 2, 3, 4} and <i>B</i> = {3, 4, 5, 6}. Check both De Morgan laws by listing the sets.</p>
+   <p class="q"><b>(a)</b> Find (<i>A</i> ∪ <i>B</i>)<sup>c</sup> and <i>A</i><sup>c</sup> ∩ <i>B</i><sup>c</sup>.</p>
+   <p class="q on"><b>(b)</b> Find (<i>A</i> ∩ <i>B</i>)<sup>c</sup> and <i>A</i><sup>c</sup> ∪ <i>B</i><sup>c</sup>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;A\cap B=\{3,4\}\\ &amp;\longrightarrow\ (A\cap B)^c=\{1,2,5,6,7,8\}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;A^c\cup B^c=\{5,6,7,8\}\cup\{1,2,7,8\}\\ &amp;\phantom{A^c\cup B^c}=\{1,2,5,6,7,8\}\ \R{=(A\cap B)^c}\end{aligned}</div><p class="ann" style="margin-top:6px">A<sup>c</sup> and B<sup>c</sup> from part (a)</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="4">
+ <div class="hd"><p class="eb" style="display:none">The Axioms of Probability</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTERS 1–2 &nbsp;•&nbsp; Basic Concepts of Probability Theory</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 4</p>
+   <p class="op-t" style="margin-top:20px">The Axioms of Probability</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Three axioms</span><span class="gv">Disjoint unions</span><span class="gv">Theorems</span><span class="gv">Equal-likely events</span><span class="gv">Urn example</span></div>
+  </div>
+  <p class="bignum">4</p>
+ </div>
+ <aside>Notes p.4–7: the axioms, what follows from them, and the urn example.</aside>
+</section>
+
+<section class="slide" data-p="4–5">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Three axioms of probability</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead">Let <span class="m">E</span> be a random experiment with the sample space, <span class="m">S</span>. The probability of <span class="m">E</span>, <span class="m">P(E)</span> satisfies the following axioms:</p>
+  <div style="display:grid;grid-template-columns:1fr 660px;gap:40px;align-items:center;margin-top:30px">
+   <div>
+    <div style="display:flex;gap:30px;align-items:baseline"><p class="lead"><b>(1)</b></p><div class="M" style="font-size:52px;margin:0">P(E)\ge 0</div><p class="ann">: non-negative</p></div>
+    <div class="f" style="display:flex;gap:30px;align-items:baseline;margin-top:16px"><p class="lead"><b>(2)</b></p><div class="M" style="font-size:52px;margin:0">P(S)=1</div></div>
+    <div class="f" style="margin-top:16px"><p class="lead"><b>(3)</b> If <span class="m">A\cap B=\emptyset</span> (disjoint sets)</p>
+     <div class="result M" style="font-size:48px;margin:18px 0 0 0;display:inline-block;padding:24px 40px">P(A\cup B)=P(A)+P(B)</div></div>
+   </div>
+   <div class="f">
+    <svg class="venn" style="display:block;margin:0 0 6px 60px" width="390" height="240" viewBox="0 0 260 160" aria-label="Venn diagram: two overlapping sets A and B"><text x="44" y="28">A</text><text x="200" y="28">B</text><circle class="o" cx="100" cy="90" r="56"/><circle class="o" cx="160" cy="90" r="56"/></svg>
+    <p class="lead">For any sets <span class="m">A</span> and <span class="m">B</span><br>(follows from the axioms)</p>
+    <div class="M" style="font-size:36px;margin:16px 0 0 0">P(A\cup B)=P(A)+P(B)-P(A\cap B)</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.4–5.</aside>
+</section>
+
+<section class="slide" data-p="5">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Extension to m disjoint sets</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead"><span class="term">Extension:</span>&nbsp; <span class="m">A=A_1\cup A_2\cup\cdots\cup A_m</span></p>
+  <div style="display:flex;gap:60px;align-items:flex-end;margin-top:30px">
+   <svg class="venn" style="flex:none" width="460" height="353" viewBox="0 0 300 230" aria-label="Four separate ovals A1, A2, A3 and A4 whose union is S">
+    <g fill="none" stroke="#23264A" stroke-width="2.5"><ellipse cx="60" cy="50" rx="46" ry="28"/><ellipse cx="170" cy="44" rx="46" ry="28"/><ellipse cx="80" cy="124" rx="46" ry="28"/><ellipse cx="195" cy="118" rx="46" ry="28"/></g>
+    <text x="44" y="59">A<tspan dy="7" style="font-size:22px">1</tspan></text><text x="154" y="53">A<tspan dy="7" style="font-size:22px">2</tspan></text><text x="64" y="133">A<tspan dy="7" style="font-size:22px">3</tspan></text><text x="179" y="127">A<tspan dy="7" style="font-size:22px">4</tspan></text>
+    <text x="0" y="210">S = A<tspan dy="7" style="font-size:22px">1</tspan><tspan dy="-7">∪A</tspan><tspan dy="7" style="font-size:22px">2</tspan><tspan dy="-7">∪A</tspan><tspan dy="7" style="font-size:22px">3</tspan><tspan dy="-7">∪A</tspan><tspan dy="7" style="font-size:22px">4</tspan></text>
+   </svg>
+   <svg class="venn" style="flex:none" width="1000" height="236" viewBox="0 0 720 170" aria-label="A drawn as a strip cut into blocks A1, A2, A3, dots, Am">
+    <text x="0" y="32" style="font-size:32px">A</text>
+    <path d="M40 40 H700 L688 150 H40 Z" fill="#F6E3A1" stroke="#23264A" stroke-width="2.5"/>
+    <g stroke="#23264A" stroke-width="2.5"><line x1="140" y1="40" x2="140" y2="150"/><line x1="240" y1="40" x2="240" y2="150"/><line x1="340" y1="40" x2="340" y2="150"/><line x1="580" y1="40" x2="580" y2="150"/></g>
+    <text x="66" y="108" style="font-size:32px">A<tspan dy="8" style="font-size:24px">1</tspan></text><text x="166" y="108" style="font-size:32px">A<tspan dy="8" style="font-size:24px">2</tspan></text><text x="266" y="108" style="font-size:32px">A<tspan dy="8" style="font-size:24px">3</tspan></text><text x="410" y="108" style="font-size:32px">- - - -</text><text x="606" y="108" style="font-size:32px">A<tspan dy="8" style="font-size:24px">m</tspan></text>
+   </svg>
+  </div>
+  <p class="lead f" style="margin:40px 0 0 520px">Assume that &nbsp;<span class="m">A_i\cap A_j=\emptyset\quad\forall\, i,j</span></p>
+ </div>
+ <aside>Notes p.5.</aside>
+</section>
+
+<section class="slide" data-p="5">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Probability of a disjoint union</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:420px 1fr;gap:40px;align-items:center">
+  <div class="M" style="font-size:54px;margin:0">A=\underbrace{\bigcup_{i=1}^{m}}_{\B{\text{big cup}}}A_i</div>
+  <div class="M f" style="font-size:48px;margin:0">\begin{aligned}P(A)&amp;=P\Big(\bigcup_{i=1}^{m}A_i\Big)=P(A_1\cup A_2\cup\cdots\cup A_m)\\ &amp;=P(A_1)+P(A_2)+\cdots+P(A_m)\end{aligned}</div>
+  </div>
+  <div class="f" style="display:flex;justify-content:center;margin-top:50px"><div class="result M" style="font-size:64px;margin:0">\R{P(A)=\displaystyle\sum_{i=1}^{m}P(A_i)}</div></div>
+ </div>
+ <aside>Notes p.5.</aside>
+</section>
+
+<section class="slide" data-p="5">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Extension to m disjoint sets</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">D_k=A_1\cup A_2\cup\cdots\cup A_k,\qquad k=1,\ldots,m</div><p class="ann" style="margin-top:6px">name the union of the first k sets</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">D_k\cap A_{k+1}=(A_1\cap A_{k+1})\cup\cdots\cup(A_k\cap A_{k+1})=\emptyset</div><p class="ann" style="margin-top:6px">distributivity, then A<sub>i</sub> ∩ A<sub>j</sub> = ∅ for i ≠ j</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">P(D_{k+1})=P(D_k\cup A_{k+1})=P(D_k)+P(A_{k+1})</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets (A ∩ B = ∅ ⇒ P(A ∪ B) = P(A) + P(B))</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">P(A)=P(D_m)=P(D_{m-1})+P(A_m)=\cdots=\R{P(A_1)+\cdots+P(A_m)}</div><p class="ann" style="margin-top:6px">apply step 3 for k = m−1, m−2, …, 1</p></div></div>
+ </div>
+ <aside>Derivation, added. Built from axiom 3 for two disjoint sets.</aside>
+</section>
+
+<section class="slide" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorems that follow from the axioms</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:340px 1fr;row-gap:34px;align-items:center">
+   <p class="lead" style="font:700 44px/1.2 Barlow,Arial,sans-serif;color:#292E6F">Theorem:</p><div class="M" style="font-size:56px;margin:0">P(A^c)=1-P(A)</div>
+   <p class="lead f" style="font:700 44px/1.2 Barlow,Arial,sans-serif;color:#292E6F">Theorem 2:</p><div class="M f" style="font-size:56px;margin:0">P(A)\le 1</div>
+   <p class="lead f" style="font:700 44px/1.2 Barlow,Arial,sans-serif;color:#292E6F">Theorem 3:</p><div class="M f" style="font-size:56px;margin:0">P(\emptyset)=0</div>
+   <p class="lead f" style="font:700 44px/1.2 Barlow,Arial,sans-serif;color:#292E6F">Theorem 4:</p><div class="M f" style="font-size:56px;margin:0">P(A\cup B)=P(A)+P(B)-P(A\cap B)</div>
+   <span class="f"></span><div class="M f" style="font-size:56px;margin:0 0 0 214px">\le P(A)+P(B)</div>
+  </div>
+ </div>
+ <aside>Notes p.6.</aside>
+</section>
+
+<section class="slide" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Complement rule</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">S=A\cup A^c</div><p class="ann" style="margin-top:6px">every outcome is either in A or not in A</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">A\cap A^c=\emptyset</div><p class="ann" style="margin-top:6px">definition of the complement: no outcome is in both</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(S)=P(A)+P(A^c)</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets (steps 1–2)</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">1=P(A)+P(A^c)\ \Longrightarrow\ \R{P(A^c)=1-P(A)}</div><p class="ann" style="margin-top:6px">axiom 2: P(S) = 1</p></div></div>
+ </div>
+ <aside>Derivation, added. Uses only axioms 2 and 3.</aside>
+</section>
+
+<section class="slide" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorem 2: P(A) ≤ 1</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(A)=1-P(A^c)</div><p class="ann" style="margin-top:6px">complement rule</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">P(A^c)\ge 0</div><p class="ann" style="margin-top:6px">axiom 1, applied to the event A<sup>c</sup></p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(A)=1-\underbrace{P(A^c)}_{\ge 0}\le 1\ \Longrightarrow\ \R{P(A)\le 1}</div><p class="ann" style="margin-top:6px">subtracting a non-negative number from 1 gives at most 1</p></div></div>
+  <div style="margin-top:40px"><div class="tbox green f"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Light bulb icon"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p>Worth keeping</p></div><div class="tbody"><p>With axiom 1: <span class="m">0\le P(A)\le 1</span> for every event <span class="m">A</span>.</p></div></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorem 3: P(∅) = 0</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead" style="font-size:40px">The null event never occurs; the axioms give it probability zero.</p>
+   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">\emptyset=S^c</div><p class="ann" style="margin-top:6px">S holds every outcome, so no outcome lies outside it</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">P(\emptyset)=P(S^c)=1-P(S)</div><p class="ann" style="margin-top:6px">complement rule with A = S</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">=1-1=\R{0}</div><p class="ann" style="margin-top:6px">axiom 2: P(S) = 1</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorem 4: union of two events</h2><p class="st">Derivation · part 1</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 470px;gap:50px;align-items:center">
+  <div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">A\cup B=A\cup(A^c\cap B),\quad A\cap(A^c\cap B)=\emptyset</div><p class="ann" style="margin-top:6px">split A ∪ B into A and the shaded part of B outside A</p></div></div>
+   <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">P(A\cup B)=P(A)+P(A^c\cap B)</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets</p></div></div>
+   <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">B=(A\cap B)\cup(A^c\cap B),\quad\text{disjoint}</div><p class="ann" style="margin-top:6px">split B into the part inside A and the part outside A</p></div></div>
+   <div class="nstep f" style="margin-top:28px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">P(A^c\cap B)=P(B)-P(A\cap B)</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets on step 3, then move P(A ∩ B) across</p></div></div>
+  </div>
+  <svg class="venn" width="470" height="320" viewBox="0 0 260 177" aria-label="Venn diagram: A and B overlap; the part of B outside A, A complement intersect B, is shaded"><defs><mask id="x1-acb"><rect width="260" height="177" fill="#fff"/><circle cx="100" cy="95" r="56" fill="#000"/></mask></defs><circle class="rg" cx="160" cy="95" r="56" mask="url(#x1-acb)"/><circle class="o" cx="100" cy="95" r="56"/><circle class="o" cx="160" cy="95" r="56"/><text x="40" y="30">A</text><text x="206" y="30">B</text><text x="166" y="172" style="font-size:19px">A<tspan dy="-8" style="font-size:16px">c</tspan><tspan dy="8"> ∩ B</tspan></text></svg>
+  </div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorem 4: union of two events</h2><p class="st">Derivation · part 2</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:36px"><span class="n">5</span><div><div class="M" style="font-size:46px;margin:0">P(A\cup B)=P(A)+P(B)-P(A\cap B)</div><p class="ann" style="margin-top:6px">put step 4 into step 2</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0">P(A\cap B)\ge 0</div><p class="ann" style="margin-top:6px">axiom 1</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">7</span><div><div class="M" style="font-size:46px;margin:0">\R{P(A\cup B)\le P(A)+P(B)}</div><p class="ann" style="margin-top:6px">dropping the term −P(A ∩ B) ≤ 0 cannot make the right side smaller</p></div></div>
+  <div style="margin-top:40px"><div class="tbox green f"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Light bulb icon"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p>Worth keeping</p></div><div class="tbody"><p>If <span class="m">A\cap B=\emptyset</span>, step 5 gives back axiom 3: <span class="m">P(A\cup B)=P(A)+P(B)</span>.</p></div></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Two courses</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">In a department, 50% of the students take Signals (event <i>A</i>), 40% take Circuits (event <i>B</i>) and 15% take both. One student is picked at random. Find</p>
+   <p class="q on"><b>(a)</b> <i>P</i>(<i>A</i> ∪ <i>B</i>) and <i>P</i>(<i>A</i><sup>c</sup>);</p>
+   <p class="q on"><b>(b)</b> <i>P</i>(<i>A</i><sup>c</sup> ∩ <i>B</i>), Circuits only;</p>
+   <p class="q"><b>(c)</b> <i>P</i>(<i>A</i> ∩ <i>B</i><sup>c</sup>), Signals only;</p>
+   <p class="q"><b>(d)</b> the probability of neither course;</p>
+   <p class="q"><b>(e)</b> the probability of exactly one course.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}P(A\cup B)&amp;=0.5+0.4-0.15=\R{0.75}\\ P(A^c)&amp;=1-0.5=\R{0.5}\end{aligned}</div><p class="ann" style="margin-top:6px">Theorem 4, then the complement rule</p></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;B=(A\cap B)\cup(A^c\cap B),\ \text{disjoint}\\ &amp;P(A^c\cap B)=0.4-0.15=\R{0.25}\end{aligned}</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Two courses</h2><p class="st">Extra example · parts (c) and (d)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">In a department, 50% of the students take Signals (event <i>A</i>), 40% take Circuits (event <i>B</i>) and 15% take both. One student is picked at random. Find</p>
+   <p class="q"><b>(a)</b> <i>P</i>(<i>A</i> ∪ <i>B</i>) and <i>P</i>(<i>A</i><sup>c</sup>);</p>
+   <p class="q"><b>(b)</b> <i>P</i>(<i>A</i><sup>c</sup> ∩ <i>B</i>), Circuits only;</p>
+   <p class="q on"><b>(c)</b> <i>P</i>(<i>A</i> ∩ <i>B</i><sup>c</sup>), Signals only;</p>
+   <p class="q on"><b>(d)</b> the probability of neither course;</p>
+   <p class="q"><b>(e)</b> the probability of exactly one course.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c), (d)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;A=(A\cap B)\cup(A\cap B^c),\ \text{disjoint}\\ &amp;P(A\cap B^c)=0.5-0.15=\R{0.35}\end{aligned}</div><p class="ann" style="margin-top:6px">same split as part (b), now for A</p></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}P(A^c\cap B^c)&amp;=P\big((A\cup B)^c\big)\\ &amp;=1-0.75=\R{0.25}\end{aligned}</div><p class="ann" style="margin-top:6px">De Morgan’s rule, then the complement rule</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Two courses</h2><p class="st">Extra example · part (e)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">In a department, 50% of the students take Signals (event <i>A</i>), 40% take Circuits (event <i>B</i>) and 15% take both. One student is picked at random. Find</p>
+   <p class="q"><b>(a)</b> <i>P</i>(<i>A</i> ∪ <i>B</i>) and <i>P</i>(<i>A</i><sup>c</sup>);</p>
+   <p class="q"><b>(b)</b> <i>P</i>(<i>A</i><sup>c</sup> ∩ <i>B</i>), Circuits only;</p>
+   <p class="q"><b>(c)</b> <i>P</i>(<i>A</i> ∩ <i>B</i><sup>c</sup>), Signals only;</p>
+   <p class="q"><b>(d)</b> the probability of neither course;</p>
+   <p class="q on"><b>(e)</b> the probability of exactly one course.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (e)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">5</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;P(A\cap B^c)+P(A^c\cap B)\\ &amp;=0.35+0.25=\R{0.6}\end{aligned}</div><p class="ann" style="margin-top:6px">“exactly one” is the union of two disjoint events</p></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">6</span><div><div class="M" style="font-size:48px;margin:0">0.35+0.15+0.25+0.25=1</div><p class="ann" style="margin-top:6px">check: the four regions of the Venn diagram cover S</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Subset rule and equal-likely events</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:600px 1fr;gap:60px;align-items:center">
+   <div>
+    <p class="lead">If <span class="m">A\subset B\qquad P(A)\le P(B)</span></p>
+    <svg class="venn" style="display:block;margin:30px 0 0 60px" width="480" height="320" viewBox="0 0 300 200" aria-label="Small circle A drawn inside a larger oval B"><ellipse cx="140" cy="110" rx="120" ry="80" fill="none" stroke="#23264A" stroke-width="2.5"/><text x="250" y="38">B</text><circle cx="100" cy="120" r="30" fill="#F6E3A1" stroke="#23264A" stroke-width="2.5"/><text x="90" y="78">A</text></svg>
+   </div>
+   <div class="f">
+    <p class="lead"><span class="term">Equal-likely Events</span></p>
+    <p class="lead" style="margin-top:24px">If the sample space of an experiment has <span class="m">n</span> elements</p>
+    <div class="M" style="font-size:52px;margin:20px 0 0 40px">S=\{s_1,s_2,\ldots,s_n\}</div>
+    <div class="result M" style="font-size:50px;margin:30px 0 0;display:inline-block;padding:24px 40px">P(s_1)=P(s_2)=\cdots=P(s_n)=\dfrac{1}{n}</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.6.</aside>
+</section>
+
+<section class="slide" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Subset rule</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">A\subset B\ \Longrightarrow\ B=A\cup(A^c\cap B)</div><p class="ann" style="margin-top:6px">B is A plus the part of B outside A</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">A\cap(A^c\cap B)=\emptyset</div><p class="ann" style="margin-top:6px">no outcome is in both A and A<sup>c</sup></p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(B)=P(A)+P(A^c\cap B)</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">P(A^c\cap B)\ge 0\ \Longrightarrow\ \R{P(A)\le P(B)}</div><p class="ann" style="margin-top:6px">axiom 1</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="6">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Equal-likely outcomes</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">S=\{s_1\}\cup\{s_2\}\cup\cdots\cup\{s_n\},\quad\text{disjoint}</div><p class="ann" style="margin-top:6px">two different single outcomes share no element</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">1=P(S)=P(s_1)+P(s_2)+\cdots+P(s_n)</div><p class="ann" style="margin-top:6px">axiom 2, then the extension to m disjoint sets with m = n</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(s_i)=p\ \text{ for all } i\ \Longrightarrow\ 1=np\ \Longrightarrow\ \R{p=\dfrac{1}{n}}</div><p class="ann" style="margin-top:6px">equal-likely: every outcome has the same probability p</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">P(A)=|A|\cdot\dfrac{1}{n}=\R{\dfrac{|A|}{|S|}}</div><p class="ann" style="margin-top:6px">extension again, over the |A| outcomes in A; used in the urn example</p></div></div>
+ </div>
+ <aside>Derivation, added. The last line is the rule the urn example uses.</aside>
+</section>
+
+<section class="slide tint" data-p="7">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Urn draw</h2><p class="st">Example · sample space and event A</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">An urn holds 10 identical balls numbered 0, 1, …, 9. One ball is drawn and its number is noted. Find the probabilities of</p>
+   <p class="q on"><b><i>A</i></b> = “the number is odd”,</p>
+   <p class="q"><b><i>B</i></b> = “the number is a multiple of 3” <span style="color:#E9B824">excluding 0.</span></p>
+   <p class="q"><b><i>C</i></b> = “the number is <span class="hlg">less than 5</span>”,</p>
+   <p class="q">and of <i>A</i> ∪ <i>B</i> and <i>A</i> ∪ <i>B</i> ∪ <i>C</i>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div class="M" style="font-size:48px;margin:0">\begin{aligned}&S=\{0,1,2,3,4,5,6,7,8,9\}\\ &\longrightarrow |S|=10\end{aligned}</div></div><div class="nstep f" style="margin-top:40px"><span class="n">2</span><div class="M" style="font-size:48px;margin:0">\begin{aligned}&A=\{1,3,5,7,9\}\longrightarrow|A|=5\\ &\longrightarrow P(A)=\dfrac{|A|}{|S|}=\dfrac{5}{10}=\R{\dfrac{1}{2}}\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.7.</aside>
+</section>
+
+<section class="slide tint" data-p="7">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Urn draw</h2><p class="st">Example · events B and C</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">An urn holds 10 identical balls numbered 0, 1, …, 9. One ball is drawn and its number is noted. Find the probabilities of</p>
+   <p class="q"><b><i>A</i></b> = “the number is odd”,</p>
+   <p class="q on"><b><i>B</i></b> = “the number is a multiple of 3” <span style="color:#E9B824">excluding 0.</span></p>
+   <p class="q on"><b><i>C</i></b> = “the number is <span class="hlg">less than 5</span>”,</p>
+   <p class="q">and of <i>A</i> ∪ <i>B</i> and <i>A</i> ∪ <i>B</i> ∪ <i>C</i>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div class="M" style="font-size:48px;margin:0">\begin{aligned}&B=\{3,6,9\}\longrightarrow|B|=3\\ &\longrightarrow \R{P(B)=3/10}\end{aligned}</div></div><div class="nstep f" style="margin-top:40px"><span class="n">4</span><div class="M" style="font-size:48px;margin:0">\begin{aligned}&C=\{0,1,2,3,4\}\longrightarrow|C|=5\\ &\longrightarrow \R{P(C)=5/10}\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.7.</aside>
+</section>
+
+<section class="slide tint" data-p="7">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Urn draw</h2><p class="st">Example · A ∪ B and A ∩ B</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">An urn holds 10 identical balls numbered 0, 1, …, 9. One ball is drawn and its number is noted. Find the probabilities of</p>
+   <p class="q"><b><i>A</i></b> = “the number is odd”,</p>
+   <p class="q"><b><i>B</i></b> = “the number is a multiple of 3” <span style="color:#E9B824">excluding 0.</span></p>
+   <p class="q"><b><i>C</i></b> = “the number is <span class="hlg">less than 5</span>”,</p>
+   <p class="q on">and of <i>A</i> ∪ <i>B</i> and <i>A</i> ∪ <i>B</i> ∪ <i>C</i>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">5</span><div class="M" style="font-size:48px;margin:0">\begin{aligned}&A\cup B=\{1,3,5,6,7,9\}\\ &\Longrightarrow|A\cup B|=6\\ &\longrightarrow \R{P(A\cup B)=6/10}\end{aligned}</div></div><div class="nstep f" style="margin-top:40px"><span class="n">6</span><div class="M" style="font-size:48px;margin:0">\begin{aligned}&A\cap B=\{3,9\}\longrightarrow|A\cap B|=2\\ &\longrightarrow \R{P(A\cap B)=2/10}\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.7.</aside>
+</section>
+
+<section class="slide tint" data-p="7">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Urn draw</h2><p class="st">Example · A ∪ B ∪ C and A ∩ B ∩ C</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">An urn holds 10 identical balls numbered 0, 1, …, 9. One ball is drawn and its number is noted. Find the probabilities of</p>
+   <p class="q"><b><i>A</i></b> = “the number is odd”,</p>
+   <p class="q"><b><i>B</i></b> = “the number is a multiple of 3” <span style="color:#E9B824">excluding 0.</span></p>
+   <p class="q"><b><i>C</i></b> = “the number is <span class="hlg">less than 5</span>”,</p>
+   <p class="q on">and of <i>A</i> ∪ <i>B</i> and <i>A</i> ∪ <i>B</i> ∪ <i>C</i>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">7</span><div class="M" style="font-size:48px;margin:0">\begin{aligned}&A\cup B\cup C=\{0,1,2,3,4,5,6,7,9\}\\ &\longrightarrow|A\cup B\cup C|=9\\ &\longrightarrow \R{P(A\cup B\cup C)=0.9}\end{aligned}</div></div><div class="nstep f" style="margin-top:40px"><span class="n">8</span><div class="M" style="font-size:48px;margin:0">\begin{aligned}&A\cap B\cap C=\{3\}\\ &\longrightarrow|A\cap B\cap C|=1\\ &\longrightarrow \R{P(A\cap B\cap C)=0.1}\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.7.</aside>
+</section>
+
+<section class="slide dark" data-p="4–7">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Summary</h2><p class="st">Axioms and their consequences</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+   <div class="card"><h3>Axioms (1) and (2)</h3><div class="M" style="font-size:52px;margin:0">P(E)\ge 0,\qquad P(S)=1</div></div>
+   <div class="card red"><h3>Axiom (3)</h3><div class="M" style="font-size:48px;margin:0">\begin{aligned}P(A\cup B)&amp;=P(A)+P(B)\\ &amp;\quad-P(A\cap B)\end{aligned}</div></div>
+   <div class="card gold"><h3>Disjoint union</h3><div class="M" style="font-size:52px;margin:0">P(A)=\sum_{i=1}^{m}P(A_i)</div></div>
+   <div class="card"><h3>Complement, equal-likely</h3><div class="M" style="font-size:50px;margin:0">P(A^c)=1-P(A)</div><div class="M" style="font-size:50px;margin:10px 0 0">P(s_i)=\dfrac{1}{n}</div></div>
+  </div>
+ </div>
+ <aside>Summary of the axioms section.</aside>
+</section>
+
+<section class="slide dark" data-p="7">
+ <div class="hd"><p class="eb" style="display:none">Counting Methods</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTERS 1–2 &nbsp;•&nbsp; Basic Concepts of Probability Theory</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 5</p>
+   <p class="op-t" style="margin-top:20px">Counting Methods</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Permutation</span><span class="gv">Combination</span><span class="gv">Standard 52-card deck</span><span class="gv">Poker hands</span></div>
+  </div>
+  <p class="bignum">5</p>
+ </div>
+ <aside>Notes p.7 onward: permutation, combination, then the poker-hand examples.</aside>
+</section>
+
+<section class="slide" data-p="7">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Permutation of n distinct objects</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:820px 1fr;gap:50px;align-items:center">
+   <div>
+    <p class="lead"><span class="term">Permutation:</span> <span class="m">n</span> distinct objects, how many ways can we arrange them?</p>
+    <p class="lead f" style="margin-top:50px">3 objects &nbsp;&nbsp;<span class="m">O_1\quad O_2\quad O_3</span></p>
+    <div class="M f" style="font-size:72px;margin-top:30px">3! = \underline{3}\times\underline{2}\times\underline{1} = 6</div>
+   </div>
+   <div class="f">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px 24px">
+     <div class="tile M" style="font-size:58px;margin:0">O_1\;O_2\;O_3</div><div class="tile M" style="font-size:58px;margin:0">O_1\;O_3\;O_2</div><div class="tile M" style="font-size:58px;margin:0">O_2\;O_1\;O_3</div><div class="tile M" style="font-size:58px;margin:0">O_2\;O_3\;O_1</div><div class="tile M" style="font-size:58px;margin:0">O_3\;O_1\;O_2</div><div class="tile M" style="font-size:58px;margin:0">O_3\;O_2\;O_1</div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.7. Three objects give six orders.</aside>
+</section>

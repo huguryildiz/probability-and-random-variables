@@ -1,0 +1,416 @@
+<section class="slide cover" data-p="">
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="cv-eb">EE 304 &nbsp;•&nbsp; Probability and Random Variables</p>
+   <svg width="200" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 52px"><rect width="200" height="8" fill="#C8102E"/></svg>
+   <p class="cv-ch">CHAPTER 5</p>
+   <p class="cv-t" style="margin-top:18px">Multiple<br>Random Variables</p>
+  </div>
+  <p class="bignum">5</p>
+ </div>
+ <div class="cv-band"><p><b>Lecture Notes</b> &nbsp;·&nbsp; following Yates &amp; Goodman, Chapter 5</p></div>
+ <aside>Cover of the Chapter 5 deck.</aside>
+</section>
+
+<section class="slide" data-p="">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Contents</p></div><h2>What this chapter covers</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="toc" style="display:grid;grid-template-columns:1fr 1fr;gap:0 80px">
+   <div><p><b>1</b>Joint CDF</p><p><b>2</b>Joint PMF</p><p><b>3</b>Joint CDF and PDF of Continuous RVs</p><p><b>4</b>Marginal PDFs</p></div>
+   <div><p><b>5</b>Independent RVs</p><p><b>6</b>Expected Value of a Function of Two RVs</p><p><b>7</b>Covariance, Correlation and Independence</p></div>
+  </div>
+ </div>
+ <aside>Sections of Chapter 5, in the order of the notes.</aside>
+</section>
+
+<section class="slide dark" data-p="76">
+ <div class="hd"><p class="eb" style="display:none">Joint CDF</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 5 &nbsp;•&nbsp; Multiple Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 1</p>
+   <p class="op-t" style="margin-top:20px">Joint CDF</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Definition</span><span class="gv">Marginal CDFs</span><span class="gv">Limits</span><span class="gv">Monotonicity</span></div>
+  </div>
+  <p class="bignum">1</p>
+ </div>
+ <aside>Notes p.76–77: the joint CDF of two random variables and its seven properties.</aside>
+</section>
+
+<section class="slide" data-p="76">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF</p></div><h2>Joint cumulative distribution function</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:1fr 620px;gap:50px;align-items:center">
+   <div>
+    <p class="lead">For two random variables, <span class="m">X</span> and <span class="m">Y</span>,</p>
+    <div class="result M" style="font-size:52px;margin:36px 0 0">F_{X,Y}(x,y)=P(X\le x\;\cap\;Y\le y)</div>
+    <div class="M f" style="font-size:52px;margin:0;margin:24px 0 0 30px">\phantom{F_{X,Y}(x,y)}=P(X\le x\;\underbrace{,}_{\B{=\,\cap}}\;Y\le y)</div>
+   </div>
+   <div class="f">
+    <p class="ann" style="text-align:center;margin-bottom:8px"><span class="m">\{X\le x,\ Y\le y\}</span></p>
+    <svg width="620" height="420" viewBox="0 0 620 420" aria-label="Plane with the region X at most x and Y at most y shaded, below and left of the point (x, y)" style="flex:none;"><defs><marker id="c5a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23264A"/></marker></defs><rect x="40.0" y="133.40909090909093" width="346.66666666666663" height="246.59090909090907" fill="#D5D9E6"/><path d="M40.0 133.40909090909093H386.66666666666663V380.0" fill="none" stroke="#23264A" stroke-width="2.5" stroke-dasharray="10 7"/><line x1="30.0" y1="205.0" x2="580.0" y2="205.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5a1)"/><line x1="300.0" y1="390.0" x2="300.0" y2="10.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5a1)"/><text x="584.0" y="217.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >X</text><text x="288.0" y="16.0" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >Y</text><text x="394.7" y="245.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >x</text><text x="310.0" y="123.4" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >y</text></svg>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.76. The comma inside P( ) means “and” (intersection).</aside>
+</section>
+
+<section class="slide" data-p="76">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF</p></div><h2>Properties of the joint CDF</h2><p class="st">Properties (1) and (2)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:1fr 560px;gap:50px;align-items:center">
+   <div>
+    <p class="lead"><span class="term">Theorem:</span></p>
+    <p class="lead" style="margin:20px 0 0 30px">(1) &nbsp;<span class="m">0\le F_{X,Y}(x,y)\le 1</span></p>
+    <div class="f" style="margin:36px 0 0 30px"><p class="lead">(2)</p>
+    <div class="M" style="font-size:50px;margin:0;margin:6px 0 0 60px">\begin{aligned}F_X(x)&amp;=F_{X,Y}(x,\R{\infty})\\ &amp;=P(X\le x,\ Y&lt;\infty)\\ &amp;=P(X\le x)\end{aligned}</div></div>
+   </div>
+   <div class="f"><svg width="560" height="380" viewBox="0 0 560 380" aria-label="Plane with the half-plane X at most x shaded" style="flex:none;"><defs><marker id="c5a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23264A"/></marker></defs><rect x="40.0" y="30.0" width="306.66666666666663" height="310.0" fill="#D5D9E6"/><path d="M346.66666666666663 30.0V340.0" stroke="#23264A" stroke-width="2.5" stroke-dasharray="10 7"/><line x1="30.0" y1="185.0" x2="520.0" y2="185.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5a2)"/><line x1="270.0" y1="350.0" x2="270.0" y2="10.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5a2)"/><text x="524.0" y="197.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >X</text><text x="258.0" y="16.0" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >Y</text><text x="354.7" y="225.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >x</text></svg></div>
+  </div>
+ </div>
+ <aside>Notes p.76. Property (2): the marginal CDF of X.</aside>
+</section>
+
+<section class="slide" data-p="77">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF</p></div><h2>Properties of the joint CDF</h2><p class="st">Properties (3) and (4)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:1fr 560px;gap:50px;align-items:center">
+   <div>
+    <p class="lead">(3)</p>
+    <div class="M" style="font-size:50px;margin:0;margin:6px 0 0 60px">\begin{aligned}F_Y(y)&amp;=F_{X,Y}(\R{\infty},y)\\ &amp;=P(X&lt;\infty,\ Y\le y)\\ &amp;=P(Y\le y)\end{aligned}</div>
+    <div class="f" style="margin-top:40px"><p class="lead">(4)</p>
+    <div class="M" style="font-size:46px;margin:0;margin:6px 0 0 60px">F_{X,Y}(\infty,\infty)=P(X&lt;\infty,\ Y&lt;\infty)=1</div></div>
+   </div>
+   <div><svg width="560" height="380" viewBox="0 0 560 380" aria-label="Plane with the half-plane Y at most y shaded" style="flex:none;"><defs><marker id="c5a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23264A"/></marker></defs><rect x="40.0" y="121.59090909090912" width="460.0" height="218.40909090909088" fill="#D5D9E6"/><path d="M40.0 121.59090909090912H500.0" stroke="#23264A" stroke-width="2.5" stroke-dasharray="10 7"/><line x1="30.0" y1="185.0" x2="520.0" y2="185.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5a3)"/><line x1="270.0" y1="350.0" x2="270.0" y2="10.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5a3)"/><text x="524.0" y="197.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >X</text><text x="258.0" y="16.0" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >Y</text><text x="280.0" y="111.6" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >y</text></svg></div>
+  </div>
+ </div>
+ <aside>Notes p.77. Property (3): the marginal CDF of Y.</aside>
+</section>
+
+<section class="slide" data-p="77">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF</p></div><h2>Properties of the joint CDF</h2><p class="st">Properties (5), (6) and (7)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:1fr 640px;gap:40px;align-items:center">
+   <div>
+    <p class="lead">(5)</p>
+    <div class="M" style="font-size:44px;margin:0;margin:4px 0 0 40px">F_{X,Y}(x,-\infty)=P(X\le x\underbrace{,}_{\R{\text{and}}}\,Y&lt;-\infty)=0</div>
+    <p class="lead" style="margin-top:28px">(6)</p>
+    <div class="M" style="font-size:44px;margin:0;margin:4px 0 0 40px">F_{X,Y}(-\infty,y)=P(X&lt;-\infty,\ Y\le y)=0</div>
+    <div class="f" style="margin-top:28px"><p class="lead">(7) &nbsp;If <span class="m">x_1\le x_2</span> and <span class="m">y_1\le y_2</span></p>
+    <div class="M" style="font-size:46px;margin:0;margin:10px 0 0 40px">\B{F_{X,Y}(x_1,y_1)}\;\R{\le}\;\B{F_{X,Y}(x_2,y_2)}</div></div>
+   </div>
+   <div class="f"><svg width="640" height="400" viewBox="0 0 640 400" aria-label="Two nested quadrants: the green quadrant of (x1, y1) lies inside the yellow quadrant of (x2, y2)" style="flex:none;"><defs><marker id="c5a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23264A"/></marker></defs><rect x="30.0" y="85.0" width="470.00000000000006" height="275.0" fill="#FFF1A6" stroke="#C8102E" stroke-width="3"/><rect x="30.0" y="163.57142857142858" width="350.0" height="196.42857142857142" fill="#BFE3C6" stroke="#1F5FBF" stroke-width="3"/><line x1="20.0" y1="234.3" x2="600.0" y2="234.3" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5a4)"/><line x1="280.0" y1="370.0" x2="280.0" y2="10.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5a4)"/><text x="604.0" y="246.3" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >X</text><text x="268.0" y="16.0" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:40px;font-weight:400;font-style:italic;fill:#23264A" >Y</text><text x="386.0" y="266.3" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:38px;font-weight:400;font-style:italic;fill:#23264A" >x₁</text><text x="506.0" y="266.3" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:38px;font-weight:400;font-style:italic;fill:#23264A" >x₂</text><text x="272.0" y="195.6" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:38px;font-weight:400;font-style:italic;fill:#23264A" >y₁</text><text x="272.0" y="117.0" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:38px;font-weight:400;font-style:italic;fill:#23264A" >y₂</text></svg></div>
+  </div>
+ </div>
+ <aside>Notes p.77. In (7) the green quadrant of (x1, y1) lies inside the yellow quadrant of (x2, y2).</aside>
+</section>
+
+<section class="slide" data-p="77">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF</p></div><h2>Properties (2)–(7) of the joint CDF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0;">\{Y&lt;\infty\}=S\ \Rightarrow\ F_{X,Y}(x,\infty)=P(\{X\le x\}\cap S)=\R{F_X(x)}</div><p class="ann" style="margin-top:6px">every outcome has a finite Y; intersecting with S changes nothing (property 2; property 3 is the same with X and Y swapped)</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">F_{X,Y}(\infty,\infty)=P(S)=\R{1}</div><p class="ann" style="margin-top:6px">both events hold for every outcome; axiom 2: P(S) = 1 (property 4)</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0;">\{Y&lt;-\infty\}=\emptyset\ \Rightarrow\ F_{X,Y}(x,-\infty)=P(\emptyset)=\R{0}</div><p class="ann" style="margin-top:6px">no outcome has Y below −∞ (property 5; property 6 the same way)</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}&amp;A=\{X\le x_1,Y\le y_1\}\subset B=\{X\le x_2,Y\le y_2\}\\ &amp;\Rightarrow\ P(B)=P(A)+\underbrace{P(B\setminus A)}_{\B{\ge 0}}\ \R{\ge P(A)}\end{aligned}</div><p class="ann" style="margin-top:6px">A and B∖A are disjoint, so axiom 3 adds them; axiom 1 makes P(B∖A) ≥ 0 (property 7)</p></div></div>
+
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="77">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF</p></div><h2>Marginals and a probability from a joint CDF</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint CDF <i>F</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = (1 − <i>e</i><sup>−<i>x</i></sup>)(1 − <i>e</i><sup>−2<i>y</i></sup>) for <i>x</i> ≥ 0, <i>y</i> ≥ 0, and 0 otherwise.</p>
+   <p class="q on"><b>(a)</b> Find the marginal CDFs <i>F</i><sub><i>X</i></sub>(<i>x</i>) and <i>F</i><sub><i>Y</i></sub>(<i>y</i>).</p>
+   <p class="q on"><b>(b)</b> Find <i>P</i>(<i>X</i> ≤ 1, <i>Y</i> ≤ 0.5).</p>
+   <p class="q"><b>(c)</b> Find <i>P</i>(1 &lt; <i>X</i> ≤ 2, <i>Y</i> ≤ 0.5).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}F_X(x)&amp;=F_{X,Y}(x,\infty)=(1-e^{-x})(1-0)\\ &amp;=\R{1-e^{-x}},\ \ x\ge 0\end{aligned}</div><p class="ann" style="margin-top:6px">property (2): put y = ∞; e<sup>−2y</sup> → 0</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">F_Y(y)=F_{X,Y}(\infty,y)=\R{1-e^{-2y}},\ y\ge 0</div><p class="ann" style="margin-top:6px">property (3): put x = ∞</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}P(X\le1,\,Y\le0.5)&amp;=F_{X,Y}(1,0.5)\\ &amp;=(1-e^{-1})^2\approx\R{0.3996}\end{aligned}</div><p class="ann" style="margin-top:6px">1 − e<sup>−1</sup> ≈ 0.6321 and 1 − e<sup>−2·0.5</sup> ≈ 0.6321</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="77">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF</p></div><h2>Marginals and a probability from a joint CDF</h2><p class="st">Extra example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint CDF <i>F</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = (1 − <i>e</i><sup>−<i>x</i></sup>)(1 − <i>e</i><sup>−2<i>y</i></sup>) for <i>x</i> ≥ 0, <i>y</i> ≥ 0, and 0 otherwise.</p>
+   <p class="q"><b>(a)</b> Find the marginal CDFs <i>F</i><sub><i>X</i></sub>(<i>x</i>) and <i>F</i><sub><i>Y</i></sub>(<i>y</i>).</p>
+   <p class="q"><b>(b)</b> Find <i>P</i>(<i>X</i> ≤ 1, <i>Y</i> ≤ 0.5).</p>
+   <p class="q on"><b>(c)</b> Find <i>P</i>(1 &lt; <i>X</i> ≤ 2, <i>Y</i> ≤ 0.5).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
+   <div class="nstep f"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}\{X\le2,Y\le0.5\}=\;&amp;\{X\le1,Y\le0.5\}\\ \cup\;&amp;\{1&lt;X\le2,Y\le0.5\}\end{aligned}</div><p class="ann" style="margin-top:6px">the two events on the right are disjoint</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}P(1&lt;X\le2,\,Y\le0.5)&amp;=F_{X,Y}(2,0.5)\\ &amp;\quad-F_{X,Y}(1,0.5)\end{aligned}</div><p class="ann" style="margin-top:6px">axiom 3, then move F(1, 0.5) to the other side</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;=(e^{-1}-e^{-2})(1-e^{-1})\\ &amp;\approx0.2325\times0.6321\approx\R{0.1470}\end{aligned}</div><p class="ann" style="margin-top:6px">(1 − e<sup>−2</sup>) − (1 − e<sup>−1</sup>) = e<sup>−1</sup> − e<sup>−2</sup></p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="77">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF</p></div><h2>Probability of a rectangle</h2><p class="st">Extra example · parts (a)–(c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">For two random variables, the joint CDF takes the values <i>F</i>(1, 1) = 0.30, <i>F</i>(1, 3) = 0.50, <i>F</i>(4, 1) = 0.60 and <i>F</i>(4, 3) = 0.90.</p>
+   <p class="q on"><b>(a)</b> Find <i>P</i>(<i>X</i> ≤ 4, 1 &lt; <i>Y</i> ≤ 3).</p>
+   <p class="q on"><b>(b)</b> Find <i>P</i>(1 &lt; <i>X</i> ≤ 4, 1 &lt; <i>Y</i> ≤ 3).</p>
+   <p class="q on"><b>(c)</b> Do the four values agree with property (7)?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b), (c)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}P(X\le4,\,1&lt;Y\le3)&amp;=F(4,3)-F(4,1)\\ &amp;=0.90-0.60=\R{0.30}\end{aligned}</div><p class="ann" style="margin-top:6px">split {X ≤ 4, Y ≤ 3} at Y = 1, as in the previous example</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}&amp;P(1&lt;X\le4,\,1&lt;Y\le3)\\ &amp;=F(4,3)-F(1,3)-F(4,1)+F(1,1)\\ &amp;=0.90-0.50-0.60+0.30=\R{0.10}\end{aligned}</div><p class="ann" style="margin-top:6px">remove the strip X ≤ 1 from (a): 0.30 − [F(1,3) − F(1,1)] = 0.30 − 0.20</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">0.30\le0.50\le0.90,\quad 0.30\le0.60\le0.90\ \ \R{\checkmark}</div><p class="ann" style="margin-top:6px">F never decreases when x or y grows</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="76–77">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF</p></div><h2>Summary</h2><p class="st">Definition, marginals and limits</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:32px">
+   <div class="card"><h3>Joint CDF</h3><div class="M" style="font-size:46px;margin:0;">F_{X,Y}(x,y)=P(X\le x,\ Y\le y)</div></div>
+   <div class="card red"><h3>Marginal CDFs</h3><div class="M" style="font-size:42px;margin:0;">\begin{aligned}F_X(x)&amp;=F_{X,Y}(x,\infty)\\ F_Y(y)&amp;=F_{X,Y}(\infty,y)\end{aligned}</div></div>
+   <div class="card gold"><h3>Limits</h3><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;F(\infty,\infty)=1\\ &amp;F(x,-\infty)=F(-\infty,y)=0\end{aligned}</div></div>
+   <div class="card"><h3>Monotone</h3><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;x_1\le x_2,\ y_1\le y_2\\ &amp;\Rightarrow F(x_1,y_1)\le F(x_2,y_2)\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Summary of the section “Joint CDF”.</aside>
+</section>
+
+<section class="slide dark" data-p="78">
+ <div class="hd"><p class="eb" style="display:none">Joint PMF</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 5 &nbsp;•&nbsp; Multiple Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 2</p>
+   <p class="op-t" style="margin-top:20px">Joint PMF</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Joint PMF</span><span class="gv">Marginal PMF</span><span class="gv">Tree diagram</span><span class="gv">2D plot</span></div>
+  </div>
+  <p class="bignum">2</p>
+ </div>
+ <aside>Notes p.78–80: the joint PMF of two discrete random variables and its marginal PMFs.</aside>
+</section>
+
+<section class="slide" data-p="78">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Joint probability mass function</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px 60px;align-items:center">
+   <div class="result M" style="font-size:44px;margin:0">p_{X,Y}(x,y)=P(X=x,\ Y=y)</div>
+   <div class="result M" style="font-size:44px;margin:0">\sum_{y}\sum_{x}p_{X,Y}(x,y)=1</div>
+  </div>
+  <p class="lead f" style="margin-top:46px"><span class="term">Marginal PMF:</span></p>
+  <div class="f" style="display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:20px">
+   <div class="tile M" style="font-size:50px;margin:0;">p_X(\underset{\R{\text{fixed}}}{x})=\sum_{y\in S_Y}p_{X,Y}(\underset{\R{\text{fixed}}}{x},y)</div>
+   <div class="tile M" style="font-size:50px;margin:0;">p_Y(\underset{\R{\text{fixed}}}{y})=\sum_{x\in S_X}p_{X,Y}(x,\underset{\R{\text{fixed}}}{y})</div>
+  </div>
+ </div>
+ <aside>Notes p.78.</aside>
+</section>
+
+<section class="slide" data-p="78">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Marginal PMF from the joint PMF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0;">\{X=x\}=\bigcup_{y\in S_Y}\{X=x,\ Y=y\}</div><p class="ann" style="margin-top:6px">every outcome with X = x has exactly one value of Y</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">\{X=x,Y=y_1\}\cap\{X=x,Y=y_2\}=\emptyset,\ \ y_1\ne y_2</div><p class="ann" style="margin-top:6px">Y cannot take two values at once: the pieces are disjoint</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0;">p_X(x)=P(X=x)=\R{\sum_{y\in S_Y}p_{X,Y}(x,y)}</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint events (p<sub>Y</sub> is the same with X and Y swapped)</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0;">\sum_{x}p_X(x)=\sum_{y}\sum_{x}p_{X,Y}(x,y)=1</div><p class="ann" style="margin-top:6px">the events {X = x} partition S, so their probabilities add to P(S) = 1</p></div></div>
+
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="78">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Two circuit tests</h2><p class="st">Example · tree diagram</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <p class="lead" style="font-size:32px;line-height:1.28"><b style="color:#C8102E">Example 5.3.</b> Test two integrated circuits one after the other. On each test, the possible outcomes are <i>a</i> (accept) and <i>r</i> (reject). Assume that all circuits <span class="hlg">are acceptable with probability 0.9</span> and that the outcomes of successive tests <span class="hlg">are independent</span>. Count the number of acceptable circuits <i>X</i> and count the number of successful tests <i>Y</i> before you observe the first reject. (If both tests are successful, let <i>Y</i> = 2.) Draw a tree diagram for the experiment and find the joint PMF <i>P</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>).</p>
+  <div class="f" style="margin-top:10px;display:flex;justify-content:center"><svg width="1060" height="455" viewBox="0 0 1060 455" aria-label="Tree diagram for two tests: first test A with probability 0.9 or R with 0.1; second test the same; four leaves with joint probabilities 0.81, 0.09, 0.09, 0.01" style="flex:none;"><line x1="30" y1="210" x2="230" y2="95" stroke="#23264A" stroke-width="3"/><line x1="30" y1="210" x2="230" y2="325" stroke="#23264A" stroke-width="3"/><text x="240.0" y="107.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:36px;font-weight:600;fill:#23264A" >A</text><text x="240.0" y="337.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:36px;font-weight:600;fill:#23264A" >R</text><text x="110.0" y="135.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#1F5FBF" >0.9</text><text x="110.0" y="305.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#1F5FBF" >0.1</text><line x1="275" y1="95" x2="470" y2="35" stroke="#23264A" stroke-width="3"/><line x1="275" y1="95" x2="470" y2="155" stroke="#23264A" stroke-width="3"/><line x1="275" y1="325" x2="470" y2="265" stroke="#23264A" stroke-width="3"/><line x1="275" y1="325" x2="470" y2="385" stroke="#23264A" stroke-width="3"/><text x="480.0" y="47.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:36px;font-weight:600;fill:#23264A" >A</text><text x="380.0" y="21.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#1F5FBF" >0.9</text><text x="530.0" y="47.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#23264A" >(X = 2, Y = 2)</text><text x="770.0" y="47.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#C8102E" >p = 0.9 × 0.9 = 0.81</text><text x="480.0" y="167.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:36px;font-weight:600;fill:#23264A" >R</text><text x="380.0" y="191.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#1F5FBF" >0.1</text><text x="530.0" y="167.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#23264A" >(X = 1, Y = 1)</text><text x="770.0" y="167.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#C8102E" >p = 0.9 × 0.1 = 0.09</text><text x="480.0" y="277.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:36px;font-weight:600;fill:#23264A" >A</text><text x="380.0" y="251.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#1F5FBF" >0.9</text><text x="530.0" y="277.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#23264A" >(X = 1, Y = 0)</text><text x="770.0" y="277.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#C8102E" >p = 0.1 × 0.9 = 0.09</text><text x="480.0" y="397.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:36px;font-weight:600;fill:#23264A" >R</text><text x="380.0" y="421.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#1F5FBF" >0.1</text><text x="530.0" y="397.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#23264A" >(X = 0, Y = 0)</text><text x="770.0" y="397.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#C8102E" >p = 0.1 × 0.1 = 0.01</text><text x="60.0" y="440.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#23264A" >1st test</text><text x="330.0" y="440.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#23264A" >2nd test</text></svg></div>
+ </div>
+ <aside>Notes p.78, Example 5.3. The tree and the four leaf probabilities.</aside>
+</section>
+
+<section class="slide tint" data-p="78">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Two circuit tests</h2><p class="st">Example · joint PMF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 5.3</p></div>
+   <p class="gx">Two circuits are tested one after the other; each is acceptable with probability 0.9, independently. <i>X</i> = number of acceptable circuits, <i>Y</i> = number of successful tests before the first reject (<i>Y</i> = 2 if both pass).</p>
+   <p class="q on">Find the joint PMF <i>P</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0;">0.81+0.09+0.09+0.01=\R{1}\ \checkmark</div><p class="ann" style="margin-top:6px">the four leaf probabilities of the tree</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0;">p_{X,Y}(x,y)=\begin{cases}0.81, &amp; x=2,\ y=2\\ 0.09, &amp; x=1,\ y=1\\ 0.09, &amp; x=1,\ y=0\\ 0.01, &amp; x=0,\ y=0\\ 0, &amp; \text{o.w.}\end{cases}</div></div></div>
+   <p class="lead f" style="margin-top:20px;color:#C8102E">Joint PMF is valid.</p>
+  </div>
+ </div>
+ <aside>Notes p.78, Example 5.3. The leaf probabilities sum to 1, so the joint PMF is valid.</aside>
+</section>
+
+<section class="slide" data-p="79">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Plotting the joint PMF</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:860px 1fr;gap:50px;align-items:center">
+   <svg width="860" height="520" viewBox="0 0 860 520" aria-label="Two-dimensional plot of the joint PMF: dots at (0,0) 0.01, (1,0) 0.09, (1,1) 0.09, (2,2) 0.81; row sums 0.10, 0.09, 0.81; column x = 0 sums to 0.01" style="flex:none;"><rect x="110.0" y="50.0" width="520" height="360" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><text x="170.0" y="446.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >0</text><text x="94.0" y="378.5" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >0</text><text x="370.0" y="446.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >1</text><text x="94.0" y="240.0" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >1</text><text x="570.0" y="446.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >2</text><text x="94.0" y="101.5" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >2</text><text x="370.0" y="486.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;font-style:italic;fill:#23264A" >x</text><text x="54.0" y="240.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;font-style:italic;fill:#23264A" >y</text><circle cx="570.0" cy="91.53846153846149" r="11" fill="#1F5FBF"/><text x="588.0" y="75.5" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#23264A" >0.81</text><circle cx="370.00000000000006" cy="229.99999999999997" r="11" fill="#1F5FBF"/><text x="388.0" y="214.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#23264A" >0.09</text><circle cx="370.00000000000006" cy="368.46153846153845" r="11" fill="#1F5FBF"/><text x="388.0" y="352.5" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#23264A" >0.09</text><circle cx="170.0" cy="368.46153846153845" r="11" fill="#1F5FBF"/><text x="188.0" y="352.5" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:32px;font-weight:400;fill:#23264A" >0.01</text><rect x="130.0" y="57.53846153846149" width="480" height="68" fill="none" stroke="#E58A8A" stroke-width="3"/><text x="650.0" y="101.5" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:34px;font-weight:400;fill:#E05A5A" >= 0.81</text><rect x="130.0" y="195.99999999999997" width="480" height="68" fill="none" stroke="#E58A8A" stroke-width="3"/><text x="650.0" y="240.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:34px;font-weight:400;fill:#E05A5A" >= 0.09</text><rect x="130.0" y="334.46153846153845" width="480" height="68" fill="none" stroke="#E58A8A" stroke-width="3"/><text x="650.0" y="378.5" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:34px;font-weight:400;fill:#E05A5A" >= 0.10</text><rect x="136.0" y="56.923076923076906" width="68" height="346" fill="none" stroke="#C8102E" stroke-width="3.5"/><text x="200.0" y="520.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:34px;font-weight:400;fill:#C8102E" >P(X = 0) = 0.01</text></svg>
+   <div>
+    <p class="ann" style="font-size:38px">suggested to use such 2D plots.</p>
+    <p class="lead f" style="margin-top:40px;font-size:40px">Each row adds up to a value of <span class="m">p_Y(y)</span>:</p>
+    <div class="M f" style="font-size:46px;margin:0;margin:16px 0 0 30px">P(Y=0)=0.10</div>
+    <p class="lead f" style="margin-top:30px;font-size:40px">Each column adds up to a value of <span class="m">p_X(x)</span>:</p>
+    <div class="M f" style="font-size:46px;margin:0;margin:16px 0 0 30px">P(X=0)=0.01</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.79. The notes also show a 3D stem plot of the same PMF; the 2D plot they recommend is drawn here.</aside>
+</section>
+
+<section class="slide" data-p="79">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Marginal PMF of X</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div class="tile M" style="font-size:50px;margin:0;margin:0 0 24px">p_X(x)=\sum_{y}p_{X,Y}(x,y)</div>
+  <div class="M f" style="font-size:44px;margin:0;margin:0">p_X(0)=\sum_{y}p_{X,Y}(0,y)=\underbrace{p_{X,Y}(0,0)}_{\B{=0.01}}+\underbrace{p_{X,Y}(0,1)}_{\B{=0}}+\underbrace{p_{X,Y}(0,2)}_{\B{=0}}=\R{0.01}</div>
+  <div class="M f" style="font-size:44px;margin:0;margin:22px 0 0">p_X(1)=\underbrace{p_{X,Y}(1,0)}_{\B{=0.09}}+\underbrace{p_{X,Y}(1,1)}_{\B{=0.09}}+\underbrace{p_{X,Y}(1,2)}_{\B{=0}}=\R{0.18}</div>
+  <div class="M f" style="font-size:44px;margin:0;margin:22px 0 0">p_X(2)=\underbrace{p_{X,Y}(2,0)}_{\B{=0}}+\underbrace{p_{X,Y}(2,1)}_{\B{=0}}+\underbrace{p_{X,Y}(2,2)}_{\B{=0.81}}=\R{0.81}</div>
+ </div>
+ <aside>Notes p.79, Example 5.3 continued. 0.01 + 0.18 + 0.81 = 1.</aside>
+</section>
+
+<section class="slide" data-p="79–80">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Marginal PMFs of X and Y</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start">
+   <div>
+    <div class="M" style="font-size:46px;margin:0;">p_X(x)=\begin{cases}0.81, &amp; x=2\\ 0.18, &amp; x=1\\ 0.01, &amp; x=0\\ 0, &amp; \text{o.w.}\end{cases}</div>
+    <p class="ann" style="margin:6px 0 10px 20px">marginal pmf &nbsp;·&nbsp; 0.81 + 0.18 + 0.01 = 1 ✓</p>
+    <svg width="520" height="330" viewBox="0 0 520 330" aria-label="Stem plot of the PMF of X: 0.01 at 0, 0.18 at 1, 0.81 at 2" style="flex:none;"><defs><marker id="c5b1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23264A"/></marker></defs><line x1="100.0" y1="270.0" x2="495.0" y2="270.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5b1)"/><line x1="110.0" y1="280.0" x2="110.0" y2="15.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5b1)"/><text x="499.0" y="282.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;font-style:italic;fill:#23264A" >x</text><text x="98.0" y="21.0" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;font-style:italic;fill:#23264A" >p<tspan dy="7" font-size="22">X</tspan><tspan dy="-7">(x)</tspan></text><line x1="177.5" y1="270.0" x2="177.5" y2="267.7" stroke="#292E6F" stroke-width="4"/><circle cx="177.5" cy="267.7" r="9" fill="#292E6F"/><text x="177.5" y="249.7" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#1F5FBF" >0.01</text><text x="177.5" y="306.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >0</text><line x1="290.0" y1="270.0" x2="290.0" y2="228.6" stroke="#292E6F" stroke-width="4"/><circle cx="290.0" cy="228.6" r="9" fill="#292E6F"/><text x="290.0" y="210.6" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#1F5FBF" >0.18</text><text x="290.0" y="306.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >1</text><line x1="402.5" y1="270.0" x2="402.5" y2="83.7" stroke="#292E6F" stroke-width="4"/><circle cx="402.5" cy="83.7" r="9" fill="#292E6F"/><text x="402.5" y="65.7" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#1F5FBF" >0.81</text><text x="402.5" y="306.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >2</text></svg>
+   </div>
+   <div class="f">
+    <div class="M" style="font-size:40px;margin:0;">p_Y(y)=\sum_{x}p_{X,Y}(x,y)=\begin{cases}0.81, &amp; y=2\\ 0.09, &amp; y=1\\ 0.10, &amp; y=0\\ 0, &amp; \text{o.w.}\end{cases}</div>
+    <p class="ann" style="margin:6px 0 10px 20px">0.81 + 0.09 + 0.10 = 1 ✓</p>
+    <svg width="520" height="330" viewBox="0 0 520 330" aria-label="Stem plot of the PMF of Y: 0.1 at 0, 0.09 at 1, 0.81 at 2" style="flex:none;"><defs><marker id="c5b2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23264A"/></marker></defs><line x1="100.0" y1="270.0" x2="495.0" y2="270.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5b2)"/><line x1="110.0" y1="280.0" x2="110.0" y2="15.0" stroke="#23264A" stroke-width="2.5" marker-end="url(#c5b2)"/><text x="499.0" y="282.0" text-anchor="start" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;font-style:italic;fill:#23264A" >y</text><text x="98.0" y="21.0" text-anchor="end" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;font-style:italic;fill:#23264A" >p<tspan dy="7" font-size="22">Y</tspan><tspan dy="-7">(y)</tspan></text><line x1="177.5" y1="270.0" x2="177.5" y2="247.0" stroke="#292E6F" stroke-width="4"/><circle cx="177.5" cy="247.0" r="9" fill="#292E6F"/><text x="177.5" y="229.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#1F5FBF" >0.1</text><text x="177.5" y="306.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >0</text><line x1="290.0" y1="270.0" x2="290.0" y2="249.3" stroke="#292E6F" stroke-width="4"/><circle cx="290.0" cy="249.3" r="9" fill="#292E6F"/><text x="290.0" y="231.3" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#1F5FBF" >0.09</text><text x="290.0" y="306.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >1</text><line x1="402.5" y1="270.0" x2="402.5" y2="83.7" stroke="#292E6F" stroke-width="4"/><circle cx="402.5" cy="83.7" r="9" fill="#292E6F"/><text x="402.5" y="65.7" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:28px;font-weight:400;fill:#1F5FBF" >0.81</text><text x="402.5" y="306.0" text-anchor="middle" style="font-family:'Source Sans 3',Arial,sans-serif;font-size:30px;font-weight:400;fill:#23264A" >2</text></svg>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.79–80. Both marginal PMFs sum to 1.</aside>
+</section>
+
+<section class="slide tint" data-p="80">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Joint PMF from a table</h2><p class="st">Home exercise · Quiz 5.2</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">HOME EXERCISE · QUIZ 5.2</p></div>
+   <p class="gx">The joint PMF <i>P</i><sub><i>Q,G</i></sub>(<i>q</i>, <i>g</i>) for random variables <i>Q</i> and <i>G</i> is given in the table. Calculate the following probabilities:</p>
+   <p class="q"><b>(a)</b> P[<i>Q</i> = 0]</p>
+   <p class="q"><b>(b)</b> P[<i>Q</i> = <i>G</i>]</p>
+   <p class="q"><b>(c)</b> P[<i>G</i> &gt; 1]</p>
+   <p class="q"><b>(d)</b> P[<i>G</i> &gt; <i>Q</i>]</p>
+  </div>
+  <div class="solv">
+   <table class="tbl" style="font-size:40px;line-height:2;background:#FFFFFF">
+    <tr><th><i>P</i><sub><i>Q,G</i></sub>(<i>q</i>, <i>g</i>)</th><th><i>g</i> = 0</th><th><i>g</i> = 1</th><th><i>g</i> = 2</th><th><i>g</i> = 3</th></tr>
+    <tr><td><i>q</i> = 0</td><td>0.06</td><td>0.18</td><td>0.24</td><td>0.12</td></tr>
+    <tr><td><i>q</i> = 1</td><td>0.04</td><td>0.12</td><td>0.16</td><td>0.08</td></tr>
+   </table>
+  </div>
+ </div>
+ <aside>Notes p.80. Home exercise; the notes give no solution.</aside>
+</section>
+
+<section class="slide tint" data-p="80">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Marginal PMFs from a table</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Random variables <i>X</i> ∈ {0, 1, 2} and <i>Y</i> ∈ {0, 1} have the joint PMF in the table.</p>
+   <p class="q on"><b>(a)</b> Find the marginal PMFs <i>p</i><sub><i>X</i></sub>(<i>x</i>) and <i>p</i><sub><i>Y</i></sub>(<i>y</i>).</p>
+   <p class="q"><b>(b)</b> Find <i>P</i>(<i>X</i> &gt; <i>Y</i>).</p>
+   <p class="q"><b>(c)</b> Find <i>P</i>(<i>X</i> + <i>Y</i> = 2).</p>
+   <table class="tbl" style="font-size:30px;line-height:1.8;background:#FFFFFF;margin-top:14px">
+    <tr><th></th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th><i>x</i> = 2</th></tr>
+    <tr><td><i>y</i> = 0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr>
+    <tr><td><i>y</i> = 1</td><td>0.05</td><td>0.30</td><td>0.20</td></tr>
+   </table>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">0.10+0.20+0.15+0.05+0.30+0.20=1</div><p class="ann" style="margin-top:6px">the table is a valid joint PMF ✓</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0;">p_X(x)=\begin{cases}0.10+0.05=\R{0.15}, &amp; x=0\\ 0.20+0.30=\R{0.50}, &amp; x=1\\ 0.15+0.20=\R{0.35}, &amp; x=2\end{cases}</div><p class="ann" style="margin-top:6px">add each column (sum over y)</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">p_Y(y)=\begin{cases}0.10+0.20+0.15=\R{0.45}, &amp; y=0\\ 0.05+0.30+0.20=\R{0.55}, &amp; y=1\end{cases}</div><p class="ann" style="margin-top:6px">add each row (sum over x)</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="80">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Marginal PMFs from a table</h2><p class="st">Extra example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Random variables <i>X</i> ∈ {0, 1, 2} and <i>Y</i> ∈ {0, 1} have the joint PMF in the table.</p>
+   <p class="q"><b>(a)</b> Find the marginal PMFs <i>p</i><sub><i>X</i></sub>(<i>x</i>) and <i>p</i><sub><i>Y</i></sub>(<i>y</i>).</p>
+   <p class="q on"><b>(b)</b> Find <i>P</i>(<i>X</i> &gt; <i>Y</i>).</p>
+   <p class="q on"><b>(c)</b> Find <i>P</i>(<i>X</i> + <i>Y</i> = 2).</p>
+   <table class="tbl" style="font-size:30px;line-height:1.8;background:#FFFFFF;margin-top:14px">
+    <tr><th></th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th><i>x</i> = 2</th></tr>
+    <tr><td><i>y</i> = 0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr>
+    <tr><td><i>y</i> = 1</td><td>0.05</td><td>0.30</td><td>0.20</td></tr>
+   </table>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
+   <div class="nstep f"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0;">\{X&gt;Y\}=\{(1,0),(2,0),(2,1)\}</div><p class="ann" style="margin-top:6px">list the cells where x is larger than y</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">5</span><div><div class="M" style="font-size:46px;margin:0;">P(X&gt;Y)=0.20+0.15+0.20=\R{0.55}</div><p class="ann" style="margin-top:6px">add their joint probabilities</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0;">\{X+Y=2\}=\{(2,0),(1,1)\}</div><p class="ann" style="margin-top:6px">cells on the line x + y = 2</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">7</span><div><div class="M" style="font-size:46px;margin:0;">P(X+Y=2)=0.15+0.30=\R{0.45}</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="80">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>A joint PMF with a constant</h2><p class="st">Extra example · parts (a)–(c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Random variables <i>X</i> ∈ {1, 2} and <i>Y</i> ∈ {1, 2, 3} have joint PMF <i>p</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <i>c</i>(<i>x</i> + <i>y</i>), and 0 otherwise.</p>
+   <p class="q on"><b>(a)</b> Find the constant <i>c</i>.</p>
+   <p class="q on"><b>(b)</b> Find the marginal PMF <i>p</i><sub><i>X</i></sub>(<i>x</i>).</p>
+   <p class="q on"><b>(c)</b> Find <i>P</i>(<i>X</i> = <i>Y</i>).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b), (c)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0;">\begin{aligned}&amp;c\,[(2+3+4)+(3+4+5)]=21c=1\\ &amp;\Rightarrow\ \R{c=1/21}\end{aligned}</div><p class="ann" style="margin-top:6px">the joint PMF must sum to 1; row x = 1 gives 9, row x = 2 gives 12</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0;">p_X(1)=\tfrac{9}{21}=\R{\tfrac{3}{7}},\qquad p_X(2)=\tfrac{12}{21}=\R{\tfrac{4}{7}}</div><p class="ann" style="margin-top:6px">sum over y = 1, 2, 3 with x fixed</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0;">\begin{aligned}P(X=Y)&amp;=p_{X,Y}(1,1)+p_{X,Y}(2,2)\\ &amp;=\tfrac{2+4}{21}=\R{\tfrac{2}{7}}\end{aligned}</div><p class="ann" style="margin-top:6px">only (1, 1) and (2, 2) have x = y</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="78–80">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Summary</h2><p class="st">Joint and marginal PMFs</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:32px">
+   <div class="card"><h3>Joint PMF</h3><div class="M" style="font-size:40px;margin:0;">\begin{aligned}&amp;p_{X,Y}(x,y)=P(X=x,\,Y=y)\\ &amp;\textstyle\sum_y\sum_x p_{X,Y}(x,y)=1\end{aligned}</div></div>
+   <div class="card red"><h3>Marginal PMFs</h3><div class="M" style="font-size:40px;margin:0;">\begin{aligned}p_X(x)&amp;=\textstyle\sum_{y}p_{X,Y}(x,y)\\ p_Y(y)&amp;=\textstyle\sum_{x}p_{X,Y}(x,y)\end{aligned}</div></div>
+   <div class="card gold"><h3>Example 5.3</h3><div class="M" style="font-size:44px;margin:0;">p_X=(0.01,\,0.18,\,0.81)</div></div>
+   <div class="card"><h3>Example 5.3</h3><div class="M" style="font-size:44px;margin:0;">p_Y=(0.10,\,0.09,\,0.81)</div></div>
+  </div>
+ </div>
+ <aside>Summary of the section “Joint PMF”.</aside>
+</section>
+

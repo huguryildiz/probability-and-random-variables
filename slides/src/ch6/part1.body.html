@@ -1,0 +1,182 @@
+<section class="slide cover" data-p="">
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="cv-eb">EE 304 &nbsp;•&nbsp; Probability and Random Variables</p>
+   <svg width="200" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 52px"><rect width="200" height="8" fill="#C8102E"/></svg>
+   <p class="cv-ch">CHAPTER 6</p>
+   <p class="cv-t" style="margin-top:18px">Probability Models of<br>Derived Random Variables</p>
+  </div>
+  <p class="bignum">6</p>
+ </div>
+ <div class="cv-band"><p><b>Lecture Notes</b> &nbsp;·&nbsp; following Yates &amp; Goodman, Chapter 6</p></div>
+ <aside>Cover of the Chapter 6 deck.</aside>
+</section>
+
+<section class="slide" data-p="">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Contents</p></div><h2>What this chapter covers</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="toc">
+   <p><b>1</b>PMF of Functions of Two Discrete RVs</p><p><b>2</b>Functions Yielding Continuous RVs</p><p><b>3</b>Continuous Functions of Two Continuous RVs</p><p><b>4</b>PDF of the Sum of Two Random Variables</p>
+  </div>
+ </div>
+ <aside>Sections of Chapter 6, in the order of the notes.</aside>
+</section>
+
+<section class="slide dark" data-p="101">
+ <div class="hd"><p class="eb" style="display:none">PMF of Functions of Two Discrete RVs</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 6 &nbsp;•&nbsp; Probability Models of Derived Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 1</p>
+   <p class="op-t" style="margin-top:20px">PMF of Functions of Two Discrete RVs</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">W = g(X, Y)</span><span class="gv">Summing the joint PMF</span><span class="gv">Range S<sub>W</sub></span></div>
+  </div>
+  <p class="bignum">1</p>
+ </div>
+ <aside>Notes p.101: the PMF of a function of two discrete random variables.</aside>
+</section>
+
+<section class="slide" data-p="101">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>PMF of W = g(X, Y)</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="M" style="font-size:64px;margin:20px 0 0">W=g(X,Y)</div>
+  <div class="result M f" style="font-size:68px;margin:70px 0 0;align-self:flex-start;padding:30px 48px">p_W(w)=\sum_{(x,y):\;w=g(x,y)} p_{X,Y}(x,y)</div>
+  <p class="ann f" style="margin:40px 0 0;font-size:36px">add the joint PMF over every pair (x, y) that gives the same value w</p>
+ </div>
+ <aside>Notes p.101.</aside>
+</section>
+
+<section class="slide" data-p="101">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>PMF of a function of two discrete RVs</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\{W=w\}=\bigcup_{(x,y):\,g(x,y)=w}\{X=x,\,Y=y\}</div><p class="ann" style="margin-top:6px">W = w happens exactly when (X, Y) lands on a pair with g(x, y) = w</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0px 0 0">\{X=x_1,Y=y_1\}\cap\{X=x_2,Y=y_2\}=\emptyset</div><p class="ann" style="margin-top:6px">two different pairs cannot occur together: the events are disjoint</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0px 0 0">P(W=w)=\sum_{(x,y):\,g(x,y)=w}P(X=x,\,Y=y)</div><p class="ann" style="margin-top:6px">axiom 3: the probability of a union of disjoint events is the sum</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0px 0 0">p_W(w)=\R{\sum_{(x,y):\,g(x,y)=w}p_{X,Y}(x,y)}</div><p class="ann" style="margin-top:6px">definition of the joint PMF: <i>p<sub>X,Y</sub></i>(x, y) = P(X = x, Y = y)</p></div></div>
+
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="101">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Cost of a newsletter</h2><p class="st">Example · every (l, x) pair</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex" style="grid-template-columns:1000px 1fr">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.1</p></div>
+   <table class="tbl" style="font-size:28px;line-height:1.3;margin:14px 0 6px;background:#FFFFFF;width:auto"><tr><th><i>P<sub>L,X</sub></i>(<i>l</i>, <i>x</i>)</th><th><i>x</i> = 40</th><th><i>x</i> = 60</th></tr><tr><td><i>l</i> = 1</td><td>0.15</td><td>0.1</td></tr><tr><td><i>l</i> = 2</td><td>0.3</td><td>0.2</td></tr><tr><td><i>l</i> = 3</td><td>0.15</td><td>0.1</td></tr></table>
+   <p class="gx">A firm sends out two kinds of newsletters. One kind contains only text and grayscale images and requires 40 cents to print each page. The other kind contains color pictures that cost 60 cents per page. Newsletters can be 1, 2, or 3 pages long. Let the random variable <i>L</i> represent the length of a newsletter in pages. <i>S<sub>L</sub></i> = {1, 2, 3}. Let the random variable <i>X</i> represent the cost in cents to print each page. <i>S<sub>X</sub></i> = {40, 60}. After observing many newsletters, the firm has derived the probability model shown above. Let <i>W</i> = <i>g</i>(<i>L</i>, <i>X</i>) = <i>LX</i> be the total cost in cents of a newsletter. <span class="hlg">Find the range <i>S<sub>W</sub></i> and the PMF <i>P<sub>W</sub></i>(<i>w</i>).</span></p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0"><span class="n">1</span><div><table class="tbl" style="font-size:30px;line-height:1.2;background:#FFFFFF;width:auto"><tr><th><i>L</i></th><th><i>X</i></th><th></th><th><i>W</i> = <i>LX</i></th><th></th><th><i>p<sub>L,X</sub></i>(<i>l</i>, <i>x</i>)</th></tr><tr><td>1</td><td>40</td><td>→</td><td>40</td><td>→</td><td>0.15</td></tr><tr><td>1</td><td>60</td><td>→</td><td>60</td><td>→</td><td>0.10</td></tr><tr><td>2</td><td>40</td><td>→</td><td>80</td><td>→</td><td>0.3</td></tr><tr><td>2</td><td>60</td><td>→</td><td style="background:#FFF1A6">120</td><td>→</td><td style="background:#FFF1A6">0.2</td></tr><tr><td>3</td><td>40</td><td>→</td><td style="background:#FFF1A6">120</td><td>→</td><td style="background:#FFF1A6">0.15</td></tr><tr><td>3</td><td>60</td><td>→</td><td>180</td><td>→</td><td>0.1</td></tr></table><p class="ann" style="margin-top:12px">W = 120 comes from two pairs: their probabilities add (+)</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.101. The two highlighted rows both give W = 120.</aside>
+</section>
+
+<section class="slide tint" data-p="101">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Cost of a newsletter</h2><p class="st">Example · range and PMF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex" style="grid-template-columns:1000px 1fr">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.1</p></div>
+   <table class="tbl" style="font-size:28px;line-height:1.3;margin:14px 0 6px;background:#FFFFFF;width:auto"><tr><th><i>P<sub>L,X</sub></i>(<i>l</i>, <i>x</i>)</th><th><i>x</i> = 40</th><th><i>x</i> = 60</th></tr><tr><td><i>l</i> = 1</td><td>0.15</td><td>0.1</td></tr><tr><td><i>l</i> = 2</td><td>0.3</td><td>0.2</td></tr><tr><td><i>l</i> = 3</td><td>0.15</td><td>0.1</td></tr></table>
+   <p class="gx">A firm sends out two kinds of newsletters. One kind contains only text and grayscale images and requires 40 cents to print each page. The other kind contains color pictures that cost 60 cents per page. Newsletters can be 1, 2, or 3 pages long. Let the random variable <i>L</i> represent the length of a newsletter in pages. <i>S<sub>L</sub></i> = {1, 2, 3}. Let the random variable <i>X</i> represent the cost in cents to print each page. <i>S<sub>X</sub></i> = {40, 60}. After observing many newsletters, the firm has derived the probability model shown above. Let <i>W</i> = <i>g</i>(<i>L</i>, <i>X</i>) = <i>LX</i> be the total cost in cents of a newsletter. <span class="hlg">Find the range <i>S<sub>W</sub></i> and the PMF <i>P<sub>W</sub></i>(<i>w</i>).</span></p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{S_W=\{40,\,60,\,80,\,120,\,180\}}</div><div class="M" style="font-size:40px;margin:16px 0 0">\sum_{w\in S_W}p_W(w)=1\ \checkmark</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0px 0 0;color:#C8102E">p_W(w)=\begin{cases}0.1, &amp; w=180\\ 0.35, &amp; w=120\\ 0.3, &amp; w=80\\ 0.1, &amp; w=60\\ 0.15, &amp; w=40\\ 0, &amp; \text{o.w.}\end{cases}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.101. The PMF sums to 1.</aside>
+</section>
+
+<section class="slide tint" data-p="101">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Total lost packets</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A router counts lost packets on two links in one second: <i>X</i> on link 1 and <i>Y</i> on link 2. Their joint PMF is in the table. Let <i>W</i> = <i>X</i> + <i>Y</i> be the total number of lost packets.</p>
+   <table class="tbl" style="font-size:30px;line-height:1.3;margin:14px 0 6px;background:#FFFFFF;width:auto"><tr><th><i>p<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>)</th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th><i>x</i> = 2</th></tr><tr><td><i>y</i> = 0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr><tr><td><i>y</i> = 1</td><td>0.25</td><td>0.20</td><td>0.10</td></tr></table>
+   <p class="q on"><b>(a)</b> Find the range <i>S<sub>W</sub></i> and the PMF <i>p<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q"><b>(b)</b> Find <i>P</i>[<i>W</i> ≥ 2].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">S_W=\{0+0,\ \ldots,\ 2+1\}=\R{\{0,1,2,3\}}</div><p class="ann" style="margin-top:6px">smallest sum 0 + 0, largest sum 2 + 1</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\begin{aligned}&amp;w=0:\ (0,0)\\ &amp;w=1:\ (1,0),\,(0,1)\\ &amp;w=2:\ (2,0),\,(1,1)\\ &amp;w=3:\ (2,1)\end{aligned}</div><p class="ann" style="margin-top:6px">group the pairs (x, y) with x + y = w</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="101">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Total lost packets</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A router counts lost packets on two links in one second: <i>X</i> on link 1 and <i>Y</i> on link 2. Their joint PMF is in the table. Let <i>W</i> = <i>X</i> + <i>Y</i> be the total number of lost packets.</p>
+   <table class="tbl" style="font-size:30px;line-height:1.3;margin:14px 0 6px;background:#FFFFFF;width:auto"><tr><th><i>p<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>)</th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th><i>x</i> = 2</th></tr><tr><td><i>y</i> = 0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr><tr><td><i>y</i> = 1</td><td>0.25</td><td>0.20</td><td>0.10</td></tr></table>
+   <p class="q on"><b>(a)</b> Find the range <i>S<sub>W</sub></i> and the PMF <i>p<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q on"><b>(b)</b> Find <i>P</i>[<i>W</i> ≥ 2].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}p_W(0)&amp;=0.10,\quad p_W(1)=0.20+0.25=0.45\\ p_W(2)&amp;=0.15+0.20=0.35,\quad p_W(3)=0.10\end{aligned}</div><p class="ann" style="margin-top:6px">sum the joint PMF over each group; check: 0.10 + 0.45 + 0.35 + 0.10 = 1</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\R{p_W(w)=\begin{cases}0.10, &amp; w=0\\ 0.45, &amp; w=1\\ 0.35, &amp; w=2\\ 0.10, &amp; w=3\\ 0, &amp; \text{o.w.}\end{cases}}</div></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0px 0 0">P[W\ge 2]=p_W(2)+p_W(3)=\R{0.45}</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="101">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Larger face of two dice</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Two fair 4-sided dice are rolled independently; <i>X</i> and <i>Y</i> are the faces, each in {1, 2, 3, 4}. Let <i>W</i> = max(<i>X</i>, <i>Y</i>).</p>
+   <p class="q on"><b>(a)</b> Find the PMF <i>p<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q"><b>(b)</b> Find <i>P</i>[<i>W</i> ≤ 2].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">p_{X,Y}(x,y)=\tfrac14\cdot\tfrac14=\tfrac{1}{16},\quad x,y\in\{1,2,3,4\}</div><p class="ann" style="margin-top:6px">independent rolls: the joint PMF is the product of the marginals</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}\max(x,y)=w:\ &amp;(w,1),\ldots,(w,w)\\ &amp;(1,w),\ldots,(w{-}1,w)\end{aligned}</div><p class="ann" style="margin-top:6px">w pairs with x = w, plus w − 1 pairs with y = w and x &lt; w</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">p_W(w)=\frac{w+(w-1)}{16}=\R{\frac{2w-1}{16}},\quad w=1,2,3,4</div><p class="ann" style="margin-top:6px">values 1/16, 3/16, 5/16, 7/16; they sum to 16/16 = 1</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="101">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Larger face of two dice</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Two fair 4-sided dice are rolled independently; <i>X</i> and <i>Y</i> are the faces, each in {1, 2, 3, 4}. Let <i>W</i> = max(<i>X</i>, <i>Y</i>).</p>
+   <p class="q"><b>(a)</b> Find the PMF <i>p<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q on"><b>(b)</b> Find <i>P</i>[<i>W</i> ≤ 2].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0px 0 0">P[W\le 2]=p_W(1)+p_W(2)=\frac{1}{16}+\frac{3}{16}</div></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">5</span><div><div class="M" style="font-size:52px;margin:0px 0 0">P[W\le 2]=\frac{4}{16}=\R{\frac14}</div><p class="ann" style="margin-top:6px">check: max ≤ 2 means both faces are in {1, 2}: (2/4)·(2/4) = 1/4</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="101">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Summary</h2><p class="st">PMF of W = g(X, Y)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+   <div class="card"><h3>PMF of W = g(X, Y)</h3><div class="M" style="font-size:44px;margin:0px 0 0">p_W(w)=\sum_{(x,y):\,w=g(x,y)}p_{X,Y}(x,y)</div></div>
+   <div class="card red"><h3>Example 6.1: W = LX</h3><div class="M" style="font-size:42px;margin:0px 0 0">S_W=\{40,60,80,120,180\}</div><div class="M" style="font-size:42px;margin:10px 0 0">p_W(120)=0.2+0.15=0.35</div></div>
+   <div class="card gold"><h3>Validity check</h3><div class="M" style="font-size:46px;margin:0px 0 0">\sum_{w\in S_W}p_W(w)=1</div></div>
+  </div>
+ </div>
+ <aside>Summary of the section.</aside>
+</section>
+

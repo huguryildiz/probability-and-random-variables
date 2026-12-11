@@ -1,0 +1,226 @@
+
+<section class="slide dark" data-p="55">
+ <div class="hd"><p class="eb" style="display:none">Expected Value and Variance</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 4 &nbsp;•&nbsp; Continuous Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 3</p>
+   <p class="op-t" style="margin-top:20px">Expected Value and Variance</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">E[X] and E[g(X)]</span><span class="gv">Properties</span><span class="gv">Variance</span><span class="gv">n-th moment</span><span class="gv">Quiz 4.4</span></div>
+  </div>
+  <p class="bignum">3</p>
+ </div>
+ <aside>Notes p.55–57: expected value, variance and moments of a continuous r.v.</aside>
+</section>
+
+<section class="slide" data-p="55">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Expected value</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 360px;gap:40px;align-items:start">
+   <div>
+    <div style="display:grid;grid-template-columns:330px 1fr;row-gap:30px;align-items:center">
+     <p class="lead" style="color:#C8102E">DISCRETE:</p><div class="M" style="font-size:50px;margin:0">E[X]=\sum_x x\,p_X(x)</div>
+     <p class="lead f" style="color:#1F7A4D">CONTINUOUS:</p><div class="result M f" style="font-size:54px;margin:0">E[X]=\int x\,f_X(x)\,dx</div>
+    </div>
+    <div class="result M f" style="font-size:56px;margin:44px 0 0 330px">E[g(X)]=\int g(x)\,f_X(x)\,dx</div>
+   </div>
+   <div class="f"><div class="M" style="font-size:40px;margin:0;color:#1F5FBF">\begin{aligned}&amp;Y=3X+2\\ &amp;x=1.2\\ &amp;y=5.6\\ &amp;\ \ \downarrow\\ &amp;g(x)\end{aligned}</div><p class="ann" style="margin-top:6px">Y is a function g of X</p></div>
+  </div>
+ </div>
+ <aside>Notes p.55, with the side note on Y = 3X + 2.</aside>
+</section>
+
+<section class="slide" data-p="55">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Properties of the expected value; variance</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead" style="color:#C8102E">Properties of the Expected Value:</p>
+  <div class="M" style="font-size:48px;margin:18px 0 0 40px">\begin{aligned}&amp;(1)\quad E[X-\mu_X]=0 &amp;&amp;\qquad E[X]=\mu_X\\ &amp;(2)\quad E[\underbrace{a}_{}X+\underbrace{b}_{\B{\text{constants}}}]=a\,E[X]+b\end{aligned}</div>
+  <p class="lead f" style="color:#C8102E;margin-top:40px">Variance:</p>
+  <div class="M f" style="font-size:52px;margin:14px 0 0 40px">\mathrm{Var}(X)=E[(X-\mu_X)^2]=\R{E[X^2]-(E[X])^2}</div>
+ </div>
+ <aside>Notes p.55.</aside>
+</section>
+
+<section class="slide" data-p="55">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Properties of variance</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px 80px">
+   <div><div class="M" style="font-size:50px;margin:0">(1)\ \ \mathrm{Var}(X+\underbrace{a}_{\B{\text{constant}}})=\mathrm{Var}(X)</div></div>
+   <div class="f"><div class="M" style="font-size:50px;margin:0">(3)\ \ \mathrm{Var}(aX)=a^2\,\mathrm{Var}(X)</div></div>
+   <div class="f"><div class="M" style="font-size:50px;margin:0">(2)\ \ \mathrm{Var}(\underbrace{a}_{\B{\text{constant}}})=0</div></div>
+   <div class="f"><div class="M" style="font-size:50px;margin:0">(4)\ \ \mathrm{Var}(\underbrace{aX+b}_{\B{a,\,b\ \text{constants}}})=a^2\,\mathrm{Var}(X)</div></div>
+  </div>
+ </div>
+ <aside>Notes p.55.</aside>
+</section>
+
+<section class="slide" data-p="55">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Expected value of aX + b</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">E[aX+b]=\int(ax+b)\,f_X(x)\,dx</div><p class="ann" style="margin-top:4px">E[g(X)] with g(x) = ax + b</p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">=a\underbrace{\int x\,f_X(x)\,dx}_{E[X]}+b\underbrace{\int f_X(x)\,dx}_{=1}</div><p class="ann" style="margin-top:4px">the integral is linear; the PDF integrates to 1</p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">\R{E[aX+b]=a\,E[X]+b}</div></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">E[X-\mu_X]=E[X]-\mu_X=\R{0}</div><p class="ann" style="margin-top:4px">step 3 with a = 1, b = −μ<sub>X</sub>, and μ<sub>X</sub> = E[X]: property (1)</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="55">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Variance = E[X²] − (E[X])²</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">(X-\mu_X)^2=X^2-2\mu_X X+\mu_X^2</div><p class="ann" style="margin-top:4px">expand the square; μ<sub>X</sub> is a constant</p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">E[(X-\mu_X)^2]=E[X^2]-2\mu_X\,E[X]+\mu_X^2</div><p class="ann" style="margin-top:4px">expectation is linear (previous derivation)</p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">=E[X^2]-2\mu_X^2+\mu_X^2=\R{E[X^2]-(E[X])^2}</div><p class="ann" style="margin-top:4px">E[X] = μ<sub>X</sub></p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="55">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Variance of aX + b</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">Y=aX+b\ \Rightarrow\ \mu_Y=a\mu_X+b,\quad Y-\mu_Y=a(X-\mu_X)</div><p class="ann" style="margin-top:4px">E[aX + b] = aE[X] + b; the constant b cancels</p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\mathrm{Var}(Y)=E[a^2(X-\mu_X)^2]=a^2E[(X-\mu_X)^2]</div><p class="ann" style="margin-top:4px">definition of variance; a² is a constant</p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">\R{\mathrm{Var}(aX+b)=a^2\,\mathrm{Var}(X)}</div><p class="ann" style="margin-top:4px">property (4); a = 1 gives (1), b = 0 gives (3)</p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">\mathrm{Var}(a)=E[(a-a)^2]=\R{0}</div><p class="ann" style="margin-top:4px">a constant equals its own mean: property (2)</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="56">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Variance as an integral; the n-th moment</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 520px;gap:40px;align-items:start">
+   <div>
+    <div class="M" style="font-size:50px;margin:0">\begin{aligned}\mathrm{Var}(X)&amp;=E[(X-\mu_X)^2]\\ &amp;=\R{\int(x-\mu_X)^2 f_X(x)\,dx}\end{aligned}</div>
+    <p class="lead f" style="color:#C8102E;margin-top:34px">✱ n<sup>th</sup> moment:</p>
+    <div class="result M f" style="font-size:52px;margin:12px 0 0 40px">E[X^n]=\int x^n f_X(x)\,dx</div>
+    <div class="M f" style="font-size:46px;margin:24px 0 0 40px">E[X^2]=\int x^2 f_X(x)\,dx</div>
+    <p class="ann f" style="margin:8px 0 0 40px">Used to calculate the avg. power of a random signal’s samples (noise, etc.)</p>
+   </div>
+   <div class="f"><p class="ann" style="margin:0 0 8px">expanding the square inside the integral:</p><div class="M" style="font-size:36px;margin:0;color:#1F7A4D">\begin{aligned}&amp;\int(x-1)^2\tfrac12\,dx\\ &amp;=\tfrac12\int(x^2-2x+1)\,dx\\ &amp;=\tfrac12\int x^2dx-\tfrac12\int 2x\,dx\\ &amp;\quad+\tfrac12\int dx\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.56, with the side calculation in green.</aside>
+</section>
+
+<section class="slide tint" data-p="56">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Quiz 4.4: a U-shaped PDF</h2><p class="st">Example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · QUIZ 4.4</p></div>
+   <p class="gx">The probability density function of the random variable <i>Y</i> is</p>
+   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>Y</sub></i>(<i>y</i>) = 3<i>y</i><sup>2</sup>/2 for <span class="hlg">−1 ≤ <i>y</i> ≤ 1</span>,<br><i>f<sub>Y</sub></i>(<i>y</i>) = 0 otherwise.</p>
+   <p class="gx" style="margin-top:10px">Sketch the PDF and find the following:</p>
+   <p class="q on" data-q="a"><b>(a)</b> the expected value E[<i>Y</i>]</p>
+   <p class="q on" data-q="b"><b>(b)</b> the second moment E[<i>Y</i><sup>2</sup>]</p>
+   <p class="q" data-q="c"><b>(c)</b> the variance Var[<i>Y</i>]</p>
+   <p class="q" data-q="d"><b>(d)</b> the standard deviation <i>σ<sub>Y</sub></i></p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div style="display:grid;grid-template-columns:1fr 460px;gap:20px;align-items:center">
+    <div>
+     <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:36px;margin:0">\begin{aligned}E[Y]&amp;=\int y\,f_Y(y)\,dy\\ &amp;=\int_{-1}^{1}y\cdot\tfrac32 y^2\,dy=\R{0}\end{aligned}</div></div>
+     <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div class="M" style="font-size:36px;margin:0">\begin{aligned}E[Y^2]&amp;=\int y^2 f_Y(y)\,dy\\ &amp;=\int_{-1}^{1}y^2\cdot\tfrac32 y^2\,dy=\R{\tfrac35}\end{aligned}</div></div>
+    </div>
+    <div class="f"><svg width="460" height="302" viewBox="0 0 640 420" style="flex:none;display:block" aria-label="PDF f_Y(y) = 3y squared over 2 on minus 1 to 1, zero elsewhere, U-shaped with peaks 1.5 at both ends"><line x1="86" y1="24" x2="86" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="174.3" y1="24" x2="174.3" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="262.7" y1="24" x2="262.7" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="351" y1="24" x2="351" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="439.3" y1="24" x2="439.3" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="527.7" y1="24" x2="527.7" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="616" y1="24" x2="616" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="354" x2="616" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="250.9" x2="616" y2="250.9" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="147.8" x2="616" y2="147.8" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="44.6" x2="616" y2="44.6" stroke="#E3E6EF" stroke-width="1.5"/><polyline points="86,354 262.7,354 262.7,44.6" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><polyline points="262.7,44.6 263.8,52.3 264.9,59.9 266,67.4 267.1,74.8 268.2,82.1 269.3,89.3 270.4,96.4 271.5,103.4 272.6,110.3 273.7,117.1 274.8,123.9 275.9,130.5 277,137 278.1,143.4 279.2,149.8 280.3,156 281.4,162.1 282.5,168.2 283.6,174.1 284.8,180 285.9,185.7 287,191.4 288.1,196.9 289.2,202.4 290.3,207.8 291.4,213 292.5,218.2 293.6,223.3 294.7,228.3 295.8,233.2 296.9,237.9 298,242.6 299.1,247.2 300.2,251.7 301.3,256.1 302.4,260.4 303.5,264.6 304.6,268.7 305.7,272.7 306.8,276.7 307.9,280.5 309,284.2 310.1,287.8 311.2,291.4 312.4,294.8 313.5,298.1 314.6,301.4 315.7,304.5 316.8,307.5 317.9,310.5 319,313.3 320.1,316.1 321.2,318.8 322.3,321.3 323.4,323.8 324.5,326.2 325.6,328.4 326.7,330.6 327.8,332.7 328.9,334.7 330,336.5 331.1,338.3 332.2,340 333.3,341.6 334.4,343.1 335.5,344.5 336.6,345.8 337.8,347 338.9,348.2 340,349.2 341.1,350.1 342.2,350.9 343.3,351.6 344.4,352.3 345.5,352.8 346.6,353.2 347.7,353.6 348.8,353.8 349.9,354 351,354 352.1,354 353.2,353.8 354.3,353.6 355.4,353.2 356.5,352.8 357.6,352.3 358.7,351.6 359.8,350.9 360.9,350.1 362,349.2 363.1,348.2 364.2,347 365.4,345.8 366.5,344.5 367.6,343.1 368.7,341.6 369.8,340 370.9,338.3 372,336.5 373.1,334.7 374.2,332.7 375.3,330.6 376.4,328.4 377.5,326.2 378.6,323.8 379.7,321.3 380.8,318.8 381.9,316.1 383,313.3 384.1,310.5 385.2,307.5 386.3,304.5 387.4,301.4 388.5,298.1 389.6,294.8 390.8,291.4 391.9,287.8 393,284.2 394.1,280.5 395.2,276.7 396.3,272.7 397.4,268.7 398.5,264.6 399.6,260.4 400.7,256.1 401.8,251.7 402.9,247.2 404,242.6 405.1,237.9 406.2,233.2 407.3,228.3 408.4,223.3 409.5,218.2 410.6,213 411.7,207.8 412.8,202.4 413.9,196.9 415,191.4 416.1,185.7 417.2,180 418.4,174.1 419.5,168.2 420.6,162.1 421.7,156 422.8,149.8 423.9,143.4 425,137 426.1,130.5 427.2,123.9 428.3,117.1 429.4,110.3 430.5,103.4 431.6,96.4 432.7,89.3 433.8,82.1 434.9,74.8 436,67.4 437.1,59.9 438.2,52.3 439.3,44.6" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><polyline points="439.3,44.6 439.3,354 616,354" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><line x1="86" y1="354" x2="616" y2="354" stroke="#23264A" stroke-width="2.5"/><line x1="86" y1="354" x2="86" y2="24" stroke="#23264A" stroke-width="2.5"/><line x1="86" y1="354" x2="86" y2="363" stroke="#23264A" stroke-width="2"/><text x="86" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">−3</text><line x1="174.3" y1="354" x2="174.3" y2="363" stroke="#23264A" stroke-width="2"/><text x="174.3" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">−2</text><line x1="262.7" y1="354" x2="262.7" y2="363" stroke="#23264A" stroke-width="2"/><text x="262.7" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">−1</text><line x1="351" y1="354" x2="351" y2="363" stroke="#23264A" stroke-width="2"/><text x="351" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">0</text><line x1="439.3" y1="354" x2="439.3" y2="363" stroke="#23264A" stroke-width="2"/><text x="439.3" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">1</text><line x1="527.7" y1="354" x2="527.7" y2="363" stroke="#23264A" stroke-width="2"/><text x="527.7" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">2</text><line x1="616" y1="354" x2="616" y2="363" stroke="#23264A" stroke-width="2"/><text x="616" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">3</text><line x1="77" y1="354" x2="86" y2="354" stroke="#23264A" stroke-width="2"/><text x="72" y="363" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0</text><line x1="77" y1="250.9" x2="86" y2="250.9" stroke="#23264A" stroke-width="2"/><text x="72" y="259.9" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0.5</text><line x1="77" y1="147.8" x2="86" y2="147.8" stroke="#23264A" stroke-width="2"/><text x="72" y="156.8" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">1</text><line x1="77" y1="44.6" x2="86" y2="44.6" stroke="#23264A" stroke-width="2"/><text x="72" y="53.6" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">1.5</text><text x="616" y="394" font-size="28" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">y</tspan></text><text x="98" y="44" font-size="28" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">f</tspan><tspan dy="8" font-size="20">Y</tspan><tspan dy="-8"> </tspan>(<tspan font-style="italic">y</tspan>)</text></svg></div>
+   </div>
+   <p class="ann f" style="margin-top:10px">the integrand of E[Y] is odd on [−1, 1], so it is 0; for E[Y²]: (3/2)·(2/5) = 3/5</p>
+  </div>
+ </div>
+ <aside>Notes p.56. The working line under the result is added to show the arithmetic.</aside>
+</section>
+
+<section class="slide tint" data-p="57">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Quiz 4.4: a U-shaped PDF</h2><p class="st">Example · parts (c) and (d)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · QUIZ 4.4</p></div>
+   <p class="gx">The probability density function of the random variable <i>Y</i> is</p>
+   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>Y</sub></i>(<i>y</i>) = 3<i>y</i><sup>2</sup>/2 for <span class="hlg">−1 ≤ <i>y</i> ≤ 1</span>,<br><i>f<sub>Y</sub></i>(<i>y</i>) = 0 otherwise.</p>
+   <p class="gx" style="margin-top:10px">Sketch the PDF and find the following:</p>
+   <p class="q" data-q="a"><b>(a)</b> the expected value E[<i>Y</i>]</p>
+   <p class="q" data-q="b"><b>(b)</b> the second moment E[<i>Y</i><sup>2</sup>]</p>
+   <p class="q on" data-q="c"><b>(c)</b> the variance Var[<i>Y</i>]</p>
+   <p class="q on" data-q="d"><b>(d)</b> the standard deviation <i>σ<sub>Y</sub></i></p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c), (d)</p></div>
+   <div class="nstep f"><span class="n">3</span><div class="M" style="font-size:46px;margin:0">\mathrm{Var}(Y)=\underbrace{E[Y^2]}_{=3/5}-(\underbrace{E[Y]}_{=0})^2=\R{3/5}</div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">4</span><div class="M" style="font-size:46px;margin:0">\sigma_Y=\sqrt{\mathrm{Var}(Y)}=\sqrt{3/5}\approx\R{0.77}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.57.</aside>
+</section>
+
+<section class="slide tint" data-p="57">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Moments of a ramp PDF</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A random variable <i>X</i> has the PDF <i>f<sub>X</sub></i>(<i>x</i>) = 2<i>x</i> for 0 ≤ <i>x</i> ≤ 1, and 0 otherwise. Let <i>Y</i> = 3<i>X</i> + 2.</p>
+   <p class="q on" data-q="a"><b>(a)</b> Find E[<i>X</i>] and E[<i>X</i><sup>2</sup>].</p>
+   <p class="q on" data-q="b"><b>(b)</b> Find Var[<i>X</i>] and <i>σ<sub>X</sub></i>.</p>
+   <p class="q" data-q="c"><b>(c)</b> Find E[<i>Y</i>] and Var[<i>Y</i>].</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:44px;margin:0">\begin{aligned}E[X]&amp;=\int_0^1 x\cdot 2x\,dx=\Big[\tfrac{2x^3}{3}\Big]_0^1=\R{\tfrac23}\\ E[X^2]&amp;=\int_0^1 x^2\cdot 2x\,dx=\Big[\tfrac{x^4}{2}\Big]_0^1=\R{\tfrac12}\end{aligned}</div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}\mathrm{Var}(X)&amp;=\tfrac12-\Big(\tfrac23\Big)^2=\tfrac{9-8}{18}=\R{\tfrac{1}{18}}\\ \sigma_X&amp;=\sqrt{1/18}\approx\R{0.236}\end{aligned}</div><p class="ann" style="margin-top:4px">Var(X) = E[X²] − (E[X])²</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="57">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Moments of a ramp PDF</h2><p class="st">Extra example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A random variable <i>X</i> has the PDF <i>f<sub>X</sub></i>(<i>x</i>) = 2<i>x</i> for 0 ≤ <i>x</i> ≤ 1, and 0 otherwise. Let <i>Y</i> = 3<i>X</i> + 2.</p>
+   <p class="q" data-q="a"><b>(a)</b> Find E[<i>X</i>] and E[<i>X</i><sup>2</sup>].</p>
+   <p class="q" data-q="b"><b>(b)</b> Find Var[<i>X</i>] and <i>σ<sub>X</sub></i>.</p>
+   <p class="q on" data-q="c"><b>(c)</b> Find E[<i>Y</i>] and Var[<i>Y</i>].</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
+   <div class="nstep f"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">E[Y]=3\,E[X]+2=3\cdot\tfrac23+2=\R{4}</div><p class="ann" style="margin-top:4px">E[aX + b] = aE[X] + b with a = 3, b = 2</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">\mathrm{Var}(Y)=3^2\,\mathrm{Var}(X)=\tfrac{9}{18}=\R{\tfrac12}</div><p class="ann" style="margin-top:4px">Var(aX + b) = a²Var(X): the shift b = 2 does not change the spread</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="57">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Moments of a quadratic PDF</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A random variable <i>X</i> has the PDF <i>f<sub>X</sub></i>(<i>x</i>) = 3<i>x</i><sup>2</sup>/8 for 0 ≤ <i>x</i> ≤ 2, and 0 otherwise.</p>
+   <p class="q on" data-q="a"><b>(a)</b> Check that <i>f<sub>X</sub></i> is a valid PDF.</p>
+   <p class="q on" data-q="b"><b>(b)</b> Find E[<i>X</i>], E[<i>X</i><sup>2</sup>] and Var[<i>X</i>].</p>
+   <p class="q on" data-q="c"><b>(c)</b> Find E[1/<i>X</i>].</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:42px;margin:0">\int_0^2\tfrac38 x^2\,dx=\tfrac38\cdot\tfrac83=1\ \checkmark,\qquad f_X(x)\ge 0\ \checkmark</div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div class="M" style="font-size:42px;margin:0">\begin{aligned}E[X]&amp;=\tfrac38\int_0^2 x^3dx=\tfrac38\cdot 4=\R{\tfrac32}\\ E[X^2]&amp;=\tfrac38\int_0^2 x^4dx=\tfrac38\cdot\tfrac{32}{5}=\R{\tfrac{12}{5}}\\ \mathrm{Var}(X)&amp;=\tfrac{12}{5}-\tfrac94=\R{\tfrac{3}{20}}\end{aligned}</div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">E[1/X]=\tfrac38\int_0^2 x\,dx=\tfrac38\cdot 2=\R{\tfrac34}</div><p class="ann" style="margin-top:4px">E[g(X)] with g(x) = 1/x; note E[1/X] ≠ 1/E[X] = 2/3</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="55–57">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Summary</h2><p class="st">Expected value, variance and moments</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+   <div class="card"><h3>Expected value</h3><div class="M" style="font-size:48px;margin:0">E[g(X)]=\int g(x)\,f_X(x)\,dx</div></div>
+   <div class="card red"><h3>Variance</h3><div class="M" style="font-size:48px;margin:0">\mathrm{Var}(X)=E[X^2]-(E[X])^2</div></div>
+   <div class="card gold"><h3>Linear function</h3><div class="M" style="font-size:44px;margin:0">\begin{aligned}E[aX+b]&amp;=a\,E[X]+b\\ \mathrm{Var}(aX+b)&amp;=a^2\,\mathrm{Var}(X)\end{aligned}</div></div>
+   <div class="card"><h3>Quiz 4.4</h3><div class="M" style="font-size:46px;margin:0">E[Y]=0,\ E[Y^2]=\tfrac35,\ \sigma_Y\approx 0.77</div></div>
+  </div>
+ </div>
+ <aside>Summary of section 3.</aside>
+</section>

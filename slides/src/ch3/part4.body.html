@@ -1,0 +1,236 @@
+<section class="slide dark" data-p="36–39">
+ <div class="hd"><p class="eb" style="display:none">Cumulative Distribution Function</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 3 &nbsp;•&nbsp; Discrete Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 4</p>
+   <p class="op-t" style="margin-top:20px">Cumulative Distribution Function</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">F<sub>X</sub>(x) = P(X ≤ x)</span><span class="gv">Limits 0 and 1</span><span class="gv">P(a &lt; X ≤ b)</span><span class="gv">Staircase CDF</span><span class="gv">Geometric sum</span></div>
+  </div>
+  <p class="bignum">4</p>
+ </div>
+ <aside>Notes p.36–39: the CDF of a discrete random variable and two examples.</aside>
+</section>
+
+<section class="slide" data-p="36">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Cumulative distribution function (CDF)</h2><p class="st">Probability of the values up to x</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center">
+   <div>
+    <div class="result M" style="font-size:72px;margin:0;padding:30px 50px">F_X(x)=P(X\le x)</div>
+    <div class="M" style="font-size:50px;margin:40px 0 0 40px;color:#1F5FBF">\begin{aligned}F_X(1)&amp;=P(X\le1)\\ F_X(2)&amp;=P(X\le2)\end{aligned}</div>
+   </div>
+   <div class="f">
+    <div class="M" style="font-size:50px;margin:0">\begin{aligned}&amp;\bullet\ \ F_X(-\infty)=P(X&lt;-\infty)=0\\[8pt] &amp;\bullet\ \ F_X(\infty)=P(X&lt;\infty)=1\end{aligned}</div>
+    <div class="M" style="font-size:44px;margin:44px 0 0">-\infty&lt;x&lt;\infty\ \to\ \boxed{0\le F_X(x)\le1}</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.36.</aside>
+</section>
+
+<section class="slide" data-p="36">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Probability of an interval from the CDF</h2><p class="st">Open at a, closed at b</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;flex-direction:column;align-items:center">
+   <div style="display:flex;gap:40px;align-items:center"><p class="lead">• &nbsp;<i>b</i> ≥ <i>a</i> &nbsp;⇒</p>
+    <div class="result M" style="font-size:60px;margin:0;padding:22px 40px">P(a&lt;X\le b)=F_X(b)-F_X(a)</div></div>
+   <div class="M" style="font-size:40px;margin:0 0 0 640px">\underbrace{\phantom{F_X(b)}}_{\B{P(X\le b)}}\qquad\underbrace{\phantom{F_X(a)}}_{\B{P(X\le a)}}</div>
+   <div class="f" style="margin-top:10px"><svg width="1000" height="330" viewBox="0 0 1000 330" aria-label="Number line with points a and b: the blue ray up to b is X ≤ b; the red ray up to a is X ≤ a; the red segment from a (open) to b (closed) is a &lt; X ≤ b" style="flex:none"><line x1="60" y1="60" x2="960" y2="60" stroke="#23264A" stroke-width="3"/><path d="M960 60l-16-9v18z" fill="#23264A"/><text x="975" y="70" style="font-size:34px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">x</text><line x1="440" y1="48" x2="440" y2="72" stroke="#23264A" stroke-width="3"/><line x1="760" y1="48" x2="760" y2="72" stroke="#23264A" stroke-width="3"/><text x="440" y="34" text-anchor="middle" style="font-size:34px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">a</text><text x="760" y="34" text-anchor="middle" style="font-size:34px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">b</text><line x1="60" y1="140" x2="760" y2="140" stroke="#1F5FBF" stroke-width="6"/><circle cx="760" cy="140" r="14" fill="#1F5FBF"/><text x="800" y="152" style="font-size:32px;font-family:'Source Sans 3',Arial,sans-serif" fill="#1F5FBF">X ≤ b : F<tspan dy="8" style="font-size:22px">X</tspan><tspan dy="-8">(b)</tspan></text><line x1="60" y1="210" x2="440" y2="210" stroke="#C8102E" stroke-width="6"/><circle cx="440" cy="210" r="14" fill="#C8102E"/><text x="480" y="222" style="font-size:32px;font-family:'Source Sans 3',Arial,sans-serif" fill="#C8102E">X ≤ a : F<tspan dy="8" style="font-size:22px">X</tspan><tspan dy="-8">(a)</tspan></text><line x1="440" y1="285" x2="760" y2="285" stroke="#C8102E" stroke-width="6"/><circle cx="440" cy="285" r="13" fill="#FFFFFF" stroke="#C8102E" stroke-width="5"/><circle cx="760" cy="285" r="14" fill="#C8102E"/><text x="800" y="297" style="font-size:32px;font-family:'Source Sans 3',Arial,sans-serif" fill="#C8102E">a &lt; X ≤ b</text></svg></div>
+  </div>
+ </div>
+ <aside>Notes p.36. The number line: X ≤ b minus X ≤ a leaves a &lt; X ≤ b (open at a, closed at b).</aside>
+</section>
+
+<section class="slide" data-p="36">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Interval probability from the CDF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">\{X\le b\}=\{X\le a\}\cup\{a&lt;X\le b\},\qquad b\ge a</div><p class="ann" style="margin-top:6px">split the values up to b at the point a</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\{X\le a\}\cap\{a&lt;X\le b\}=\emptyset</div><p class="ann" style="margin-top:6px">a value cannot be both ≤ a and &gt; a</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">P(X\le b)=P(X\le a)+P(a&lt;X\le b)</div><p class="ann" style="margin-top:6px">Axiom 3: probabilities of disjoint events add</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0">F_X(b)=F_X(a)+P(a&lt;X\le b)\ \Rightarrow\ \R{P(a&lt;X\le b)=F_X(b)-F_X(a)}</div><p class="ann" style="margin-top:6px">the definition F<sub>X</sub>(x) = P(X ≤ x), then rearrange</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="36–37">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>CDF of the free-throw points</h2><p class="st">Example 3.15 · x &lt; 1</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 3.15</p></div>
+   <p class="gx">In Example 3.5, random variable <i>X</i> has PMF</p><p class="gx" style="margin-top:12px"><i>P<sub>X</sub></i>(<i>x</i>) = 1/4 for <i>x</i> = 0, 1/2 for <i>x</i> = 1, 1/4 for <i>x</i> = 2, and 0 otherwise. &nbsp;<i>S<sub>X</sub></i> = {0, 1, 2}</p>
+   <p class="q">Find and sketch the CDF of random variable <i>X</i>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">F_X(x)=P(X\le x)</div></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}x&lt;0\ \Rightarrow\ &amp;P(X\le-3)=0\\ \Rightarrow\ &amp;\R{F_X(x)=0\ \text{ if }x&lt;0}\end{aligned}</div><p class="ann" style="margin-top:6px">no value of X lies below 0</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}0\le x&lt;1\ \Rightarrow\ &amp;P(X\le0)=P(X=0)=1/4\\ &amp;P(X\le0.5)=P(X=0)=1/4\\ \Rightarrow\ &amp;\R{F_X(x)=1/4\ \text{ if }0\le x&lt;1}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.36–37.</aside>
+</section>
+
+<section class="slide tint" data-p="37">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>CDF of the free-throw points</h2><p class="st">Example 3.15 · x ≥ 1</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 3.15</p></div>
+   <p class="gx">In Example 3.5, random variable <i>X</i> has PMF</p><p class="gx" style="margin-top:12px"><i>P<sub>X</sub></i>(<i>x</i>) = 1/4 for <i>x</i> = 0, 1/2 for <i>x</i> = 1, 1/4 for <i>x</i> = 2, and 0 otherwise. &nbsp;<i>S<sub>X</sub></i> = {0, 1, 2}</p>
+   <p class="q">Find and sketch the CDF of random variable <i>X</i>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:36px;margin:0">\begin{aligned}1\le x&lt;2\ \Rightarrow\ &amp;P(X\le1)=P(X=0)+P(X=1)\\&amp;\phantom{P(X\le1)}=1/4+1/2=3/4\\ \Rightarrow\ &amp;\R{F_X(x)=3/4\ \text{ if }1\le x&lt;2}\end{aligned}</div><p class="ann" style="margin-top:6px">e.g. F<sub>X</sub>(1.5) = P(X ≤ 1.5)</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">5</span><div><div class="M" style="font-size:38px;margin:0">\begin{aligned}x\ge2\ \Rightarrow\ &amp;P(X\le2)=P(X=0)+P(X=1)\\&amp;\qquad\qquad\ \ +P(X=2)\\&amp;\phantom{P(X\le2)}=1/4+1/2+1/4=1\\ \Rightarrow\ &amp;\R{F_X(x)=1\ \text{ if }x\ge2}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.37.</aside>
+</section>
+
+<section class="slide" data-p="37">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>CDF of the free-throw points: the sketch</h2><p class="st">Example 3.15 · a staircase that jumps at 0, 1, 2</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 900px;gap:40px;align-items:center">
+   <div><div class="M" style="font-size:54px;margin:0">F_X(x)=\begin{cases}0, &amp; x&lt;0\\ 1/4, &amp; 0\le x&lt;1\\ 3/4, &amp; 1\le x&lt;2\\ 1, &amp; x\ge2\end{cases}</div>
+    <p class="ann" style="margin-top:24px">jumps at 0, 1, 2 equal the PMF values 1/4, 1/2, 1/4</p></div>
+   <div class="f"><svg width="900" height="520" viewBox="0 0 900 520" aria-label="Staircase CDF of X: 0 for x &lt; 0, 0.25 on [0,1), 0.75 on [1,2), 1 for x ≥ 2; filled dots at the left ends, open dots at the right ends" style="flex:none"><line x1="110" y1="368.5" x2="850" y2="368.5" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="378.5" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.25</text><line x1="110" y1="185.4" x2="850" y2="185.4" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="195.4" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.75</text><line x1="110" y1="93.9" x2="850" y2="93.9" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="103.9" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">1</text><text x="335.2" y="498" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0</text><text x="496.1" y="498" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">1</text><text x="657.0" y="498" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">2</text><line x1="110" y1="460" x2="860" y2="460" stroke="#23264A" stroke-width="3"/><line x1="110" y1="460" x2="110" y2="40" stroke="#23264A" stroke-width="3"/><text x="864" y="468" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">x</text><text x="122" y="44" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">F<tspan dy="8" style="font-size:22px">X</tspan><tspan dy="-8">(x)</tspan></text><line x1="110.0" y1="460.0" x2="335.2" y2="460.0" stroke="#1F5FBF" stroke-width="5"/><line x1="335.2" y1="460.0" x2="335.2" y2="368.5" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="335.2" cy="460.0" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><line x1="335.2" y1="368.5" x2="496.1" y2="368.5" stroke="#1F5FBF" stroke-width="5"/><line x1="496.1" y1="368.5" x2="496.1" y2="185.4" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="496.1" cy="368.5" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="335.2" cy="368.5" r="10" fill="#1F5FBF"/><line x1="496.1" y1="185.4" x2="657.0" y2="185.4" stroke="#1F5FBF" stroke-width="5"/><line x1="657.0" y1="185.4" x2="657.0" y2="93.9" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="657.0" cy="185.4" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="496.1" cy="185.4" r="10" fill="#1F5FBF"/><line x1="657.0" y1="93.9" x2="850.0" y2="93.9" stroke="#1F5FBF" stroke-width="5"/><circle cx="657.0" cy="93.9" r="10" fill="#1F5FBF"/></svg></div>
+  </div>
+ </div>
+ <aside>Notes p.37. Filled dot: the value at the jump point; open dot: the value just before it.</aside>
+</section>
+
+<section class="slide tint" data-p="38">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>CDF of a geometric random variable</h2><p class="st">Example · setting up the sum</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx"><i>P<sub>Y</sub></i>(<i>y</i>) = (1/4)(3/4)<sup><i>y</i>−1</sup> for <i>y</i> = 1, 2, …, and 0 otherwise.</p>
+   <p class="q">What is the CDF of <i>Y</i>?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}F_Y(y)&amp;=P(Y\le y)=P(\R{1}\le Y\le y)\\&amp;=p_Y(1)+p_Y(2)+\cdots+p_Y(y)\\&amp;=\sum_{j=1}^{y}p_Y(j)\end{aligned}</div><p class="ann" style="margin-top:6px">Y starts at 1</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">=\sum_{j=1}^{y}(1/4)(3/4)^{j-1}=(1/4)\sum_{j=1}^{y}\Big(\frac34\Big)^{j-1}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.38.</aside>
+</section>
+
+<section class="slide" data-p="38">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Geometric sum formula</h2><p class="st">Sum of r<sup>k</sup> from k = a to k = b</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;flex-direction:column;align-items:center">
+   <div class="tbox" style="width:1300px"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Bookmark icon"><path d="M6 3h12v18l-6-4-6 4z"/></svg><p>Geometric Sum Formula</p></div><div class="tbody"><div class="M" style="font-size:72px;margin:10px 0">\sum_{k=a}^{b}r^{k}=\frac{r^{a}-r^{b+1}}{1-r}\qquad\text{for }|r|&lt;1</div></div></div>
+   <p class="ann f" style="margin-top:40px">used in the next step with <i>r</i> = 3/4, <i>a</i> = 0, <i>b</i> = <i>y</i> − 1</p>
+  </div>
+ </div>
+ <aside>Notes p.38.</aside>
+</section>
+
+<section class="slide" data-p="38">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Geometric sum formula</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">S=r^{a}+r^{a+1}+\cdots+r^{b}</div><p class="ann" style="margin-top:6px">the sum to find</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">rS=r^{a+1}+r^{a+2}+\cdots+r^{b+1}</div><p class="ann" style="margin-top:6px">multiply every term by r</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">S-rS=r^{a}-r^{b+1}</div><p class="ann" style="margin-top:6px">all middle terms cancel</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">S=\R{\frac{r^{a}-r^{b+1}}{1-r}}\qquad(r\ne1)</div><p class="ann" style="margin-top:6px">divide by 1 − r; with |r| &lt; 1 and b → ∞, r<sup>b+1</sup> → 0</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="38">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>CDF of a geometric random variable</h2><p class="st">Example · the closed form</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx"><i>P<sub>Y</sub></i>(<i>y</i>) = (1/4)(3/4)<sup><i>y</i>−1</sup> for <i>y</i> = 1, 2, …, and 0 otherwise.</p>
+   <p class="q">What is the CDF of <i>Y</i>?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0">j-1\triangleq k:\ \ \begin{aligned}j=1&amp;\to k=0\\ j=y&amp;\to k=y-1\end{aligned}</div><p class="ann" style="margin-top:6px">change the index of the sum</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">4</span><div><div class="M" style="font-size:38px;margin:0">=\frac14\sum_{k=0}^{y-1}\Big(\frac34\Big)^{k}</div></div></div>
+   <div class="nstep f" style="margin-top:16px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0">=\frac14\cdot\frac{(3/4)^{0}-(3/4)^{y}}{1-(3/4)}=\frac14\cdot\frac{1-(3/4)^{y}}{1/4}</div><p class="ann" style="margin-top:6px">geometric sum formula with r = 3/4, a = 0, b = y − 1</p></div></div>
+   <div class="nstep f" style="margin-top:16px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0">F_Y(y)=\R{1-\Big(\frac34\Big)^{y}},\qquad y\ge1,\ y\in\mathbb{Z}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.38.</aside>
+</section>
+
+<section class="slide" data-p="39">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Using the geometric CDF</h2><p class="st">Interval probabilities as a difference of two CDF values</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:860px 1fr;gap:40px;align-items:center">
+   <div><svg width="860" height="520" viewBox="0 0 860 520" aria-label="Staircase CDF of Y, 1 − (3/4)^y at integers y = 1 to 20, rising from 0.25 at y = 1 towards 1" style="flex:none"><line x1="110" y1="365.1" x2="810" y2="365.1" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="375.1" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.25</text><line x1="110" y1="270.2" x2="810" y2="270.2" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="280.2" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.5</text><line x1="110" y1="175.3" x2="810" y2="175.3" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="185.3" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.75</text><line x1="110" y1="80.4" x2="810" y2="80.4" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="90.4" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">1</text><text x="160.0" y="498" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">1</text><text x="293.3" y="498" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">5</text><text x="460.0" y="498" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">10</text><text x="626.7" y="498" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">15</text><text x="793.3" y="498" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">20</text><line x1="110" y1="460" x2="820" y2="460" stroke="#23264A" stroke-width="3"/><line x1="110" y1="460" x2="110" y2="40" stroke="#23264A" stroke-width="3"/><text x="824" y="468" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">y</text><text x="122" y="44" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">F<tspan dy="8" style="font-size:22px">Y</tspan><tspan dy="-8">(y)</tspan></text><line x1="110.0" y1="460.0" x2="160.0" y2="460.0" stroke="#1F5FBF" stroke-width="5"/><line x1="160.0" y1="460.0" x2="160.0" y2="365.1" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="160.0" cy="460.0" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><line x1="160.0" y1="365.1" x2="193.3" y2="365.1" stroke="#1F5FBF" stroke-width="5"/><line x1="193.3" y1="365.1" x2="193.3" y2="293.9" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="193.3" cy="365.1" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="160.0" cy="365.1" r="10" fill="#1F5FBF"/><line x1="193.3" y1="293.9" x2="226.7" y2="293.9" stroke="#1F5FBF" stroke-width="5"/><line x1="226.7" y1="293.9" x2="226.7" y2="240.5" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="226.7" cy="293.9" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="193.3" cy="293.9" r="10" fill="#1F5FBF"/><line x1="226.7" y1="240.5" x2="260.0" y2="240.5" stroke="#1F5FBF" stroke-width="5"/><line x1="260.0" y1="240.5" x2="260.0" y2="200.5" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="260.0" cy="240.5" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="226.7" cy="240.5" r="10" fill="#1F5FBF"/><line x1="260.0" y1="200.5" x2="293.3" y2="200.5" stroke="#1F5FBF" stroke-width="5"/><line x1="293.3" y1="200.5" x2="293.3" y2="170.5" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="293.3" cy="200.5" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="260.0" cy="200.5" r="10" fill="#1F5FBF"/><line x1="293.3" y1="170.5" x2="326.7" y2="170.5" stroke="#1F5FBF" stroke-width="5"/><line x1="326.7" y1="170.5" x2="326.7" y2="147.9" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="326.7" cy="170.5" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="293.3" cy="170.5" r="10" fill="#1F5FBF"/><line x1="326.7" y1="147.9" x2="360.0" y2="147.9" stroke="#1F5FBF" stroke-width="5"/><line x1="360.0" y1="147.9" x2="360.0" y2="131.0" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="360.0" cy="147.9" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="326.7" cy="147.9" r="10" fill="#1F5FBF"/><line x1="360.0" y1="131.0" x2="393.3" y2="131.0" stroke="#1F5FBF" stroke-width="5"/><line x1="393.3" y1="131.0" x2="393.3" y2="118.4" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="393.3" cy="131.0" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="360.0" cy="131.0" r="10" fill="#1F5FBF"/><line x1="393.3" y1="118.4" x2="426.7" y2="118.4" stroke="#1F5FBF" stroke-width="5"/><line x1="426.7" y1="118.4" x2="426.7" y2="108.9" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="426.7" cy="118.4" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="393.3" cy="118.4" r="10" fill="#1F5FBF"/><line x1="426.7" y1="108.9" x2="460.0" y2="108.9" stroke="#1F5FBF" stroke-width="5"/><line x1="460.0" y1="108.9" x2="460.0" y2="101.7" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="460.0" cy="108.9" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="426.7" cy="108.9" r="10" fill="#1F5FBF"/><line x1="460.0" y1="101.7" x2="493.3" y2="101.7" stroke="#1F5FBF" stroke-width="5"/><line x1="493.3" y1="101.7" x2="493.3" y2="96.4" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="493.3" cy="101.7" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="460.0" cy="101.7" r="10" fill="#1F5FBF"/><line x1="493.3" y1="96.4" x2="526.7" y2="96.4" stroke="#1F5FBF" stroke-width="5"/><line x1="526.7" y1="96.4" x2="526.7" y2="92.4" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="526.7" cy="96.4" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="493.3" cy="96.4" r="10" fill="#1F5FBF"/><line x1="526.7" y1="92.4" x2="560.0" y2="92.4" stroke="#1F5FBF" stroke-width="5"/><line x1="560.0" y1="92.4" x2="560.0" y2="89.4" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="560.0" cy="92.4" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="526.7" cy="92.4" r="10" fill="#1F5FBF"/><line x1="560.0" y1="89.4" x2="593.3" y2="89.4" stroke="#1F5FBF" stroke-width="5"/><line x1="593.3" y1="89.4" x2="593.3" y2="87.1" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="593.3" cy="89.4" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="560.0" cy="89.4" r="10" fill="#1F5FBF"/><line x1="593.3" y1="87.1" x2="626.7" y2="87.1" stroke="#1F5FBF" stroke-width="5"/><line x1="626.7" y1="87.1" x2="626.7" y2="85.4" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="626.7" cy="87.1" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="593.3" cy="87.1" r="10" fill="#1F5FBF"/><line x1="626.7" y1="85.4" x2="660.0" y2="85.4" stroke="#1F5FBF" stroke-width="5"/><line x1="660.0" y1="85.4" x2="660.0" y2="84.2" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="660.0" cy="85.4" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="626.7" cy="85.4" r="10" fill="#1F5FBF"/><line x1="660.0" y1="84.2" x2="693.3" y2="84.2" stroke="#1F5FBF" stroke-width="5"/><line x1="693.3" y1="84.2" x2="693.3" y2="83.2" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="693.3" cy="84.2" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="660.0" cy="84.2" r="10" fill="#1F5FBF"/><line x1="693.3" y1="83.2" x2="726.7" y2="83.2" stroke="#1F5FBF" stroke-width="5"/><line x1="726.7" y1="83.2" x2="726.7" y2="82.5" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="726.7" cy="83.2" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="693.3" cy="83.2" r="10" fill="#1F5FBF"/><line x1="726.7" y1="82.5" x2="760.0" y2="82.5" stroke="#1F5FBF" stroke-width="5"/><line x1="760.0" y1="82.5" x2="760.0" y2="82.0" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="760.0" cy="82.5" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="726.7" cy="82.5" r="10" fill="#1F5FBF"/><line x1="760.0" y1="82.0" x2="793.3" y2="82.0" stroke="#1F5FBF" stroke-width="5"/><line x1="793.3" y1="82.0" x2="793.3" y2="81.6" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 5"/><circle cx="793.3" cy="82.0" r="9" fill="#FFFFFF" stroke="#1F5FBF" stroke-width="4"/><circle cx="760.0" cy="82.0" r="10" fill="#1F5FBF"/><line x1="793.3" y1="81.6" x2="810.0" y2="81.6" stroke="#1F5FBF" stroke-width="5"/><circle cx="793.3" cy="81.6" r="10" fill="#1F5FBF"/></svg></div>
+   <div class="f">
+    <div class="M" style="font-size:44px;margin:0">\begin{aligned}P(3&lt;Y\le8)&amp;=F_Y(8)-F_Y(3)\\&amp;=\Big(1-\big(\tfrac34\big)^{8}\Big)\\&amp;\quad-\Big(1-\big(\tfrac34\big)^{3}\Big)\\&amp;=\R{0.32}\end{aligned}</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.39. The plot is drawn from F_Y(y) = 1 − (3/4)^y.</aside>
+</section>
+
+<section class="slide" data-p="39">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Why the CDF helps</h2><p class="st">A long sum becomes two CDF values</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center">
+   <div>
+    <p class="lead">✱ &nbsp;<i>P</i>(5 &lt; <i>Y</i> &lt; 2000) = ?</p>
+    <div class="M" style="font-size:46px;margin:30px 0 0 40px">=\sum_{y=6}^{1999}p_Y(y)\ \to\ \R{\text{Quite hard!}}</div>
+    <div class="M f" style="font-size:46px;margin:30px 0 0 40px">=F_Y(1999)-F_Y(5)\ \to\ \B{\text{Easy!}}</div>
+   </div>
+   <div class="f">
+    <p class="lead"><i>P</i>(<i>Y</i> ≥ 5): the first four tosses are tails</p>
+    <p class="lead" style="margin:18px 0 0 40px">TTTTH → <i>Y</i> = 5<br>TTTTTH → <i>Y</i> = 6<br>TTTTTTH → <i>Y</i> = 7</p>
+    <div class="M" style="font-size:44px;margin:24px 0 0">\begin{aligned}P(Y\ge5)&amp;=\Big(\tfrac34\Big)^{4}=1-F_Y(4)\\&amp;=\R{0.3164}\end{aligned}</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.39. The value 0.3164 for P(Y ≥ 5) is computed for the slide from the margin sketch.</aside>
+</section>
+
+<section class="slide tint" data-p="36–37">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>CDF of a die roll</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A fair six-sided die is rolled once. Let <i>X</i> be the face value.</p>
+   <p class="q on"><b>(a)</b> Find the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p><p class="q on"><b>(b)</b> Use the CDF to find <i>P</i>(2 &lt; <i>X</i> ≤ 5).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">F_X(x)=\begin{cases}0, &amp; x&lt;1\\ k/6, &amp; k\le x&lt;k+1\\ &amp; (k=1,\ldots,5)\\ 1, &amp; x\ge6\end{cases}</div><p class="ann" style="margin-top:6px">each face adds a jump of 1/6</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">P(2&lt;X\le5)=F_X(5)-F_X(2)=\tfrac56-\tfrac26=\R{\tfrac12}</div><p class="ann" style="margin-top:6px">the faces 3, 4, 5</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="36–37">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>From the CDF back to the PMF</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A discrete random variable <i>X</i> has CDF</p><p class="gx" style="margin-top:12px"><i>F<sub>X</sub></i>(<i>x</i>) = 0 for <i>x</i> &lt; −1; 0.2 for −1 ≤ <i>x</i> &lt; 0; 0.5 for 0 ≤ <i>x</i> &lt; 2; 1 for <i>x</i> ≥ 2.</p>
+   <p class="q on"><b>(a)</b> Find the PMF of <i>X</i>.</p><p class="q on"><b>(b)</b> Find <i>P</i>(<i>X</i> &gt; 0) and <i>P</i>(−1 &lt; <i>X</i> ≤ 2).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}p_X(-1)&amp;=0.2-0=\R{0.2}\\ p_X(0)&amp;=0.5-0.2=\R{0.3}\\ p_X(2)&amp;=1-0.5=\R{0.5}\end{aligned}</div><p class="ann" style="margin-top:6px">each jump of the staircase is a PMF value</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">P(X&gt;0)=1-F_X(0)=1-0.5=\R{0.5}</div></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}P(-1&lt;X\le2)&amp;=F_X(2)-F_X(-1)\\&amp;=1-0.2=\R{0.8}\end{aligned}</div><p class="ann" style="margin-top:6px">the values 0 and 2: 0.3 + 0.5</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="36–39">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Summary</h2><p class="st">The CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px"><div class="card"><h3>Definition</h3><div class="M" style="font-size:50px;margin:0">F_X(x)=P(X\le x)</div></div><div class="card red"><h3>Range</h3><div class="M" style="font-size:50px;margin:0">0\le F_X(x)\le1</div></div><div class="card gold"><h3>Interval</h3><div class="M" style="font-size:44px;margin:0">P(a&lt;X\le b)=F_X(b)-F_X(a)</div></div><div class="card"><h3>Geometric CDF</h3><div class="M" style="font-size:42px;margin:0">F_Y(y)=1-(3/4)^{y},\ y=1,2,\ldots</div></div></div>
+ </div>
+ <aside>Section summary.</aside>
+</section>
+

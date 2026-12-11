@@ -1,0 +1,312 @@
+
+<section class="slide dark" data-p="59">
+ <div class="hd"><p class="eb" style="display:none">Exponential RVs</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 4 &nbsp;•&nbsp; Continuous Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 5</p>
+   <p class="op-t" style="margin-top:20px">Exponential RVs</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">PDF and CDF</span><span class="gv">Mean 1/λ, variance 1/λ²</span><span class="gv">Problem 4.5.4</span><span class="gv">Memoryless property</span></div>
+  </div>
+  <p class="bignum">5</p>
+ </div>
+ <aside>Notes p.59–64: the exponential random variable.</aside>
+</section>
+
+<section class="slide" data-p="59">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Important continuous RVs: (2) Exponential RVs</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 500px;gap:50px;align-items:start">
+   <div>
+    <div class="M" style="font-size:50px;margin:0">X\sim \mathrm{Exp}(\lambda),\qquad \underbrace{\lambda&gt;0}_{\B{\text{parameter}}}\ \ \R{★★}</div>
+    <div class="result M f" style="font-size:60px;margin:40px 0 0">f_X(x)=\begin{cases}\lambda\,e^{-\lambda x}, &amp; \R{x\ge 0}\\ 0, &amp; \text{o.w.}\end{cases}</div>
+    <div class="M f" style="font-size:46px;margin:34px 0 0">\int_0^{\infty}\lambda\,e^{-\lambda x}\,dx=1</div>
+   </div>
+   <div class="card f" style="margin-top:20px"><h3>λ</h3><p class="lead" style="font-size:40px">avg. # of occurrences per unit time</p></div>
+  </div>
+ </div>
+ <aside>Notes p.59.</aside>
+</section>
+
+<section class="slide" data-p="59">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>The exponential PDF is valid</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">\lambda\,e^{-\lambda x}&gt;0\ \text{ for } x\ge 0</div><p class="ann" style="margin-top:4px">λ &gt; 0 and the exponential is positive: property (1)</p></div></div>
+  <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">\int_0^{\infty}\lambda\,e^{-\lambda x}\,dx=\lambda\Big[-\tfrac{1}{\lambda}e^{-\lambda x}\Big]_0^{\infty}=-\big[0-1\big]=\R{1}</div><p class="ann" style="margin-top:4px">e<sup>−λx</sup> → 0 as x → ∞ because λ &gt; 0: property (3)</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="60">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>CDF of X</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="M" style="font-size:48px;margin:0">\begin{aligned}F_X(x)&amp;=P(X\le x)=P(\R{0}\le X\le x)\\ &amp;=\int_0^x f_X(u)\,du=\int_0^x\lambda\,e^{-\lambda u}\,du\\ &amp;=\lambda\int_0^x e^{-\lambda u}\,du=\lambda\Big(-\tfrac{1}{\lambda}\Big)\Big[e^{-\lambda u}\Big]_0^x\\ &amp;=-\Big[e^{-\lambda x}-\underbrace{e^{-\lambda 0}}_{\B{=1}}\Big]=\R{1-e^{-\lambda x}}\end{aligned}</div>
+ </div>
+ <aside>Notes p.60.</aside>
+</section>
+
+<section class="slide" data-p="60">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>CDF of X: result and checks</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="result M" style="font-size:58px;margin:0">F_X(x)=\begin{cases}1-e^{-\lambda x}, &amp; x\ge 0\\ 0, &amp; \text{o.w.}\end{cases}</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:70px;margin-top:44px">
+   <div class="f"><p class="lead" style="color:#1F5FBF">✓ derivative check:</p><div class="M" style="font-size:44px;margin:12px 0 0">\begin{aligned}\tfrac{d}{dx}F_X(x)&amp;\overset{?}{=}f_X(x)\\ -(-\lambda)\,e^{-\lambda x}&amp;=\lambda\,e^{-\lambda x}\ \checkmark\end{aligned}</div></div>
+   <div class="f"><p class="lead" style="color:#1F5FBF">Continuity Check:</p><div class="M" style="font-size:44px;margin:12px 0 0">\begin{aligned}x\to 0&amp;\ \rightarrow\ F_X(x)=0\\ x\to\infty&amp;\ \rightarrow\ F_X(x)=1\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.60.</aside>
+</section>
+
+<section class="slide" data-p="60">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>PDF and CDF for λ = 1, 2, 3</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;gap:60px;justify-content:center"><svg width="640" height="420" viewBox="0 0 640 420" style="flex:none;display:block" aria-label="Exponential PDFs for lambda 1, 2, 3: start at lambda and decay, faster for larger lambda"><line x1="86" y1="24" x2="86" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="192" y1="24" x2="192" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="298" y1="24" x2="298" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="404" y1="24" x2="404" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="510" y1="24" x2="510" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="616" y1="24" x2="616" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="354" x2="616" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="299" x2="616" y2="299" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="244" x2="616" y2="244" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="189" x2="616" y2="189" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="134" x2="616" y2="134" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="79" x2="616" y2="79" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="24" x2="616" y2="24" stroke="#E3E6EF" stroke-width="1.5"/><polyline points="86,244 89.3,247.4 92.6,250.7 95.9,253.8 99.2,256.9 102.6,259.9 105.9,262.8 109.2,265.6 112.5,268.3 115.8,271 119.1,273.5 122.4,276 125.8,278.4 129.1,280.7 132.4,283 135.7,285.2 139,287.3 142.3,289.3 145.6,291.3 148.9,293.3 152.2,295.1 155.6,296.9 158.9,298.7 162.2,300.4 165.5,302 168.8,303.6 172.1,305.2 175.4,306.7 178.8,308.1 182.1,309.6 185.4,310.9 188.7,312.2 192,313.5 195.3,314.8 198.6,316 201.9,317.2 205.2,318.3 208.6,319.4 211.9,320.5 215.2,321.5 218.5,322.5 221.8,323.5 225.1,324.4 228.4,325.3 231.8,326.2 235.1,327 238.4,327.9 241.7,328.7 245,329.5 248.3,330.2 251.6,330.9 254.9,331.7 258.2,332.3 261.6,333 264.9,333.7 268.2,334.3 271.5,334.9 274.8,335.5 278.1,336 281.4,336.6 284.8,337.1 288.1,337.6 291.4,338.2 294.7,338.6 298,339.1 301.3,339.6 304.6,340 307.9,340.4 311.2,340.9 314.6,341.3 317.9,341.7 321.2,342 324.5,342.4 327.8,342.8 331.1,343.1 334.4,343.4 337.8,343.8 341.1,344.1 344.4,344.4 347.7,344.7 351,345 354.3,345.2 357.6,345.5 360.9,345.8 364.2,346 367.6,346.3 370.9,346.5 374.2,346.7 377.5,347 380.8,347.2 384.1,347.4 387.4,347.6 390.8,347.8 394.1,348 397.4,348.2 400.7,348.3 404,348.5 407.3,348.7 410.6,348.9 413.9,349 417.2,349.2 420.6,349.3 423.9,349.5 427.2,349.6 430.5,349.7 433.8,349.9 437.1,350 440.4,350.1 443.8,350.2 447.1,350.4 450.4,350.5 453.7,350.6 457,350.7 460.3,350.8 463.6,350.9 466.9,351 470.2,351.1 473.6,351.2 476.9,351.2 480.2,351.3 483.5,351.4 486.8,351.5 490.1,351.6 493.4,351.6 496.8,351.7 500.1,351.8 503.4,351.9 506.7,351.9 510,352 513.3,352 516.6,352.1 519.9,352.2 523.2,352.2 526.6,352.3 529.9,352.3 533.2,352.4 536.5,352.4 539.8,352.5 543.1,352.5 546.4,352.6 549.8,352.6 553.1,352.7 556.4,352.7 559.7,352.7 563,352.8 566.3,352.8 569.6,352.9 572.9,352.9 576.2,352.9 579.6,353 582.9,353 586.2,353 589.5,353 592.8,353.1 596.1,353.1 599.4,353.1 602.8,353.2 606.1,353.2 609.4,353.2 612.7,353.2 616,353.3" fill="none" stroke="#C8102E" stroke-width="4" stroke-linejoin="round"/><polyline points="86,134 89.3,147.3 92.6,159.9 95.9,171.6 99.2,182.7 102.6,193 105.9,202.8 109.2,212 112.5,220.6 115.8,228.6 119.1,236.2 122.4,243.4 125.8,250.1 129.1,256.4 132.4,262.3 135.7,267.8 139,273.1 142.3,278 145.6,282.6 148.9,286.9 152.2,291 155.6,294.8 158.9,298.4 162.2,301.7 165.5,304.9 168.8,307.9 172.1,310.7 175.4,313.3 178.8,315.8 182.1,318.1 185.4,320.3 188.7,322.3 192,324.2 195.3,326 198.6,327.7 201.9,329.3 205.2,330.8 208.6,332.2 211.9,333.5 215.2,334.8 218.5,335.9 221.8,337 225.1,338.1 228.4,339 231.8,339.9 235.1,340.8 238.4,341.6 241.7,342.3 245,343 248.3,343.7 251.6,344.3 254.9,344.9 258.2,345.5 261.6,346 264.9,346.5 268.2,346.9 271.5,347.4 274.8,347.8 278.1,348.1 281.4,348.5 284.8,348.8 288.1,349.1 291.4,349.4 294.7,349.7 298,350 301.3,350.2 304.6,350.4 307.9,350.7 311.2,350.9 314.6,351.1 317.9,351.2 321.2,351.4 324.5,351.6 327.8,351.7 331.1,351.8 334.4,352 337.8,352.1 341.1,352.2 344.4,352.3 347.7,352.4 351,352.5 354.3,352.6 357.6,352.7 360.9,352.8 364.2,352.8 367.6,352.9 370.9,353 374.2,353 377.5,353.1 380.8,353.2 384.1,353.2 387.4,353.3 390.8,353.3 394.1,353.3 397.4,353.4 400.7,353.4 404,353.5 407.3,353.5 410.6,353.5 413.9,353.5 417.2,353.6 420.6,353.6 423.9,353.6 427.2,353.6 430.5,353.7 433.8,353.7 437.1,353.7 440.4,353.7 443.8,353.7 447.1,353.8 450.4,353.8 453.7,353.8 457,353.8 460.3,353.8 463.6,353.8 466.9,353.8 470.2,353.8 473.6,353.9 476.9,353.9 480.2,353.9 483.5,353.9 486.8,353.9 490.1,353.9 493.4,353.9 496.8,353.9 500.1,353.9 503.4,353.9 506.7,353.9 510,353.9 513.3,353.9 516.6,353.9 519.9,353.9 523.2,353.9 526.6,353.9 529.9,353.9 533.2,354 536.5,354 539.8,354 543.1,354 546.4,354 549.8,354 553.1,354 556.4,354 559.7,354 563,354 566.3,354 569.6,354 572.9,354 576.2,354 579.6,354 582.9,354 586.2,354 589.5,354 592.8,354 596.1,354 599.4,354 602.8,354 606.1,354 609.4,354 612.7,354 616,354" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><polyline points="86,24 89.3,53.5 92.6,80.4 95.9,104.9 99.2,127.2 102.6,147.5 105.9,166 109.2,182.8 112.5,198.1 115.8,212.1 119.1,224.8 122.4,236.3 125.8,246.9 129.1,256.5 132.4,265.2 135.7,273.1 139,280.4 142.3,287 145.6,293 148.9,298.4 152.2,303.4 155.6,307.9 158.9,312 162.2,315.8 165.5,319.2 168.8,322.3 172.1,325.2 175.4,327.7 178.8,330.1 182.1,332.2 185.4,334.2 188.7,336 192,337.6 195.3,339 198.6,340.4 201.9,341.6 205.2,342.7 208.6,343.7 211.9,344.6 215.2,345.5 218.5,346.2 221.8,346.9 225.1,347.6 228.4,348.1 231.8,348.7 235.1,349.1 238.4,349.6 241.7,350 245,350.3 248.3,350.7 251.6,351 254.9,351.2 258.2,351.5 261.6,351.7 264.9,351.9 268.2,352.1 271.5,352.3 274.8,352.4 278.1,352.6 281.4,352.7 284.8,352.8 288.1,352.9 291.4,353 294.7,353.1 298,353.2 301.3,353.3 304.6,353.3 307.9,353.4 311.2,353.4 314.6,353.5 317.9,353.5 321.2,353.6 324.5,353.6 327.8,353.6 331.1,353.7 334.4,353.7 337.8,353.7 341.1,353.8 344.4,353.8 347.7,353.8 351,353.8 354.3,353.8 357.6,353.8 360.9,353.9 364.2,353.9 367.6,353.9 370.9,353.9 374.2,353.9 377.5,353.9 380.8,353.9 384.1,353.9 387.4,353.9 390.8,353.9 394.1,353.9 397.4,354 400.7,354 404,354 407.3,354 410.6,354 413.9,354 417.2,354 420.6,354 423.9,354 427.2,354 430.5,354 433.8,354 437.1,354 440.4,354 443.8,354 447.1,354 450.4,354 453.7,354 457,354 460.3,354 463.6,354 466.9,354 470.2,354 473.6,354 476.9,354 480.2,354 483.5,354 486.8,354 490.1,354 493.4,354 496.8,354 500.1,354 503.4,354 506.7,354 510,354 513.3,354 516.6,354 519.9,354 523.2,354 526.6,354 529.9,354 533.2,354 536.5,354 539.8,354 543.1,354 546.4,354 549.8,354 553.1,354 556.4,354 559.7,354 563,354 566.3,354 569.6,354 572.9,354 576.2,354 579.6,354 582.9,354 586.2,354 589.5,354 592.8,354 596.1,354 599.4,354 602.8,354 606.1,354 609.4,354 612.7,354 616,354" fill="none" stroke="#23264A" stroke-width="4" stroke-linejoin="round"/><line x1="470" y1="60" x2="514" y2="60" stroke="#C8102E" stroke-width="4"/><text x="524" y="69" font-size="26" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif">λ = 1</text><line x1="470" y1="94" x2="514" y2="94" stroke="#1F5FBF" stroke-width="4"/><text x="524" y="103" font-size="26" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif">λ = 2</text><line x1="470" y1="128" x2="514" y2="128" stroke="#23264A" stroke-width="4"/><text x="524" y="137" font-size="26" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif">λ = 3</text><line x1="86" y1="354" x2="616" y2="354" stroke="#23264A" stroke-width="2.5"/><line x1="86" y1="354" x2="86" y2="24" stroke="#23264A" stroke-width="2.5"/><line x1="86" y1="354" x2="86" y2="363" stroke="#23264A" stroke-width="2"/><text x="86" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">0</text><line x1="192" y1="354" x2="192" y2="363" stroke="#23264A" stroke-width="2"/><text x="192" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">1</text><line x1="298" y1="354" x2="298" y2="363" stroke="#23264A" stroke-width="2"/><text x="298" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">2</text><line x1="404" y1="354" x2="404" y2="363" stroke="#23264A" stroke-width="2"/><text x="404" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">3</text><line x1="510" y1="354" x2="510" y2="363" stroke="#23264A" stroke-width="2"/><text x="510" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">4</text><line x1="616" y1="354" x2="616" y2="363" stroke="#23264A" stroke-width="2"/><text x="616" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">5</text><line x1="77" y1="354" x2="86" y2="354" stroke="#23264A" stroke-width="2"/><text x="72" y="363" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0</text><line x1="77" y1="299" x2="86" y2="299" stroke="#23264A" stroke-width="2"/><text x="72" y="308" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0.5</text><line x1="77" y1="244" x2="86" y2="244" stroke="#23264A" stroke-width="2"/><text x="72" y="253" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">1</text><line x1="77" y1="189" x2="86" y2="189" stroke="#23264A" stroke-width="2"/><text x="72" y="198" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">1.5</text><line x1="77" y1="134" x2="86" y2="134" stroke="#23264A" stroke-width="2"/><text x="72" y="143" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">2</text><line x1="77" y1="79" x2="86" y2="79" stroke="#23264A" stroke-width="2"/><text x="72" y="88" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">2.5</text><line x1="77" y1="24" x2="86" y2="24" stroke="#23264A" stroke-width="2"/><text x="72" y="33" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">3</text><text x="616" y="394" font-size="28" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan></text><text x="98" y="44" font-size="28" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">f</tspan><tspan dy="8" font-size="20">X</tspan><tspan dy="-8"> </tspan>(<tspan font-style="italic">x</tspan>)</text></svg><svg width="640" height="420" viewBox="0 0 640 420" style="flex:none;display:block" aria-label="Exponential CDFs for lambda 1, 2, 3: rise from 0 to 1, faster for larger lambda"><line x1="86" y1="24" x2="86" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="192" y1="24" x2="192" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="298" y1="24" x2="298" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="404" y1="24" x2="404" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="510" y1="24" x2="510" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="616" y1="24" x2="616" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="354" x2="616" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="288" x2="616" y2="288" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="222" x2="616" y2="222" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="156" x2="616" y2="156" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="90" x2="616" y2="90" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="24" x2="616" y2="24" stroke="#E3E6EF" stroke-width="1.5"/><polyline points="86,354 89.3,343.8 92.6,334 95.9,324.5 99.2,315.2 102.6,306.3 105.9,297.6 109.2,289.2 112.5,281 115.8,273.1 119.1,265.4 122.4,258 125.8,250.8 129.1,243.8 132.4,237.1 135.7,230.5 139,224.2 142.3,218 145.6,212 148.9,206.2 152.2,200.6 155.6,195.2 158.9,189.9 162.2,184.8 165.5,179.9 168.8,175.1 172.1,170.4 175.4,165.9 178.8,161.6 182.1,157.3 185.4,153.2 188.7,149.3 192,145.4 195.3,141.7 198.6,138 201.9,134.5 205.2,131.1 208.6,127.8 211.9,124.6 215.2,121.5 218.5,118.5 221.8,115.6 225.1,112.8 228.4,110.1 231.8,107.4 235.1,104.9 238.4,102.4 241.7,100 245,97.6 248.3,95.4 251.6,93.2 254.9,91 258.2,89 261.6,87 264.9,85 268.2,83.2 271.5,81.3 274.8,79.6 278.1,77.9 281.4,76.2 284.8,74.6 288.1,73.1 291.4,71.5 294.7,70.1 298,68.7 301.3,67.3 304.6,66 307.9,64.7 311.2,63.4 314.6,62.2 317.9,61 321.2,59.9 324.5,58.8 327.8,57.7 331.1,56.7 334.4,55.7 337.8,54.7 341.1,53.8 344.4,52.8 347.7,51.9 351,51.1 354.3,50.3 357.6,49.4 360.9,48.7 364.2,47.9 367.6,47.2 370.9,46.5 374.2,45.8 377.5,45.1 380.8,44.4 384.1,43.8 387.4,43.2 390.8,42.6 394.1,42 397.4,41.5 400.7,41 404,40.4 407.3,39.9 410.6,39.4 413.9,39 417.2,38.5 420.6,38.1 423.9,37.6 427.2,37.2 430.5,36.8 433.8,36.4 437.1,36 440.4,35.7 443.8,35.3 447.1,34.9 450.4,34.6 453.7,34.3 457,34 460.3,33.7 463.6,33.4 466.9,33.1 470.2,32.8 473.6,32.5 476.9,32.3 480.2,32 483.5,31.8 486.8,31.5 490.1,31.3 493.4,31.1 496.8,30.8 500.1,30.6 503.4,30.4 506.7,30.2 510,30 513.3,29.9 516.6,29.7 519.9,29.5 523.2,29.3 526.6,29.2 529.9,29 533.2,28.9 536.5,28.7 539.8,28.6 543.1,28.4 546.4,28.3 549.8,28.2 553.1,28 556.4,27.9 559.7,27.8 563,27.7 566.3,27.6 569.6,27.4 572.9,27.3 576.2,27.2 579.6,27.1 582.9,27 586.2,26.9 589.5,26.9 592.8,26.8 596.1,26.7 599.4,26.6 602.8,26.5 606.1,26.4 609.4,26.4 612.7,26.3 616,26.2" fill="none" stroke="#C8102E" stroke-width="4" stroke-linejoin="round"/><polyline points="86,354 89.3,334 92.6,315.2 95.9,297.6 99.2,281 102.6,265.4 105.9,250.8 109.2,237.1 112.5,224.2 115.8,212 119.1,200.6 122.4,189.9 125.8,179.9 129.1,170.4 132.4,161.6 135.7,153.2 139,145.4 142.3,138 145.6,131.1 148.9,124.6 152.2,118.5 155.6,112.8 158.9,107.4 162.2,102.4 165.5,97.6 168.8,93.2 172.1,89 175.4,85 178.8,81.3 182.1,77.9 185.4,74.6 188.7,71.5 192,68.7 195.3,66 198.6,63.4 201.9,61 205.2,58.8 208.6,56.7 211.9,54.7 215.2,52.8 218.5,51.1 221.8,49.4 225.1,47.9 228.4,46.5 231.8,45.1 235.1,43.8 238.4,42.6 241.7,41.5 245,40.4 248.3,39.4 251.6,38.5 254.9,37.6 258.2,36.8 261.6,36 264.9,35.3 268.2,34.6 271.5,34 274.8,33.4 278.1,32.8 281.4,32.3 284.8,31.8 288.1,31.3 291.4,30.8 294.7,30.4 298,30 301.3,29.7 304.6,29.3 307.9,29 311.2,28.7 314.6,28.4 317.9,28.2 321.2,27.9 324.5,27.7 327.8,27.4 331.1,27.2 334.4,27 337.8,26.9 341.1,26.7 344.4,26.5 347.7,26.4 351,26.2 354.3,26.1 357.6,26 360.9,25.8 364.2,25.7 367.6,25.6 370.9,25.5 374.2,25.4 377.5,25.3 380.8,25.3 384.1,25.2 387.4,25.1 390.8,25.1 394.1,25 397.4,24.9 400.7,24.9 404,24.8 407.3,24.8 410.6,24.7 413.9,24.7 417.2,24.6 420.6,24.6 423.9,24.6 427.2,24.5 430.5,24.5 433.8,24.5 437.1,24.4 440.4,24.4 443.8,24.4 447.1,24.4 450.4,24.3 453.7,24.3 457,24.3 460.3,24.3 463.6,24.3 466.9,24.2 470.2,24.2 473.6,24.2 476.9,24.2 480.2,24.2 483.5,24.2 486.8,24.2 490.1,24.2 493.4,24.2 496.8,24.1 500.1,24.1 503.4,24.1 506.7,24.1 510,24.1 513.3,24.1 516.6,24.1 519.9,24.1 523.2,24.1 526.6,24.1 529.9,24.1 533.2,24.1 536.5,24.1 539.8,24.1 543.1,24.1 546.4,24.1 549.8,24.1 553.1,24 556.4,24 559.7,24 563,24 566.3,24 569.6,24 572.9,24 576.2,24 579.6,24 582.9,24 586.2,24 589.5,24 592.8,24 596.1,24 599.4,24 602.8,24 606.1,24 609.4,24 612.7,24 616,24" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><polyline points="86,354 89.3,324.5 92.6,297.6 95.9,273.1 99.2,250.8 102.6,230.5 105.9,212 109.2,195.2 112.5,179.9 115.8,165.9 119.1,153.2 122.4,141.7 125.8,131.1 129.1,121.5 132.4,112.8 135.7,104.9 139,97.6 142.3,91 145.6,85 148.9,79.6 152.2,74.6 155.6,70.1 158.9,66 162.2,62.2 165.5,58.8 168.8,55.7 172.1,52.8 175.4,50.3 178.8,47.9 182.1,45.8 185.4,43.8 188.7,42 192,40.4 195.3,39 198.6,37.6 201.9,36.4 205.2,35.3 208.6,34.3 211.9,33.4 215.2,32.5 218.5,31.8 221.8,31.1 225.1,30.4 228.4,29.9 231.8,29.3 235.1,28.9 238.4,28.4 241.7,28 245,27.7 248.3,27.3 251.6,27 254.9,26.8 258.2,26.5 261.6,26.3 264.9,26.1 268.2,25.9 271.5,25.7 274.8,25.6 278.1,25.4 281.4,25.3 284.8,25.2 288.1,25.1 291.4,25 294.7,24.9 298,24.8 301.3,24.7 304.6,24.7 307.9,24.6 311.2,24.6 314.6,24.5 317.9,24.5 321.2,24.4 324.5,24.4 327.8,24.4 331.1,24.3 334.4,24.3 337.8,24.3 341.1,24.2 344.4,24.2 347.7,24.2 351,24.2 354.3,24.2 357.6,24.2 360.9,24.1 364.2,24.1 367.6,24.1 370.9,24.1 374.2,24.1 377.5,24.1 380.8,24.1 384.1,24.1 387.4,24.1 390.8,24.1 394.1,24.1 397.4,24 400.7,24 404,24 407.3,24 410.6,24 413.9,24 417.2,24 420.6,24 423.9,24 427.2,24 430.5,24 433.8,24 437.1,24 440.4,24 443.8,24 447.1,24 450.4,24 453.7,24 457,24 460.3,24 463.6,24 466.9,24 470.2,24 473.6,24 476.9,24 480.2,24 483.5,24 486.8,24 490.1,24 493.4,24 496.8,24 500.1,24 503.4,24 506.7,24 510,24 513.3,24 516.6,24 519.9,24 523.2,24 526.6,24 529.9,24 533.2,24 536.5,24 539.8,24 543.1,24 546.4,24 549.8,24 553.1,24 556.4,24 559.7,24 563,24 566.3,24 569.6,24 572.9,24 576.2,24 579.6,24 582.9,24 586.2,24 589.5,24 592.8,24 596.1,24 599.4,24 602.8,24 606.1,24 609.4,24 612.7,24 616,24" fill="none" stroke="#23264A" stroke-width="4" stroke-linejoin="round"/><line x1="470" y1="230" x2="514" y2="230" stroke="#C8102E" stroke-width="4"/><text x="524" y="239" font-size="26" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif">λ = 1</text><line x1="470" y1="264" x2="514" y2="264" stroke="#1F5FBF" stroke-width="4"/><text x="524" y="273" font-size="26" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif">λ = 2</text><line x1="470" y1="298" x2="514" y2="298" stroke="#23264A" stroke-width="4"/><text x="524" y="307" font-size="26" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif">λ = 3</text><line x1="86" y1="354" x2="616" y2="354" stroke="#23264A" stroke-width="2.5"/><line x1="86" y1="354" x2="86" y2="24" stroke="#23264A" stroke-width="2.5"/><line x1="86" y1="354" x2="86" y2="363" stroke="#23264A" stroke-width="2"/><text x="86" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">0</text><line x1="192" y1="354" x2="192" y2="363" stroke="#23264A" stroke-width="2"/><text x="192" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">1</text><line x1="298" y1="354" x2="298" y2="363" stroke="#23264A" stroke-width="2"/><text x="298" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">2</text><line x1="404" y1="354" x2="404" y2="363" stroke="#23264A" stroke-width="2"/><text x="404" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">3</text><line x1="510" y1="354" x2="510" y2="363" stroke="#23264A" stroke-width="2"/><text x="510" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">4</text><line x1="616" y1="354" x2="616" y2="363" stroke="#23264A" stroke-width="2"/><text x="616" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">5</text><line x1="77" y1="354" x2="86" y2="354" stroke="#23264A" stroke-width="2"/><text x="72" y="363" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0</text><line x1="77" y1="288" x2="86" y2="288" stroke="#23264A" stroke-width="2"/><text x="72" y="297" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0.2</text><line x1="77" y1="222" x2="86" y2="222" stroke="#23264A" stroke-width="2"/><text x="72" y="231" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0.4</text><line x1="77" y1="156" x2="86" y2="156" stroke="#23264A" stroke-width="2"/><text x="72" y="165" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0.6</text><line x1="77" y1="90" x2="86" y2="90" stroke="#23264A" stroke-width="2"/><text x="72" y="99" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0.8</text><line x1="77" y1="24" x2="86" y2="24" stroke="#23264A" stroke-width="2"/><text x="72" y="33" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">1</text><text x="616" y="394" font-size="28" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan></text><text x="98" y="44" font-size="28" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">F</tspan><tspan dy="8" font-size="20">X</tspan><tspan dy="-8"> </tspan>(<tspan font-style="italic">x</tspan>)</text></svg></div>
+  <p class="lead f" style="margin:30px 0 0 120px;color:#1F5FBF">As λ ↑ → fast decay</p>
+ </div>
+ <aside>Notes p.60. The note ∫ x e^(−x) dx at the foot of the page leads to E[X] on the next page.</aside>
+</section>
+
+<section class="slide" data-p="61">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Mean and variance of the exponential RV</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="M" style="font-size:50px;margin:0">\bullet\ E[X]=\int x\,f_X(x)\,dx=\int_0^{\infty}x\,\lambda\,e^{-\lambda x}\,dx=\R{\frac{1}{\lambda}}</div>
+  <div class="M f" style="font-size:50px;margin:50px 0 0">\bullet\ \mathrm{Var}(X)=E[X^2]-(E[X])^2=\R{\frac{1}{\lambda^2}}</div>
+ </div>
+ <aside>Notes p.61.</aside>
+</section>
+
+<section class="slide" data-p="61">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>E[X] = 1/λ by integration by parts</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\int u\,dv=uv-\int v\,du,\qquad u=x,\quad dv=\lambda e^{-\lambda x}dx\ \Rightarrow\ v=-e^{-\lambda x}</div><p class="ann" style="margin-top:4px">integration by parts</p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">E[X]=\Big[-x\,e^{-\lambda x}\Big]_0^{\infty}+\int_0^{\infty}e^{-\lambda x}\,dx</div><p class="ann" style="margin-top:4px">−∫ v du = +∫ e<sup>−λx</sup> dx</p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">=0+\Big[-\tfrac{1}{\lambda}e^{-\lambda x}\Big]_0^{\infty}=\R{\frac{1}{\lambda}}</div><p class="ann" style="margin-top:4px">x e<sup>−λx</sup> → 0 as x → ∞ and is 0 at x = 0</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="61">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Var(X) = 1/λ²</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">E[X^2]=\int_0^{\infty}x^2\lambda e^{-\lambda x}dx=\Big[-x^2e^{-\lambda x}\Big]_0^{\infty}+\int_0^{\infty}2x\,e^{-\lambda x}dx</div><p class="ann" style="margin-top:4px">integration by parts with u = x², v = −e<sup>−λx</sup></p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">=0+\frac{2}{\lambda}\underbrace{\int_0^{\infty}x\,\lambda e^{-\lambda x}dx}_{E[X]=1/\lambda}=\frac{2}{\lambda^2}</div><p class="ann" style="margin-top:4px">multiply and divide by λ to get back E[X]</p></div></div>
+  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">\mathrm{Var}(X)=\frac{2}{\lambda^2}-\Big(\frac{1}{\lambda}\Big)^2=\R{\frac{1}{\lambda^2}}</div><p class="ann" style="margin-top:4px">Var(X) = E[X²] − (E[X])²</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="61">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Problem 4.5.4: variance 25</h2><p class="st">Example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · PROBLEM 4.5.4</p></div>
+   <p class="gx"><i>Y</i> is an exponential random variable with <span class="hlg">variance Var[<i>Y</i>] = 25</span>.</p>
+   <p class="q on" data-q="a"><b>(a)</b> What is the PDF of <i>Y</i>?</p>
+   <p class="q" data-q="b"><b>(b)</b> What is E[<i>Y</i><sup>2</sup>]?</p>
+   <p class="q" data-q="c"><b>(c)</b> What is P[<i>Y</i> &gt; 5]?</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:46px;margin:0">\mathrm{Var}(Y)=\frac{1}{\lambda^2}=25\ \Rightarrow\ \lambda=1/5</div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;Y\sim\mathrm{Exp}(1/5)\\ &amp;\R{f_Y(y)=\begin{cases}\tfrac15\,e^{-\frac15 y}, &amp; y\ge 0\\ 0, &amp; \text{o.w.}\end{cases}}\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.61.</aside>
+</section>
+
+<section class="slide tint" data-p="61">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Problem 4.5.4: variance 25</h2><p class="st">Example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · PROBLEM 4.5.4</p></div>
+   <p class="gx"><i>Y</i> is an exponential random variable with <span class="hlg">variance Var[<i>Y</i>] = 25</span>.</p>
+   <p class="q" data-q="a"><b>(a)</b> What is the PDF of <i>Y</i>?</p>
+   <p class="q on" data-q="b"><b>(b)</b> What is E[<i>Y</i><sup>2</sup>]?</p>
+   <p class="q" data-q="c"><b>(c)</b> What is P[<i>Y</i> &gt; 5]?</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">E[Y^2]=\int y^2 f_Y(y)\,dy=\int_0^{\infty}y^2\,\tfrac15\,e^{-\frac15 y}\,dy</div><p class="ann" style="margin-top:4px;color:#C8102E">Integration by parts! Tricky</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><p class="ann" style="margin:0 0 6px;color:#1F7A4D">Trick:</p><div class="M" style="font-size:44px;margin:0">\begin{aligned}&amp;\underbrace{\mathrm{Var}(Y)}_{\B{=25}}=E[Y^2]-(\underbrace{E[Y]}_{\B{5}})^2\\ &amp;E[Y]=\frac{1}{\lambda}=\frac{1}{1/5}=5\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">5</span><div class="M" style="font-size:46px;margin:0">\R{E[Y^2]=50}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.61. E[Y²] = 25 + 5² = 50.</aside>
+</section>
+
+<section class="slide tint" data-p="62">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Problem 4.5.4: variance 25</h2><p class="st">Example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · PROBLEM 4.5.4</p></div>
+   <p class="gx"><i>Y</i> is an exponential random variable with <span class="hlg">variance Var[<i>Y</i>] = 25</span>.</p>
+   <p class="q" data-q="a"><b>(a)</b> What is the PDF of <i>Y</i>?</p>
+   <p class="q" data-q="b"><b>(b)</b> What is E[<i>Y</i><sup>2</sup>]?</p>
+   <p class="q on" data-q="c"><b>(c)</b> What is P[<i>Y</i> &gt; 5]?</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
+   <div class="nstep f"><span class="n">6</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}P(Y&gt;5)&amp;=\int_5^{\infty}f_Y(y)\,dy\\ &amp;=\int_5^{\infty}\tfrac15\,e^{-\frac15 y}\,dy=\R{0.37}\end{aligned}</div></div>
+   <p class="ann f" style="margin:20px 0 0 70px">the integral equals e<sup>−1</sup> = 1 − F<sub>Y</sub>(5)</p>
+  </div>
+ </div>
+ <aside>Notes p.62.</aside>
+</section>
+
+<section class="slide tint" data-p="62">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Time between customers</h2><p class="st">Example · 1st way (minutes)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">Customers arrive at the service counter with the exponential distribution at the rate of <span class="hlg">15 per hour</span>. What is the probability that the arrival time between consecutive customers is <span class="hlg">less than three minutes</span>?</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION · 1st way</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:42px;margin:0">\begin{aligned}1\ \text{hour}=60\ \text{minutes}&amp;\quad 15\ \text{customers}\\ 1\ \text{minute}&amp;\quad \tfrac14\ \text{customers}\\ \Rightarrow\ \lambda&amp;=\tfrac14\ \text{customers / minute}\end{aligned}</div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">X\sim\mathrm{Exp}(1/4)</div><p class="ann" style="margin-top:4px">the arrival time between consecutive customers (in minutes)</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(X&lt;3\ \text{minutes})&amp;=\int_0^3 f_X(x)\,dx\\ &amp;=\int_0^3\tfrac14\,e^{-\frac14 x}\,dx=\R{0.53}\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.62.</aside>
+</section>
+
+<section class="slide tint" data-p="62">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Time between customers</h2><p class="st">Example · 2nd way (hours)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">Customers arrive at the service counter with the exponential distribution at the rate of <span class="hlg">15 per hour</span>. What is the probability that the arrival time between consecutive customers is <span class="hlg">less than three minutes</span>?</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION · 2nd way</p></div>
+   <div class="nstep f"><span class="n">4</span><div class="M" style="font-size:44px;margin:0">3\ \text{minute}=\tfrac{3}{60}\ \text{hours}</div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">5</span><div><div class="M" style="font-size:44px;margin:0">Y\sim\mathrm{Exp}(15)</div><p class="ann" style="margin-top:4px">the arrival time between consecutive customers (in hours)</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">6</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(Y&lt;\tfrac{3}{60}\ \text{hours})&amp;=\int_0^{3/60}f_Y(y)\,dy\\ &amp;=\int_0^{3/60}15\,e^{-15y}\,dy=\R{0.53}\end{aligned}</div><p class="ann" style="margin-top:4px">same answer in either unit: 1 − e<sup>−3/4</sup></p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.62.</aside>
+</section>
+
+<section class="slide" data-p="63">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Memoryless property</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:auto 1fr;gap:60px;align-items:center">
+   <div class="M" style="font-size:46px;margin:0">X\sim\mathrm{Exp}(\lambda)</div><div class="result M" style="font-size:54px;margin:0">P(X&gt;t+h\,|\,X&gt;t)=P(X&gt;h)</div>
+  </div>
+  <div class="f" style="margin:30px 0 0 300px"><svg width="760" height="150" viewBox="0 0 760 150" style="flex:none;display:block" aria-label="Time axis from 0: first t units already waited, then h more units"><line x1="20" y1="60" x2="730" y2="60" stroke="#23264A" stroke-width="3"/><path d="M730,50 L750,60 L730,70 Z" fill="#23264A"/><line x1="40" y1="45" x2="40" y2="75" stroke="#23264A" stroke-width="3"/><line x1="330" y1="45" x2="330" y2="75" stroke="#23264A" stroke-width="3"/><line x1="620" y1="45" x2="620" y2="75" stroke="#23264A" stroke-width="3"/><text x="40" y="34" font-size="30" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">0</text><text x="330" y="34" font-size="30" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">t</tspan></text><text x="620" y="34" font-size="30" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">t</tspan> + <tspan font-style="italic">h</tspan></text><path d="M44,90 Q44,105 60,105 L170,105 Q185,105 185,120 Q185,105 200,105 L310,105 Q326,105 326,90" fill="none" stroke="#1F5FBF" stroke-width="3"/><path d="M334,90 Q334,105 350,105 L460,105 Q475,105 475,120 Q475,105 490,105 L600,105 Q616,105 616,90" fill="none" stroke="#1F5FBF" stroke-width="3"/><text x="185" y="146" font-size="26" fill="#1F5FBF" text-anchor="middle" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">t</tspan> (already waited)</text><text x="475" y="146" font-size="26" fill="#1F5FBF" text-anchor="middle" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">h</tspan> (additional)</text></svg></div>
+  <div class="f" style="display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:40px">
+   <p class="ann" style="font-size:36px">LHS: P( waiting an additional h units of time given that we have already been waiting for t units of time )</p>
+   <p class="ann" style="font-size:36px">RHS: P( waiting at least h units of time )</p>
+  </div>
+ </div>
+ <aside>Notes p.63.</aside>
+</section>
+
+<section class="slide" data-p="63">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Memoryless property: proof</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="M" style="font-size:46px;margin:0">\text{LHS: }P(X&gt;t+h\,|\,X&gt;t)=\frac{\overbrace{P(\{X&gt;t+h\}\cap\{X&gt;t\})}^{\B{=P(X&gt;t+h)}}}{P(X&gt;t)}=\frac{P(X&gt;t+h)}{P(X&gt;t)}</div>
+  <p class="ann f" style="margin:10px 0 0">every time beyond t + h is also beyond t</p>
+  <div class="M f" style="font-size:46px;margin:40px 0 0">\begin{aligned}&amp;\bullet\ F_X(x)=P(X\le x)=1-e^{-\lambda x}\\ &amp;\phantom{\bullet\ }P(X&gt;x)=1-P(X\le x)=1-(1-e^{-\lambda x})=\R{e^{-\lambda x}}\end{aligned}</div>
+ </div>
+ <aside>Notes p.63.</aside>
+</section>
+
+<section class="slide" data-p="64">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Memoryless property: proof, continued</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;\bullet\ P(X&gt;t+h)=e^{-\lambda(t+h)}\\ &amp;\bullet\ P(X&gt;t)=e^{-\lambda t}\end{aligned}</div>
+  <div class="M f" style="font-size:50px;margin:40px 0 0">\text{LHS: }\frac{e^{-\lambda t}\,e^{-\lambda h}}{e^{-\lambda t}}=\R{e^{-\lambda h}}</div>
+  <div class="M f" style="font-size:50px;margin:30px 0 0">\text{RHS: }P(X&gt;h)=\R{e^{-\lambda h}}\qquad\Rightarrow\ \text{LHS}=\text{RHS}</div>
+ </div>
+ <aside>Notes p.64.</aside>
+</section>
+
+<section class="slide tint" data-p="64">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Lifetime of a computer</h2><p class="st">Example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">The lifetime of a certain computer has the exponential distribution <span class="hlg">with a mean of ten years</span>. If the computer has lasted <span class="hlg">ten years already</span>, what is the probability that your <span class="hlg">computer will last another at least seven years</span>?</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;E[X]=\frac{1}{\lambda}=10\ \Rightarrow\ \lambda=1/10\\ &amp;X\sim\mathrm{Exp}(1/10)\end{aligned}</div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">P(X&gt;17\,|\,X&gt;10)=P(X&gt;7)</div><p class="ann" style="margin-top:4px">memoryless property with t = 10, h = 7</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;=\int_7^{\infty}f_X(x)\,dx\\ &amp;=\int_7^{\infty}\tfrac{1}{10}\,e^{-\frac{1}{10}x}\,dx\approx\R{0.5}\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.64. The integral is e^(−0.7) = 0.4966.</aside>
+</section>
+
+<section class="slide tint" data-p="64">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Exp(0.5) probabilities</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx"><i>X</i> ~ Exp(0.5).</p>
+   <p class="q on" data-q="a"><b>(a)</b> Find P[<i>X</i> &gt; 2].</p>
+   <p class="q on" data-q="b"><b>(b)</b> Find P[1 &lt; <i>X</i> &lt; 3].</p>
+   <p class="q on" data-q="c"><b>(c)</b> Find E[<i>X</i>] and Var[<i>X</i>].</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(X&gt;2)=e^{-0.5\cdot 2}=e^{-1}\approx\R{0.3679}</div><p class="ann" style="margin-top:4px">P(X &gt; x) = e<sup>−λx</sup></p></div></div>
+   <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(1&lt;X&lt;3)&amp;=F_X(3)-F_X(1)\\ &amp;=e^{-0.5}-e^{-1.5}\\ &amp;\approx 0.6065-0.2231=\R{0.3834}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div class="M" style="font-size:44px;margin:0">E[X]=\frac{1}{0.5}=\R{2},\qquad \mathrm{Var}(X)=\frac{1}{0.5^2}=\R{4}</div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="64">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Median of an exponential RV</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Calls reach a help desk at an average rate of 0.2 calls per minute. The time <i>T</i> (minutes) between two calls is exponential with this rate.</p>
+   <p class="q on" data-q="a"><b>(a)</b> Find the median <i>m</i> of <i>T</i>: the value with P[<i>T</i> ≤ <i>m</i>] = 1/2.</p>
+   <p class="q on" data-q="b"><b>(b)</b> Compare <i>m</i> with E[<i>T</i>].</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">T\sim\mathrm{Exp}(0.2):\quad F_T(m)=1-e^{-0.2m}=\tfrac12</div><p class="ann" style="margin-top:4px">CDF of the exponential r.v.</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;e^{-0.2m}=\tfrac12\\ &amp;\Rightarrow\ m=\frac{\ln 2}{0.2}=5\ln 2\approx\R{3.47\ \text{min}}\end{aligned}</div><p class="ann" style="margin-top:4px">take the natural log of both sides</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">E[T]=\frac{1}{0.2}=\R{5\ \text{min}}&gt;m</div><p class="ann" style="margin-top:4px">long waits are rare but pull the mean above the median</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added. m = 5 ln 2 = 3.466.</aside>
+</section>
+
+<section class="slide tint" data-p="64">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>A lamp that has already worked</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">The lifetime of a lamp is exponential with a mean of 1000 hours. The lamp has already worked for 400 hours.</p>
+   <p class="q on" data-q="a"><b>(a)</b> Find the probability that it works for at least 500 more hours.</p>
+   <p class="q on" data-q="b"><b>(b)</b> Compare with the same probability for a new lamp.</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:46px;margin:0">E[X]=\frac{1}{\lambda}=1000\ \Rightarrow\ \lambda=\frac{1}{1000}</div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;P(X&gt;900\,|\,X&gt;400)\\ &amp;\quad=P(X&gt;500)=e^{-500/1000}\approx\R{0.6065}\end{aligned}</div><p class="ann" style="margin-top:4px">memoryless property with t = 400, h = 500</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">\text{new lamp: }P(X&gt;500)\approx\R{0.6065}</div><p class="ann" style="margin-top:4px">the same: the 400 hours already worked do not count</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="59–64">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Summary</h2><p class="st">The exponential (λ) random variable</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+   <div class="card"><h3>PDF and CDF</h3><div class="M" style="font-size:44px;margin:0">\begin{aligned}f_X(x)&amp;=\lambda e^{-\lambda x}\\ F_X(x)&amp;=1-e^{-\lambda x},\ x\ge 0\end{aligned}</div></div>
+   <div class="card red"><h3>Mean and variance</h3><div class="M" style="font-size:48px;margin:0">E[X]=\tfrac{1}{\lambda},\ \ \mathrm{Var}(X)=\tfrac{1}{\lambda^2}</div></div>
+   <div class="card gold"><h3>Memoryless</h3><div class="M" style="font-size:44px;margin:0">P(X&gt;t+h\,|\,X&gt;t)=P(X&gt;h)</div></div>
+   <div class="card"><h3>Examples</h3><div class="M" style="font-size:42px;margin:0">\begin{aligned}&amp;E[Y^2]=50,\ P(Y&gt;5)=0.37\\ &amp;P(X&lt;3\ \text{min})=0.53\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Summary of section 5.</aside>
+</section>

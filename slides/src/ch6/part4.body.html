@@ -1,0 +1,319 @@
+<section class="slide dark" data-p="111–116">
+ <div class="hd"><p class="eb" style="display:none">PDF of the Sum of Two Random Variables</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 6 &nbsp;•&nbsp; Probability Models of Derived Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 4</p>
+   <p class="op-t" style="margin-top:20px">PDF of the Sum of Two Random Variables</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">W = X + Y</span><span class="gv">Convolution integral</span><span class="gv">Convolution sum</span><span class="gv">Exponential sum</span></div>
+  </div>
+  <p class="bignum">4</p>
+ </div>
+ <aside>Notes p.111–116: the PDF of W = X + Y, convolution, and two examples.</aside>
+</section>
+
+<section class="slide" data-p="111">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>CDF of W = X + Y</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+<div class="M" style="font-size:60px;margin:0px 0 0">W=X+Y</div><div class="M f" style="font-size:54px;margin:40px 0 0">\begin{aligned}F_W(w)&amp;=P(W\le w)\\ &amp;=P(X+Y\le w)\\ &amp;=P(Y\le w-X)\\ &amp;=\R{\int_{-\infty}^{\infty}\int_{-\infty}^{w-x}f_{X,Y}(x,y)\,dy\,dx}\end{aligned}</div>
+ </div>
+ <aside>Notes p.111: for each x, y runs up to w − x.</aside>
+</section>
+
+<section class="slide" data-p="111">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>PDF of W = X + Y</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+<div class="M" style="font-size:54px;margin:0px 0 0">\begin{aligned}f_W(w)&amp;=\frac{d}{dw}F_W(w)\\ &amp;=\int_{-\infty}^{\infty}\underbrace{\frac{d}{dw}\left\{\int_{-\infty}^{w-x}f_{X,Y}(x,y)\,dy\right\}}_{\B{f_{X,Y}(x,\,w-x)}}\,dx\end{aligned}</div>  <div class="result M f" style="font-size:60px;margin:40px 0 0;align-self:flex-start;padding:22px 44px">f_W(w)=\R{\int_{-\infty}^{\infty}f_{X,Y}(x,\,w-x)\,dx}\ \ \B{\bigstar}</div>
+
+ </div>
+ <aside>Notes p.111: differentiate under the outer integral.</aside>
+</section>
+
+<section class="slide" data-p="111">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Differentiating the inner integral</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">G(w)=\int_{-\infty}^{w-x}f_{X,Y}(x,y)\,dy</div><p class="ann" style="margin-top:6px">fix x; the inner integral is a function of w through its upper limit only</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\frac{d}{dw}G(w)=f_{X,Y}(x,\,w-x)\cdot\frac{d}{dw}(w-x)</div><p class="ann" style="margin-top:6px">fundamental theorem of calculus with the chain rule</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\frac{d}{dw}(w-x)=1\ \Rightarrow\ \frac{d}{dw}G(w)=\R{f_{X,Y}(x,\,w-x)}</div><p class="ann" style="margin-top:6px">x is a constant inside the outer integral</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0px 0 0">f_W(w)=\int_{-\infty}^{\infty}f_{X,Y}(x,\,w-x)\,dx</div><p class="ann" style="margin-top:6px">put this back under the outer integral over x</p></div></div>
+
+ </div>
+ <aside>Derivation, added: the brace step of the previous slide.</aside>
+</section>
+
+<section class="slide tint" data-p="112">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum over a triangle</h2><p class="st">Example 6.11 · range and CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.11</p></div>
+   <p class="gx">Find the PDF of <i>W</i> = <i>X</i> + <i>Y</i> when <i>X</i> and <i>Y</i> have the joint PDF</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35">2, &nbsp;0 ≤ <i>y</i> ≤ 1, 0 ≤ <i>x</i> ≤ 1,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="hlg"><i>x</i> + <i>y</i> ≤ 1</span>,<br>0, &nbsp;otherwise.</span></p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\begin{aligned}&amp;w=0\ \rightarrow\ x=0,\ y=0\\ &amp;w=1\ \Rightarrow\ x=0.5,\ y=0.5\end{aligned}</div><div class="M" style="font-size:44px;margin:12px 0 0">\colorbox{#FFF1A6}{$0\le w\le 1$}</div></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=P(W\le w)=P(X+Y\le w)\\ &amp;=\int_0^w\!\!\int_0^{w-x}\underbrace{f_{X,Y}(x,y)}_{\B{2}}\,dy\,dx\\ &amp;=\R{w^2},\ \ 0\le w\le 1\end{aligned}</div><p class="ann" style="margin-top:6px">= P(Y ≤ w − X)</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.112.</aside>
+</section>
+
+<section class="slide" data-p="112">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum over a triangle</h2><p class="st">Example 6.11 · the region and the integral</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:600px 1fr;gap:60px;align-items:center">
+   <svg width="600" height="440" viewBox="0 0 600 440" aria-label="Triangle x + y at most 1 where the joint PDF is 2; the smaller triangle x + y at most w is shaded, with the line y = w minus x" style="flex:none"><polygon points="80,370 380,370 80,70" fill="#8FE8F2" stroke="#23264A" stroke-width="3"/><text x="245.0" y="205.0" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">x + y = 1</text><polygon points="80,370 260.0,370 80,190.0" fill="#7FE07F"/><line x1="80" y1="190.0" x2="260.0" y2="370" stroke="#C8102E" stroke-width="4"/><line x1="152.0" y1="370" x2="152.0" y2="276.0" stroke="#7A2A8C" stroke-width="3"/><path d="M143.0,280.0 L152.0,264.0 L161.0,280.0" fill="#7A2A8C"/><line x1="60" y1="370" x2="570" y2="370" stroke="#23264A" stroke-width="3"/><path d="M570,361 L588,370 L570,379" fill="#23264A"/><line x1="80" y1="390" x2="80" y2="30" stroke="#23264A" stroke-width="3"/><path d="M71,30 L80,12 L89,30" fill="#23264A"/><text x="566" y="410" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">X</text><text x="36" y="44" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">Y</text><text x="250.0" y="406" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">w</text><text x="46" y="200.0" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">w</text><text x="372" y="406" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><text x="50" y="80" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><text x="96" y="176.0" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">x + y = w</text><text x="164.0" y="354" style="font:italic 400 30px 'Times New Roman',serif;fill:#7A2A8C">y = 0 → w − x</text></svg>
+   <div>
+    <div class="M" style="font-size:46px;margin:0px 0 0;color:#B0287A">\begin{aligned}F_W(w)&amp;=\int_0^w\Big(\underbrace{\int_0^{w-x}2\,dy}_{\B{2(w-x)}}\Big)dx\\ &amp;=2\int_0^w(w-x)\,dx\\ &amp;=2\underbrace{\int_0^w w\,dx}_{\B{w^2}}-2\underbrace{\int_0^w x\,dx}_{\B{w^2/2}}\\ &amp;=2w^2-w^2=\R{w^2}\end{aligned}</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.112: the side calculation in pink.</aside>
+</section>
+
+<section class="slide tint" data-p="112">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum over a triangle</h2><p class="st">Example 6.11 · CDF and PDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 6.11</p></div>
+   <p class="gx">Find the PDF of <i>W</i> = <i>X</i> + <i>Y</i> when <i>X</i> and <i>Y</i> have the joint PDF</p><p class="gx" style="display:flex;align-items:center;gap:10px;margin:12px 0 12px 20px"><span style="white-space:nowrap"><i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) =</span><span style="font-size:78px;font-weight:300;line-height:1">{</span><span style="line-height:1.35">2, &nbsp;0 ≤ <i>y</i> ≤ 1, 0 ≤ <i>x</i> ≤ 1,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="hlg"><i>x</i> + <i>y</i> ≤ 1</span>,<br>0, &nbsp;otherwise.</span></p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{F_W(w)=\begin{cases}0, &amp; w&lt;0\\ w^2, &amp; 0\le w\le 1\\ 1, &amp; w&gt;1\end{cases}}</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{f_W(w)=\frac{d}{dw}F_W(w)=\begin{cases}2w, &amp; 0&lt;w&lt;1\\ 0, &amp; \text{o.w.}\end{cases}}</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">5</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\int_0^1 2w\,dw=2\,\frac{w^2}{2}\Big|_0^1=2\cdot\frac12=1\ \checkmark</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.112.</aside>
+</section>
+
+<section class="slide" data-p="113">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Convolution</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px 60px;align-items:start">
+   <div><p class="lead">• If <span class="m">W=X+Y</span></p><div class="M" style="font-size:46px;margin:14px 0 0">f_W(w)=\int_{-\infty}^{\infty}f_{X,Y}(x,\,w-x)\,dx</div></div>
+   <div class="f"><p class="lead">• <span style="background:#FFF1A6">If <span class="m">X</span> and <span class="m">Y</span> are independent,</span></p><div class="M" style="font-size:46px;margin:14px 0 0">f_W(w)=\underbrace{\int_{-\infty}^{\infty}f_X(x)\,f_Y(w-x)\,dx}_{\G{\text{convolution integral}}}</div></div>
+  </div>
+  <div class="f" style="margin-top:20px"><div class="M" style="font-size:50px;margin:0px 0 0">\B{\bigstar}\ \ f_W(w)=f_X(x)\ \underset{\G{\text{convolution}}}{\circledast}\ f_Y(y)</div></div>
+  <div class="f" style="margin-top:10px"><svg width="1500" height="330" viewBox="0 0 1500 330" aria-label="Sketches: a unit pulse on 0 to 1 convolved with itself gives a triangle on 0 to 2; six equal spikes convolved with six equal spikes give a triangular PMF on 2 to 12" style="flex:none"><polyline points="30,130 70,130 70,50 150,50 150,130 200,130" fill="none" stroke="#1F5FBF" stroke-width="4"/><text x="62" y="164" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><text x="142" y="164" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><text x="225" y="104" style="font:400 56px 'Source Sans 3',Arial,sans-serif;fill:#C8102E">∗</text><polyline points="290,130 330,130 330,50 410,50 410,130 460,130" fill="none" stroke="#1F5FBF" stroke-width="4"/><text x="322" y="164" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><text x="402" y="164" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><text x="490" y="104" style="font:400 56px 'Source Sans 3',Arial,sans-serif;fill:#C8102E">=</text><polyline points="560,130 600,130 680,50 760,130 800,130" fill="none" stroke="#C8102E" stroke-width="4"/><text x="592" y="164" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><text x="672" y="164" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><text x="752" y="164" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><line x1="40" y1="290" x2="40" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="62" y1="290" x2="62" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="84" y1="290" x2="84" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="106" y1="290" x2="106" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="128" y1="290" x2="128" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="150" y1="290" x2="150" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="24" y1="290" x2="166" y2="290" stroke="#23264A" stroke-width="2"/><text x="34" y="324" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><text x="140" y="324" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">6</text><text x="225" y="264" style="font:400 56px 'Source Sans 3',Arial,sans-serif;fill:#C8102E">∗</text><line x1="300" y1="290" x2="300" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="322" y1="290" x2="322" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="344" y1="290" x2="344" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="366" y1="290" x2="366" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="388" y1="290" x2="388" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="410" y1="290" x2="410" y2="230.0" stroke="#1F5FBF" stroke-width="4"/><line x1="284" y1="290" x2="426" y2="290" stroke="#23264A" stroke-width="2"/><text x="294" y="324" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><text x="400" y="324" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">6</text><text x="490" y="264" style="font:400 56px 'Source Sans 3',Arial,sans-serif;fill:#C8102E">=</text><line x1="560" y1="290" x2="560" y2="276.7" stroke="#C8102E" stroke-width="4"/><line x1="584" y1="290" x2="584" y2="263.3" stroke="#C8102E" stroke-width="4"/><line x1="608" y1="290" x2="608" y2="250.0" stroke="#C8102E" stroke-width="4"/><line x1="632" y1="290" x2="632" y2="236.7" stroke="#C8102E" stroke-width="4"/><line x1="656" y1="290" x2="656" y2="223.3" stroke="#C8102E" stroke-width="4"/><line x1="680" y1="290" x2="680" y2="210.0" stroke="#C8102E" stroke-width="4"/><line x1="704" y1="290" x2="704" y2="223.3" stroke="#C8102E" stroke-width="4"/><line x1="728" y1="290" x2="728" y2="236.7" stroke="#C8102E" stroke-width="4"/><line x1="752" y1="290" x2="752" y2="250.0" stroke="#C8102E" stroke-width="4"/><line x1="776" y1="290" x2="776" y2="263.3" stroke="#C8102E" stroke-width="4"/><line x1="800" y1="290" x2="800" y2="276.7" stroke="#C8102E" stroke-width="4"/><line x1="544" y1="290" x2="816" y2="290" stroke="#23264A" stroke-width="2"/><text x="552" y="324" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><text x="672" y="324" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">7</text><text x="782" y="324" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">12</text></svg></div>
+ </div>
+ <aside>Notes p.113: a pulse convolved with a pulse gives a triangle; the discrete version uses PMFs.</aside>
+</section>
+
+<section class="slide" data-p="113">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Convolution of PMFs</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="M" style="font-size:54px;margin:0px 0 0">\B{\bigstar}\ \ p_W(w)=p_X(x)\ast p_Y(y)</div>
+  <div class="M f" style="font-size:54px;margin:40px 0 0">p_W(w)=\sum_k p_X(k)\,p_Y(w-k)</div>
+  <p class="ann f" style="margin-top:30px;font-size:36px">two fair dice: six equal spikes ∗ six equal spikes = a triangle of spikes on 2, …, 12</p>
+ </div>
+ <aside>Notes p.113: the discrete convolution, as written in the notes.</aside>
+</section>
+
+<section class="slide tint" data-p="114">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two exponentials</h2><p class="st">Quiz 6.5 · the two PDFs</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 6.5</p></div>
+   <p class="gx">Let <i>X</i> and <i>Y</i> be <span class="hlg">independent</span> exponential random variables with expected values E[<i>X</i>] = 1/3 and E[<i>Y</i>] = 1/2. Find the PDF of <span class="hlg"><i>W</i> = <i>X</i> + <i>Y</i></span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}&amp;E[X]=\frac{1}{\lambda_X}=\frac13\ \Rightarrow\ \lambda_X=3\\ &amp;f_X(x)=\begin{cases}3e^{-3x}, &amp; x\ge 0\\ 0, &amp; \text{o.w.}\end{cases}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}&amp;E[Y]=\frac{1}{\lambda_Y}=\frac12\ \Rightarrow\ \lambda_Y=2\\ &amp;f_Y(y)=\begin{cases}2e^{-2y}, &amp; y\ge 0\\ 0, &amp; \text{o.w.}\end{cases}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.114.</aside>
+</section>
+
+<section class="slide tint" data-p="114">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two exponentials</h2><p class="st">Quiz 6.5 · the joint PDF and the range</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 6.5</p></div>
+   <p class="gx">Let <i>X</i> and <i>Y</i> be <span class="hlg">independent</span> exponential random variables with expected values E[<i>X</i>] = 1/3 and E[<i>Y</i>] = 1/2. Find the PDF of <span class="hlg"><i>W</i> = <i>X</i> + <i>Y</i></span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}f_{X,Y}(x,y)&amp;=f_X(x)f_Y(y)\\ &amp;=\begin{cases}6e^{-3x-2y}, &amp; x\ge0,\ y\ge0\\ 0, &amp; \text{o.w.}\end{cases}\end{aligned}</div><p class="ann" style="margin-top:6px">since X and Y are independent</p></div></div>
+   <div class="nstep f" style="margin-top:36px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\text{Since } x\ge0,\ y\ge0\ \Rightarrow\ w=x+y\ge 0</div><div class="M" style="font-size:46px;margin:14px 0 0">\B{\boxed{0\le w&lt;\infty}}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.114.</aside>
+</section>
+
+<section class="slide" data-p="114–115">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two exponentials</h2><p class="st">Quiz 6.5 · the region of integration</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:600px 1fr;gap:60px;align-items:start">
+   <div><svg width="600" height="440" viewBox="0 0 600 440" aria-label="First quadrant where the joint PDF is positive; the line x + y = w cuts off the triangle x + y at most w, shaded" style="flex:none"><rect x="80" y="30" width="480" height="340" fill="#8FE8F2"/><polygon points="80,370 332.0,370 80,118.0" fill="#7FE07F"/><line x1="80" y1="118.0" x2="332.0" y2="370" stroke="#C8102E" stroke-width="4"/><line x1="180.8" y1="370" x2="180.8" y2="232.8" stroke="#7A2A8C" stroke-width="3"/><path d="M171.8,236.8 L180.8,220.8 L189.8,236.8" fill="#7A2A8C"/><line x1="60" y1="370" x2="570" y2="370" stroke="#23264A" stroke-width="3"/><path d="M570,361 L588,370 L570,379" fill="#23264A"/><line x1="80" y1="390" x2="80" y2="30" stroke="#23264A" stroke-width="3"/><path d="M71,30 L80,12 L89,30" fill="#23264A"/><text x="566" y="410" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">X</text><text x="36" y="44" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">Y</text><text x="322.0" y="406" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">w</text><text x="46" y="128.0" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">w</text><text x="96" y="104.0" style="font:italic 400 30px 'Times New Roman',serif;fill:#C8102E">x + y = w</text><text x="192.8" y="354" style="font:italic 400 30px 'Times New Roman',serif;fill:#7A2A8C">y = 0 → w − x</text></svg></div>
+   <div>
+    <div class="M" style="font-size:46px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=P(W\le w)=P(X+Y\le w)\\ &amp;=P(Y\le w-X)\ \B{\bigstar}\\ &amp;=P(X\le w-Y)\end{aligned}</div>
+    <div class="f" style="margin-top:30px"><div class="M" style="font-size:40px;margin:0px 0 0;color:#C8102E">\begin{aligned}&amp;\text{if } x=0 \text{ and } y=w\ \rightarrow\ x+y=w\\ &amp;\text{if } x=w \text{ and } y=0\ \rightarrow\ x+y=w\\ &amp;\text{if } x=0 \text{ and } y=0\ \rightarrow\ x+y=0\le w\end{aligned}</div></div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.114–115: the region below the line x + y = w in the first quadrant.</aside>
+</section>
+
+<section class="slide tint" data-p="115">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two exponentials</h2><p class="st">Quiz 6.5 · the CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 6.5</p></div>
+   <p class="gx">Let <i>X</i> and <i>Y</i> be <span class="hlg">independent</span> exponential random variables with expected values E[<i>X</i>] = 1/3 and E[<i>Y</i>] = 1/2. Find the PDF of <span class="hlg"><i>W</i> = <i>X</i> + <i>Y</i></span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=\int_0^w\!\!\int_0^{w-x}\underbrace{f_{X,Y}(x,y)}_{\B{=f_X(x)f_Y(y)}}\,dy\,dx\\ &amp;=\int_0^w 3e^{-3x}\left(\int_0^{w-x}2e^{-2y}\,dy\right)dx\\ &amp;=\boxed{1+2e^{-3w}-3e^{-2w}},\ \ w\ge 0\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">6</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\R{F_W(w)=\begin{cases}1+2e^{-3w}-3e^{-2w}, &amp; w\ge 0\\ 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">Continuity Check ?</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.115.</aside>
+</section>
+
+<section class="slide tint" data-p="116">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two exponentials</h2><p class="st">Quiz 6.5 · the PDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 6.5</p></div>
+   <p class="gx">Let <i>X</i> and <i>Y</i> be <span class="hlg">independent</span> exponential random variables with expected values E[<i>X</i>] = 1/3 and E[<i>Y</i>] = 1/2. Find the PDF of <span class="hlg"><i>W</i> = <i>X</i> + <i>Y</i></span>.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">7</span><div><div class="M" style="font-size:48px;margin:0px 0 0">f_W(w)=\frac{d}{dw}F_W(w)</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">8</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\R{f_W(w)=\begin{cases}6\,(e^{-2w}-e^{-3w}), &amp; w\ge 0\\ 0, &amp; \text{o.w.}\end{cases}}</div><div class="M" style="font-size:38px;margin:16px 0 0">\B{\text{Validity Check: }\int_0^\infty f_W(w)\,dw\overset{?}{=}1}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.116.</aside>
+</section>
+
+<section class="slide" data-p="115–116">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two exponentials</h2><p class="st">Derivation · the integral and the checks</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\int_0^{w-x}2e^{-2y}\,dy=1-e^{-2(w-x)}</div><p class="ann" style="margin-top:6px">inner integral: the exponential CDF at w − x</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0px 0 0">F_W(w)=\int_0^w3e^{-3x}\,dx-3e^{-2w}\int_0^w e^{-x}\,dx=(1-e^{-3w})-3e^{-2w}(1-e^{-w})</div><p class="ann" style="margin-top:6px">e<sup>−3x</sup>e<sup>−2(w−x)</sup> = e<sup>−2w</sup>e<sup>−x</sup></p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0px 0 0">F_W(w)=1-e^{-3w}-3e^{-2w}+3e^{-3w}=\R{1+2e^{-3w}-3e^{-2w}}</div><p class="ann" style="margin-top:6px">collect the e<sup>−3w</sup> terms</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0px 0 0">F_W(0)=1+2-3=0\ \checkmark,\qquad \int_0^\infty 6(e^{-2w}-e^{-3w})\,dw=6\left(\tfrac12-\tfrac13\right)=1\ \checkmark</div><p class="ann" style="margin-top:6px">the continuity and validity checks the notes ask for</p></div></div>
+
+ </div>
+ <aside>Derivation, added: the integral and the two checks.</aside>
+</section>
+
+<section class="slide" data-p="116">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two exponentials</h2><p class="st">Quiz 6.5 · CDF and PDF of W</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;gap:80px;justify-content:center"><svg width="760" height="540" viewBox="0 0 760 540" aria-label="CDF of W = X + Y: an S-shaped curve from 0 that reaches about 1 by w = 4" style="flex:none;overflow:visible"><rect x="110" y="24" width="620" height="420" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="265.0" y1="24" x2="265.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="265.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><line x1="420.0" y1="24" x2="420.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="420.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><line x1="575.0" y1="24" x2="575.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="575.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><line x1="730.0" y1="24" x2="730.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="730.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">4</text><line x1="110" y1="444.0" x2="730" y2="444.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="454.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="234.0" x2="730" y2="234.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="244.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.5</text><line x1="110" y1="24.0" x2="730" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><rect x="110" y="24" width="620" height="420" fill="none" stroke="#23264A" stroke-width="2"/><polyline points="110.0,444.0 114.1,443.1 118.3,440.7 122.4,436.9 126.5,432.0 130.7,426.0 134.8,419.2 138.9,411.6 143.1,403.5 147.2,394.8 151.3,385.7 155.5,376.4 159.6,366.8 163.7,357.0 167.9,347.1 172.0,337.2 176.1,327.2 180.3,317.3 184.4,307.4 188.5,297.7 192.7,288.0 196.8,278.6 200.9,269.2 205.1,260.1 209.2,251.2 213.3,242.5 217.5,233.9 221.6,225.7 225.7,217.6 229.9,209.8 234.0,202.2 238.1,194.8 242.3,187.7 246.4,180.8 250.5,174.2 254.7,167.8 258.8,161.6 262.9,155.6 267.1,149.9 271.2,144.3 275.3,139.0 279.5,133.9 283.6,129.0 287.7,124.2 291.9,119.7 296.0,115.4 300.1,111.2 304.3,107.2 308.4,103.3 312.5,99.7 316.7,96.2 320.8,92.8 324.9,89.6 329.1,86.5 333.2,83.6 337.3,80.7 341.5,78.1 345.6,75.5 349.7,73.0 353.9,70.7 358.0,68.4 362.1,66.3 366.3,64.3 370.4,62.3 374.5,60.5 378.7,58.7 382.8,57.0 386.9,55.4 391.1,53.9 395.2,52.4 399.3,51.0 403.5,49.7 407.6,48.4 411.7,47.2 415.9,46.1 420.0,45.0 424.1,44.0 428.3,43.0 432.4,42.0 436.5,41.1 440.7,40.3 444.8,39.5 448.9,38.7 453.1,38.0 457.2,37.3 461.3,36.6 465.5,36.0 469.6,35.4 473.7,34.8 477.9,34.3 482.0,33.7 486.1,33.3 490.3,32.8 494.4,32.3 498.5,31.9 502.7,31.5 506.8,31.1 510.9,30.8 515.1,30.4 519.2,30.1 523.3,29.8 527.5,29.5 531.6,29.2 535.7,29.0 539.9,28.7 544.0,28.5 548.1,28.2 552.3,28.0 556.4,27.8 560.5,27.6 564.7,27.4 568.8,27.3 572.9,27.1 577.1,26.9 581.2,26.8 585.3,26.6 589.5,26.5 593.6,26.4 597.7,26.3 601.9,26.1 606.0,26.0 610.1,25.9 614.3,25.8 618.4,25.7 622.5,25.7 626.7,25.6 630.8,25.5 634.9,25.4 639.1,25.3 643.2,25.3 647.3,25.2 651.5,25.1 655.6,25.1 659.7,25.0 663.9,25.0 668.0,24.9 672.1,24.9 676.3,24.8 680.4,24.8 684.5,24.7 688.7,24.7 692.8,24.7 696.9,24.6 701.1,24.6 705.2,24.6 709.3,24.5 713.5,24.5 717.6,24.5 721.7,24.5 725.9,24.4 730.0,24.4" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><text x="420.0" y="528" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 234.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">F<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text></svg><svg width="760" height="540" viewBox="0 0 760 540" aria-label="PDF of W = X + Y: starts at 0, peaks near 0.89 at w = 0.405, then decays" style="flex:none;overflow:visible"><rect x="110" y="24" width="620" height="420" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="265.0" y1="24" x2="265.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="265.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><line x1="420.0" y1="24" x2="420.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="420.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><line x1="575.0" y1="24" x2="575.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="575.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">3</text><line x1="730.0" y1="24" x2="730.0" y2="444" stroke="#E4E8F2" stroke-width="1.5"/><text x="730.0" y="478" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">4</text><line x1="110" y1="444.0" x2="730" y2="444.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="454.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="234.0" x2="730" y2="234.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="244.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.5</text><line x1="110" y1="24.0" x2="730" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><rect x="110" y="24" width="620" height="420" fill="none" stroke="#23264A" stroke-width="2"/><polyline points="110.0,444.0 114.1,381.1 118.3,326.4 122.4,278.9 126.5,238.0 130.7,203.1 134.8,173.4 138.9,148.6 143.1,128.0 147.2,111.3 151.3,98.0 155.5,87.7 159.6,80.1 163.7,74.9 167.9,71.9 172.0,70.7 176.1,71.2 180.3,73.0 184.4,76.2 188.5,80.4 192.7,85.5 196.8,91.4 200.9,98.0 205.1,105.2 209.2,112.8 213.3,120.8 217.5,129.1 221.6,137.6 225.7,146.2 229.9,155.0 234.0,163.8 238.1,172.7 242.3,181.5 246.4,190.3 250.5,199.0 254.7,207.6 258.8,216.0 262.9,224.3 267.1,232.5 271.2,240.5 275.3,248.2 279.5,255.9 283.6,263.3 287.7,270.5 291.9,277.5 296.0,284.2 300.1,290.8 304.3,297.2 308.4,303.4 312.5,309.3 316.7,315.1 320.8,320.6 324.9,325.9 329.1,331.1 333.2,336.1 337.3,340.8 341.5,345.4 345.6,349.8 349.7,354.1 353.9,358.1 358.0,362.0 362.1,365.8 366.3,369.3 370.4,372.8 374.5,376.1 378.7,379.2 382.8,382.2 386.9,385.1 391.1,387.9 395.2,390.5 399.3,393.1 403.5,395.5 407.6,397.8 411.7,400.0 415.9,402.1 420.0,404.1 424.1,406.0 428.3,407.8 432.4,409.6 436.5,411.2 440.7,412.8 444.8,414.3 448.9,415.8 453.1,417.2 457.2,418.5 461.3,419.7 465.5,420.9 469.6,422.1 473.7,423.1 477.9,424.2 482.0,425.1 486.1,426.1 490.3,427.0 494.4,427.8 498.5,428.6 502.7,429.4 506.8,430.1 510.9,430.8 515.1,431.5 519.2,432.1 523.3,432.7 527.5,433.2 531.6,433.8 535.7,434.3 539.9,434.8 544.0,435.2 548.1,435.7 552.3,436.1 556.4,436.5 560.5,436.9 564.7,437.2 568.8,437.6 572.9,437.9 577.1,438.2 581.2,438.5 585.3,438.8 589.5,439.1 593.6,439.3 597.7,439.5 601.9,439.8 606.0,440.0 610.1,440.2 614.3,440.4 618.4,440.6 622.5,440.7 626.7,440.9 630.8,441.1 634.9,441.2 639.1,441.4 643.2,441.5 647.3,441.6 651.5,441.7 655.6,441.9 659.7,442.0 663.9,442.1 668.0,442.2 672.1,442.3 676.3,442.4 680.4,442.4 684.5,442.5 688.7,442.6 692.8,442.7 696.9,442.7 701.1,442.8 705.2,442.9 709.3,442.9 713.5,443.0 717.6,443.0 721.7,443.1 725.9,443.1 730.0,443.2" fill="none" stroke="#1F5FBF" stroke-width="4" stroke-linejoin="round"/><text x="420.0" y="528" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 234.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">f<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text></svg></div>
+ </div>
+ <aside>Notes p.116: the CDF and PDF of W.</aside>
+</section>
+
+<section class="slide tint" data-p="113">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two uniform RVs</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx"><i>X</i> and <i>Y</i> are independent, each uniform on (0, 1). Let <i>W</i> = <i>X</i> + <i>Y</i>.</p>
+   <p class="q on"><b>(a)</b> Use the convolution integral to find <i>f<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q"><b>(b)</b> Find <i>P</i>[<i>W</i> ≤ 1.5].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0px 0 0">f_X(x)f_Y(w-x)=1\ \text{ when }\ \begin{cases}0\le x\le 1\\ w-1\le x\le w\end{cases}</div><p class="ann" style="margin-top:6px">f<sub>Y</sub>(w − x) = 1 needs 0 ≤ w − x ≤ 1</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">0\le w\le 1:\ \ f_W(w)=\int_0^w 1\,dx=w</div><p class="ann" style="margin-top:6px">the overlap of [0, 1] and [w − 1, w] is [0, w]</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">1&lt;w\le 2:\ \ f_W(w)=\int_{w-1}^1 1\,dx=2-w</div><p class="ann" style="margin-top:6px">the overlap is [w − 1, 1]</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="113">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two uniform RVs</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx"><i>X</i> and <i>Y</i> are independent, each uniform on (0, 1). Let <i>W</i> = <i>X</i> + <i>Y</i>.</p>
+   <p class="q on"><b>(a)</b> Use the convolution integral to find <i>f<sub>W</sub></i>(<i>w</i>).</p>
+   <p class="q on"><b>(b)</b> Find <i>P</i>[<i>W</i> ≤ 1.5].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\R{f_W(w)=\begin{cases}w, &amp; 0\le w\le 1\\ 2-w, &amp; 1&lt;w\le 2\\ 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">the triangle of the convolution sketch</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">5</span><div><svg width="520" height="230" viewBox="0 0 520 230" aria-label="Triangle PDF of W on 0 to 2 with peak 1 at w = 1; the tail from 1.5 to 2 is shaded" style="flex:none;overflow:visible"><rect x="110" y="24" width="380" height="110" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="134" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="168" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="300.0" y1="24" x2="300.0" y2="134" stroke="#E4E8F2" stroke-width="1.5"/><text x="300.0" y="168" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><line x1="395.0" y1="24" x2="395.0" y2="134" stroke="#E4E8F2" stroke-width="1.5"/><text x="395.0" y="168" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1.5</text><line x1="490.0" y1="24" x2="490.0" y2="134" stroke="#E4E8F2" stroke-width="1.5"/><text x="490.0" y="168" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><line x1="110" y1="134.0" x2="490" y2="134.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="144.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="79.0" x2="490" y2="79.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="89.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.5</text><line x1="110" y1="24.0" x2="490" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><rect x="110" y="24" width="380" height="110" fill="none" stroke="#23264A" stroke-width="2"/><polygon points="395.0,134.0 490.0,134.0 395.0,79.0" fill="#FBD5D5"/><polyline points="110.0,134.0 300.0,24.0 490.0,134.0" fill="none" stroke="#C8102E" stroke-width="4" stroke-linejoin="round"/><text x="300.0" y="218" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 79.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">f<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text></svg><p class="ann" style="margin-top:6px">P[W &gt; 1.5] is the shaded triangle: base 0.5, height 0.5, area 0.125</p></div></div>
+   <div class="nstep f" style="margin-top:16px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0px 0 0">P[W\le 1.5]=1-\tfrac12(0.5)(0.5)=\R{0.875}</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="113">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two dice</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Two fair 6-sided dice are rolled independently; <i>X</i> and <i>Y</i> are the faces and <i>W</i> = <i>X</i> + <i>Y</i>.</p>
+   <p class="q on"><b>(a)</b> Use the convolution sum to find <i>p<sub>W</sub></i>(4) and <i>p<sub>W</sub></i>(7).</p>
+   <p class="q on"><b>(b)</b> Find <i>P</i>[<i>W</i> ≥ 10].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\begin{aligned}p_W(w)&amp;=\sum_{k}p_X(k)\,p_Y(w-k)\\ p_X(k)\,p_Y(w-k)&amp;=\tfrac16\cdot\tfrac16=\tfrac{1}{36}\end{aligned}</div><p class="ann" style="margin-top:6px">each term is 1/6 · 1/6 when both k and w − k are faces 1, …, 6</p></div></div>
+   <div class="nstep f" style="margin-top:10px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\begin{aligned}p_W(4)&amp;:\ k=1,2,3\ \Rightarrow\ \R{\tfrac{3}{36}=\tfrac{1}{12}}\\ p_W(7)&amp;:\ k=1,\ldots,6\ \Rightarrow\ \R{\tfrac{6}{36}=\tfrac16}\end{aligned}</div><p class="ann" style="margin-top:6px">count the k that keep w − k in {1, …, 6}</p></div></div>
+   <div class="nstep f" style="margin-top:10px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\begin{aligned}P[W\ge 10]&amp;=p_W(10)+p_W(11)+p_W(12)\\ &amp;=\tfrac{3+2+1}{36}=\R{\tfrac16}\end{aligned}</div><p class="ann" style="margin-top:6px">in general p<sub>W</sub>(w) = (6 − |w − 7|)/36, w = 2, …, 12</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="114">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Total time of two jobs</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Two jobs run one after the other. Their durations <i>X</i> and <i>Y</i> (in hours) are independent, each with PDF 2<i>e</i><sup>−2<i>t</i></sup>, <i>t</i> ≥ 0. Let <i>W</i> = <i>X</i> + <i>Y</i> be the total time.</p>
+   <p class="q on"><b>(a)</b> Find <i>f<sub>W</sub></i>(<i>w</i>) with the convolution integral.</p>
+   <p class="q"><b>(b)</b> Find <i>F<sub>W</sub></i>(<i>w</i>) and <i>P</i>[<i>W</i> ≤ 1].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">f_W(w)=\int_0^w 2e^{-2x}\cdot 2e^{-2(w-x)}\,dx,\quad w\ge 0</div><p class="ann" style="margin-top:6px">both factors are nonzero only for 0 ≤ x ≤ w</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">2e^{-2x}\cdot 2e^{-2(w-x)}=4e^{-2w}</div><p class="ann" style="margin-top:6px">the x terms cancel: the integrand does not depend on x</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0px 0 0">f_W(w)=4e^{-2w}\int_0^w dx=\R{4w\,e^{-2w}},\ \ w\ge 0</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="114">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Total time of two jobs</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Two jobs run one after the other. Their durations <i>X</i> and <i>Y</i> (in hours) are independent, each with PDF 2<i>e</i><sup>−2<i>t</i></sup>, <i>t</i> ≥ 0. Let <i>W</i> = <i>X</i> + <i>Y</i> be the total time.</p>
+   <p class="q"><b>(a)</b> Find <i>f<sub>W</sub></i>(<i>w</i>) with the convolution integral.</p>
+   <p class="q on"><b>(b)</b> Find <i>F<sub>W</sub></i>(<i>w</i>) and <i>P</i>[<i>W</i> ≤ 1].</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=\int_0^w 4t\,e^{-2t}\,dt\\ &amp;=\R{1-(1+2w)\,e^{-2w}},\ \ w\ge 0\end{aligned}</div><p class="ann" style="margin-top:6px">integration by parts; check: F<sub>W</sub>(0) = 0 and F<sub>W</sub> → 1</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}\frac{d}{dw}F_W(w)&amp;=2(1+2w)e^{-2w}-2e^{-2w}\\ &amp;=4w\,e^{-2w}\ \checkmark\end{aligned}</div><p class="ann" style="margin-top:6px">the derivative gives back the PDF of part (a)</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0px 0 0">P[W\le 1]=1-3e^{-2}=\R{0.5940}</div></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="111–116">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Summary</h2><p class="st">Sum and convolution</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+   <div class="card"><h3>PDF of W = X + Y</h3><div class="M" style="font-size:42px;margin:0px 0 0">f_W(w)=\int_{-\infty}^{\infty}f_{X,Y}(x,\,w-x)\,dx</div></div>
+   <div class="card red"><h3>Independent X and Y</h3><div class="M" style="font-size:42px;margin:0px 0 0">f_W(w)=\int_{-\infty}^{\infty}f_X(x)\,f_Y(w-x)\,dx</div></div>
+   <div class="card gold"><h3>Example 6.11</h3><div class="M" style="font-size:44px;margin:0px 0 0">f_W(w)=2w,\ \ 0&lt;w&lt;1</div></div>
+   <div class="card"><h3>Quiz 6.5</h3><div class="M" style="font-size:42px;margin:0px 0 0">f_W(w)=6\,(e^{-2w}-e^{-3w}),\ w\ge0</div></div>
+  </div>
+ </div>
+ <aside>Summary of the section.</aside>
+</section>
+

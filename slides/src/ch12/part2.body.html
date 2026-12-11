@@ -1,0 +1,681 @@
+<section class="slide" data-p="8">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Combination: choose k of n, order ignored</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="align-items:center">
+  <div class="tile M" style="font-size:52px;margin:0 0 44px">n!=n\,(n-1)\,(n-2)\cdot\,\cdots\,1</div>
+  <p class="lead f" style="margin-bottom:36px"><span class="term">Combination:</span> Selection without order.</p>
+  <div class="f" style="display:flex;flex-direction:column;align-items:center">
+   <div class="result M" style="font-size:90px;margin:0">\binom{n}{k} = \dfrac{n!}{k!\,(n-k)!}</div>
+   <div style="display:flex;gap:90px;margin-top:36px;align-items:center">
+    <p class="ann" style="font-size:36px"><span class="m">n</span> choose <span class="m">k</span></p>
+    <p class="ann" style="font-size:36px">(<span class="m">k\le n</span>)</p>
+    <p class="ann" style="font-size:36px"><span class="m">0!=1</span></p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.8. The permutation formula from the previous page, then n choose k.</aside>
+</section>
+
+<section class="slide" data-p="8">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Permutation of n objects</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">\text{place }1:\ \ n\ \text{choices}</div><p class="ann" style="margin-top:6px">any of the <i>n</i> objects can go first</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">\text{place }2:\ \ n-1\ \text{choices}</div><p class="ann" style="margin-top:6px">one object is already used, so <i>n</i> − 1 are left</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\text{place }n:\ \ 1\ \text{choice}</div><p class="ann" style="margin-top:6px">each place uses up one more object; only one is left for the last place</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0">\text{orders}=n\,(n-1)\,(n-2)\cdots 1=\R{n!}</div><p class="ann" style="margin-top:6px">multiplication principle: choices made one after another multiply; for <i>n</i> = 3, 3·2·1 = 6</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="8">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Ordered selections of k from n</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:52px;margin:0">\underbrace{n}_{\B{\text{1st}}}\,\underbrace{(n-1)}_{\B{\text{2nd}}}\,\cdots\,\underbrace{(n-k+1)}_{\B{k\text{th}}}</div><p class="ann" style="margin-top:6px">multiplication principle, as for <i>n</i>!, but stop after <i>k</i> places</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">=\dfrac{n\,(n-1)\cdots(n-k+1)\cdot(n-k)!}{(n-k)!}</div><p class="ann" style="margin-top:6px">multiply and divide by (<i>n</i> − <i>k</i>)! = (<i>n</i> − <i>k</i>)(<i>n</i> − <i>k</i> − 1)⋯1</p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">=\R{\dfrac{n!}{(n-k)!}}</div><p class="ann" style="margin-top:6px">the numerator is now the full product <i>n</i>(<i>n</i> − 1)⋯1 = <i>n</i>!; check: <i>n</i> = 5, <i>k</i> = 2 gives 5·4 = 20 = 120/6</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="8">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Number of combinations</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">\text{ordered selections of }k\text{ from }n=\dfrac{n!}{(n-k)!}</div><p class="ann" style="margin-top:6px">previous result: order matters here</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">\dfrac{n!}{(n-k)!}=\binom{n}{k}\times k!</div><p class="ann" style="margin-top:6px">build each ordered selection in two stages: pick the set of <i>k</i> objects, then arrange it in <i>k</i>! ways (permutation rule)</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\binom{n}{k}=\dfrac{n!}{(n-k)!}\cdot\dfrac{1}{k!}=\R{\dfrac{n!}{k!\,(n-k)!}}</div><p class="ann" style="margin-top:6px">divide both sides by <i>k</i>!: every unordered set was counted <i>k</i>! times</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="8">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Symmetry of n choose k</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\binom{n}{n-k}=\dfrac{n!}{(n-k)!\,\big(n-(n-k)\big)!}</div><p class="ann" style="margin-top:6px">combination formula with <i>k</i> replaced by <i>n</i> − <i>k</i></p></div></div>
+   <div class="nstep f" style="margin-top:18px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">=\dfrac{n!}{(n-k)!\,k!}=\R{\binom{n}{k}}</div><p class="ann" style="margin-top:6px">simplify <i>n</i> − (<i>n</i> − <i>k</i>) = <i>k</i>; the two factors in the denominator only swap places</p></div></div>
+   <div class="nstep f" style="margin-top:18px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">\binom{52}{47}=\binom{52}{5}=2\,598\,960</div><p class="ann" style="margin-top:6px">meaning: choosing the <i>k</i> objects to keep is the same as choosing the <i>n</i> − <i>k</i> to leave out</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="8">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Arranging letters</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">The six letters of the word RANDOM are all different.</p>
+   <p class="q on"><b>(a)</b> In how many orders can all six letters be written?</p>
+   <p class="q on"><b>(b)</b> How many of these orders start with a vowel?</p>
+   <p class="q"><b>(c)</b> How many 3-letter strings with no repeated letter can be made from the six letters?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:52px;margin:0">6!=6\cdot5\cdot4\cdot3\cdot2\cdot1=\R{720}</div><p class="ann" style="margin-top:6px">permutation of 6 distinct objects</p></div></div>
+   <div class="srow" style="margin-top:44px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:52px;margin:0">\underbrace{2}_{\B{\text{A or O}}}\times\underbrace{5!}_{\B{\text{other 5 places}}}</div><p class="ann" style="margin-top:6px">fill the first place with a vowel, then arrange the remaining 5 letters</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div class="M" style="font-size:52px;margin:0">=2\times120=\R{240}</div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="8">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Arranging letters</h2><p class="st">Extra example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">The six letters of the word RANDOM are all different.</p>
+   <p class="q"><b>(a)</b> In how many orders can all six letters be written?</p>
+   <p class="q"><b>(b)</b> How many of these orders start with a vowel?</p>
+   <p class="q on"><b>(c)</b> How many 3-letter strings with no repeated letter can be made from the six letters?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:56px;margin:0">\underline{\;6\;}\;\;\underline{\;5\;}\;\;\underline{\;4\;}</div><p class="ann" style="margin-top:6px">6 choices for the first letter, then 5, then 4: order matters</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:52px;margin:0">\dfrac{6!}{(6-3)!}=\dfrac{720}{6}=\R{120}</div><p class="ann" style="margin-top:6px">ordered selections of <i>k</i> = 3 from <i>n</i> = 6</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\text{check: }\binom{6}{3}\cdot3!=20\cdot6=120</div><p class="ann" style="margin-top:6px">choose the set of 3 letters, then arrange it</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide" data-p="8">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>The standard 52-card deck</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead">Standard 52-card deck</p>
+  <p class="ann" style="margin:14px 0 0">face values: Ace, 2, …, 10 &nbsp;·&nbsp; face cards: Jack, Queen, King</p>
+  <table class="tbl" style="font-size:32px;line-height:2.1;margin-top:28px;background:#FFFFFF">
+   <tr><th>Suits</th><th style="white-space:nowrap">Ace <span class="m">\B{=1}</span></th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>Jack</th><th>Queen</th><th>King</th></tr>
+   <tr><td style="white-space:nowrap"><span>Clubs ♣</span> <span class="ann" style="font-size:30px">sinek</span></td><td>Ace</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>Jack</td><td>Queen</td><td>King</td></tr>
+   <tr><td style="white-space:nowrap"><span style="color:#C8102E">Diamonds ♦</span> <span class="ann" style="font-size:30px">karo</span></td><td>Ace</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>Jack</td><td>Queen</td><td>King</td></tr>
+   <tr><td style="white-space:nowrap"><span style="color:#C8102E">Hearts ♥</span> <span class="ann" style="font-size:30px">kupa</span></td><td>Ace</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>Jack</td><td>Queen</td><td>King</td></tr>
+   <tr><td style="white-space:nowrap"><span>Spades ♠</span> <span class="ann" style="font-size:30px">maça</span></td><td>Ace</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>Jack</td><td>Queen</td><td>King</td></tr>
+  </table>
+ </div>
+ <aside>Notes p.8. Four suits of 13 cards; diamonds and hearts are the red cards.</aside>
+</section>
+
+<section class="slide tint" data-p="9">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Poker hands</h2><p class="st">Example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE ★★★</p></div>
+   <p class="gx">In poker each player is dealt 5 cards from a standard 52-card deck. How many hands are there in which</p>
+   <p class="q on"><b>(a)</b> all 5 cards have the same suit;</p>
+   <p class="q"><b>(b)</b> the 4 aces are among the 5 cards;</p>
+   <p class="q"><b>(c)</b> <span class="hlg">exactly 2</span> of the cards are spades;</p>
+   <p class="q"><b>(d)</b> <span class="hlg">at least 2</span> of the cards are spades?</p>
+   <p class="q"><b>(e)</b> Find the probability that the hand <span class="hlg">holds no queen</span>.</p>
+   <p class="q"><b>(f)</b> Find the probability that the hand holds <span class="hlg">only red cards</span> (<i>A</i>) or <span class="hlg">only face values from 4 to 9 (inclusive)</span> (<i>B</i>). <span style="color:#E9B824">Homework</span></p>
+   <p class="q"><b>(g)</b> Prob(four of a kind) = ?</p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:58px;margin:0">\underbrace{\binom{4}{1}}_{\B{\substack{\text{choose 1 suit}\\ \text{out of 4 suits}}}}\times\underbrace{\binom{13}{5}}_{\B{\substack{\text{choose 5 cards out of}\\ \text{13 cards for a chosen suit.}}}}</div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.9, part (a).</aside>
+</section>
+
+<section class="slide tint" data-p="9">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Poker hands</h2><p class="st">Example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE ★★★</p></div>
+   <p class="gx">In poker each player is dealt 5 cards from a standard 52-card deck. How many hands are there in which</p>
+   <p class="q"><b>(a)</b> all 5 cards have the same suit;</p>
+   <p class="q on"><b>(b)</b> the 4 aces are among the 5 cards;</p>
+   <p class="q"><b>(c)</b> <span class="hlg">exactly 2</span> of the cards are spades;</p>
+   <p class="q"><b>(d)</b> <span class="hlg">at least 2</span> of the cards are spades?</p>
+   <p class="q"><b>(e)</b> Find the probability that the hand <span class="hlg">holds no queen</span>.</p>
+   <p class="q"><b>(f)</b> Find the probability that the hand holds <span class="hlg">only red cards</span> (<i>A</i>) or <span class="hlg">only face values from 4 to 9 (inclusive)</span> (<i>B</i>). <span style="color:#E9B824">Homework</span></p>
+   <p class="q"><b>(g)</b> Prob(four of a kind) = ?</p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:60px;margin:0">\underset{\text{clubs}}{\underline{\;A\;}}\quad\underset{\text{diam.}}{\underline{\;A\;}}\quad\underset{\text{hearts}}{\underline{\;A\;}}\quad\underset{\text{spades}}{\underline{\;A\;}}\quad\underline{\quad\;}</div></div>
+   <div class="nstep f" style="margin-top:48px"><span class="n">2</span><div class="M" style="font-size:52px;margin:0">\underbrace{\binom{4}{4}}_{\B{\substack{=1\\ \text{out of 4 ace cards}\\ \text{pick 4 of them.}}}}\times\underbrace{\binom{52-4}{1}}_{\B{\substack{\text{choose 1 card out}\\ \text{of 48 non-ace cards.}}}}</div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.9, part (b).</aside>
+</section>
+
+<section class="slide tint" data-p="9">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Poker hands</h2><p class="st">Example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE ★★★</p></div>
+   <p class="gx">In poker each player is dealt 5 cards from a standard 52-card deck. How many hands are there in which</p>
+   <p class="q"><b>(a)</b> all 5 cards have the same suit;</p>
+   <p class="q"><b>(b)</b> the 4 aces are among the 5 cards;</p>
+   <p class="q on"><b>(c)</b> <span class="hlg">exactly 2</span> of the cards are spades;</p>
+   <p class="q"><b>(d)</b> <span class="hlg">at least 2</span> of the cards are spades?</p>
+   <p class="q"><b>(e)</b> Find the probability that the hand <span class="hlg">holds no queen</span>.</p>
+   <p class="q"><b>(f)</b> Find the probability that the hand holds <span class="hlg">only red cards</span> (<i>A</i>) or <span class="hlg">only face values from 4 to 9 (inclusive)</span> (<i>B</i>). <span style="color:#E9B824">Homework</span></p>
+   <p class="q"><b>(g)</b> Prob(four of a kind) = ?</p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:64px;margin:0">\underline{\;S\;}\quad\underline{\;S\;}\quad\underline{\quad}\quad\underline{\quad}\quad\underline{\quad}</div><p class="ann" style="margin-top:8px">2 spades + 3 other cards</p></div></div>
+   <div class="nstep f" style="margin-top:48px"><span class="n">2</span><div class="M" style="font-size:50px;margin:0">\underbrace{\binom{13}{2}}_{\B{\substack{\text{out of 13 spade}\\ \text{cards choose 2 of them.}}}}\times\underbrace{\binom{52-13}{3}}_{\B{\substack{\text{out of 39 non-spade cards}\\ \text{choose 3 of them.}}}}</div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.9, part (c).</aside>
+</section>
+
+<section class="slide tint" data-p="9">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Poker hands</h2><p class="st">Example · part (d)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE ★★★</p></div>
+   <p class="gx">In poker each player is dealt 5 cards from a standard 52-card deck. How many hands are there in which</p>
+   <p class="q"><b>(a)</b> all 5 cards have the same suit;</p>
+   <p class="q"><b>(b)</b> the 4 aces are among the 5 cards;</p>
+   <p class="q"><b>(c)</b> <span class="hlg">exactly 2</span> of the cards are spades;</p>
+   <p class="q on"><b>(d)</b> <span class="hlg">at least 2</span> of the cards are spades?</p>
+   <p class="q"><b>(e)</b> Find the probability that the hand <span class="hlg">holds no queen</span>.</p>
+   <p class="q"><b>(f)</b> Find the probability that the hand holds <span class="hlg">only red cards</span> (<i>A</i>) or <span class="hlg">only face values from 4 to 9 (inclusive)</span> (<i>B</i>). <span style="color:#E9B824">Homework</span></p>
+   <p class="q"><b>(g)</b> Prob(four of a kind) = ?</p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (d)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:48px;margin:0">\begin{aligned}&\text{S S \_ \_ \_}\to\binom{13}{2}\binom{39}{3}\\[2pt] &\text{S S S \_ \_}\to\binom{13}{3}\binom{39}{2}\\[2pt] &\text{S S S S \_}\to\binom{13}{4}\binom{39}{1}\\[2pt] &\text{S S S S S}\to\binom{13}{5}\binom{39}{0}\end{aligned}</div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.9: the four ways to have at least 2 spades.</aside>
+</section>
+
+<section class="slide tint" data-p="10">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Poker hands</h2><p class="st">Example · part (d), continued</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE ★★★</p></div>
+   <p class="gx">In poker each player is dealt 5 cards from a standard 52-card deck. How many hands are there in which</p>
+   <p class="q"><b>(a)</b> all 5 cards have the same suit;</p>
+   <p class="q"><b>(b)</b> the 4 aces are among the 5 cards;</p>
+   <p class="q"><b>(c)</b> <span class="hlg">exactly 2</span> of the cards are spades;</p>
+   <p class="q on"><b>(d)</b> <span class="hlg">at least 2</span> of the cards are spades?</p>
+   <p class="q"><b>(e)</b> Find the probability that the hand <span class="hlg">holds no queen</span>.</p>
+   <p class="q"><b>(f)</b> Find the probability that the hand holds <span class="hlg">only red cards</span> (<i>A</i>) or <span class="hlg">only face values from 4 to 9 (inclusive)</span> (<i>B</i>). <span style="color:#E9B824">Homework</span></p>
+   <p class="q"><b>(g)</b> Prob(four of a kind) = ?</p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (d)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}&\overbrace{\binom{13}{2}\binom{39}{3}}^{\text{S S \_ \_ \_}}+\overbrace{\binom{13}{3}\binom{39}{2}}^{\text{S S S \_ \_}}\\[2pt] &+\overbrace{\binom{13}{4}\binom{39}{1}}^{\text{S S S S \_}}+\overbrace{\binom{13}{5}\underbrace{\binom{39}{0}}_{\B{=1}}}^{\text{S S S S S}}\end{aligned}</div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div class="M" style="font-size:56px;margin:0">=\R{953940}</div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.10, part (d).</aside>
+</section>
+
+<section class="slide tint" data-p="10">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Poker hands</h2><p class="st">Example · part (e)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE ★★★</p></div>
+   <p class="gx">In poker each player is dealt 5 cards from a standard 52-card deck. How many hands are there in which</p>
+   <p class="q"><b>(a)</b> all 5 cards have the same suit;</p>
+   <p class="q"><b>(b)</b> the 4 aces are among the 5 cards;</p>
+   <p class="q"><b>(c)</b> <span class="hlg">exactly 2</span> of the cards are spades;</p>
+   <p class="q"><b>(d)</b> <span class="hlg">at least 2</span> of the cards are spades?</p>
+   <p class="q on"><b>(e)</b> Find the probability that the hand <span class="hlg">holds no queen</span>.</p>
+   <p class="q"><b>(f)</b> Find the probability that the hand holds <span class="hlg">only red cards</span> (<i>A</i>) or <span class="hlg">only face values from 4 to 9 (inclusive)</span> (<i>B</i>). <span style="color:#E9B824">Homework</span></p>
+   <p class="q"><b>(g)</b> Prob(four of a kind) = ?</p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (e)</p></div>
+   <div class="nstep f"><span class="n">1</span><div style="display:flex;gap:36px;align-items:center"><div class="M" style="font-size:60px;margin:0;flex:none">\dfrac{\dbinom{48}{5}}{\dbinom{52}{5}}\;=\;\R{0.66}</div><div><p class="ann">← out of 48 cards<br>(w/o queens)<br>pick 5 of them.</p><p class="ann" style="margin-top:60px">: Sample space</p></div></div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.10, part (e).</aside>
+</section>
+
+<section class="slide tint" data-p="10">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Poker hands</h2><p class="st">Example · part (f)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE ★★★</p></div>
+   <p class="gx">In poker each player is dealt 5 cards from a standard 52-card deck. How many hands are there in which</p>
+   <p class="q"><b>(a)</b> all 5 cards have the same suit;</p>
+   <p class="q"><b>(b)</b> the 4 aces are among the 5 cards;</p>
+   <p class="q"><b>(c)</b> <span class="hlg">exactly 2</span> of the cards are spades;</p>
+   <p class="q"><b>(d)</b> <span class="hlg">at least 2</span> of the cards are spades?</p>
+   <p class="q"><b>(e)</b> Find the probability that the hand <span class="hlg">holds no queen</span>.</p>
+   <p class="q on"><b>(f)</b> Find the probability that the hand holds <span class="hlg">only red cards</span> (<i>A</i>) or <span class="hlg">only face values from 4 to 9 (inclusive)</span> (<i>B</i>). <span style="color:#E9B824">Homework</span></p>
+   <p class="q"><b>(g)</b> Prob(four of a kind) = ?</p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (f)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}P(\text{red}\cup[4,9])&=P(\text{red})+P([4,9])\\ &\quad-P(\text{red}\cap[4,9])\end{aligned}</div><p class="ann" style="margin-top:10px">Home Exercise</p></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">2</span><div class="M" style="font-size:48px;margin:0">\dfrac{\dbinom{26}{5}}{\dbinom{52}{5}}+\dfrac{\dbinom{24}{5}}{\dbinom{52}{5}}-\dfrac{\dbinom{12}{5}}{\dbinom{52}{5}}=\R{0.04}</div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.10, part (f), marked Home Exercise.</aside>
+</section>
+
+<section class="slide tint" data-p="10">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Poker hands</h2><p class="st">Example · part (g)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE ★★★</p></div>
+   <p class="gx">In poker each player is dealt 5 cards from a standard 52-card deck. How many hands are there in which</p>
+   <p class="q"><b>(a)</b> all 5 cards have the same suit;</p>
+   <p class="q"><b>(b)</b> the 4 aces are among the 5 cards;</p>
+   <p class="q"><b>(c)</b> <span class="hlg">exactly 2</span> of the cards are spades;</p>
+   <p class="q"><b>(d)</b> <span class="hlg">at least 2</span> of the cards are spades?</p>
+   <p class="q"><b>(e)</b> Find the probability that the hand <span class="hlg">holds no queen</span>.</p>
+   <p class="q"><b>(f)</b> Find the probability that the hand holds <span class="hlg">only red cards</span> (<i>A</i>) or <span class="hlg">only face values from 4 to 9 (inclusive)</span> (<i>B</i>). <span style="color:#E9B824">Homework</span></p>
+   <p class="q on"><b>(g)</b> Prob(four of a kind) = ?</p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (g)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:50px;margin:0">\underline{5\ \text{maça}},\ \underline{5\ \text{sinek}},\ \underline{5\ \text{kupa}},\ \underline{5\ \text{karo}},\ \underline{\qquad}</div></div>
+   <div class="nstep f" style="margin-top:48px"><span class="n">2</span><div class="M" style="font-size:58px;margin:0">\dfrac{\dbinom{13}{1}\dbinom{48}{1}}{\dbinom{52}{5}}=\R{\underline{2.4\cdot 10^{-4}}}</div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.10, part (g): four cards of one value plus one other card.</aside>
+</section>
+
+<section class="slide dark" data-p="8–10">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Summary</h2><p class="st">Counting formulas and poker results</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+   <div class="card"><h3>Arrange n objects</h3><div class="M" style="font-size:52px;margin:0">n! = n\,(n-1)\cdots 1</div></div>
+   <div class="card red"><h3>Choose k of n, no order</h3><div class="M" style="font-size:52px;margin:0">\binom{n}{k} = \dfrac{n!}{k!\,(n-k)!}</div></div>
+   <div class="card gold"><h3>Exactly 2 spades in 5 cards</h3><div class="M" style="font-size:52px;margin:0">\binom{13}{2}\binom{39}{3}</div></div>
+   <div class="card"><h3>No queen in 5 cards</h3><div class="M" style="font-size:52px;margin:0">\dfrac{\dbinom{48}{5}}{\dbinom{52}{5}} = 0.66</div></div>
+  </div>
+ </div>
+ <aside>Summary of the counting section.</aside>
+</section>
+
+<section class="slide dark" data-p="11">
+ <div class="hd"><p class="eb" style="display:none">Conditional Probability</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTERS 1–2 &nbsp;•&nbsp; Basic Concepts of Probability Theory</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 6</p>
+   <p class="op-t" style="margin-top:20px">Conditional Probability</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Definition of P(A | B)</span><span class="gv">Product forms</span><span class="gv">Urn example</span><span class="gv">Reduced sample space</span></div>
+  </div>
+  <p class="bignum">6</p>
+ </div>
+ <aside>Conditional probability: the probability of A once B is known to have occurred.</aside>
+</section>
+
+<section class="slide" data-p="11">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Conditional Probability</p></div><h2>Definition: probability of A given B</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:860px 1fr;gap:60px;align-items:center">
+   <div>
+    <p class="lead">The probability of an event <span class="m">A</span> occurring when it is known that some event <span class="m">B</span> has occurred.</p>
+    <p class="lead" style="margin-top:28px"><span class="m">P(A\,|\,B)</span> : probability of <span class="m">A</span> “GIVEN” <span class="m">B</span>.</p>
+   </div>
+   <div class="f">
+    <div class="result M" style="font-size:58px;margin:0">P(A\,|\,B)=\dfrac{P(A\cap B)}{P(B)}</div>
+    <p class="ann" style="margin-top:16px">for <span class="m">P(B)\ne 0</span></p>
+   </div>
+  </div>
+  <div class="M f" style="font-size:54px;margin:56px 0 0">\left.\begin{array}{l}P(A\cap B)=P(A\,|\,B)\,P(B)\\ P(B\cap A)=P(B\,|\,A)\,P(A)\end{array}\right\}\;\B{=}</div>
+ </div>
+ <aside>Notes p.11. The two product forms are equal because A ∩ B = B ∩ A.</aside>
+</section>
+
+<section class="slide" data-p="11">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Conditional Probability</p></div><h2>Conditional probability and the multiplication rule</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(A\,|\,B)=\dfrac{|A\cap B|}{|B|}</div><p class="ann" style="margin-top:6px">once <i>B</i> is known, <i>B</i> is the new sample space; with equally likely outcomes, count the outcomes of <i>A</i> inside <i>B</i></p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">=\dfrac{|A\cap B|\,/\,|S|}{|B|\,/\,|S|}</div><p class="ann" style="margin-top:6px">divide numerator and denominator by |<i>S</i>|</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">=\R{\dfrac{P(A\cap B)}{P(B)}}</div><p class="ann" style="margin-top:6px">equally likely outcomes: <i>P</i>(<i>E</i>) = |<i>E</i>| / |<i>S</i>|; this ratio is taken as the definition for any <i>P</i> with <i>P</i>(<i>B</i>) ≠ 0</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">P(A\cap B)=\R{P(A\,|\,B)\,P(B)}=P(B\,|\,A)\,P(A)</div><p class="ann" style="margin-top:6px">multiply both sides by <i>P</i>(<i>B</i>); swap <i>A</i> and <i>B</i> (needs <i>P</i>(<i>A</i>) &gt; 0 and <i>P</i>(<i>B</i>) &gt; 0)</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="11">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Conditional Probability</p></div><h2>Urn draw</h2><p class="st">Example · P(A | B)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">An urn holds two black balls numbered 1 and 2, and two white balls numbered 3 and 4.</p>
+   <p class="gx" style="margin-top:12px">A ball is drawn and its number and colour are noted, so <i>S</i> = {(1,b),(2,b),(3,w),(4,w)}. <span class="hlg">The four outcomes are equally likely.</span> Find <b style="color:#E9B824"><i>P</i>[<i>A</i> | <i>B</i>]</b> and <i>P</i>[<i>A</i> | <i>C</i>] for</p>
+   <p class="q"><i>A</i> = {(1,b),(2,b)}: “black ball selected”,</p>
+   <p class="q"><i>B</i> = {(2,b),(4,w)}: “even-numbered ball selected”,</p>
+   <p class="q"><i>C</i> = {(3,w),(4,w)}: “number of ball is <span class="hlg">greater than 2</span>”. (&gt;2)</p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION · P(A | B)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}\B{✱}\;P(A\,|\,B)&=\frac{P(A\cap B)}{P(B)}\\[10pt] &=\frac{\frac{|\{(2,b)\}|}{|\{(1,b),(2,b),(3,w),(4,w)\}|}}{\frac{|\{(2,b),(4,w)\}|}{|\{(1,b),(2,b),(3,w),(4,w)\}|}}\\[10pt] &=\frac{1/4}{2/4}=\R{\dfrac{1}{2}}\end{aligned}</div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.11.</aside>
+</section>
+
+<section class="slide tint" data-p="12">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Conditional Probability</p></div><h2>Urn draw</h2><p class="st">Example · P(A | C)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">An urn holds two black balls numbered 1 and 2, and two white balls numbered 3 and 4.</p>
+   <p class="gx" style="margin-top:12px">A ball is drawn and its number and colour are noted, so <i>S</i> = {(1,b),(2,b),(3,w),(4,w)}. <span class="hlg">The four outcomes are equally likely.</span> Find <i>P</i>[<i>A</i> | <i>B</i>] and <b style="color:#E9B824"><i>P</i>[<i>A</i> | <i>C</i>]</b> for</p>
+   <p class="q"><i>A</i> = {(1,b),(2,b)}: “black ball selected”,</p>
+   <p class="q"><i>B</i> = {(2,b),(4,w)}: “even-numbered ball selected”,</p>
+   <p class="q"><i>C</i> = {(3,w),(4,w)}: “number of ball is <span class="hlg">greater than 2</span>”. (&gt;2)</p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION · P(A | C)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}\B{✱}\;P(A\,|\,C)&=\frac{P(A\cap C)}{P(C)}\\[10pt] &=\frac{\frac{|\{\quad\}|}{|\{(1,b),(2,b),(3,w),(4,w)\}|}}{\frac{|\{(3,w),(4,w)\}|}{|\{(1,b),(2,b),(3,w),(4,w)\}|}}\\[10pt] &=\frac{0/4}{2/4}=\R{0}\end{aligned}</div></div>
+   <p class="lead tile f" style="margin-top:28px;font-weight:600;color:#292E6F">Conditioning reduces the sample space!!</p>
+
+  </div>
+ </div>
+ <aside>Notes p.12. A and C have no outcome in common.</aside>
+</section>
+
+<section class="slide tint" data-p="12">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Conditional Probability</p></div><h2>Drawing fuses without replacement</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A box holds 10 fuses, 3 of them defective. Fuses are drawn one at a time without replacement. <i>D<sub>i</sub></i>: draw <i>i</i> is defective; <i>G<sub>i</sub></i>: draw <i>i</i> is good. Find the probability that</p>
+   <p class="q on"><b>(a)</b> the first two fuses are both defective;</p>
+   <p class="q on"><b>(b)</b> the first is good and the second defective;</p>
+   <p class="q"><b>(c)</b> exactly one of the first two is defective;</p>
+   <p class="q"><b>(d)</b> the first three are all good.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(D_1\cap D_2)=P(D_2\,|\,D_1)\,P(D_1)</div><p class="ann" style="margin-top:6px">multiplication rule</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">=\dfrac{2}{9}\cdot\dfrac{3}{10}=\dfrac{6}{90}=\R{\dfrac{1}{15}\approx0.067}</div><p class="ann" style="margin-top:6px">after a defective draw, 2 defective fuses are left among 9</p></div></div>
+   <div class="srow" style="margin-top:36px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">P(G_1\cap D_2)=\dfrac{3}{9}\cdot\dfrac{7}{10}=\dfrac{21}{90}=\R{\dfrac{7}{30}\approx0.233}</div><p class="ann" style="margin-top:6px">after a good draw, all 3 defective fuses are left among 9</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="12">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Conditional Probability</p></div><h2>Drawing fuses without replacement</h2><p class="st">Extra example · parts (c) and (d)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A box holds 10 fuses, 3 of them defective. Fuses are drawn one at a time without replacement. <i>D<sub>i</sub></i>: draw <i>i</i> is defective; <i>G<sub>i</sub></i>: draw <i>i</i> is good. Find the probability that</p>
+   <p class="q"><b>(a)</b> the first two fuses are both defective;</p>
+   <p class="q"><b>(b)</b> the first is good and the second defective;</p>
+   <p class="q on"><b>(c)</b> exactly one of the first two is defective;</p>
+   <p class="q on"><b>(d)</b> the first three are all good.</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(G_1\cap D_2)+P(D_1\cap G_2)</div><p class="ann" style="margin-top:6px">the two orders are mutually exclusive, so their probabilities add (Axiom 3)</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">=\dfrac{21}{90}+\dfrac{3}{10}\cdot\dfrac{7}{9}=\dfrac{42}{90}=\R{\dfrac{7}{15}\approx0.467}</div><p class="ann" style="margin-top:6px">check by counting: C(3, 1) C(7, 1) / C(10, 2) = 21/45 = 7/15</p></div></div>
+   <div class="srow" style="margin-top:32px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (d)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\dfrac{7}{10}\cdot\dfrac{6}{9}\cdot\dfrac{5}{8}=\dfrac{210}{720}=\R{\dfrac{7}{24}\approx0.292}</div><p class="ann" style="margin-top:6px">multiplication rule twice: <i>P</i>(<i>G</i><sub>1</sub>) <i>P</i>(<i>G</i><sub>2</sub> | <i>G</i><sub>1</sub>) <i>P</i>(<i>G</i><sub>3</sub> | <i>G</i><sub>1</sub> ∩ <i>G</i><sub>2</sub>)</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="12">
+ <div class="hd"><p class="eb" style="display:none">Partitions</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTERS 1–2 &nbsp;•&nbsp; Basic Concepts of Probability Theory</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 7</p>
+   <p class="op-t" style="margin-top:20px">Partitions</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Mutually exclusive sets</span><span class="gv">Partition of S</span><span class="gv">Total probability theorem</span></div>
+  </div>
+  <p class="bignum">7</p>
+ </div>
+ <aside>A partition splits S into mutually exclusive pieces; the total probability theorem adds up A over the pieces.</aside>
+</section>
+
+<section class="slide" data-p="12">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Partitions</p></div><h2>Mutually exclusive sets that cover S</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead">If <span class="m">B_1,B_2,\ldots,B_n</span> are mutually exclusive sets and <span class="m">\bigcup_{i=1}^{n}B_i=S</span>, we call <span class="m">B_i</span>’s as the <span class="term">partitions</span> of the set <span class="m">S</span>.</p>
+  <svg class="venn f" style="display:block;margin:24px auto 0" width="1110" height="458" viewBox="0 0 680 280" aria-label="Sample space S split into vertical strips B1, B2, B3, dots, Bn; an oval A crosses B1 to the dotted strips; arrows mark the strips as partitions">
+   <text x="30" y="45">S</text>
+   <rect class="o" x="80" y="30" width="560" height="140"/>
+   <g stroke="#23264A" stroke-width="2.5"><line x1="170" y1="30" x2="170" y2="170"/><line x1="260" y1="30" x2="260" y2="170"/><line x1="350" y1="30" x2="350" y2="170"/><line x1="550" y1="30" x2="550" y2="170"/></g>
+   <text x="110" y="120">B<tspan dy="6" style="font-size:19px">1</tspan></text><text x="200" y="120">B<tspan dy="6" style="font-size:19px">2</tspan></text><text x="290" y="120">B<tspan dy="6" style="font-size:19px">3</tspan></text><text x="420" y="120">· · · ·</text><text x="575" y="120">B<tspan dy="6" style="font-size:19px">n</tspan></text>
+   <ellipse cx="335" cy="80" rx="215" ry="30" transform="rotate(7 335 80)" fill="none" stroke="#4E5370" stroke-width="3" stroke-dasharray="10 6"/><text x="500" y="58" style="fill:#4E5370;font-style:italic">A</text>
+   <g stroke="#C8102E" stroke-width="2.5" fill="none"><path d="M125 180 L140 215"/><path d="M215 180 L220 215"/><path d="M305 180 L300 215"/><path d="M595 180 L540 225"/></g>
+   <text x="290" y="258" style="fill:#C8102E;font-weight:600">Partitions</text>
+  </svg>
+ </div>
+ <aside>Notes p.12. The event A cuts across several pieces of the partition.</aside>
+</section>
+
+<section class="slide" data-p="12">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Partitions</p></div><h2>Splitting A over the partition</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="M" style="font-size:48px;margin:0 0 0 140px">\begin{aligned}A&=A\cap S\\ A&=A\cap(B_1\cup B_2\cup\cdots\cup B_n)\\ A&=(A\cap B_1)\cup(A\cap B_2)\cup\cdots\cup(A\cap B_n)\end{aligned}</div>
+  <div class="M f" style="font-size:48px;margin:40px 0 0">\begin{aligned}P(A)&=P(A\cap B_1)+P(A\cap B_2)+\cdots+P(A\cap B_n)\\ &=P(A\,|\,B_1)P(B_1)+P(A\,|\,B_2)P(B_2)+\cdots\\ &\quad+P(A\,|\,B_n)P(B_n)\end{aligned}</div>
+ </div>
+ <aside>Notes p.12. The pieces A ∩ Bi are mutually exclusive, so their probabilities add.</aside>
+</section>
+
+<section class="slide" data-p="13">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Partitions</p></div><h2>The total probability theorem</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="align-items:center">
+  <div class="result M" style="font-size:84px;margin:0">P(A)=\sum_{i=1}^{n}P(A\,|\,B_i)\,P(B_i)</div>
+  <p class="lead" style="margin-top:44px">: <span class="term">TOTAL PROBABILITY THEOREM</span></p>
+ </div>
+ <aside>Notes p.13.</aside>
+</section>
+
+<section class="slide tint" data-p="13">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Partitions</p></div><h2>Defective chips from three machines</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Machines <i>M</i><sub>1</sub>, <i>M</i><sub>2</sub>, <i>M</i><sub>3</sub> make 50%, 30% and 20% of a plant’s chips. Their defect rates are 2%, 3% and 5%.</p>
+   <p class="gx" style="margin-top:12px">A chip is picked at random. <i>D</i>: the chip is defective.</p>
+   <p class="q on"><b>(a)</b> Find <i>P</i>(<i>D</i>).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\textstyle\sum_{i=1}^{3}P(M_i)=0.5+0.3+0.2=1</div><p class="ann" style="margin-top:6px">each chip comes from exactly one machine: <i>M</i><sub>1</sub>, <i>M</i><sub>2</sub>, <i>M</i><sub>3</sub> partition <i>S</i></p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">P(D)=\sum_{i=1}^{3}P(D\,|\,M_i)\,P(M_i)</div><p class="ann" style="margin-top:6px">total probability theorem with <i>n</i> = 3</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div class="M" style="font-size:44px;margin:0">\begin{aligned}&=0.02(0.5)+0.03(0.3)+0.05(0.2)\\ &=0.010+0.009+0.010=\R{0.029}\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="13">
+ <div class="hd"><p class="eb" style="display:none">Bayes’ Rule</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTERS 1–2 &nbsp;•&nbsp; Basic Concepts of Probability Theory</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 8</p>
+   <p class="op-t" style="margin-top:20px">Bayes’ Rule</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Bayes’ rule for two events</span><span class="gv">Priori and posteriori probability</span><span class="gv">Extension to a partition</span><span class="gv">Binary channel</span></div>
+  </div>
+  <p class="bignum">8</p>
+ </div>
+ <aside>Bayes’ rule turns P(A | B) into P(B | A).</aside>
+</section>
+
+<section class="slide" data-p="13">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Two events A and B</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead">For two events, <span class="m">A</span> and <span class="m">B</span>,</p>
+  <div class="M" style="font-size:56px;margin:28px 0 0 100px">P(A\cap B)=P(A\,|\,B)\,P(B)=P(B\,|\,A)\,P(A)</div>
+  <div class="f" style="display:flex;justify-content:center;margin-top:50px">
+   <div class="result M" style="font-size:66px;margin:0">\underbrace{P(B\,|\,A)}_{\B{\text{posteriori probability}}}=\frac{P(A\,|\,B)\,\overbrace{P(B)}^{\B{\text{priori probability}}}}{P(A)}</div>
+  </div>
+ </div>
+ <aside>Notes p.13. P(B) is known before A is observed; P(B | A) after.</aside>
+</section>
+
+<section class="slide" data-p="13">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Extension to a partition of S</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead"><span class="term">Extension:</span> Let <span class="m">B_1,B_2,\ldots,B_n</span> be a partition of <span class="m">S</span> and <span class="m">P(A)and <span class="m">P(A)&gt;0</span>.</p>gt;0</span>.</p>
+  <div class="f" style="display:flex;justify-content:center;margin-top:60px">
+   <div class="result M" style="font-size:66px;margin:0">P(B_i\,|\,A)=\frac{P(A\,|\,B_i)\,P(B_i)}{P(A)=\displaystyle\sum_{i=1}^{n}P(A\,|\,B_i)\,P(B_i)}</div>
+  </div>
+ </div>
+ <aside>Notes p.13. The denominator is the total probability theorem.</aside>
+</section>
+
+<section class="slide" data-p="13">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Bayes’ rule for a partition</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(B_i\cap A)=P(A\cap B_i)</div><p class="ann" style="margin-top:6px">intersection is commutative</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">P(B_i\,|\,A)\,P(A)=P(A\,|\,B_i)\,P(B_i)</div><p class="ann" style="margin-top:6px">multiplication rule on each side</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(B_i\,|\,A)=\dfrac{P(A\,|\,B_i)\,P(B_i)}{P(A)}</div><p class="ann" style="margin-top:6px">divide by <i>P</i>(<i>A</i>), which must be nonzero: <i>P</i>(<i>A</i>) &gt; 0</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">P(B_i\,|\,A)=\R{\dfrac{P(A\,|\,B_i)\,P(B_i)}{\sum_{j=1}^{n}P(A\,|\,B_j)\,P(B_j)}}</div><p class="ann" style="margin-top:6px">total probability theorem in the denominator, since <i>B</i><sub>1</sub>, …, <i>B<sub>n</sub></i> partition <i>S</i>; each <i>P</i>(<i>B<sub>j</sub></i>) &gt; 0</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="13">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Spam filter</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">30% of the e-mail reaching a server is spam. The word “free” appears in 40% of spam messages and in 5% of other messages.</p>
+   <p class="gx" style="margin-top:12px"><i>F</i>: a message contains “free”.</p>
+   <p class="q on"><b>(a)</b> Find <i>P</i>(<i>F</i>).</p>
+   <p class="q on"><b>(b)</b> A message contains “free”. Find <i>P</i>(Spam | <i>F</i>).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(F)&=P(F\,|\,\text{Spam})P(\text{Spam})\\ &\quad+P(F\,|\,\text{Spam}^c)P(\text{Spam}^c)\end{aligned}</div><p class="ann" style="margin-top:6px">total probability: Spam and Spam<sup>c</sup> partition <i>S</i></p></div></div>
+   <div class="nstep f" style="margin-top:16px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">=0.4(0.3)+0.05(0.7)=\R{0.155}</div><p class="ann" style="margin-top:6px">0.4 × 0.3 = 0.12 and 0.05 × 0.7 = 0.035</p></div></div>
+   <div class="srow" style="margin-top:22px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(\text{Spam}\,|\,F)=\dfrac{0.12}{0.155}=\R{\dfrac{24}{31}\approx0.774}</div><p class="ann" style="margin-top:6px">Bayes’ rule: the numerator is the Spam term of (a); the prior 0.3 rises to 0.774</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="13–14">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Binary channel</h2><p class="st">Example · the setup</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx"><span class="hlg">binary symmetric channels · EE 413</span></p>
+   <p class="gx" style="margin-top:8px">Consider a digital binary comm. system.</p>
+   <p class="gx" style="margin-top:8px"><i>P</i>(<i>X</i>=0) = 0.4 &nbsp; <i>P</i>(<i>X</i>=1) = 0.6 &nbsp; ε = 0.3</p>
+   <p class="gx" style="margin-top:16px">Compute the following probabilities</p>
+   <p class="q"><b>(a)</b> <i>P</i>(<i>Y</i>=0) = ?</p>
+   <p class="q"><b>(b)</b> <i>P</i>(<i>Y</i>=1) = ? <span style="color:#E9B824">Home Exercise</span></p>
+   <p class="q"><b>(c)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=0) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=0) = ?</p>
+   <p class="q"><b>(d)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=1) = ? <span style="color:#E9B824">0.22</span> &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=1) = ? <span style="color:#E9B824">0.78</span></p>
+
+  </div>
+  <div class="solv">
+   <svg class="venn" style="display:block;margin:0 auto" width="560" height="327" viewBox="135 28 520 304" aria-label="Binary symmetric channel: input X equal to 0 or 1; each input reaches the same output with probability 1 minus epsilon and the other output with probability epsilon; the crossing paths are bit errors">
+     <g transform="translate(110,20)">
+     <text x="95" y="30">Input</text><text x="385" y="30">Output</text>
+     <g stroke="#23264A" stroke-width="2.5"><line x1="130" y1="80" x2="430" y2="80"/><line x1="130" y1="260" x2="430" y2="260"/><line x1="130" y1="80" x2="430" y2="260"/><line x1="130" y1="260" x2="430" y2="80"/></g>
+     <g fill="none" stroke="#D9A30F" stroke-width="3"><path d="M140 86 142 93 146 98 152 99 160 98 168 97 174 98 178 103 180 110 182 117 186 122 192 123 200 122 208 121 214 122 218 127 220 134 222 141 226 146 232 147 240 146 248 145 254 146 258 151 260 158 262 165 266 170 272 171 280 170 288 169 294 170 298 175 300 182 302 189 306 194 312 195 320 194 328 193 334 194 338 199 340 206 342 213 346 218 352 219 360 218 368 217 374 218 378 223 380 230 382 237 386 242 392 243 400 242 408 241 414 242 418 247 420 254"/><path d="M140 254 148 255 154 254 158 249 160 242 162 235 166 230 172 229 180 230 188 231 194 230 198 225 200 218 202 211 206 206 212 205 220 206 228 207 234 206 238 201 240 194 242 187 246 182 252 181 260 182 268 183 274 182 278 177 280 170 282 163 286 158 292 157 300 158 308 159 314 158 318 153 320 146 322 139 326 134 332 133 340 134 348 135 354 134 358 129 360 122 362 115 366 110 372 109 380 110 388 111 394 110 398 105 400 98 402 91 406 86 412 85 420 86"/></g>
+     <g fill="#23264A"><circle cx="130" cy="80" r="7"/><circle cx="430" cy="80" r="7"/><circle cx="130" cy="260" r="7"/><circle cx="430" cy="260" r="7"/></g>
+     <text x="102" y="90">0</text><text x="445" y="90">0</text><text x="102" y="270">1</text><text x="445" y="270">1</text>
+     <text x="245" y="66">1 − ε</text><text x="245" y="300">1 − ε</text>
+     <text x="178" y="134">ε</text><text x="178" y="222">ε</text>
+     <text x="340" y="66" style="fill:#4E5370;font-style:italic">bit error</text><text x="322" y="184" style="fill:#4E5370;font-style:italic">bit error</text>
+     <text x="40" y="182" style="font-size:40px;font-style:italic;fill:#292E6F">X</text><text x="495" y="182" style="font-size:40px;font-style:italic;fill:#292E6F">Y</text>
+     </g>
+    </svg>
+   <div style="display:flex;gap:28px;align-items:center;justify-content:center;margin-top:10px">
+    <div class="M" style="font-size:38px;margin:0">\begin{aligned}P(Y=0\,|\,\underline{X=0})&=1-\varepsilon=0.7\\ P(Y=1\,|\,\underline{X=0})&=\varepsilon=0.3\\ P(Y=0\,|\,X=1)&=\varepsilon=0.3\\ P(Y=1\,|\,X=1)&=1-\varepsilon=0.7\end{aligned}</div>
+    <p class="ann" style="font-size:30px;line-height:1.2">↖<br>(error<br>probability)<br>↙</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.13–14. Each bit is flipped with probability ε = 0.3.</aside>
+</section>
+
+<section class="slide tint" data-p="14">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Binary channel</h2><p class="st">Example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx"><span class="hlg">binary symmetric channels · EE 413</span></p>
+   <p class="gx" style="margin-top:8px">Consider a digital binary comm. system.</p>
+   <p class="gx" style="margin-top:8px"><i>P</i>(<i>X</i>=0) = 0.4 &nbsp; <i>P</i>(<i>X</i>=1) = 0.6 &nbsp; ε = 0.3</p>
+   <p class="gx" style="margin-top:16px">Compute the following probabilities</p>
+   <p class="q on"><b>(a)</b> <i>P</i>(<i>Y</i>=0) = ?</p>
+   <p class="q"><b>(b)</b> <i>P</i>(<i>Y</i>=1) = ? <span style="color:#E9B824">Home Exercise</span></p>
+   <p class="q"><b>(c)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=0) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=0) = ?</p>
+   <p class="q"><b>(d)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=1) = ? <span style="color:#E9B824">0.22</span> &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=1) = ? <span style="color:#E9B824">0.78</span></p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:50px;margin:0">\begin{aligned}&P(Y=0)\\ &=\underbrace{P(Y=0\,|\,X=0)}_{\B{0.7}}\underbrace{P(X=0)}_{\B{0.4}}\\ &\quad+\underbrace{P(Y=0\,|\,X=1)}_{\B{0.3}}\underbrace{P(X=1)}_{\B{0.6}}\\ &=\R{0.46}\end{aligned}</div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.14, part (a): total probability over the two inputs.</aside>
+</section>
+
+<section class="slide tint" data-p="14">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Binary channel</h2><p class="st">Example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx"><span class="hlg">binary symmetric channels · EE 413</span></p>
+   <p class="gx" style="margin-top:8px">Consider a digital binary comm. system.</p>
+   <p class="gx" style="margin-top:8px"><i>P</i>(<i>X</i>=0) = 0.4 &nbsp; <i>P</i>(<i>X</i>=1) = 0.6 &nbsp; ε = 0.3</p>
+   <p class="gx" style="margin-top:16px">Compute the following probabilities</p>
+   <p class="q"><b>(a)</b> <i>P</i>(<i>Y</i>=0) = ?</p>
+   <p class="q on"><b>(b)</b> <i>P</i>(<i>Y</i>=1) = ? <span style="color:#E9B824">Home Exercise</span></p>
+   <p class="q"><b>(c)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=0) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=0) = ?</p>
+   <p class="q"><b>(d)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=1) = ? <span style="color:#E9B824">0.22</span> &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=1) = ? <span style="color:#E9B824">0.78</span></p>
+
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}P(Y=1)&=1-P(Y=0)\\ &=1-0.46=\R{0.54}\end{aligned}</div></div>
+   <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}P(Y=1)&=\underbrace{P(Y=1\,|\,X=0)}_{\B{0.3}}\underbrace{P(X=0)}_{\B{0.4}}\\ &\quad+\underbrace{P(Y=1\,|\,X=1)}_{\B{0.7}}\underbrace{P(X=1)}_{\B{0.6}}\\ &=\R{0.54}\end{aligned}</div></div>
+
+  </div>
+ </div>
+ <aside>Notes p.14, part (b), two ways. Parts (c) and (d) follow.</aside>
+</section>

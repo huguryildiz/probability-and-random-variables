@@ -1,0 +1,290 @@
+<section class="slide cover" data-p="">
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="cv-eb">EE 304 &nbsp;•&nbsp; Probability and Random Variables</p>
+   <svg width="200" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 52px"><rect width="200" height="8" fill="#C8102E"/></svg>
+   <p class="cv-ch">CHAPTER 3</p>
+   <p class="cv-t" style="margin-top:18px">Discrete<br>Random Variables</p>
+  </div>
+  <p class="bignum">3</p>
+ </div>
+ <div class="cv-band"><p><b>Lecture Notes</b> &nbsp;·&nbsp; following Yates &amp; Goodman, Chapter 3</p></div>
+ <aside>Cover of the Chapter 3 deck.</aside>
+</section>
+
+<section class="slide" data-p="">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Contents</p></div><h2>What this chapter covers</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="toc" style="display:grid;grid-template-columns:1fr 1fr;gap:0 80px">
+   <div><p><b>1</b>Random Variables and the PMF</p><p><b>2</b>Bernoulli, Geometric, Binomial and Pascal</p><p><b>3</b>Uniform and Poisson Random Variables</p></div>
+   <div><p><b>4</b>Cumulative Distribution Function</p><p><b>5</b>Expected Value</p><p><b>6</b>Variance and Moments</p></div>
+  </div>
+ </div>
+ <aside>Sections of Chapter 3, in the order of the notes (pp. 22–48, up to the end of the MT1 topics).</aside>
+</section>
+
+<section class="slide dark" data-p="22">
+ <div class="hd"><p class="eb" style="display:none">Random Variables and the PMF</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 3 &nbsp;•&nbsp; Discrete Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 1</p>
+   <p class="op-t" style="margin-top:20px">Random Variables and the PMF</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Random variable</span><span class="gv">Range S<sub>X</sub></span><span class="gv">PMF</span><span class="gv">Validity of a PMF</span><span class="gv">P(B) from the PMF</span></div>
+  </div>
+  <p class="bignum">1</p>
+ </div>
+ <aside>Notes p.22–26: random variables, the probability mass function and first examples.</aside>
+</section>
+
+<section class="slide" data-p="22">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Random variable</h2><p class="st">Numbers attached to outcomes</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <p class="lead">A <span class="term">random variable</span> assigns <span class="hlg" style="background:#FFF1A6">numbers</span> to outcomes in the sample space of an experiment.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:50px;align-items:start">
+   <div>
+    <p class="li"><span class="sq">■</span><span>Capital letter → <b><i>X</i>, <i>Y</i></b></span></p>
+    <p class="li"><span class="sq">■</span><span>Lowercase letter → <b><i>x</i>, <i>y</i></b> &nbsp;<span class="ann">(samples, values)</span></span></p>
+    <p class="li"><span class="sq">■</span><span><i>X</i> ∼ Discrete R.V. → <b><i>S<sub>X</sub></i></b> : sample space (range)</span></p>
+   </div>
+   <div class="f">
+    <div class="M" style="font-size:64px;margin:20px 0 0">S_X=\{x_1,\,x_2,\,\ldots,\,x_n\}</div>
+    <p class="ann" style="margin:14px 0 0 150px;color:#C8102E">↳ <i>n</i> distinct outcomes</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.22.</aside>
+</section>
+
+<section class="slide" data-p="22–23">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Probability mass function (PMF)</h2><p class="st">Three properties of every PMF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:720px 1fr;gap:50px;align-items:center">
+   <div>
+    <p class="lead">Distribution of the r.v. <i>X</i></p>
+    <div class="result M" style="font-size:52px;margin:36px 0 0;padding:28px 30px 40px">\underbrace{p_X(x)}_{\B{\text{PMF}}}=P(X=\underbrace{x}_{\B{\text{sample value}}})</div>
+   </div>
+   <div>
+    <div class="M f" style="font-size:48px;margin:0">\begin{aligned}&amp;(1)\quad p_X(x)\ge 0\quad \forall x\\[10pt] &amp;(2)\quad \R{\sum_{x\in S_X}p_X(x)=1}\\[10pt] &amp;(3)\quad B\subset S_X:\ \ \R{P(B)=\sum_{x\in B}p_X(x)}\end{aligned}</div>
+    <p class="ann f" style="margin:18px 0 0 60px">(2): validity of the PMF</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.22–23.</aside>
+</section>
+
+<section class="slide" data-p="22–23">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Properties of the PMF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">\{X=x_1\},\ \{X=x_2\},\ \ldots,\ \{X=x_n\}\ \text{are disjoint}</div><p class="ann" style="margin-top:6px">one outcome gives one value of X, so two different values cannot occur together</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\{X=x_1\}\cup\cdots\cup\{X=x_n\}=S</div><p class="ann" style="margin-top:6px">every outcome is mapped to some value in S<sub>X</sub></p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x\in S_X}p_X(x)=P\Big(\bigcup_{x\in S_X}\{X=x\}\Big)=P(S)=\R{1}</div><p class="ann" style="margin-top:6px">Axiom 3 (additivity of disjoint events), then Axiom 2: P(S) = 1</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">P(X\in B)=P\Big(\bigcup_{x\in B}\{X=x\}\Big)=\R{\sum_{x\in B}p_X(x)}</div><p class="ann" style="margin-top:6px">the same disjoint union, now only over the values in B; (1) holds by Axiom 1</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="23">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Two free throws</h2><p class="st">Example 3.5 · outcomes to values</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 3.5</p></div>
+   <p class="gx">When the basketball player Wilt Chamberlain shot two free throws, each shot was <span class="hlg">equally likely</span> either to be good (<i>g</i>) or bad (<i>b</i>). The two shots are independent. Each shot that was good was worth 1 point.</p>
+   <p class="q">What is the PMF of <i>X</i>, <span class="hlg">the number of points that he scored</span>?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION · mapping</p></div>
+   <div class="f" style="display:grid;grid-template-columns:150px repeat(4,1fr);gap:22px 10px;align-items:center;text-align:center;margin-top:10px"><p class="lead" style="text-align:left;font-size:38px"><i>S</i></p><p class="lead">BB</p><p class="lead">BG</p><p class="lead">GB</p><p class="lead">GG</p><p class="lead" style="text-align:left;font-size:38px"><i>X</i></p><p class="lead" style="color:#1F5FBF">↓<br>0</p><p class="lead" style="color:#1F5FBF">↓<br>1</p><p class="lead" style="color:#1F5FBF">↓<br>1</p><p class="lead" style="color:#1F5FBF">↓<br>2</p><p class="lead" style="text-align:left;font-size:38px">Prob.</p><p class="lead">1/4</p><p class="lead" style="grid-column:span 2;color:#1F5FBF">1/4 + 1/4 = 1/2</p><p class="lead">1/4</p></div>
+  </div>
+ </div>
+ <aside>Notes p.23. Each outcome is mapped to the number of points.</aside>
+</section>
+
+<section class="slide tint" data-p="23">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Two free throws</h2><p class="st">Example 3.5 · PMF values</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 3.5</p></div>
+   <p class="gx">When the basketball player Wilt Chamberlain shot two free throws, each shot was <span class="hlg">equally likely</span> either to be good (<i>g</i>) or bad (<i>b</i>). The two shots are independent. Each shot that was good was worth 1 point.</p>
+   <p class="q">What is the PMF of <i>X</i>, <span class="hlg">the number of points that he scored</span>?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION · PMF</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0">p_X(0)=P(X=0)=P(\{BB\})=\tfrac12\cdot\tfrac12=\R{\tfrac14}</div><p class="ann" style="margin-top:6px">independent shots: the probabilities multiply</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0">\begin{aligned}p_X(1)&amp;=P(X=1)=P(\{BG\}\cup\{GB\})\\&amp;=P(\{BG\})+P(\{GB\})=\tfrac14+\tfrac14=\R{\tfrac12}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0">p_X(2)=P(X=2)=P(\{GG\})=\tfrac12\cdot\tfrac12=\R{\tfrac14}</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><div class="M" style="font-size:38px;margin:0">\sum_{x=0}^{2}p_X(x)=\tfrac14+\tfrac12+\tfrac14=1\ \ \B{\checkmark\ \text{valid PMF}}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.23.</aside>
+</section>
+
+<section class="slide" data-p="24">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Two free throws: the PMF</h2><p class="st">Example 3.5 · the PMF written out and plotted</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 640px;gap:50px;align-items:center">
+   <div>
+    <div class="M" style="font-size:58px;margin:0">p_X(x)=\begin{cases}\R{1/4}, &amp; \B{x=0}\\ \R{1/2}, &amp; \B{x=1}\\ \R{1/4}, &amp; \B{x=2}\\ 0, &amp; \text{o.w.}\end{cases}\qquad x\in\mathbb{Z}</div>
+    <p class="ann" style="margin:26px 0 0">red: probabilities &nbsp;·&nbsp; blue: values &nbsp;·&nbsp; o.w. = otherwise</p>
+   </div>
+   <div class="f" style="text-align:center"><svg width="620" height="400" viewBox="0 0 620 400" aria-label="Stem plot of the PMF of X: 1/4 at 0, 1/2 at 1, 1/4 at 2" style="flex:none"><line x1="110" y1="219.2" x2="570" y2="219.2" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="229.2" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">1/4</text><line x1="110" y1="98.3" x2="570" y2="98.3" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="108.3" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">1/2</text><text x="196.2" y="378" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0</text><text x="340.0" y="378" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">1</text><text x="483.8" y="378" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">2</text><line x1="110" y1="340" x2="580" y2="340" stroke="#23264A" stroke-width="3"/><line x1="110" y1="340" x2="110" y2="40" stroke="#23264A" stroke-width="3"/><text x="584" y="348" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">x</text><text x="122" y="44" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">p<tspan dy="8" style="font-size:22px">X</tspan><tspan dy="-8">(x)</tspan></text><line x1="196.2" y1="340.0" x2="196.2" y2="219.2" stroke="#1F5FBF" stroke-width="5"/><circle cx="196.2" cy="219.2" r="9" fill="#1F5FBF"/><line x1="340.0" y1="340.0" x2="340.0" y2="98.3" stroke="#1F5FBF" stroke-width="5"/><circle cx="340.0" cy="98.3" r="9" fill="#1F5FBF"/><line x1="483.8" y1="340.0" x2="483.8" y2="219.2" stroke="#1F5FBF" stroke-width="5"/><circle cx="483.8" cy="219.2" r="9" fill="#1F5FBF"/></svg><p class="ann" style="margin-top:8px">stem(·) plot of the PMF</p></div>
+  </div>
+ </div>
+ <aside>Notes p.24. The PMF written case by case and drawn as a stem plot.</aside>
+</section>
+
+<section class="slide" data-p="24">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Sum of two dice</h2><p class="st">Each outcome (a, b) has probability 1/36</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:600px 1fr;gap:40px;align-items:center">
+   <div>
+    <p class="lead" style="font-size:38px">We roll <b>two fair six-sided dice</b>, one by one. Let <i>X</i> be the <b>sum</b> of the two rolls. Determine and plot the PMF of <i>X</i>.</p>
+    <p class="lead" style="margin-top:30px;font-size:38px;color:#C8102E">2 ≤ <i>X</i> ≤ 12</p>
+    <p class="ann" style="margin-top:20px">(2,6) and (6,2) are different outcomes. The 11 probabilities add up to 1.</p>
+   </div>
+   <div class="f"><table style="border-collapse:collapse;font-size:30px;line-height:1.25"><tr><th style="padding:4px 18px;border-bottom:3px solid #1C2A5E"><i>X</i></th><th style="padding:4px 18px;border-bottom:3px solid #1C2A5E">The event</th><th style="padding:4px 18px;border-bottom:3px solid #1C2A5E">Probability</th></tr><tr><td style="padding:2px 18px;text-align:center">2</td><td style="padding:2px 18px">{(1,1)}</td><td style="padding:2px 18px">1 × (1/6)(1/6) = 1/36</td></tr><tr><td style="padding:2px 18px;text-align:center">3</td><td style="padding:2px 18px">{(1,2), (2,1)}</td><td style="padding:2px 18px">2 × (1/6)(1/6) = 2/36</td></tr><tr><td style="padding:2px 18px;text-align:center">4</td><td style="padding:2px 18px">{(1,3), (2,2), (3,1)}</td><td style="padding:2px 18px">3 × (1/6)(1/6) = 3/36</td></tr><tr><td style="padding:2px 18px;text-align:center">5</td><td style="padding:2px 18px">{(1,4), (2,3), (3,2), (4,1)}</td><td style="padding:2px 18px">4 × (1/6)(1/6) = 4/36</td></tr><tr><td style="padding:2px 18px;text-align:center">6</td><td style="padding:2px 18px">{(1,5), (2,4), (3,3), (4,2), (5,1)}</td><td style="padding:2px 18px">5 × (1/6)(1/6) = 5/36</td></tr><tr><td style="padding:2px 18px;text-align:center">7</td><td style="padding:2px 18px">{(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)}</td><td style="padding:2px 18px">6 × (1/6)(1/6) = 6/36</td></tr><tr><td style="padding:2px 18px;text-align:center">8</td><td style="padding:2px 18px">{(2,6), (3,5), (4,4), (5,3), (6,2)}</td><td style="padding:2px 18px">5 × (1/6)(1/6) = 5/36</td></tr><tr><td style="padding:2px 18px;text-align:center">9</td><td style="padding:2px 18px">{(3,6), (4,5), (5,4), (6,3)}</td><td style="padding:2px 18px">4 × (1/6)(1/6) = 4/36</td></tr><tr><td style="padding:2px 18px;text-align:center">10</td><td style="padding:2px 18px">{(4,6), (5,5), (6,4)}</td><td style="padding:2px 18px">3 × (1/6)(1/6) = 3/36</td></tr><tr><td style="padding:2px 18px;text-align:center">11</td><td style="padding:2px 18px">{(5,6), (6,5)}</td><td style="padding:2px 18px">2 × (1/6)(1/6) = 2/36</td></tr><tr><td style="padding:2px 18px;text-align:center">12</td><td style="padding:2px 18px">{(6,6)}</td><td style="padding:2px 18px">1 × (1/6)(1/6) = 1/36</td></tr></table></div>
+  </div>
+ </div>
+ <aside>Notes p.24. The table lists the outcomes for each sum and their probability.</aside>
+</section>
+
+<section class="slide" data-p="25">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Sum of two dice: the PMF</h2><p class="st">A triangle-shaped PMF, highest at 7</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;justify-content:center"><svg width="1300" height="560" viewBox="0 0 1300 560" aria-label="Stem plot of the PMF of the sum of two dice: k/36 rising from 1/36 at 2 to 6/36 at 7 and falling to 1/36 at 12" style="flex:none"><line x1="130" y1="431.8" x2="1250" y2="431.8" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="118" y="441.8" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">1/36</text><line x1="130" y1="363.6" x2="1250" y2="363.6" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="118" y="373.6" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">2/36</text><line x1="130" y1="295.5" x2="1250" y2="295.5" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="118" y="305.5" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">3/36</text><line x1="130" y1="227.3" x2="1250" y2="227.3" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="118" y="237.3" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">4/36</text><line x1="130" y1="159.1" x2="1250" y2="159.1" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="118" y="169.1" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">5/36</text><line x1="130" y1="90.9" x2="1250" y2="90.9" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="118" y="100.9" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">6/36</text><text x="190.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">2</text><text x="290.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">3</text><text x="390.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">4</text><text x="490.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">5</text><text x="590.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">6</text><text x="690.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">7</text><text x="790.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">8</text><text x="890.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">9</text><text x="990.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">10</text><text x="1090.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">11</text><text x="1190.0" y="538" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">12</text><line x1="130" y1="500" x2="1260" y2="500" stroke="#23264A" stroke-width="3"/><line x1="130" y1="500" x2="130" y2="40" stroke="#23264A" stroke-width="3"/><text x="1264" y="508" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">x</text><text x="142" y="44" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">p<tspan dy="8" style="font-size:22px">X</tspan><tspan dy="-8">(x) = P(X = x)</tspan></text><line x1="190.0" y1="500.0" x2="190.0" y2="431.8" stroke="#1F5FBF" stroke-width="5"/><circle cx="190.0" cy="431.8" r="9" fill="#1F5FBF"/><line x1="290.0" y1="500.0" x2="290.0" y2="363.6" stroke="#1F5FBF" stroke-width="5"/><circle cx="290.0" cy="363.6" r="9" fill="#1F5FBF"/><line x1="390.0" y1="500.0" x2="390.0" y2="295.5" stroke="#1F5FBF" stroke-width="5"/><circle cx="390.0" cy="295.5" r="9" fill="#1F5FBF"/><line x1="490.0" y1="500.0" x2="490.0" y2="227.3" stroke="#1F5FBF" stroke-width="5"/><circle cx="490.0" cy="227.3" r="9" fill="#1F5FBF"/><line x1="590.0" y1="500.0" x2="590.0" y2="159.1" stroke="#1F5FBF" stroke-width="5"/><circle cx="590.0" cy="159.1" r="9" fill="#1F5FBF"/><line x1="690.0" y1="500.0" x2="690.0" y2="90.9" stroke="#1F5FBF" stroke-width="5"/><circle cx="690.0" cy="90.9" r="9" fill="#1F5FBF"/><line x1="790.0" y1="500.0" x2="790.0" y2="159.1" stroke="#1F5FBF" stroke-width="5"/><circle cx="790.0" cy="159.1" r="9" fill="#1F5FBF"/><line x1="890.0" y1="500.0" x2="890.0" y2="227.3" stroke="#1F5FBF" stroke-width="5"/><circle cx="890.0" cy="227.3" r="9" fill="#1F5FBF"/><line x1="990.0" y1="500.0" x2="990.0" y2="295.5" stroke="#1F5FBF" stroke-width="5"/><circle cx="990.0" cy="295.5" r="9" fill="#1F5FBF"/><line x1="1090.0" y1="500.0" x2="1090.0" y2="363.6" stroke="#1F5FBF" stroke-width="5"/><circle cx="1090.0" cy="363.6" r="9" fill="#1F5FBF"/><line x1="1190.0" y1="500.0" x2="1190.0" y2="431.8" stroke="#1F5FBF" stroke-width="5"/><circle cx="1190.0" cy="431.8" r="9" fill="#1F5FBF"/></svg></div>
+ </div>
+ <aside>Notes p.25. The plot of the PMF of the sum.</aside>
+</section>
+
+<section class="slide tint" data-p="25">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Finding the constant c</h2><p class="st">Quiz 3.2 · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.2</p></div>
+   <p class="gx">The random variable <i>N</i> has PMF</p><p class="gx" style="margin-top:12px"><i>P<sub>N</sub></i>(<i>n</i>) = <i>c</i>/<i>n</i> for <i>n</i> = 1, 2, 3, and 0 otherwise.</p><p class="gx" style="margin-top:12px">Find</p>
+   <p class="q on"><b>(a)</b> The value of the constant <i>c</i></p><p class="q on"><b>(b)</b> <i>P</i>[<i>N</i> = 1]</p><p class="q"><b>(c)</b> <i>P</i>[<i>N</i> ≥ 2]</p><p class="q"><b>(d)</b> <i>P</i>[<i>N</i> &gt; 3]</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">S_N=\{n=1,\ n=2,\ n=3\}</div><p class="ann" style="margin-top:6px">the values with nonzero probability</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}\sum_{n=1}^{3}p_N(n)&amp;=p_N(1)+p_N(2)+p_N(3)=1\\&amp;=\tfrac{c}{1}+\tfrac{c}{2}+\tfrac{c}{3}=1\ \longrightarrow\ \R{c=\tfrac{6}{11}}\end{aligned}</div><p class="ann" style="margin-top:6px">validity of the PMF: 11c/6 = 1</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">p_N(1)=P(N=1)=\tfrac{c}{1}=\R{\tfrac{6}{11}}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.25.</aside>
+</section>
+
+<section class="slide tint" data-p="26">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Finding the constant c</h2><p class="st">Quiz 3.2 · parts (c) and (d)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.2</p></div>
+   <p class="gx">The random variable <i>N</i> has PMF</p><p class="gx" style="margin-top:12px"><i>P<sub>N</sub></i>(<i>n</i>) = <i>c</i>/<i>n</i> for <i>n</i> = 1, 2, 3, and 0 otherwise.</p><p class="gx" style="margin-top:12px">Find</p>
+   <p class="q"><b>(a)</b> The value of the constant <i>c</i></p><p class="q"><b>(b)</b> <i>P</i>[<i>N</i> = 1]</p><p class="q on"><b>(c)</b> <i>P</i>[<i>N</i> ≥ 2]</p><p class="q on"><b>(d)</b> <i>P</i>[<i>N</i> &gt; 3]</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c), (d)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(N\ge2)&amp;=p_N(2)+p_N(3)\\&amp;=P(N=2)+P(N=3)\\&amp;=\tfrac{c}{2}+\tfrac{c}{3}=\R{\tfrac{5}{11}}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0">P(N\ge2)=1-P(N=1)=1-\tfrac{6}{11}=\R{\tfrac{5}{11}}</div><p class="ann" style="margin-top:6px">the same answer from the complement</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0">P(N&gt;3)=\R{0}</div><p class="ann" style="margin-top:6px">no value of N is larger than 3</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.26.</aside>
+</section>
+
+<section class="slide" data-p="25">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>More questions on the same PMF</h2><p class="st">Quiz 3.2 · side questions</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:640px 1fr;gap:60px;align-items:center">
+   <div>
+    <p class="lead">The PMF of Quiz 3.2, with <i>c</i> = 6/11:</p>
+    <div class="M" style="font-size:52px;margin:30px 0 0">\begin{aligned}&amp;p_N(1)=\tfrac{6}{11}\\ &amp;p_N(2)=\tfrac{3}{11}\\ &amp;p_N(3)=\tfrac{2}{11}\end{aligned}</div>
+   </div>
+   <div>
+    <div class="M f" style="font-size:46px;margin:0">\begin{aligned}P(N&gt;-1)&amp;=p_N(1)+p_N(2)+p_N(3)\\&amp;=\R{1}\end{aligned}</div>
+    <div class="M f" style="font-size:48px;margin:50px 0 0">P(1&lt;N&lt;3)=p_N(2)=\R{\tfrac{3}{11}}</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.25: questions written beside Quiz 3.2. The answers are computed from the PMF.</aside>
+</section>
+
+<section class="slide tint" data-p="26">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>A PMF with an unknown constant</h2><p class="st">Example · p_X(x) = k|x|</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
+   <p class="gx">The PMF of <i>X</i> is</p><p class="gx" style="margin-top:12px"><i>p<sub>X</sub></i>(<i>x</i>) = <i>k</i> |<i>x</i>| for <i>x</i> = −2, −1, 0, 1, 2, and 0 otherwise.</p>
+   <p class="q">Find <i>k</i>, <i>p<sub>X</sub></i>(1) and <i>p<sub>X</sub></i>(0).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">2k+k+0+k+2k=1\ \longrightarrow\ \R{k=\tfrac16}</div><p class="ann" style="margin-top:6px">the five values x = −2, −1, 0, 1, 2 give k|x| = 2k, k, 0, k, 2k</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}&amp;p_X(-2)=2k=\tfrac13,\quad p_X(-1)=k=\tfrac16\\&amp;\R{p_X(0)=0},\quad \R{p_X(1)=\tfrac16},\quad p_X(2)=\tfrac13\end{aligned}</div><p class="ann" style="margin-top:6px">check: 1/3 + 1/6 + 0 + 1/6 + 1/3 = 1 ✓</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.26 (margin example).</aside>
+</section>
+
+<section class="slide tint" data-p="22–24">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Red balls in two draws</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">An urn holds 3 red and 2 blue balls. Two balls are drawn at random <b>without replacement</b>. Let <i>X</i> be the number of red balls drawn.</p>
+   <p class="q on"><b>(a)</b> Find the range <i>S<sub>X</sub></i> and the PMF of <i>X</i>.</p><p class="q"><b>(b)</b> Check that the PMF is valid and find <i>P</i>(<i>X</i> ≥ 1).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">S_X=\{0,1,2\},\qquad \binom{5}{2}=10</div><p class="ann" style="margin-top:6px">10 equally likely pairs: choose 2 of the 5 balls; order is not needed</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}p_X(0)&amp;=\tfrac{\binom{2}{2}}{10}=\R{0.1}\\ p_X(1)&amp;=\tfrac{\binom31\binom21}{10}=\R{0.6}\\ p_X(2)&amp;=\tfrac{\binom32}{10}=\R{0.3}\end{aligned}</div><p class="ann" style="margin-top:6px">count the pairs with 0, 1 or 2 red balls</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="22–24">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Red balls in two draws</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">An urn holds 3 red and 2 blue balls. Two balls are drawn at random <b>without replacement</b>. Let <i>X</i> be the number of red balls drawn.</p>
+   <p class="q"><b>(a)</b> Find the range <i>S<sub>X</sub></i> and the PMF of <i>X</i>.</p><p class="q on"><b>(b)</b> Check that the PMF is valid and find <i>P</i>(<i>X</i> ≥ 1).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x=0}^{2}p_X(x)=0.1+0.6+0.3=1\ \ \B{\checkmark}</div><p class="ann" style="margin-top:6px">property (2): the PMF is valid</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(X\ge1)&amp;=p_X(1)+p_X(2)\\&amp;=0.6+0.3=\R{0.9}\end{aligned}</div><p class="ann" style="margin-top:6px">property (3) with B = {1, 2}</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0">P(X\ge1)=1-p_X(0)=1-0.1=\R{0.9}</div><p class="ann" style="margin-top:6px">the same result from the complement</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="25–26">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>A PMF proportional to x²</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A random variable <i>X</i> has PMF <i>p<sub>X</sub></i>(<i>x</i>) = <i>c x</i><sup>2</sup> for <i>x</i> = 1, 2, 3, and 0 otherwise.</p>
+   <p class="q on"><b>(a)</b> Find <i>c</i>.</p><p class="q on"><b>(b)</b> Find <i>P</i>(<i>X</i> ≥ 2).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">c\,(1^2+2^2+3^2)=14c=1\ \longrightarrow\ \R{c=\tfrac{1}{14}}</div><p class="ann" style="margin-top:6px">validity of the PMF, as in Quiz 3.2</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">p_X(1)=\tfrac{1}{14},\quad p_X(2)=\tfrac{4}{14},\quad p_X(3)=\tfrac{9}{14}</div></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">P(X\ge2)=\tfrac{4}{14}+\tfrac{9}{14}=\R{\tfrac{13}{14}}\approx 0.929</div><p class="ann" style="margin-top:6px">or 1 − p<sub>X</sub>(1) = 1 − 1/14</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="22–26">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Summary</h2><p class="st">Random variables and the PMF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px"><div class="card"><h3>PMF</h3><div class="M" style="font-size:50px;margin:0">p_X(x)=P(X=x)</div></div><div class="card red"><h3>Validity</h3><div class="M" style="font-size:46px;margin:0">p_X(x)\ge0,\quad\sum_{x\in S_X}p_X(x)=1</div></div><div class="card gold"><h3>Probability of an event</h3><div class="M" style="font-size:50px;margin:0">P(B)=\sum_{x\in B}p_X(x)</div></div><div class="card"><h3>Two free throws</h3><div class="M" style="font-size:44px;margin:0">p_X(0)=\tfrac14,\ p_X(1)=\tfrac12,\ p_X(2)=\tfrac14</div></div></div>
+ </div>
+ <aside>Section summary.</aside>
+</section>
+

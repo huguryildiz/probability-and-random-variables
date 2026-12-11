@@ -1,0 +1,276 @@
+
+<section class="slide dark" data-p="50">
+ <div class="hd"><p class="eb" style="display:none">Probability Density Function</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 4 &nbsp;•&nbsp; Continuous Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 2</p>
+   <p class="op-t" style="margin-top:20px">Probability Density Function</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">PMF and PDF</span><span class="gv">f = dF/dx</span><span class="gv">Properties of the PDF</span><span class="gv">Problem 4.3.1</span><span class="gv">Quiz 4.3</span></div>
+  </div>
+  <p class="bignum">2</p>
+ </div>
+ <aside>Notes p.50–54: the PDF, its properties and a full worked example.</aside>
+</section>
+
+<section class="slide" data-p="50">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Probability Density Function (PDF)</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:340px 1fr;row-gap:34px;align-items:center">
+   <p class="lead" style="color:#C8102E">DISCRETE:</p><p class="lead">Probability Mass Function (PMF) <span class="m">\rightarrow p_X(x)</span></p>
+   <p class="lead" style="color:#1F7A4D">CONTINUOUS:</p><p class="lead">Probability Density Function (PDF) <span class="m">\rightarrow f_X(x)</span></p>
+  </div>
+  <div class="result M f" style="font-size:72px;margin:70px auto 0">f_X(x)=\frac{d}{dx}F_X(x)</div>
+ </div>
+ <aside>Notes p.50.</aside>
+</section>
+
+<section class="slide" data-p="50">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Properties of the PDF</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px 70px">
+   <div><p class="lead"><b>(1)</b> non-negative</p><div class="M" style="font-size:46px;margin:10px 0 0">f_X(x)\ge 0\quad\forall x</div></div>
+   <div class="f"><p class="lead"><b>(3)</b> <span style="color:#C8102E">validity of PDF</span></p><div class="M" style="font-size:46px;margin:10px 0 0">\begin{aligned}P(-\infty&lt;X&lt;\infty)&amp;=1\\ =\R{\int_{-\infty}^{\infty}f_X(x)\,dx}&amp;\R{=1}\end{aligned}</div><p class="ann" style="margin-top:4px">as for a PMF: Σ<sub>x</sub> p<sub>X</sub>(x) = 1</p></div>
+   <div class="f"><p class="lead"><b>(2)</b></p><div class="M" style="font-size:46px;margin:10px 0 0">\begin{aligned}F_X(x)&amp;=P(X\le x)\\ &amp;=P(-\infty&lt;X\le x)\\ \R{F_X(x)}&amp;\R{=\int_{-\infty}^{x}f_X(u)\,du}\end{aligned}</div></div>
+   <div class="f"><p class="lead"><b>(4)</b></p><div class="M" style="font-size:46px;margin:10px 0 0">\R{P(x_1\le X\le x_2)=\int_{x_1}^{x_2}f_X(x)\,dx}</div></div>
+  </div>
+ </div>
+ <aside>Notes p.50.</aside>
+</section>
+
+<section class="slide" data-p="51">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Probability as area under the PDF</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;gap:40px;justify-content:center"><svg width="500" height="340" viewBox="0 0 500 340" style="flex:none;display:block" aria-label="Standard bell curve, area between x1 and x2 shaded"><polygon points="200.4,280 200.4,192.4 201.9,189.1 203.4,185.7 204.9,182.3 206.4,178.8 207.9,175.3 209.4,171.8 211,168.3 212.5,164.7 214,161.1 215.5,157.6 217,154 218.5,150.4 220,146.8 221.5,143.3 223,139.7 224.5,136.2 226,132.8 227.5,129.3 229.1,126 230.6,122.7 232.1,119.4 233.6,116.2 235.1,113.1 236.6,110.1 238.1,107.2 239.6,104.3 241.1,101.6 242.6,99 244.1,96.5 245.6,94.1 247.1,91.8 248.7,89.7 250.2,87.7 251.7,85.9 253.2,84.2 254.7,82.7 256.2,81.3 257.7,80.1 259.2,79 260.7,78.1 262.2,77.3 263.7,76.8 265.2,76.4 266.8,76.2 268.3,76.1 269.8,76.2 271.3,76.5 272.8,77 274.3,77.6 275.8,78.4 277.3,79.3 278.8,80.5 280.3,81.7 281.8,83.2 283.3,84.8 284.8,86.5 286.4,88.4 287.9,90.4 289.4,92.6 290.9,94.9 292.4,97.3 293.9,99.9 295.4,102.5 296.9,105.3 298.4,108.2 299.9,111.1 301.4,114.2 302.9,117.3 304.5,120.5 306,123.8 307.5,127.1 309,130.5 310.5,134 312,137.4 313.5,140.9 315,144.5 316.5,148.1 318,151.6 319.5,155.2 321,158.8 322.5,162.4 324.1,166 325.6,169.5 327.1,173 328.6,176.6 330.1,180 331.6,183.5 333.1,186.9 334.6,190.2 336.1,193.5 337.6,196.8 339.1,200 340.6,203.2 342.2,206.2 343.7,209.3 345.2,212.2 346.7,215.1 348.2,217.9 349.7,220.6 351.2,223.3 351.2,280" fill="#F4B4AD" stroke="none"/><polyline points="60,279.9 62.6,279.9 65.2,279.9 67.8,279.9 70.4,279.9 73,279.8 75.6,279.8 78.2,279.7 80.8,279.7 83.4,279.6 86,279.6 88.6,279.5 91.2,279.4 93.8,279.3 96.4,279.1 99,279 101.6,278.8 104.2,278.6 106.8,278.3 109.4,278.1 112,277.7 114.6,277.4 117.2,277 119.8,276.5 122.4,276 125,275.4 127.6,274.7 130.2,273.9 132.8,273.1 135.4,272.1 138,271 140.6,269.9 143.2,268.6 145.8,267.1 148.4,265.5 151,263.8 153.6,261.9 156.2,259.8 158.8,257.5 161.4,255.1 164,252.4 166.6,249.5 169.2,246.5 171.8,243.2 174.4,239.6 177,235.9 179.6,231.9 182.2,227.7 184.8,223.3 187.4,218.7 190,213.8 192.6,208.7 195.2,203.5 197.8,198 200.4,192.4 203,186.6 205.6,180.7 208.2,174.7 210.8,168.7 213.4,162.5 216,156.3 218.6,150.1 221.2,144 223.8,137.9 226.4,131.9 229,126.1 231.6,120.4 234.2,114.9 236.8,109.7 239.4,104.7 242,100.1 244.6,95.7 247.2,91.8 249.8,88.2 252.4,85.1 255,82.4 257.6,80.1 260.2,78.4 262.8,77.1 265.4,76.4 268,76.1 270.6,76.4 273.2,77.1 275.8,78.4 278.4,80.1 281,82.4 283.6,85.1 286.2,88.2 288.8,91.8 291.4,95.7 294,100.1 296.6,104.7 299.2,109.7 301.8,114.9 304.4,120.4 307,126.1 309.6,131.9 312.2,137.9 314.8,144 317.4,150.1 320,156.3 322.6,162.5 325.2,168.7 327.8,174.7 330.4,180.7 333,186.6 335.6,192.4 338.2,198 340.8,203.5 343.4,208.7 346,213.8 348.6,218.7 351.2,223.3 353.8,227.7 356.4,231.9 359,235.9 361.6,239.6 364.2,243.2 366.8,246.5 369.4,249.5 372,252.4 374.6,255.1 377.2,257.5 379.8,259.8 382.4,261.9 385,263.8 387.6,265.5 390.2,267.1 392.8,268.6 395.4,269.9 398,271 400.6,272.1 403.2,273.1 405.8,273.9 408.4,274.7 411,275.4 413.6,276 416.2,276.5 418.8,277 421.4,277.4 424,277.7 426.6,278.1 429.2,278.3 431.8,278.6 434.4,278.8 437,279 439.6,279.1 442.2,279.3 444.8,279.4 447.4,279.5 450,279.6 452.6,279.6 455.2,279.7 457.8,279.7 460.4,279.8 463,279.8 465.6,279.9 468.2,279.9 470.8,279.9 473.4,279.9 476,279.9" fill="none" stroke="#23264A" stroke-width="3" stroke-linejoin="round"/><text x="250" y="34" font-size="28" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">P(<tspan font-style="italic">x</tspan><tspan dy="8" font-size="20">1</tspan><tspan dy="-8"> </tspan> ≤ <tspan font-style="italic">X</tspan> ≤ <tspan font-style="italic">x</tspan><tspan dy="8" font-size="20">2</tspan><tspan dy="-8"> </tspan>)</text><line x1="60" y1="280" x2="476" y2="280" stroke="#23264A" stroke-width="2.5"/><line x1="60" y1="280" x2="60" y2="50" stroke="#23264A" stroke-width="2.5"/><line x1="200.4" y1="280" x2="200.4" y2="289" stroke="#23264A" stroke-width="2"/><text x="200.4" y="318" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan><tspan dy="8" font-size="20">1</tspan><tspan dy="-8"> </tspan></text><line x1="268" y1="280" x2="268" y2="289" stroke="#23264A" stroke-width="2"/><text x="268" y="318" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">0</text><line x1="351.2" y1="280" x2="351.2" y2="289" stroke="#23264A" stroke-width="2"/><text x="351.2" y="318" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan><tspan dy="8" font-size="20">2</tspan><tspan dy="-8"> </tspan></text><text x="476" y="320" font-size="28" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan></text></svg><svg width="500" height="340" viewBox="0 0 500 340" style="flex:none;display:block" aria-label="Bell curve, area left of x2 shaded"><polygon points="60,280 60,279.9 62.9,279.9 65.8,279.9 68.7,279.9 71.6,279.8 74.6,279.8 77.5,279.8 80.4,279.7 83.3,279.6 86.2,279.5 89.1,279.5 92,279.3 94.9,279.2 97.9,279 100.8,278.8 103.7,278.6 106.6,278.4 109.5,278 112.4,277.7 115.3,277.3 118.2,276.8 121.2,276.2 124.1,275.6 127,274.8 129.9,274 132.8,273.1 135.7,272 138.6,270.8 141.5,269.4 144.4,267.9 147.4,266.2 150.3,264.3 153.2,262.2 156.1,259.9 159,257.3 161.9,254.5 164.8,251.5 167.7,248.2 170.7,244.6 173.6,240.8 176.5,236.7 179.4,232.3 182.3,227.6 185.2,222.6 188.1,217.3 191,211.8 194,206 196.9,200 199.8,193.8 202.7,187.3 205.6,180.7 208.5,174 211.4,167.2 214.3,160.3 217.2,153.4 220.2,146.5 223.1,139.6 226,132.9 228.9,126.3 231.8,120 234.7,113.9 237.6,108.1 240.5,102.6 243.5,97.6 246.4,93 249.3,88.9 252.2,85.3 255.1,82.3 258,79.8 260.9,78 263.8,76.7 266.8,76.2 269.7,76.2 272.6,76.9 275.5,78.2 278.4,80.1 281.3,82.7 284.2,85.8 287.1,89.4 290,93.6 293,98.3 295.9,103.4 298.8,108.9 301.7,114.7 304.6,120.9 307.5,127.2 310.4,133.8 313.3,140.6 316.3,147.4 319.2,154.3 322.1,161.3 325,168.2 327.9,175 330.8,181.7 333.7,188.3 336.6,194.7 339.6,200.9 342.5,206.9 345.4,212.6 348.3,218.1 351.2,223.3 351.2,280" fill="#F4B4AD" stroke="none"/><polyline points="60,279.9 62.6,279.9 65.2,279.9 67.8,279.9 70.4,279.9 73,279.8 75.6,279.8 78.2,279.7 80.8,279.7 83.4,279.6 86,279.6 88.6,279.5 91.2,279.4 93.8,279.3 96.4,279.1 99,279 101.6,278.8 104.2,278.6 106.8,278.3 109.4,278.1 112,277.7 114.6,277.4 117.2,277 119.8,276.5 122.4,276 125,275.4 127.6,274.7 130.2,273.9 132.8,273.1 135.4,272.1 138,271 140.6,269.9 143.2,268.6 145.8,267.1 148.4,265.5 151,263.8 153.6,261.9 156.2,259.8 158.8,257.5 161.4,255.1 164,252.4 166.6,249.5 169.2,246.5 171.8,243.2 174.4,239.6 177,235.9 179.6,231.9 182.2,227.7 184.8,223.3 187.4,218.7 190,213.8 192.6,208.7 195.2,203.5 197.8,198 200.4,192.4 203,186.6 205.6,180.7 208.2,174.7 210.8,168.7 213.4,162.5 216,156.3 218.6,150.1 221.2,144 223.8,137.9 226.4,131.9 229,126.1 231.6,120.4 234.2,114.9 236.8,109.7 239.4,104.7 242,100.1 244.6,95.7 247.2,91.8 249.8,88.2 252.4,85.1 255,82.4 257.6,80.1 260.2,78.4 262.8,77.1 265.4,76.4 268,76.1 270.6,76.4 273.2,77.1 275.8,78.4 278.4,80.1 281,82.4 283.6,85.1 286.2,88.2 288.8,91.8 291.4,95.7 294,100.1 296.6,104.7 299.2,109.7 301.8,114.9 304.4,120.4 307,126.1 309.6,131.9 312.2,137.9 314.8,144 317.4,150.1 320,156.3 322.6,162.5 325.2,168.7 327.8,174.7 330.4,180.7 333,186.6 335.6,192.4 338.2,198 340.8,203.5 343.4,208.7 346,213.8 348.6,218.7 351.2,223.3 353.8,227.7 356.4,231.9 359,235.9 361.6,239.6 364.2,243.2 366.8,246.5 369.4,249.5 372,252.4 374.6,255.1 377.2,257.5 379.8,259.8 382.4,261.9 385,263.8 387.6,265.5 390.2,267.1 392.8,268.6 395.4,269.9 398,271 400.6,272.1 403.2,273.1 405.8,273.9 408.4,274.7 411,275.4 413.6,276 416.2,276.5 418.8,277 421.4,277.4 424,277.7 426.6,278.1 429.2,278.3 431.8,278.6 434.4,278.8 437,279 439.6,279.1 442.2,279.3 444.8,279.4 447.4,279.5 450,279.6 452.6,279.6 455.2,279.7 457.8,279.7 460.4,279.8 463,279.8 465.6,279.9 468.2,279.9 470.8,279.9 473.4,279.9 476,279.9" fill="none" stroke="#23264A" stroke-width="3" stroke-linejoin="round"/><text x="250" y="34" font-size="28" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">P(<tspan font-style="italic">X</tspan> ≤ <tspan font-style="italic">x</tspan><tspan dy="8" font-size="20">2</tspan><tspan dy="-8"> </tspan>)</text><line x1="60" y1="280" x2="476" y2="280" stroke="#23264A" stroke-width="2.5"/><line x1="60" y1="280" x2="60" y2="50" stroke="#23264A" stroke-width="2.5"/><line x1="200.4" y1="280" x2="200.4" y2="289" stroke="#23264A" stroke-width="2"/><text x="200.4" y="318" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan><tspan dy="8" font-size="20">1</tspan><tspan dy="-8"> </tspan></text><line x1="268" y1="280" x2="268" y2="289" stroke="#23264A" stroke-width="2"/><text x="268" y="318" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">0</text><line x1="351.2" y1="280" x2="351.2" y2="289" stroke="#23264A" stroke-width="2"/><text x="351.2" y="318" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan><tspan dy="8" font-size="20">2</tspan><tspan dy="-8"> </tspan></text><text x="476" y="320" font-size="28" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan></text></svg><svg width="500" height="340" viewBox="0 0 500 340" style="flex:none;display:block" aria-label="Bell curve, area left of x1 shaded"><polygon points="60,280 60,279.9 61.4,279.9 62.8,279.9 64.2,279.9 65.6,279.9 67,279.9 68.4,279.9 69.8,279.9 71.2,279.8 72.6,279.8 74,279.8 75.4,279.8 76.8,279.8 78.3,279.7 79.7,279.7 81.1,279.7 82.5,279.6 83.9,279.6 85.3,279.6 86.7,279.5 88.1,279.5 89.5,279.4 90.9,279.4 92.3,279.3 93.7,279.3 95.1,279.2 96.5,279.1 97.9,279 99.3,278.9 100.7,278.8 102.1,278.7 103.5,278.6 104.9,278.5 106.3,278.4 107.7,278.2 109.1,278.1 110.5,277.9 111.9,277.7 113.4,277.6 114.8,277.3 116.2,277.1 117.6,276.9 119,276.6 120.4,276.4 121.8,276.1 123.2,275.8 124.6,275.5 126,275.1 127.4,274.7 128.8,274.3 130.2,273.9 131.6,273.5 133,273 134.4,272.5 135.8,271.9 137.2,271.4 138.6,270.8 140,270.1 141.4,269.5 142.8,268.7 144.2,268 145.6,267.2 147,266.4 148.5,265.5 149.9,264.6 151.3,263.6 152.7,262.6 154.1,261.5 155.5,260.4 156.9,259.2 158.3,258 159.7,256.7 161.1,255.4 162.5,254 163.9,252.5 165.3,251 166.7,249.4 168.1,247.8 169.5,246.1 170.9,244.3 172.3,242.5 173.7,240.6 175.1,238.6 176.5,236.6 177.9,234.5 179.3,232.3 180.7,230.1 182.1,227.8 183.6,225.5 185,223 186.4,220.5 187.8,218 189.2,215.4 190.6,212.7 192,210 193.4,207.2 194.8,204.3 196.2,201.4 197.6,198.5 199,195.5 200.4,192.4 200.4,280" fill="#F4B4AD" stroke="none"/><polyline points="60,279.9 62.6,279.9 65.2,279.9 67.8,279.9 70.4,279.9 73,279.8 75.6,279.8 78.2,279.7 80.8,279.7 83.4,279.6 86,279.6 88.6,279.5 91.2,279.4 93.8,279.3 96.4,279.1 99,279 101.6,278.8 104.2,278.6 106.8,278.3 109.4,278.1 112,277.7 114.6,277.4 117.2,277 119.8,276.5 122.4,276 125,275.4 127.6,274.7 130.2,273.9 132.8,273.1 135.4,272.1 138,271 140.6,269.9 143.2,268.6 145.8,267.1 148.4,265.5 151,263.8 153.6,261.9 156.2,259.8 158.8,257.5 161.4,255.1 164,252.4 166.6,249.5 169.2,246.5 171.8,243.2 174.4,239.6 177,235.9 179.6,231.9 182.2,227.7 184.8,223.3 187.4,218.7 190,213.8 192.6,208.7 195.2,203.5 197.8,198 200.4,192.4 203,186.6 205.6,180.7 208.2,174.7 210.8,168.7 213.4,162.5 216,156.3 218.6,150.1 221.2,144 223.8,137.9 226.4,131.9 229,126.1 231.6,120.4 234.2,114.9 236.8,109.7 239.4,104.7 242,100.1 244.6,95.7 247.2,91.8 249.8,88.2 252.4,85.1 255,82.4 257.6,80.1 260.2,78.4 262.8,77.1 265.4,76.4 268,76.1 270.6,76.4 273.2,77.1 275.8,78.4 278.4,80.1 281,82.4 283.6,85.1 286.2,88.2 288.8,91.8 291.4,95.7 294,100.1 296.6,104.7 299.2,109.7 301.8,114.9 304.4,120.4 307,126.1 309.6,131.9 312.2,137.9 314.8,144 317.4,150.1 320,156.3 322.6,162.5 325.2,168.7 327.8,174.7 330.4,180.7 333,186.6 335.6,192.4 338.2,198 340.8,203.5 343.4,208.7 346,213.8 348.6,218.7 351.2,223.3 353.8,227.7 356.4,231.9 359,235.9 361.6,239.6 364.2,243.2 366.8,246.5 369.4,249.5 372,252.4 374.6,255.1 377.2,257.5 379.8,259.8 382.4,261.9 385,263.8 387.6,265.5 390.2,267.1 392.8,268.6 395.4,269.9 398,271 400.6,272.1 403.2,273.1 405.8,273.9 408.4,274.7 411,275.4 413.6,276 416.2,276.5 418.8,277 421.4,277.4 424,277.7 426.6,278.1 429.2,278.3 431.8,278.6 434.4,278.8 437,279 439.6,279.1 442.2,279.3 444.8,279.4 447.4,279.5 450,279.6 452.6,279.6 455.2,279.7 457.8,279.7 460.4,279.8 463,279.8 465.6,279.9 468.2,279.9 470.8,279.9 473.4,279.9 476,279.9" fill="none" stroke="#23264A" stroke-width="3" stroke-linejoin="round"/><text x="250" y="34" font-size="28" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">P(<tspan font-style="italic">X</tspan> ≤ <tspan font-style="italic">x</tspan><tspan dy="8" font-size="20">1</tspan><tspan dy="-8"> </tspan>)</text><line x1="60" y1="280" x2="476" y2="280" stroke="#23264A" stroke-width="2.5"/><line x1="60" y1="280" x2="60" y2="50" stroke="#23264A" stroke-width="2.5"/><line x1="200.4" y1="280" x2="200.4" y2="289" stroke="#23264A" stroke-width="2"/><text x="200.4" y="318" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan><tspan dy="8" font-size="20">1</tspan><tspan dy="-8"> </tspan></text><line x1="268" y1="280" x2="268" y2="289" stroke="#23264A" stroke-width="2"/><text x="268" y="318" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">0</text><line x1="351.2" y1="280" x2="351.2" y2="289" stroke="#23264A" stroke-width="2"/><text x="351.2" y="318" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan><tspan dy="8" font-size="20">2</tspan><tspan dy="-8"> </tspan></text><text x="476" y="320" font-size="28" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan></text></svg></div>
+  <div class="M f" style="font-size:52px;margin:50px 0 0">P(x_1\le X\le x_2)=P(X\le x_2)-P(X\le x_1)=\R{\int_{x_1}^{x_2}f_X(x)\,dx}</div>
+ </div>
+ <aside>Notes p.51: the shaded area between x1 and x2 is the area up to x2 minus the area up to x1.</aside>
+</section>
+
+<section class="slide" data-p="50">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Properties (2)–(4) from f = dF/dx</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\int_{-\infty}^{x}f_X(u)\,du=\int_{-\infty}^{x}\frac{d}{du}F_X(u)\,du=F_X(x)-\underbrace{F_X(-\infty)}_{=0}</div><p class="ann" style="margin-top:4px">fundamental theorem of calculus; F<sub>X</sub>(−∞) = 0 gives property (2)</p></div></div>
+  <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\int_{-\infty}^{\infty}f_X(x)\,dx=F_X(\infty)=1</div><p class="ann" style="margin-top:4px">let x → ∞ in step 1; F<sub>X</sub>(∞) = 1 gives property (3)</p></div></div>
+  <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">P(x_1\le X\le x_2)=F_X(x_2)-F_X(x_1)=\int_{x_1}^{x_2}f_X(x)\,dx</div><p class="ann" style="margin-top:4px">interval rule of section 1, then step 1 at x<sub>2</sub> and at x<sub>1</sub>: property (4)</p></div></div>
+  <div class="nstep f" style="margin-top:26px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">f_X(x)\ge 0</div><p class="ann" style="margin-top:4px">F<sub>X</sub> never decreases (a larger x adds events), so its slope is ≥ 0: property (1)</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="51">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Problem 4.3.1: a linear PDF</h2><p class="st">Example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · PROBLEM 4.3.1</p></div>
+   <p class="gx">The random variable <i>X</i> has probability density function</p>
+   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <span class="hlg"><i>cx</i> for 0 ≤ <i>x</i> ≤ 2</span>,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
+   <p class="gx" style="margin-top:10px">Use the PDF to find</p>
+   <p class="q on" data-q="a"><b>(a)</b> the constant <i>c</i>,</p>
+   <p class="q" data-q="b"><b>(b)</b> P[0 ≤ <i>X</i> ≤ 1],</p>
+   <p class="q" data-q="c"><b>(c)</b> P[<span class="hlg">−1/2</span> ≤ <i>X</i> ≤ 1/2],</p>
+   <p class="q" data-q="d"><b>(d)</b> the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:42px;margin:0">\begin{aligned}\int_{-\infty}^{\infty}f_X(x)\,dx&amp;=\int_0^2 c\,x\,dx=1\\ c\Big[\tfrac{x^2}{2}\Big]_0^2&amp;=c\Big[\tfrac{4-0}{2}\Big]=1\ \rightarrow\ \R{c=1/2}\end{aligned}</div></div>
+   <div class="f" style="display:flex;gap:20px;align-items:center;margin-top:12px"><svg width="640" height="420" viewBox="0 0 640 420" style="flex:none;display:block" aria-label="PDF f_X(x) = x/2 on 0 to 2, a triangle of height 1; area over 0 to 1 shaded"><polygon points="179.5,354 179.5,354 181.1,352.7 182.6,351.4 184.2,350 185.8,348.7 187.3,347.4 188.9,346.1 190.4,344.8 192,343.4 193.6,342.1 195.1,340.8 196.7,339.5 198.2,338.2 199.8,336.8 201.4,335.5 202.9,334.2 204.5,332.9 206,331.6 207.6,330.2 209.1,328.9 210.7,327.6 212.3,326.3 213.8,325 215.4,323.6 216.9,322.3 218.5,321 220.1,319.7 221.6,318.4 223.2,317 224.7,315.7 226.3,314.4 227.9,313.1 229.4,311.8 231,310.4 232.5,309.1 234.1,307.8 235.6,306.5 237.2,305.2 238.8,303.8 240.3,302.5 241.9,301.2 243.4,299.9 245,298.6 246.6,297.2 248.1,295.9 249.7,294.6 251.2,293.3 252.8,292 254.4,290.6 255.9,289.3 257.5,288 259,286.7 260.6,285.4 262.1,284 263.7,282.7 265.3,281.4 266.8,280.1 268.4,278.8 269.9,277.4 271.5,276.1 273.1,274.8 274.6,273.5 276.2,272.2 277.7,270.8 279.3,269.5 280.9,268.2 282.4,266.9 284,265.6 285.5,264.2 287.1,262.9 288.6,261.6 290.2,260.3 291.8,259 293.3,257.6 294.9,256.3 296.4,255 298,253.7 299.6,252.4 301.1,251 302.7,249.7 304.2,248.4 305.8,247.1 307.4,245.8 308.9,244.4 310.5,243.1 312,241.8 313.6,240.5 315.1,239.2 316.7,237.8 318.3,236.5 319.8,235.2 321.4,233.9 322.9,232.6 324.5,231.2 326.1,229.9 327.6,228.6 329.2,227.3 330.7,226 332.3,224.6 333.9,223.3 335.4,222 335.4,354" fill="#F4B4AD" stroke="none"/><polyline points="86,354 179.5,354 491.3,90 491.3,354 616,354" fill="none" stroke="#1F5FBF" stroke-width="5" stroke-linejoin="round"/><polyline points="179.5,90 491.3,90" fill="none" stroke="#23264A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6"/><line x1="86" y1="354" x2="616" y2="354" stroke="#23264A" stroke-width="2.5"/><line x1="86" y1="354" x2="86" y2="24" stroke="#23264A" stroke-width="2.5"/><line x1="179.5" y1="354" x2="179.5" y2="363" stroke="#23264A" stroke-width="2"/><text x="179.5" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">0</text><line x1="335.4" y1="354" x2="335.4" y2="363" stroke="#23264A" stroke-width="2"/><text x="335.4" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">1</text><line x1="491.3" y1="354" x2="491.3" y2="363" stroke="#23264A" stroke-width="2"/><text x="491.3" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">2</text><line x1="77" y1="222" x2="86" y2="222" stroke="#23264A" stroke-width="2"/><text x="72" y="231" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">1/2</text><line x1="77" y1="90" x2="86" y2="90" stroke="#23264A" stroke-width="2"/><text x="72" y="99" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">2<tspan font-style="italic">c</tspan> = 1</text><text x="616" y="394" font-size="28" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan></text><text x="98" y="44" font-size="28" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">f</tspan><tspan dy="8" font-size="20">X</tspan><tspan dy="-8"> </tspan>(<tspan font-style="italic">x</tspan>)</text></svg><div><p class="ann" style="margin:0">triangle area:</p><div class="M" style="font-size:40px;margin:6px 0 0">\frac{2\cdot 2c}{2}=1</div><div class="M" style="font-size:40px;margin:6px 0 0">c\,2=1</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.51. The side sketch finds c from the area of the triangle: base 2, height 2c.</aside>
+</section>
+
+<section class="slide tint" data-p="51–52">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Problem 4.3.1: a linear PDF</h2><p class="st">Example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · PROBLEM 4.3.1</p></div>
+   <p class="gx">The random variable <i>X</i> has probability density function</p>
+   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <span class="hlg"><i>cx</i> for 0 ≤ <i>x</i> ≤ 2</span>,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
+   <p class="gx" style="margin-top:10px">Use the PDF to find</p>
+   <p class="q" data-q="a"><b>(a)</b> the constant <i>c</i>,</p>
+   <p class="q on" data-q="b"><b>(b)</b> P[0 ≤ <i>X</i> ≤ 1],</p>
+   <p class="q on" data-q="c"><b>(c)</b> P[<span class="hlg">−1/2</span> ≤ <i>X</i> ≤ 1/2],</p>
+   <p class="q" data-q="d"><b>(d)</b> the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
+   <div class="nstep f"><span class="n">2</span><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(0\le X\le 1)&amp;=\int_0^1 f_X(x)\,dx\\ &amp;=\int_0^1\tfrac12\,x\,dx=\R{1/4}\end{aligned}</div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(-\tfrac12\le X\le\tfrac12)&amp;=P(\B{0}\le X\le \tfrac12)\\ &amp;=\int_{\B{0}}^{1/2}f_X(x)\,dx\\ &amp;=\int_{\B{0}}^{1/2}\tfrac12\,x\,dx=\R{1/16}\end{aligned}</div><p class="ann" style="margin-top:4px">f<sub>X</sub>(x) = 0 for x &lt; 0, so the lower limit moves to 0</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.51–52.</aside>
+</section>
+
+<section class="slide tint" data-p="52">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Problem 4.3.1: a linear PDF</h2><p class="st">Example · part (d), outside [0, 2]</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · PROBLEM 4.3.1</p></div>
+   <p class="gx">The random variable <i>X</i> has probability density function</p>
+   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <span class="hlg"><i>cx</i> for 0 ≤ <i>x</i> ≤ 2</span>,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
+   <p class="gx" style="margin-top:10px">Use the PDF to find</p>
+   <p class="q" data-q="a"><b>(a)</b> the constant <i>c</i>,</p>
+   <p class="q" data-q="b"><b>(b)</b> P[0 ≤ <i>X</i> ≤ 1],</p>
+   <p class="q" data-q="c"><b>(c)</b> P[<span class="hlg">−1/2</span> ≤ <i>X</i> ≤ 1/2],</p>
+   <p class="q on" data-q="d"><b>(d)</b> the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (d)</p></div>
+   <div class="nstep f"><span class="n">4</span><div class="M" style="font-size:42px;margin:0">\begin{aligned}&amp;F_X(x)=P(X\le x)\\ &amp;\B{✱}\ \text{When } x&lt;0\Rightarrow F_X(x)=P(X\le x)=0\\ &amp;\B{✱}\ \text{When } x&gt;2\Rightarrow F_X(x)=P(X\le x)=1\end{aligned}</div></div>
+   <div class="f" style="display:flex;gap:40px;align-items:center;margin-top:24px">
+    <div class="M" style="font-size:42px;margin:0">F_X(x)=\begin{cases}0, &amp; x&lt;0\\ ?, &amp; ?\\ 1, &amp; x&gt;2\end{cases}</div>
+    <div class="M" style="font-size:34px;margin:0;color:#7A3FA0">\begin{aligned}&amp;F_X(3)=P(X\le 3)=1\\ &amp;F_X(4)=P(X\le 4)=1\\ &amp;F_X(20)=P(X\le 20)=1\\ &amp;F_X(13457890123)=1\end{aligned}</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.52, with the side notes on F_X(3), F_X(4), ….</aside>
+</section>
+
+<section class="slide tint" data-p="52">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Problem 4.3.1: a linear PDF</h2><p class="st">Example · part (d), inside [0, 2]</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · PROBLEM 4.3.1</p></div>
+   <p class="gx">The random variable <i>X</i> has probability density function</p>
+   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <span class="hlg"><i>cx</i> for 0 ≤ <i>x</i> ≤ 2</span>,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
+   <p class="gx" style="margin-top:10px">Use the PDF to find</p>
+   <p class="q" data-q="a"><b>(a)</b> the constant <i>c</i>,</p>
+   <p class="q" data-q="b"><b>(b)</b> P[0 ≤ <i>X</i> ≤ 1],</p>
+   <p class="q" data-q="c"><b>(c)</b> P[<span class="hlg">−1/2</span> ≤ <i>X</i> ≤ 1/2],</p>
+   <p class="q on" data-q="d"><b>(d)</b> the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (d)</p></div>
+   <div class="nstep f"><span class="n">5</span><div><p class="ann" style="margin:0 0 6px">✱ When 0 ≤ x ≤ 2,</p><div class="M" style="font-size:42px;margin:0">\begin{aligned}F_X(x)&amp;=P(X\le x)=P(\B{0}\le X\le x)\\ &amp;=\int_0^x f_X(u)\,du=\int_0^x\tfrac12\,u\,du\\ &amp;=\tfrac12\Big[\tfrac{u^2}{2}\Big]_0^x=\tfrac12\Big[\tfrac{x^2}{2}-\tfrac{0^2}{2}\Big]\\ &amp;=\R{\tfrac14\,x^2}\end{aligned}</div><p class="ann" style="margin-top:6px">CDF should be a function of x.</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.52.</aside>
+</section>
+
+<section class="slide" data-p="53">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Problem 4.3.1: the CDF</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:auto 1fr;gap:60px;align-items:center">
+   <div class="result M" style="font-size:56px;margin:0">F_X(x)=\begin{cases}0, &amp; x&lt;0\\ \tfrac14\,x^2, &amp; 0\le x\le 2\\ 1, &amp; x&gt;2\end{cases}</div>
+   <div class="f"><svg width="640" height="420" viewBox="0 0 640 420" style="flex:none;display:block" aria-label="CDF F_X(x): 0 for x below 0, x squared over 4 on 0 to 2, 1 after 2"><line x1="86" y1="24" x2="86" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="218.5" y1="24" x2="218.5" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="351" y1="24" x2="351" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="483.5" y1="24" x2="483.5" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="616" y1="24" x2="616" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="354" x2="616" y2="354" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="294" x2="616" y2="294" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="234" x2="616" y2="234" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="174" x2="616" y2="174" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="114" x2="616" y2="114" stroke="#E3E6EF" stroke-width="1.5"/><line x1="86" y1="54" x2="616" y2="54" stroke="#E3E6EF" stroke-width="1.5"/><polyline points="86,354 218.5,354" fill="none" stroke="#1F5FBF" stroke-width="5" stroke-linejoin="round"/><polyline points="218.5,354 220.2,354 221.8,354 223.5,353.9 225.1,353.8 226.8,353.7 228.4,353.6 230.1,353.4 231.8,353.2 233.4,353.1 235.1,352.8 236.7,352.6 238.4,352.3 240,352 241.7,351.7 243.3,351.4 245,351 246.7,350.6 248.3,350.2 250,349.8 251.6,349.3 253.3,348.8 254.9,348.3 256.6,347.8 258.2,347.2 259.9,346.7 261.6,346.1 263.2,345.5 264.9,344.8 266.5,344.1 268.2,343.5 269.8,342.7 271.5,342 273.2,341.2 274.8,340.5 276.5,339.6 278.1,338.8 279.8,338 281.4,337.1 283.1,336.2 284.8,335.2 286.4,334.3 288.1,333.3 289.7,332.3 291.4,331.3 293,330.3 294.7,329.2 296.3,328.1 298,327 299.7,325.9 301.3,324.7 303,323.5 304.6,322.3 306.3,321.1 307.9,319.8 309.6,318.6 311.2,317.2 312.9,315.9 314.6,314.6 316.2,313.2 317.9,311.8 319.5,310.4 321.2,309 322.8,307.5 324.5,306 326.2,304.5 327.8,303 329.5,301.4 331.1,299.8 332.8,298.2 334.4,296.6 336.1,294.9 337.8,293.2 339.4,291.6 341.1,289.8 342.7,288.1 344.4,286.3 346,284.5 347.7,282.7 349.3,280.9 351,279 352.7,277.1 354.3,275.2 356,273.3 357.6,271.3 359.3,269.3 360.9,267.3 362.6,265.3 364.2,263.2 365.9,261.2 367.6,259.1 369.2,257 370.9,254.8 372.5,252.6 374.2,250.5 375.8,248.2 377.5,246 379.2,243.7 380.8,241.5 382.5,239.1 384.1,236.8 385.8,234.5 387.4,232.1 389.1,229.7 390.8,227.2 392.4,224.8 394.1,222.3 395.7,219.8 397.4,217.3 399,214.8 400.7,212.2 402.3,209.6 404,207 405.7,204.4 407.3,201.7 409,199 410.6,196.3 412.3,193.6 413.9,190.8 415.6,188.1 417.2,185.2 418.9,182.4 420.6,179.6 422.2,176.7 423.9,173.8 425.5,170.9 427.2,168 428.8,165 430.5,162 432.2,159 433.8,156 435.5,152.9 437.1,149.8 438.8,146.7 440.4,143.6 442.1,140.4 443.8,137.3 445.4,134.1 447.1,130.8 448.7,127.6 450.4,124.3 452,121 453.7,117.7 455.3,114.4 457,111 458.7,107.6 460.3,104.2 462,100.8 463.6,97.3 465.3,93.8 466.9,90.3 468.6,86.8 470.2,83.3 471.9,79.7 473.6,76.1 475.2,72.5 476.9,68.8 478.5,65.1 480.2,61.5 481.8,57.7 483.5,54" fill="none" stroke="#1F5FBF" stroke-width="5" stroke-linejoin="round"/><polyline points="483.5,54 616,54" fill="none" stroke="#1F5FBF" stroke-width="5" stroke-linejoin="round"/><line x1="86" y1="354" x2="616" y2="354" stroke="#23264A" stroke-width="2.5"/><line x1="86" y1="354" x2="86" y2="24" stroke="#23264A" stroke-width="2.5"/><line x1="86" y1="354" x2="86" y2="363" stroke="#23264A" stroke-width="2"/><text x="86" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">−1</text><line x1="218.5" y1="354" x2="218.5" y2="363" stroke="#23264A" stroke-width="2"/><text x="218.5" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">0</text><line x1="351" y1="354" x2="351" y2="363" stroke="#23264A" stroke-width="2"/><text x="351" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">1</text><line x1="483.5" y1="354" x2="483.5" y2="363" stroke="#23264A" stroke-width="2"/><text x="483.5" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">2</text><line x1="616" y1="354" x2="616" y2="363" stroke="#23264A" stroke-width="2"/><text x="616" y="392" font-size="26" fill="#23264A" text-anchor="middle" font-family="Source Sans 3, sans-serif">3</text><line x1="77" y1="354" x2="86" y2="354" stroke="#23264A" stroke-width="2"/><text x="72" y="363" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0</text><line x1="77" y1="294" x2="86" y2="294" stroke="#23264A" stroke-width="2"/><text x="72" y="303" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0.2</text><line x1="77" y1="234" x2="86" y2="234" stroke="#23264A" stroke-width="2"/><text x="72" y="243" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0.4</text><line x1="77" y1="174" x2="86" y2="174" stroke="#23264A" stroke-width="2"/><text x="72" y="183" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0.6</text><line x1="77" y1="114" x2="86" y2="114" stroke="#23264A" stroke-width="2"/><text x="72" y="123" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">0.8</text><line x1="77" y1="54" x2="86" y2="54" stroke="#23264A" stroke-width="2"/><text x="72" y="63" font-size="26" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif">1</text><text x="616" y="394" font-size="28" fill="#23264A" text-anchor="end" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">x</tspan></text><text x="98" y="44" font-size="28" fill="#23264A" text-anchor="start" font-family="Source Sans 3, sans-serif"><tspan font-style="italic">F</tspan><tspan dy="8" font-size="20">X</tspan><tspan dy="-8"> </tspan>(<tspan font-style="italic">x</tspan>)</text></svg></div>
+  </div>
+ </div>
+ <aside>Notes p.53.</aside>
+</section>
+
+<section class="slide" data-p="53">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Problem 4.3.1: checking the CDF</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:70px">
+   <div>
+    <p class="lead" style="color:#1F5FBF">(1) Validity Check:</p>
+    <div class="M" style="font-size:42px;margin:16px 0 0">\begin{aligned}f_X(x)&amp;\overset{?}{=}\frac{d}{dx}F_X(x)=\frac{d}{dx}\Big\{\frac{x^2}{4}\Big\}\\ &amp;=\frac{2x}{4}=\frac{x}{2},\quad 0&lt;x&lt;2\end{aligned}</div>
+    <div class="M f" style="font-size:42px;margin:20px 0 0">f_X(x)=\begin{cases}x/2, &amp; 0&lt;x&lt;2\\ 0, &amp; \text{o.w.}\end{cases}</div>
+    <p class="ann f" style="margin-top:10px;color:#C8102E">We obtained the same result given in the problem.</p>
+   </div>
+   <div class="f">
+    <p class="lead" style="color:#1F5FBF">(2) Continuity Check:</p>
+    <div class="M" style="font-size:40px;margin:16px 0 0">\begin{aligned}x=0:&amp;\ \lim_{x\to0^-}F_X(x)=0,\ \lim_{x\to0^+}F_X(x)=\tfrac{0^2}{4}=0\ \checkmark\\ x=2:&amp;\ \lim_{x\to2^-}F_X(x)=\tfrac{2^2}{4}=1,\ \lim_{x\to2^+}F_X(x)=1\ \checkmark\end{aligned}</div>
+    <p class="lead" style="margin-top:26px;color:#1F7A4D;font-size:38px">NOT A SUFFICIENT APPROACH FOR VALIDATING YOUR RESULTS.</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.53. The continuity check alone cannot confirm the CDF; the derivative check can.</aside>
+</section>
+
+<section class="slide tint" data-p="54">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Quiz 4.3: an exponential-type PDF</h2><p class="st">Home exercise</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">HOME EXERCISE · QUIZ 4.3</p></div>
+   <p class="gx">Random variable <i>X</i> has probability density function</p>
+   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <span class="hlg"><i>cxe</i><sup>−<i>x</i>/2</sup></span> for <i>x</i> ≥ 0,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
+   <p class="gx" style="margin-top:10px"><s>Sketch the PDF</s> and find the following:</p>
+   <p class="q"><b>(a)</b> the constant <i>c</i> &nbsp; <b>(b)</b> the CDF <i>F<sub>X</sub></i>(<i>x</i>)</p>
+   <p class="q"><b>(c)</b> P[0 ≤ <i>X</i> ≤ 4] &nbsp; <b>(d)</b> P[−2 ≤ <i>X</i> ≤ 2]</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>HOW TO START</p></div>
+   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">(a) validity of the PDF</p><div class="M" style="font-size:44px;margin:0">\int_0^{\infty}c\,x\,e^{-x/2}\,dx=1</div></div></div>
+   <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">(b) as in Problem 4.3.1</p><div class="M" style="font-size:44px;margin:0">F_X(x)=\int_0^{x}f_X(u)\,du,\quad x\ge 0</div></div></div>
+   <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">(c), (d) from the CDF; f<sub>X</sub> = 0 for x &lt; 0</p><div class="M" style="font-size:44px;margin:0">P(-2\le X\le 2)=P(0\le X\le 2)</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.54, home exercise. The steps on the right only set up the problem; they do not solve it.</aside>
+</section>
+
+<section class="slide tint" data-p="54">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>A parabolic PDF</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A random variable <i>X</i> has the PDF</p>
+   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <i>c</i>(1 − <i>x</i><sup>2</sup>) for −1 ≤ <i>x</i> ≤ 1,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
+   <p class="q on" data-q="a"><b>(a)</b> Find the constant <i>c</i>.</p>
+   <p class="q on" data-q="b"><b>(b)</b> Find P[0 ≤ <i>X</i> ≤ 1/2].</p>
+   <p class="q" data-q="c"><b>(c)</b> Find the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}\int_{-1}^{1}c(1-x^2)\,dx&amp;=c\Big[x-\tfrac{x^3}{3}\Big]_{-1}^{1}\\ &amp;=c\cdot\tfrac43=1\ \Rightarrow\ \R{c=\tfrac34}\end{aligned}</div><p class="ann" style="margin-top:4px">property (3): total area 1</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(0\le X\le\tfrac12)&amp;=\tfrac34\int_0^{1/2}(1-x^2)\,dx\\ &amp;=\tfrac34\Big(\tfrac12-\tfrac{1}{24}\Big)=\R{\tfrac{11}{32}}\end{aligned}</div><p class="ann" style="margin-top:4px">property (4); 11/32 ≈ 0.344</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="54">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>A parabolic PDF</h2><p class="st">Extra example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A random variable <i>X</i> has the PDF</p>
+   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <i>c</i>(1 − <i>x</i><sup>2</sup>) for −1 ≤ <i>x</i> ≤ 1,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
+   <p class="q" data-q="a"><b>(a)</b> Find the constant <i>c</i>.</p>
+   <p class="q" data-q="b"><b>(b)</b> Find P[0 ≤ <i>X</i> ≤ 1/2].</p>
+   <p class="q on" data-q="c"><b>(c)</b> Find the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
+   <div class="nstep f"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}F_X(x)&amp;=\int_{-1}^{x}\tfrac34(1-u^2)\,du\\ &amp;=\tfrac34\Big[u-\tfrac{u^3}{3}\Big]_{-1}^{x}=\tfrac34\Big(x-\tfrac{x^3}{3}+\tfrac23\Big)\end{aligned}</div><p class="ann" style="margin-top:4px">for −1 ≤ x ≤ 1; the PDF is 0 below −1</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">\R{F_X(x)=\begin{cases}0, &amp; x&lt;-1\\ \tfrac{2+3x-x^3}{4}, &amp; -1\le x\le 1\\ 1, &amp; x&gt;1\end{cases}}</div><p class="ann" style="margin-top:4px">check: F<sub>X</sub>(−1) = 0, F<sub>X</sub>(1) = 1, F<sub>X</sub>(0) = 1/2 by symmetry</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="54">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>A PDF with an infinite range</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A random variable <i>X</i> has the PDF</p>
+   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <i>c</i>/<i>x</i><sup>2</sup> for <i>x</i> ≥ 1,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
+   <p class="q on" data-q="a"><b>(a)</b> Find the constant <i>c</i>.</p>
+   <p class="q on" data-q="b"><b>(b)</b> Find the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p>
+   <p class="q on" data-q="c"><b>(c)</b> Find P[<i>X</i> &gt; 4] and P[2 ≤ <i>X</i> ≤ 4].</p>
+</div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:44px;margin:0">\int_1^{\infty}\frac{c}{x^2}\,dx=c\Big[-\frac1x\Big]_1^{\infty}=c=1\ \Rightarrow\ \R{c=1}</div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">F_X(x)=\int_1^{x}\frac{du}{u^2}=\R{1-\frac1x},\quad x\ge 1</div><p class="ann" style="margin-top:4px">and F<sub>X</sub>(x) = 0 for x &lt; 1</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div class="M" style="font-size:44px;margin:0">\begin{aligned}&amp;P(X&gt;4)=1-F_X(4)=\R{\tfrac14}\\ &amp;P(2\le X\le 4)=\tfrac34-\tfrac12=\R{\tfrac14}\end{aligned}</div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="50–54">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Summary</h2><p class="st">The PDF and its properties</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+   <div class="card"><h3>PDF</h3><div class="M" style="font-size:50px;margin:0">f_X(x)=\frac{d}{dx}F_X(x)\ge 0</div></div>
+   <div class="card red"><h3>CDF from the PDF</h3><div class="M" style="font-size:50px;margin:0">F_X(x)=\int_{-\infty}^{x}f_X(u)\,du</div></div>
+   <div class="card gold"><h3>Validity</h3><div class="M" style="font-size:50px;margin:0">\int_{-\infty}^{\infty}f_X(x)\,dx=1</div></div>
+   <div class="card"><h3>Interval</h3><div class="M" style="font-size:48px;margin:0">P(x_1\le X\le x_2)=\int_{x_1}^{x_2}f_X(x)\,dx</div></div>
+  </div>
+ </div>
+ <aside>Summary of section 2.</aside>
+</section>

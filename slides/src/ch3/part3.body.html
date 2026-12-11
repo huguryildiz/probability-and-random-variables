@@ -1,0 +1,324 @@
+<section class="slide dark" data-p="31–35">
+ <div class="hd"><p class="eb" style="display:none">Uniform and Poisson Random Variables</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 3 &nbsp;•&nbsp; Discrete Random Variables</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 3</p>
+   <p class="op-t" style="margin-top:20px">Uniform and Poisson Random Variables</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">Discrete uniform (k, l)</span><span class="gv">Poisson (α)</span><span class="gv">α = λT</span><span class="gv">Example 3.13</span><span class="gv">Quiz 3.3</span></div>
+  </div>
+  <p class="bignum">3</p>
+ </div>
+ <aside>Notes p.31–35: discrete uniform and Poisson random variables, then a quiz that uses four of the six families.</aside>
+</section>
+
+<section class="slide" data-p="31">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>(5) Discrete uniform random variable</h2><p class="st">Every value from k to l is equally likely</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 640px;gap:40px;align-items:center">
+   <div>
+    <p class="lead"><i>X</i> ∼ Unif(<i>k</i>, <i>l</i>), &nbsp; <i>k</i> ≤ <i>X</i> ≤ <i>l</i></p>
+    <div class="result M" style="font-size:54px;margin:28px 0 0;padding:26px 30px">p_X(x)=\begin{cases}\dfrac{1}{l-k+1}, & x=k,\ldots,l\\[8pt] 0, & \text{o.w.}\end{cases}</div>
+    <div class="f"><div class="M" style="font-size:40px;margin:24px 0 0">5\le x\le 9:\ \ P(X=5)=\frac{1}{9-5+1}=\frac15=\R{0.2}</div>
+    <div class="M" style="font-size:38px;margin:6px 0 0 20px">=P(X=6)=P(X=7)=P(X=8)=P(X=9)</div></div>
+   </div>
+   <div class="f" style="text-align:center"><svg width="620" height="420" viewBox="0 0 620 420" aria-label="Uniform PMF for (k, l) = (5, 9): 0.2 at each of x = 5, 6, 7, 8, 9" style="flex:none"><line x1="110" y1="298.0" x2="570" y2="298.0" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="308.0" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.05</text><line x1="110" y1="236.0" x2="570" y2="236.0" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="246.0" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.1</text><line x1="110" y1="174.0" x2="570" y2="174.0" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="184.0" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.15</text><line x1="110" y1="112.0" x2="570" y2="112.0" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="122.0" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.2</text><text x="163.1" y="398" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">5</text><text x="251.5" y="398" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">6</text><text x="340.0" y="398" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">7</text><text x="428.5" y="398" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">8</text><text x="516.9" y="398" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">9</text><line x1="110" y1="360" x2="580" y2="360" stroke="#23264A" stroke-width="3"/><line x1="110" y1="360" x2="110" y2="40" stroke="#23264A" stroke-width="3"/><text x="584" y="368" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">x</text><text x="122" y="44" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">p<tspan dy="8" style="font-size:22px">X</tspan><tspan dy="-8">(x)</tspan></text><line x1="163.1" y1="360.0" x2="163.1" y2="112.0" stroke="#1F5FBF" stroke-width="5"/><circle cx="163.1" cy="112.0" r="9" fill="#1F5FBF"/><line x1="251.5" y1="360.0" x2="251.5" y2="112.0" stroke="#1F5FBF" stroke-width="5"/><circle cx="251.5" cy="112.0" r="9" fill="#1F5FBF"/><line x1="340.0" y1="360.0" x2="340.0" y2="112.0" stroke="#1F5FBF" stroke-width="5"/><circle cx="340.0" cy="112.0" r="9" fill="#1F5FBF"/><line x1="428.5" y1="360.0" x2="428.5" y2="112.0" stroke="#1F5FBF" stroke-width="5"/><circle cx="428.5" cy="112.0" r="9" fill="#1F5FBF"/><line x1="516.9" y1="360.0" x2="516.9" y2="112.0" stroke="#1F5FBF" stroke-width="5"/><circle cx="516.9" cy="112.0" r="9" fill="#1F5FBF"/></svg><p class="ann" style="margin-top:6px">Uniform PMF: (<i>k</i>, <i>l</i>) = (5, 9)</p></div>
+  </div>
+  <p class="lead f" style="margin-top:14px;color:#1F5FBF">Equally likely events have a uniform distribution.</p>
+ </div>
+ <aside>Notes p.31.</aside>
+</section>
+
+<section class="slide" data-p="31">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>The uniform PMF value</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">S_X=\{k,\,k+1,\,\ldots,\,l\}\ \text{has}\ l-k+1\ \text{values}</div><p class="ann" style="margin-top:6px">count the integers from k to l, both ends included</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">p_X(k)=p_X(k+1)=\cdots=p_X(l)=c</div><p class="ann" style="margin-top:6px">equally likely values: one common probability c</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x=k}^{l}p_X(x)=(l-k+1)\,c=1</div><p class="ann" style="margin-top:6px">validity of the PMF</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">c=\R{\frac{1}{l-k+1}}\qquad (k,l)=(5,9):\ \ c=\tfrac15</div><p class="ann" style="margin-top:6px">solve for c</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide" data-p="31–32">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>(6) Poisson (α) random variable</h2><p class="st">Counts of arrivals; x starts at 0</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 820px;gap:40px;align-items:center">
+   <div>
+    <p class="lead"><i>X</i> ∼ Pois(α), &nbsp;<span class="ann">α &gt; 0</span></p>
+    <div class="result M" style="font-size:44px;margin:28px 0 0;padding:26px 20px">p_X(x)=\begin{cases}\alpha^{x}\dfrac{e^{-\alpha}}{x!}, & x=0,1,2,\ldots\\[8pt] 0, & \text{o.w.}\end{cases}</div>
+    <p class="lead f" style="margin-top:34px;color:#C8102E">α: avg. # of arrivals</p>
+   </div>
+   <div class="f"><svg width="820" height="500" viewBox="0 0 820 500" aria-label="Poisson PMFs for alpha = 1, 4 and 10 over x = 0 to 20" style="flex:none"><line x1="110" y1="342.5" x2="770" y2="342.5" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="352.5" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.1</text><line x1="110" y1="245.0" x2="770" y2="245.0" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="255.0" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.2</text><line x1="110" y1="147.5" x2="770" y2="147.5" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="157.5" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.3</text><line x1="110" y1="50.0" x2="770" y2="50.0" stroke="#D5D9E6" stroke-width="2" stroke-dasharray="6 6"/><text x="98" y="60.0" text-anchor="end" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0.4</text><text x="125.7" y="478" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">0</text><text x="282.9" y="478" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">5</text><text x="440.0" y="478" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">10</text><text x="597.1" y="478" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">15</text><text x="754.3" y="478" text-anchor="middle" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">20</text><line x1="110" y1="440" x2="780" y2="440" stroke="#23264A" stroke-width="3"/><line x1="110" y1="440" x2="110" y2="40" stroke="#23264A" stroke-width="3"/><text x="784" y="448" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">x</text><text x="122" y="44" style="font-size:30px;font-style:italic;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">p<tspan dy="8" style="font-size:22px">X</tspan><tspan dy="-8">(x)</tspan></text><polyline points="125.7,81.3 157.1,81.3 188.6,260.7 220.0,380.2 251.4,425.1 282.9,437.0 314.3,439.5 345.7,439.9 377.1,440.0 408.6,440.0 440.0,440.0 471.4,440.0 502.9,440.0 534.3,440.0 565.7,440.0 597.1,440.0 628.6,440.0 660.0,440.0 691.4,440.0 722.9,440.0 754.3,440.0" fill="none" stroke="#C8102E" stroke-width="3" stroke-dasharray="9 6"/><circle cx="125.7" cy="81.3" r="6" fill="#C8102E"/><circle cx="157.1" cy="81.3" r="6" fill="#C8102E"/><circle cx="188.6" cy="260.7" r="6" fill="#C8102E"/><circle cx="220.0" cy="380.2" r="6" fill="#C8102E"/><circle cx="251.4" cy="425.1" r="6" fill="#C8102E"/><circle cx="282.9" cy="437.0" r="6" fill="#C8102E"/><circle cx="314.3" cy="439.5" r="6" fill="#C8102E"/><circle cx="345.7" cy="439.9" r="6" fill="#C8102E"/><circle cx="377.1" cy="440.0" r="6" fill="#C8102E"/><circle cx="408.6" cy="440.0" r="6" fill="#C8102E"/><circle cx="440.0" cy="440.0" r="6" fill="#C8102E"/><circle cx="471.4" cy="440.0" r="6" fill="#C8102E"/><circle cx="502.9" cy="440.0" r="6" fill="#C8102E"/><circle cx="534.3" cy="440.0" r="6" fill="#C8102E"/><circle cx="565.7" cy="440.0" r="6" fill="#C8102E"/><circle cx="597.1" cy="440.0" r="6" fill="#C8102E"/><circle cx="628.6" cy="440.0" r="6" fill="#C8102E"/><circle cx="660.0" cy="440.0" r="6" fill="#C8102E"/><circle cx="691.4" cy="440.0" r="6" fill="#C8102E"/><circle cx="722.9" cy="440.0" r="6" fill="#C8102E"/><circle cx="754.3" cy="440.0" r="6" fill="#C8102E"/><polyline points="125.7,422.1 157.1,368.6 188.6,297.1 220.0,249.5 251.4,249.5 282.9,287.6 314.3,338.4 345.7,381.9 377.1,411.0 408.6,427.1 440.0,434.8 471.4,438.1 502.9,439.4 534.3,439.8 565.7,439.9 597.1,440.0 628.6,440.0 660.0,440.0 691.4,440.0 722.9,440.0 754.3,440.0" fill="none" stroke="#1F5FBF" stroke-width="3" stroke-dasharray="9 6"/><circle cx="125.7" cy="422.1" r="6" fill="#1F5FBF"/><circle cx="157.1" cy="368.6" r="6" fill="#1F5FBF"/><circle cx="188.6" cy="297.1" r="6" fill="#1F5FBF"/><circle cx="220.0" cy="249.5" r="6" fill="#1F5FBF"/><circle cx="251.4" cy="249.5" r="6" fill="#1F5FBF"/><circle cx="282.9" cy="287.6" r="6" fill="#1F5FBF"/><circle cx="314.3" cy="338.4" r="6" fill="#1F5FBF"/><circle cx="345.7" cy="381.9" r="6" fill="#1F5FBF"/><circle cx="377.1" cy="411.0" r="6" fill="#1F5FBF"/><circle cx="408.6" cy="427.1" r="6" fill="#1F5FBF"/><circle cx="440.0" cy="434.8" r="6" fill="#1F5FBF"/><circle cx="471.4" cy="438.1" r="6" fill="#1F5FBF"/><circle cx="502.9" cy="439.4" r="6" fill="#1F5FBF"/><circle cx="534.3" cy="439.8" r="6" fill="#1F5FBF"/><circle cx="565.7" cy="439.9" r="6" fill="#1F5FBF"/><circle cx="597.1" cy="440.0" r="6" fill="#1F5FBF"/><circle cx="628.6" cy="440.0" r="6" fill="#1F5FBF"/><circle cx="660.0" cy="440.0" r="6" fill="#1F5FBF"/><circle cx="691.4" cy="440.0" r="6" fill="#1F5FBF"/><circle cx="722.9" cy="440.0" r="6" fill="#1F5FBF"/><circle cx="754.3" cy="440.0" r="6" fill="#1F5FBF"/><polyline points="125.7,440.0 157.1,439.6 188.6,437.8 220.0,432.6 251.4,421.6 282.9,403.1 314.3,378.5 345.7,352.2 377.1,330.2 408.6,318.0 440.0,318.0 471.4,329.1 502.9,347.6 534.3,368.9 565.7,389.2 597.1,406.1 628.6,418.8 660.0,427.6 691.4,433.1 722.9,436.4 754.3,438.2" fill="none" stroke="#23264A" stroke-width="3" stroke-dasharray="9 6"/><circle cx="125.7" cy="440.0" r="6" fill="#23264A"/><circle cx="157.1" cy="439.6" r="6" fill="#23264A"/><circle cx="188.6" cy="437.8" r="6" fill="#23264A"/><circle cx="220.0" cy="432.6" r="6" fill="#23264A"/><circle cx="251.4" cy="421.6" r="6" fill="#23264A"/><circle cx="282.9" cy="403.1" r="6" fill="#23264A"/><circle cx="314.3" cy="378.5" r="6" fill="#23264A"/><circle cx="345.7" cy="352.2" r="6" fill="#23264A"/><circle cx="377.1" cy="330.2" r="6" fill="#23264A"/><circle cx="408.6" cy="318.0" r="6" fill="#23264A"/><circle cx="440.0" cy="318.0" r="6" fill="#23264A"/><circle cx="471.4" cy="329.1" r="6" fill="#23264A"/><circle cx="502.9" cy="347.6" r="6" fill="#23264A"/><circle cx="534.3" cy="368.9" r="6" fill="#23264A"/><circle cx="565.7" cy="389.2" r="6" fill="#23264A"/><circle cx="597.1" cy="406.1" r="6" fill="#23264A"/><circle cx="628.6" cy="418.8" r="6" fill="#23264A"/><circle cx="660.0" cy="427.6" r="6" fill="#23264A"/><circle cx="691.4" cy="433.1" r="6" fill="#23264A"/><circle cx="722.9" cy="436.4" r="6" fill="#23264A"/><circle cx="754.3" cy="438.2" r="6" fill="#23264A"/><line x1="600" y1="70" x2="644" y2="70" stroke="#C8102E" stroke-width="3" stroke-dasharray="9 6"/><circle cx="622" cy="70" r="6" fill="#C8102E"/><text x="656" y="80" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">α = 1</text><line x1="600" y1="110" x2="644" y2="110" stroke="#1F5FBF" stroke-width="3" stroke-dasharray="9 6"/><circle cx="622" cy="110" r="6" fill="#1F5FBF"/><text x="656" y="120" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">α = 4</text><line x1="600" y1="150" x2="644" y2="150" stroke="#23264A" stroke-width="3" stroke-dasharray="9 6"/><circle cx="622" cy="150" r="6" fill="#23264A"/><text x="656" y="160" style="font-size:28px;font-family:'Source Sans 3',Arial,sans-serif" fill="#23264A">α = 10</text></svg></div>
+  </div>
+ </div>
+ <aside>Notes p.31–32. Note that x starts at 0 for the Poisson PMF.</aside>
+</section>
+
+<section class="slide" data-p="32">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>The Poisson parameter α = λT</h2><p class="st">Rate times interval length</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:flex;flex-direction:column;align-items:center">
+   <div class="result M" style="font-size:96px;margin:0;padding:30px 80px">\alpha=\lambda\cdot T</div>
+   <div class="f" style="display:grid;grid-template-columns:auto auto;gap:24px 40px;margin-top:60px">
+    <p class="lead"><b>λ</b></p><p class="lead" style="color:#1F5FBF"># of events / arrivals per s</p>
+    <p class="lead"><b><i>T</i></b></p><p class="lead" style="color:#1F5FBF">time interval (s)</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.32.</aside>
+</section>
+
+<section class="slide" data-p="31–32">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>The Poisson PMF is valid</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">p_X(x)=\alpha^{x}\frac{e^{-\alpha}}{x!}\ge0</div><p class="ann" style="margin-top:6px">α &gt; 0, so every term is positive</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x=0}^{\infty}\alpha^{x}\frac{e^{-\alpha}}{x!}=e^{-\alpha}\sum_{x=0}^{\infty}\frac{\alpha^{x}}{x!}</div><p class="ann" style="margin-top:6px">e<sup>−α</sup> does not depend on x</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x=0}^{\infty}\frac{\alpha^{x}}{x!}=e^{\alpha}</div><p class="ann" style="margin-top:6px">Taylor series of the exponential function</p></div></div>
+<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">e^{-\alpha}\,e^{\alpha}=\R{1}</div><p class="ann" style="margin-top:6px">property (2) holds: the Poisson PMF is valid</p></div></div>
+ </div>
+ <aside>Derivation, added.</aside>
+</section>
+
+<section class="slide tint" data-p="32">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Hits at a website</h2><p class="st">Example 3.13 · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 3.13</p></div>
+   <p class="gx">The number of hits at a website in any time interval is a Poisson random variable. A particular site has on average <span class="hlg">λ = 2 hits per second</span>.</p>
+   <p class="q on"><b>(a)</b> What is the probability that there are <span class="hlg">no hits</span> in an interval of <span class="hlg">0.25 seconds</span>?</p><p class="q"><b>(b)</b> What is the probability that there are <span class="hlg">no more than two hits</span> in an interval of <span class="hlg">one second</span>?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}&amp;T=0.25\,\text{s},\ \ \lambda=2\ \text{hits/s}\\ &amp;\to\ \alpha=\lambda T=2\,(0.25)=0.5\end{aligned}</div><p class="ann" style="margin-top:6px">H: # of hits at a website in the interval of 0.25 s</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">p_H(h)=\begin{cases}(0.5)^{h}\dfrac{e^{-0.5}}{h!}, &amp; h=0,1,\ldots\\ 0, &amp; \text{o.w.}\end{cases}</div></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">P(H=0)=p_H(0)=(0.5)^{0}\frac{e^{-0.5}}{0!}=\R{0.61}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.32.</aside>
+</section>
+
+<section class="slide tint" data-p="33">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Hits at a website</h2><p class="st">Example 3.13 · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 3.13</p></div>
+   <p class="gx">The number of hits at a website in any time interval is a Poisson random variable. A particular site has on average <span class="hlg">λ = 2 hits per second</span>.</p>
+   <p class="q"><b>(a)</b> What is the probability that there are <span class="hlg">no hits</span> in an interval of <span class="hlg">0.25 seconds</span>?</p><p class="q on"><b>(b)</b> What is the probability that there are <span class="hlg">no more than two hits</span> in an interval of <span class="hlg">one second</span>?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0">T=1\,\text{s},\ \ \lambda=2\ \text{hits/s}\ \to\ \alpha=\lambda T=\R{2\ \text{hits}}</div><p class="ann" style="margin-top:6px">J: # of hits at a website in the interval of 1 s</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0">p_J(j)=\begin{cases}2^{j}\dfrac{e^{-2}}{j!}, &amp; j=0,1,\ldots\\ 0, &amp; \text{o.w.}\end{cases}</div></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">6</span><div><div class="M" style="font-size:36px;margin:0">\begin{aligned}P(J\le2)&amp;=P(J=0)+P(J=1)+P(J=2)\\&amp;=p_J(0)+p_J(1)+p_J(2)\\&amp;=\frac{2^{0}e^{-2}}{0!}+\frac{2^{1}e^{-2}}{1!}+\frac{2^{2}e^{-2}}{2!}=\R{0.68}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.33.</aside>
+</section>
+
+<section class="slide" data-p="33">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Errors at a modem</h2><p class="st">Quiz 3.3 · the problem</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div class="tbox" style="width:1664px"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Bookmark icon"><path d="M6 3h12v18l-6-4-6 4z"/></svg><p>Quiz 3.3</p></div><div class="tbody"><p style="font-size:32px">Each time a modem transmits one bit, the receiving modem analyzes the signal that arrives and decides whether the transmitted bit is 0 or 1. It makes an error with probability <i>p</i>, independent of whether any other bit is received correctly.</p><p style="font-size:30px;line-height:1.3;margin:10px 0 0"><b style="color:#C8102E">(a)</b> If the transmission continues until the receiving modem makes its first error, what is the PMF of <i>X</i>, the number of bits transmitted?</p><p style="font-size:30px;line-height:1.3;margin:10px 0 0"><b style="color:#C8102E">(b)</b> If <i>p</i> = 0.1, what is the probability that <i>X</i> = 10? What is the probability that <i>X</i> ≥ 10?</p><p style="font-size:30px;line-height:1.3;margin:10px 0 0"><b style="color:#C8102E">(c)</b> If the modem transmits 100 bits, what is the PMF of <i>Y</i>, the number of errors?</p><p style="font-size:30px;line-height:1.3;margin:10px 0 0"><b style="color:#C8102E">(d)</b> If <i>p</i> = 0.01 and the modem transmits 100 bits, what is the probability of <i>Y</i> = 2 errors at the receiver? What is the probability that <i>Y</i> ≤ 2?</p><p style="font-size:30px;line-height:1.3;margin:10px 0 0"><b style="color:#C8102E">(e)</b> If the transmission continues until the receiving modem makes three errors, what is the PMF of <i>Z</i>, the number of bits transmitted?</p><p style="font-size:30px;line-height:1.3;margin:10px 0 0"><b style="color:#C8102E">(f)</b> If <i>p</i> = 0.25, what is the probability of <i>Z</i> = 12 bits transmitted until the modem makes three errors?</p></div></div>
+ </div>
+ <aside>Notes p.33: Quiz 3.3, the full problem. The next slides solve it part by part.</aside>
+</section>
+
+<section class="slide tint" data-p="34">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Errors at a modem</h2><p class="st">Quiz 3.3 · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:22px 30px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.3</p></div>
+   <p class="gx">Each time a modem transmits one bit, the receiving modem analyzes the signal that arrives and decides whether the transmitted bit is 0 or 1. It makes an error with probability <i>p</i>, independent of whether any other bit is received correctly.</p>
+   <p class="q on" style="margin-top:4px"><b>(a)</b> If the transmission continues until the receiving modem makes its first error, what is the PMF of <i>X</i>, the number of bits transmitted?</p><p class="q" style="margin-top:4px"><b>(b)</b> <i>p</i> = 0.1: <i>P</i>(<i>X</i> = 10), <i>P</i>(<i>X</i> ≥ 10)</p><p class="q" style="margin-top:4px"><b>(c)</b> PMF of <i>Y</i>, errors in 100 bits</p><p class="q" style="margin-top:4px"><b>(d)</b> <i>p</i> = 0.01: <i>P</i>(<i>Y</i> = 2), <i>P</i>(<i>Y</i> ≤ 2)</p><p class="q" style="margin-top:4px"><b>(e)</b> PMF of <i>Z</i>, bits until three errors</p><p class="q" style="margin-top:4px"><b>(f)</b> <i>p</i> = 0.25: <i>P</i>(<i>Z</i> = 12)</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:36px;margin:0">X\sim\text{Geo}(p),\quad p_X(x)=\begin{cases}p\,(1-p)^{x-1}, &amp; x\ge1\\ 0, &amp; \text{o.w.}\end{cases}</div><p class="ann" style="margin-top:6px">the first error ends the transmission</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.34.</aside>
+</section>
+
+<section class="slide tint" data-p="34">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Errors at a modem</h2><p class="st">Quiz 3.3 · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:22px 30px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.3</p></div>
+   <p class="gx">Each time a modem transmits one bit, the receiving modem analyzes the signal that arrives and decides whether the transmitted bit is 0 or 1. It makes an error with probability <i>p</i>, independent of whether any other bit is received correctly.</p>
+   <p class="q" style="margin-top:4px"><b>(a)</b> PMF of <i>X</i>, bits until the first error</p><p class="q on" style="margin-top:4px"><b>(b)</b> If <i>p</i> = 0.1, what is the probability that <i>X</i> = 10? What is the probability that <i>X</i> ≥ 10?</p><p class="q" style="margin-top:4px"><b>(c)</b> PMF of <i>Y</i>, errors in 100 bits</p><p class="q" style="margin-top:4px"><b>(d)</b> <i>p</i> = 0.01: <i>P</i>(<i>Y</i> = 2), <i>P</i>(<i>Y</i> ≤ 2)</p><p class="q" style="margin-top:4px"><b>(e)</b> PMF of <i>Z</i>, bits until three errors</p><p class="q" style="margin-top:4px"><b>(f)</b> <i>p</i> = 0.25: <i>P</i>(<i>Z</i> = 12)</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0">\begin{aligned}P(X=10)&amp;=p_X(10)=(0.1)(1-0.1)^{10-1}\\&amp;=\R{0.04}\end{aligned}</div><p class="ann" style="margin-top:6px">nine correct bits, then an error</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0">\begin{aligned}\text{(1)}\ \ P(X\ge10)&amp;=\sum_{x=10}^{\infty}p_X(x)\\&amp;=\sum_{x=10}^{\infty}0.1\,(0.9)^{x-1}\end{aligned}</div><p class="ann" style="margin-top:6px">first way: sum the PMF</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.34.</aside>
+</section>
+
+<section class="slide tint" data-p="34">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Errors at a modem</h2><p class="st">Quiz 3.3 · part (b), three ways to P(X ≥ 10)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:22px 30px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.3</p></div>
+   <p class="gx">Each time a modem transmits one bit, the receiving modem analyzes the signal that arrives and decides whether the transmitted bit is 0 or 1. It makes an error with probability <i>p</i>, independent of whether any other bit is received correctly.</p>
+   <p class="q" style="margin-top:4px"><b>(a)</b> PMF of <i>X</i>, bits until the first error</p><p class="q on" style="margin-top:4px"><b>(b)</b> If <i>p</i> = 0.1, what is the probability that <i>X</i> = 10? What is the probability that <i>X</i> ≥ 10?</p><p class="q" style="margin-top:4px"><b>(c)</b> PMF of <i>Y</i>, errors in 100 bits</p><p class="q" style="margin-top:4px"><b>(d)</b> <i>p</i> = 0.01: <i>P</i>(<i>Y</i> = 2), <i>P</i>(<i>Y</i> ≤ 2)</p><p class="q" style="margin-top:4px"><b>(e)</b> PMF of <i>Z</i>, bits until three errors</p><p class="q" style="margin-top:4px"><b>(f)</b> <i>p</i> = 0.25: <i>P</i>(<i>Z</i> = 12)</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:36px;margin:0">\begin{aligned}\text{(2)}\ \ P(X\ge10)&amp;=1-P(X&lt;10)\\&amp;=1-\big[P(X=1)+P(X=2)\\&amp;\qquad\ \ +\cdots+P(X=9)\big]\end{aligned}</div><p class="ann" style="margin-top:6px">second way: the complement — check the probabilities!</p></div></div>
+   <div class="nstep f" style="margin-top:18px"><span class="n">5</span><div><div class="M" style="font-size:36px;margin:0">\begin{aligned}\text{(3)}\ \ P(X\ge10)&amp;=P(\text{first 9 bits correctly}\\&amp;\qquad\ \ \text{transmitted})\\&amp;=(1-0.1)^{9}=\R{0.3874}\end{aligned}</div><p class="ann" style="margin-top:6px">third way: X ≥ 10 means the first nine bits have no errors</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">6</span><div><p class="lead" style="font-size:40px">✓✓✓✓✓✓✓✓✓ | E → <i>X</i> = 10; &nbsp;✓…✓ | ✓E → <i>X</i> = 11; …</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.34.</aside>
+</section>
+
+<section class="slide" data-p="34">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Checking P(X ≥ 3) for p = 1/2</h2><p class="st">Quiz 3.3 · a small case worked in the margin</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center">
+   <div>
+    <p class="lead">Geometric, <i>p</i> = 1/2 &nbsp;<span class="ann">(0 = correct bit, 1 = error)</span></p>
+    <div class="M" style="font-size:50px;margin:30px 0 0 40px">\begin{aligned}001&amp;\to X=3\to\tfrac18\\ 0001&amp;\to X=4\to\tfrac1{16}\\ 00001&amp;\to X=5\to\tfrac1{32}\\ &amp;\ \ \vdots\end{aligned}</div>
+   </div>
+   <div class="f">
+    <div class="M" style="font-size:40px;margin:0">\sum_{k=3}^{\infty}\Big(\tfrac12\Big)^{k}=\frac{(1/2)^{3}-(1/2)^{\infty}}{1-\tfrac12}=\frac{1/8}{1/2}=\R{\tfrac14}</div>
+    <div class="M" style="font-size:46px;margin:44px 0 0">1-\Big(\tfrac12+\tfrac14\Big)=\R{\tfrac14}</div>
+    <p class="ann" style="margin-top:12px">the complement: <i>X</i> = 1 has 1/2, <i>X</i> = 2 has 1/4</p>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.34 (margin box): the three ways checked on a small case.</aside>
+</section>
+
+<section class="slide tint" data-p="35">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Errors at a modem</h2><p class="st">Quiz 3.3 · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:22px 30px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.3</p></div>
+   <p class="gx">Each time a modem transmits one bit, the receiving modem analyzes the signal that arrives and decides whether the transmitted bit is 0 or 1. It makes an error with probability <i>p</i>, independent of whether any other bit is received correctly.</p>
+   <p class="q" style="margin-top:4px"><b>(a)</b> PMF of <i>X</i>, bits until the first error</p><p class="q" style="margin-top:4px"><b>(b)</b> <i>p</i> = 0.1: <i>P</i>(<i>X</i> = 10), <i>P</i>(<i>X</i> ≥ 10)</p><p class="q on" style="margin-top:4px"><b>(c)</b> If the modem transmits 100 bits, what is the PMF of <i>Y</i>, the number of errors?</p><p class="q" style="margin-top:4px"><b>(d)</b> <i>p</i> = 0.01: <i>P</i>(<i>Y</i> = 2), <i>P</i>(<i>Y</i> ≤ 2)</p><p class="q" style="margin-top:4px"><b>(e)</b> PMF of <i>Z</i>, bits until three errors</p><p class="q" style="margin-top:4px"><b>(f)</b> <i>p</i> = 0.25: <i>P</i>(<i>Z</i> = 12)</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">7</span><div><div class="M" style="font-size:40px;margin:0">Y\sim\text{Binom}(n=100,\ p)</div><p class="ann" style="margin-top:6px">each of the 100 bits is an independent try; an error is a “success”</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">8</span><div><div class="M" style="font-size:36px;margin:0">p_Y(y)=\begin{cases}\binom{100}{y}\underbrace{p^{y}}_{\B{\substack{y\text{ given bits}\\ \text{in error}}}}\underbrace{(1-p)^{100-y}}_{\B{\substack{\text{other }100-y\\ \text{bits correct}}}}, &amp; 0\le y\le100\\ 0, &amp; \text{o.w.}\end{cases}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.35.</aside>
+</section>
+
+<section class="slide tint" data-p="35">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Errors at a modem</h2><p class="st">Quiz 3.3 · part (d)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:22px 30px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.3</p></div>
+   <p class="gx">Each time a modem transmits one bit, the receiving modem analyzes the signal that arrives and decides whether the transmitted bit is 0 or 1. It makes an error with probability <i>p</i>, independent of whether any other bit is received correctly.</p>
+   <p class="q" style="margin-top:4px"><b>(a)</b> PMF of <i>X</i>, bits until the first error</p><p class="q" style="margin-top:4px"><b>(b)</b> <i>p</i> = 0.1: <i>P</i>(<i>X</i> = 10), <i>P</i>(<i>X</i> ≥ 10)</p><p class="q" style="margin-top:4px"><b>(c)</b> PMF of <i>Y</i>, errors in 100 bits</p><p class="q on" style="margin-top:4px"><b>(d)</b> If <i>p</i> = 0.01 and the modem transmits 100 bits, what is the probability of <i>Y</i> = 2 errors at the receiver? What is the probability that <i>Y</i> ≤ 2?</p><p class="q" style="margin-top:4px"><b>(e)</b> PMF of <i>Z</i>, bits until three errors</p><p class="q" style="margin-top:4px"><b>(f)</b> <i>p</i> = 0.25: <i>P</i>(<i>Z</i> = 12)</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (d)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">9</span><div><div class="M" style="font-size:38px;margin:0">\begin{aligned}P(Y=2)&amp;=p_Y(2)=\binom{100}{2}(0.01)^{2}(0.99)^{98}\\&amp;=\R{0.18}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">10</span><div><div class="M" style="font-size:36px;margin:0">\begin{aligned}P(Y\le2)&amp;=p_Y(0)+p_Y(1)+p_Y(2)\\&amp;=\tbinom{100}{0}(0.01)^{0}(0.99)^{100-0}\\&amp;\quad+\tbinom{100}{1}(0.01)^{1}(0.99)^{99}\\&amp;\quad+\tbinom{100}{2}(0.01)^{2}(0.99)^{98}=\R{0.92}\end{aligned}</div></div></div>
+  </div>
+ </div>
+ <aside>Notes p.35.</aside>
+</section>
+
+<section class="slide" data-p="35">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>More binomial sums for Y</h2><p class="st">Quiz 3.3 · side questions on the binomial PMF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center">
+   <div>
+    <div class="M" style="font-size:52px;margin:0">\begin{aligned}P(Y&gt;2)&amp;=1-P(Y\le2)\\&amp;=1-0.92\\&amp;=\R{0.08}\end{aligned}</div>
+    <div class="M f" style="font-size:48px;margin:40px 0 0">P(Y&gt;2)=\sum_{y=3}^{100}p_Y(y)</div>
+   </div>
+   <div class="f">
+    <div class="M" style="font-size:48px;margin:0">P(30\le Y&lt;41)=\sum_{y=30}^{40}p_Y(y)</div>
+    <div class="M" style="font-size:38px;margin:40px 0 0">\begin{aligned}P(Y\le41)&amp;=\sum_{y=0}^{41}\binom{100}{y}(0.01)^{y}(0.99)^{100-y}\end{aligned}</div>
+   </div>
+  </div>
+ </div>
+ <aside>Notes p.35 (margin). The sum from y = 3 is the same P(Y &gt; 2) written directly.</aside>
+</section>
+
+<section class="slide tint" data-p="35">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Errors at a modem</h2><p class="st">Quiz 3.3 · part (e)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:22px 30px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.3</p></div>
+   <p class="gx">Each time a modem transmits one bit, the receiving modem analyzes the signal that arrives and decides whether the transmitted bit is 0 or 1. It makes an error with probability <i>p</i>, independent of whether any other bit is received correctly.</p>
+   <p class="q" style="margin-top:4px"><b>(a)</b> PMF of <i>X</i>, bits until the first error</p><p class="q" style="margin-top:4px"><b>(b)</b> <i>p</i> = 0.1: <i>P</i>(<i>X</i> = 10), <i>P</i>(<i>X</i> ≥ 10)</p><p class="q" style="margin-top:4px"><b>(c)</b> PMF of <i>Y</i>, errors in 100 bits</p><p class="q" style="margin-top:4px"><b>(d)</b> <i>p</i> = 0.01: <i>P</i>(<i>Y</i> = 2), <i>P</i>(<i>Y</i> ≤ 2)</p><p class="q on" style="margin-top:4px"><b>(e)</b> If the transmission continues until the receiving modem makes three errors, what is the PMF of <i>Z</i>, the number of bits transmitted?</p><p class="q" style="margin-top:4px"><b>(f)</b> <i>p</i> = 0.25: <i>P</i>(<i>Z</i> = 12)</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (e)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">11</span><div><div class="M" style="font-size:38px;margin:0">\begin{aligned}&amp;Z\sim\text{Pascal}(3,p)\\ &amp;p_Z(z)=\begin{cases}\binom{z-1}{2}p^{3}(1-p)^{z-3}, &amp; \R{z\ge3}\\ 0, &amp; \text{o.w.}\end{cases}\end{aligned}</div><p class="ann" style="margin-top:6px">the third error ends the transmission</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.35.</aside>
+</section>
+
+<section class="slide tint" data-p="35">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Errors at a modem</h2><p class="st">Quiz 3.3 · part (f)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel long" style="padding:22px 30px">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">QUIZ 3.3</p></div>
+   <p class="gx">Each time a modem transmits one bit, the receiving modem analyzes the signal that arrives and decides whether the transmitted bit is 0 or 1. It makes an error with probability <i>p</i>, independent of whether any other bit is received correctly.</p>
+   <p class="q" style="margin-top:4px"><b>(a)</b> PMF of <i>X</i>, bits until the first error</p><p class="q" style="margin-top:4px"><b>(b)</b> <i>p</i> = 0.1: <i>P</i>(<i>X</i> = 10), <i>P</i>(<i>X</i> ≥ 10)</p><p class="q" style="margin-top:4px"><b>(c)</b> PMF of <i>Y</i>, errors in 100 bits</p><p class="q" style="margin-top:4px"><b>(d)</b> <i>p</i> = 0.01: <i>P</i>(<i>Y</i> = 2), <i>P</i>(<i>Y</i> ≤ 2)</p><p class="q" style="margin-top:4px"><b>(e)</b> PMF of <i>Z</i>, bits until three errors</p><p class="q on" style="margin-top:4px"><b>(f)</b> If <i>p</i> = 0.25, what is the probability of <i>Z</i> = 12 bits transmitted until the modem makes three errors?</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (f)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">12</span><div><div class="M" style="font-size:38px;margin:0">\begin{aligned}P(Z=12)&amp;=p_Z(12)=\binom{11}{2}(0.25)^{3}(0.75)^{9}\\&amp;=\R{0.06}\end{aligned}</div><p class="ann" style="margin-top:6px">out of the first 11 bits, 2 are errors; bit 12 is the 3rd error</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">13</span><div><p class="lead" style="font-size:40px">Z = 12: &nbsp;<u>&nbsp;&nbsp;11 bits: 2 errors (E), 9 correct&nbsp;&nbsp;</u> | E</p><p class="ann" style="margin-top:6px">the last bit is the 3rd error</p></div></div>
+  </div>
+ </div>
+ <aside>Notes p.33 and p.35.</aside>
+</section>
+
+<section class="slide tint" data-p="31">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>A random integer from 1 to 20</h2><p class="st">Extra example · parts (a)–(c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">A number <i>X</i> is chosen at random from the integers 1, 2, …, 20, each equally likely.</p>
+   <p class="q on"><b>(a)</b> Write the PMF of <i>X</i>.</p><p class="q on"><b>(b)</b> Find <i>P</i>(<i>X</i> is a multiple of 3).</p><p class="q on"><b>(c)</b> Find <i>P</i>(5 ≤ <i>X</i> ≤ 12).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)–(c)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}&amp;X\sim\text{Unif}(1,20)\\ &amp;p_X(x)=\tfrac{1}{20-1+1}=\tfrac{1}{20},\ \ x=1,\ldots,20\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}&amp;B=\{3,6,9,12,15,18\}\\ &amp;P(B)=\tfrac{6}{20}=\R{0.3}\end{aligned}</div><p class="ann" style="margin-top:6px">six multiples of 3 up to 20</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">P(5\le X\le12)=\tfrac{12-5+1}{20}=\tfrac{8}{20}=\R{0.4}</div><p class="ann" style="margin-top:6px">eight values: 5, 6, …, 12</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="32–33">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Calls at a help desk</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex">
+  <div class="panel">
+   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
+   <p class="gx">Calls arrive at a help desk as a Poisson random variable with an average rate of λ = 3 calls per minute. Let <i>N</i> be the number of calls in a 2-minute interval.</p>
+   <p class="q on"><b>(a)</b> Find α and <i>P</i>(<i>N</i> = 4).</p><p class="q on"><b>(b)</b> Find <i>P</i>(<i>N</i> ≥ 2).</p>
+  </div>
+  <div class="solv">
+   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">\alpha=\lambda T=3\cdot2=6</div><p class="ann" style="margin-top:6px">α = λT, as in Example 3.13</p></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}P(N=4)&amp;=6^{4}\frac{e^{-6}}{4!}=\frac{1296}{24}\,e^{-6}\\&amp;=54\,e^{-6}=\R{0.1339}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}P(N\ge2)&amp;=1-\big[p_N(0)+p_N(1)\big]\\&amp;=1-(1+6)\,e^{-6}\\&amp;=1-0.0174=\R{0.9826}\end{aligned}</div><p class="ann" style="margin-top:6px">complement: fewer than 2 calls means 0 or 1</p></div></div>
+  </div>
+ </div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="31–35">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Summary</h2><p class="st">Uniform and Poisson random variables</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px"><div class="card"><h3>Discrete uniform (k, l)</h3><div class="M" style="font-size:44px;margin:0">p_X(x)=\tfrac{1}{l-k+1},\ \ x=k,\ldots,l</div></div><div class="card red"><h3>Poisson (α)</h3><div class="M" style="font-size:44px;margin:0">p_X(x)=\alpha^{x}\tfrac{e^{-\alpha}}{x!},\ \ x=0,1,\ldots</div></div><div class="card gold"><h3>Poisson parameter</h3><div class="M" style="font-size:50px;margin:0">\alpha=\lambda T</div></div><div class="card"><h3>Quiz 3.3</h3><div class="M" style="font-size:42px;margin:0">\text{Geo}\to X,\ \ \text{Binom}\to Y,\ \ \text{Pascal}\to Z</div></div></div>
+ </div>
+ <aside>Section summary.</aside>
+</section>
+

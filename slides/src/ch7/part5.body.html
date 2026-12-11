@@ -1,0 +1,62 @@
+<section class="slide dark" data-p="132">
+ <div class="hd"><p class="eb" style="display:none">Conditional Expected Value Given a Random Variable</p></div>
+ <div style="flex:1;display:grid;grid-template-columns:1fr auto;align-items:center">
+  <div>
+   <p class="op-eb">CHAPTER 7 &nbsp;•&nbsp; Conditional Probability Models</p>
+   <svg width="180" height="8" aria-label="Accent rule" style="display:block;margin:36px 0 48px"><rect width="180" height="8" fill="#C8102E"/></svg>
+   <p class="op-n">Section 5</p>
+   <p class="op-t" style="margin-top:20px">Conditional Expected Value Given a Random Variable</p>
+   <div class="gvs" style="margin-top:44px"><span class="gv">E[g(X, Y) | Y = y]</span><span class="gv">E[X | Y = y]</span><span class="gv">Independence</span></div>
+  </div>
+  <p class="bignum">5</p>
+ </div>
+ <aside>Notes p.132–133: the conditional mean given Y = y and the independent case.</aside>
+</section>
+
+<section class="slide" data-p="132">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditional Expected Value Given a Random Variable</p></div><h2>Conditional expected value given Y = y</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+
+  <div style="display:grid;grid-template-columns:1fr 280px;row-gap:24px;column-gap:36px;align-items:center">
+   <div class="result M" style="font-size:42px;margin:0;padding:8px 36px">E[g(X,Y)\,|\,Y=y]=\sum_{x\in S_X} g(x,y)\,p_{X|Y}(x|y)</div><p class="ann" style="font-style:normal;font-weight:700">DISCRETE</p>
+   <div class="result M" style="font-size:42px;margin:0;padding:8px 36px">E[g(X,Y)\,|\,Y=y]=\int g(x,y)\,f_{X|Y}(x|y)\,dx</div><p class="ann" style="font-style:normal;font-weight:700">CONTINUOUS</p>
+  </div>
+  <p class="lead f" style="margin:16px 0 10px">Let <span class="m">g(x,y)=x</span></p>
+  <div class="f" style="display:grid;grid-template-columns:1fr 280px;row-gap:24px;column-gap:36px;align-items:center">
+   <div class="result M" style="font-size:42px;margin:0;padding:8px 36px">E[X\,|\,Y=y]=\sum_{x\in S_X} x\,p_{X|Y}(x|y)</div><p class="ann" style="font-style:normal;font-weight:700">DISCRETE</p>
+   <div class="result M" style="font-size:42px;margin:0;padding:8px 36px">E[X\,|\,Y=y]=\int x\,f_{X|Y}(x|y)\,dx</div><p class="ann" style="font-style:normal;font-weight:700">CONTINUOUS</p>
+  </div>
+ </div>
+ <aside>Notes p.132.</aside>
+</section>
+
+<section class="slide" data-p="132–133">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditional Expected Value Given a Random Variable</p></div><h2>If X and Y are independent</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage" style="">
+
+  <div class="M" style="font-size:58px;margin:0;">E[X\,|\,Y=y]=\sum_x x\,\underbrace{p_{X|Y}(x|y)}_{\B{p_X(x)}}=\R{E[X]}\quad \forall y</div>
+  <div class="f" style="margin-top:70px"><div class="M" style="font-size:58px;margin:0;">E[Y\,|\,X=x]=\sum_y y\,\underbrace{p_{Y|X}(y|x)}_{\B{p_Y(y)}}=\R{E[Y]}\quad \forall x</div></div>
+ </div>
+ <aside>Notes p.132–133.</aside>
+</section>
+
+<section class="slide tint" data-p="133">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditional Expected Value Given a Random Variable</p></div><h2>Conditional means from a table</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex" style="grid-template-columns:580px 1fr"><div class="panel" style=""><div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div><p class="gx">Random variables <i>X</i> and <i>Y</i> have the joint PMF of Section 4:<table style="margin:10px 0 0 20px;border-collapse:collapse;font-size:30px;line-height:1.3">
+<tr><td style="padding:2px 14px;border-right:2px solid #23264A;border-bottom:2px solid #23264A"><i>p<sub>X,Y</sub></i></td><td style="padding:2px 14px;border-bottom:2px solid #23264A"><i>y</i> = 0</td><td style="padding:2px 14px;border-bottom:2px solid #23264A"><i>y</i> = 1</td><td style="padding:2px 14px;border-bottom:2px solid #23264A"><i>y</i> = 2</td></tr>
+<tr><td style="padding:2px 14px;border-right:2px solid #23264A"><i>x</i> = 0</td><td style="padding:2px 14px">0.10</td><td style="padding:2px 14px">0.20</td><td style="padding:2px 14px">0.10</td></tr>
+<tr><td style="padding:2px 14px;border-right:2px solid #23264A"><i>x</i> = 1</td><td style="padding:2px 14px">0.30</td><td style="padding:2px 14px">0.15</td><td style="padding:2px 14px">0.15</td></tr></table></p><p class="q on"><b>(a)</b> Find E[<i>Y</i> | <i>X</i> = 0] and E[<i>Y</i> | <i>X</i> = 1].</p><p class="q on"><b>(b)</b> Does E[<i>Y</i> | <i>X</i> = <i>x</i>] depend on <i>x</i>?</p></div><div class="solv"><div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div><div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}p_{Y|X}(y|0)&amp;=\tfrac{0.10}{0.4},\tfrac{0.20}{0.4},\tfrac{0.10}{0.4}\\ &amp;=0.25,\ 0.5,\ 0.25\end{aligned}</div><p class="ann" style="margin-top:6px">divide row x = 0 by p<sub>X</sub>(0) = 0.4</p></div></div><div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0;">E[Y|X=0]=0(0.25)+1(0.5)+2(0.25)=\R{1}</div></div></div><div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">E[Y|X=1]=0(0.5)+1(0.25)+2(0.25)=\R{0.75}</div><p class="ann" style="margin-top:6px">p<sub>Y|X</sub>(y|1) = 0.5, 0.25, 0.25 from Section 4</p></div></div><div class="nstep f" style="margin-top:24px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0;">1\ne 0.75\ \Rightarrow\ \text{it depends on }x</div><p class="ann" style="margin-top:6px">so X and Y cannot be independent</p></div></div></div></div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide tint" data-p="133">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditional Expected Value Given a Random Variable</p></div><h2>Conditional mean on the unit square</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="ex" style="grid-template-columns:580px 1fr"><div class="panel" style=""><div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div><p class="gx"><i>X</i> and <i>Y</i> have joint PDF <i>f<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>) = <i>x</i> + <i>y</i> on the unit square. From Section 4:</p><p class="gx" style="margin-top:10px"><i>f</i><sub><i>Y</i>|<i>X</i></sub>(<i>y</i>|<i>x</i>) = (<i>x</i> + <i>y</i>)/(<i>x</i> + 1/2), 0 ≤ <i>y</i> ≤ 1.</p><p class="q on"><b>(a)</b> Find E[<i>Y</i> | <i>X</i> = <i>x</i>].</p><p class="q on"><b>(b)</b> Evaluate it at <i>x</i> = 0, 1/2 and 1.</p></div><div class="solv"><div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div><div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}E[Y|X=x]&amp;=\int_0^1 y\,\dfrac{x+y}{x+\frac12}\,dy\\ &amp;=\dfrac{\frac{x}{2}+\frac13}{x+\frac12}=\R{\dfrac{3x+2}{6x+3}}\end{aligned}</div><p class="ann" style="margin-top:6px">∫<sub>0</sub><sup>1</sup> (xy + y²) dy = x/2 + 1/3</p></div></div><div class="nstep f" style="margin-top:40px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0;">x=0:\ \tfrac23,\qquad x=\tfrac12:\ \R{\tfrac{7}{12}},\qquad x=1:\ \tfrac59</div><p class="ann" style="margin-top:6px">a larger x pulls the conditional mean of Y down towards 1/2</p></div></div></div></div>
+ <aside>Extra example, added.</aside>
+</section>
+
+<section class="slide dark" data-p="132–133">
+ <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditional Expected Value Given a Random Variable</p></div><h2>Summary</h2><p class="st">Conditional mean given Y = y</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
+ <div class="stage"><div style="display:grid;grid-template-columns:1fr 1fr;gap:32px"><div class="card"><h3>Discrete</h3><div class="M" style="font-size:46px;margin:0;">E[X|Y=y]=\sum_{x\in S_X}x\,p_{X|Y}(x|y)</div></div><div class="card red"><h3>Continuous</h3><div class="M" style="font-size:46px;margin:0;">E[X|Y=y]=\int x\,f_{X|Y}(x|y)\,dx</div></div><div class="card gold"><h3>Function of X and Y</h3><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;E[g(X,Y)|Y=y]\\ &amp;=\sum_x g(x,y)\,p_{X|Y}(x|y)\end{aligned}</div></div><div class="card"><h3>Independent X, Y</h3><div class="M" style="font-size:46px;margin:0;">E[X|Y=y]=E[X]\ \ \forall y</div></div></div></div>
+ <aside>Summary of the section “Conditional Expected Value Given a Random Variable”.</aside>
+</section>
