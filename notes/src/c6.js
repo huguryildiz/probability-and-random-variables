@@ -528,7 +528,7 @@ window.C6 = [
  ['Given','A task is due at hour $10$. Its processing time $X$ is exponential with mean $4$ h, so $F_X(x)=1-e^{-x/4}$ for $x\\ge0$. The slack is $W=10-X$ h, and $W<0$ means the task is late.'],
  ['Find','The range of $W$, $F_W$, $f_W$, $P(W<0)$, $F_W(6)$ and $E[W]$.'],
  ['Method','$X$ takes every value $x\\ge0$, so $W$ takes every value $w\\le10$. Write $\\{10-X\\le w\\}$ as an event about $X$, with the inequality turned round.'],
- ['Solution','Moving $X$ to the right side gives $X\\ge10-w$. For $w\\le10$ this is an exponential tail. $$\\begin{aligned}F_W(w)&=P(10-X\\le{w})=P(X\\ge10-w)\\\\&=1-F_X(10-w)=e^{-(10-w)/4},\\quad{w}\\le10\\end{aligned}$$ For $w>10$, the event holds for every $X\\ge0$, so $F_W(w)=1$. The derivative gives the density. $$f_W(w)=\\frac{d}{dw}e^{-(10-w)/4}=\\tfrac14e^{-(10-w)/4},\\quad{w}<10$$ It is $0$ for $w>10$. It jumps at $w=10$, so it is not defined there. $X$ is continuous, so $P(W<0)=F_W(0)$. $$P(W<0)=F_W(0)=e^{-10/4}=e^{-5/2}\\approx0.08208$$ Also $F_W(6)=e^{-4/4}=e^{-1}\\approx0.3679$. Linearity gives $E[W]=10-E[X]=10-4=6$ h.'],
+ ['Solution','Moving $X$ to the right side gives $X\\ge10-w$. For $w\\le10$ this is an exponential tail. $$\\begin{aligned}F_W(w)&=P(10-X\\le{w})=P(X\\ge10-w)\\\\&=1-F_X(10-w)=e^{-(10-w)/4},\\quad{w}\\le10\\end{aligned}$$ For $w>10$, the event holds for every $X\\ge0$, so $F_W(w)=1$. The derivative gives the density. $$f_W(w)=\\frac{d}{dw}e^{-(10-w)/4}=\\tfrac14e^{-(10-w)/4},\\quad{w}<10$$ It is $0$ for $w>10$. It jumps at $w=10$. There the CDF has no derivative, and one point changes no probability. $X$ is continuous, so $P(W<0)=F_W(0)$. $$P(W<0)=F_W(0)=e^{-10/4}=e^{-5/2}\\approx0.08208$$ Also $F_W(6)=e^{-4/4}=e^{-1}\\approx0.3679$. Linearity gives $E[W]=10-E[X]=10-4=6$ h.'],
  ['Check','At $w=10$, $F_W(10)=e^{0}=1$, which meets the piece $F_W=1$ with no jump. The area is $\\int_{-\\infty}^{10}\\tfrac14e^{-(10-w)/4}\\,dw=\\big[e^{-(10-w)/4}\\big]_{-\\infty}^{10}=1-0=1$.']
 ]},
 {t:'box', kind:'err', hd:'Common error', html:'Write $F_W(w)=F_X(10-w)$. With a negative scale the event is $X\\ge10-w$, so $F_W(w)=1-F_X(10-w)$. The wrong form gives $F_W(10)=F_X(0)=0$ at the top of the range.'},
@@ -544,9 +544,9 @@ window.C6 = [
  ['Find','The range of $W$, $F_W$, $f_W$, $P(W\\le4)$ and $E[W]$.'],
  ['Method','$x^{2}\\le w$ means $-\\sqrt w\\le x\\le\\sqrt w$. Cut this interval to the support $(-1,4)$. The cut changes when $\\sqrt w$ passes $1$, so there are two cases.'],
  ['Solution','$x^{2}$ is $0$ at $x=0$ and $16$ at $x=4$, so $S_W=[0,16]$. For $0\\le w\\le1$, both ends $\\pm\\sqrt w$ lie inside the support. $$F_W(w)=P(-\\sqrt{w}\\le{X}\\le\\sqrt{w})=\\frac{2\\sqrt{w}}5$$ For $1\\le w\\le16$, the left end $-\\sqrt w$ lies below $-1$, so the interval starts at $-1$. $$F_W(w)=P(-1\\le{X}\\le\\sqrt{w})=\\frac{\\sqrt{w}+1}5$$ Below $0$ the CDF is $0$, and above $16$ it is $1$. The derivative of $\\sqrt w$ is $1/(2\\sqrt w)$. $$f_W(w)=\\begin{cases}\\dfrac1{5\\sqrt{w}},&0<w<1\\\\[6pt]\\dfrac1{10\\sqrt{w}},&1<w<16\\end{cases}$$ So $P(W\\le4)=F_W(4)=\\tfrac{2+1}5=\\tfrac35$. The mean from $f_W$ uses only powers of $w$. $$E[W]=\\int_0^1\\frac{w}{5\\sqrt{w}}\\,dw+\\int_1^{16}\\frac{w}{10\\sqrt{w}}\\,dw=\\frac2{15}+\\frac{63}{15}=\\frac{13}3$$'],
- ['Check','Both pieces give $\\tfrac25$ at $w=1$, so there is no jump. $F_W(0)=0$ and $F_W(16)=1$. $f_W$ is not defined at $w=1$, and it grows without bound near $w=0$. The rule for $E[g(X)]$ gives the mean a second way: $E[X^{2}]=\\int_{-1}^{4}\\tfrac{x^{2}}5\\,dx=\\tfrac{64+1}{15}=\\tfrac{13}3$.']
+ ['Check','Both pieces give $\\tfrac25$ at $w=1$, so there is no jump. $F_W(0)=0$ and $F_W(16)=1$. At $w=1$ the CDF has no derivative. $f_W$ grows without bound near $w=0$. The rule for $E[g(X)]$ gives the mean a second way: $E[X^{2}]=\\int_{-1}^{4}\\tfrac{x^{2}}5\\,dx=\\tfrac{64+1}{15}=\\tfrac{13}3$.']
 ]},
-{t:'box', kind:'err', hd:'Common error', html:'Write $F_W(w)=F_X(\\sqrt w)$. That loses the negative half of the set, $-\\sqrt w\\le X<0$. At $w=\\tfrac14$ it gives $F_X(\\tfrac12)=\\tfrac3{10}$ instead of $F_W(\\tfrac14)=\\tfrac15$.'},
+{t:'box', kind:'err', hd:'Common error', html:'Write $F_W(w)=F_X(\\sqrt w)$. For $0<w<1$ that also counts $X<-\\sqrt w$, outside the set $\\{x^{2}\\le w\\}$. At $w=\\tfrac14$ it gives $F_X(\\tfrac12)=\\tfrac3{10}$ instead of $F_W(\\tfrac14)=\\tfrac15$.'},
 
 {t:'h3', text:'The current through a random resistor'},
 {t:'p', text:'This example takes the reciprocal of a positive variable. A reciprocal turns an inequality round, so the set of $r$ lies above a value, not below it.'},
@@ -619,7 +619,7 @@ window.C6 = [
  ['Find','The range of $W$, $F_W$, $f_W$, $P(W>3)$ and $E[W]$.'],
  ['Method','$\\{W\\le w\\}$ is the quadrant below and to the left of $(w,w)$, cut to the plate. The cut changes when $w$ passes the top edge $y=2$.'],
  ['Solution','Both coordinates are at least $0$, and $X\\le4$, so $S_W=[0,4]$. For $0\\le w\\le2$, the quadrant cuts out the square $[0,w]^{2}$. $$F_W(w)=\\int_{x=0}^{w}\\int_{y=0}^{w}\\tfrac18\\,dy\\,dx=\\frac{w^{2}}8$$ For $2\\le w\\le4$, the condition $Y\\le w$ always holds on the plate. $$F_W(w)=\\int_{x=0}^{w}\\int_{y=0}^{2}\\tfrac18\\,dy\\,dx=\\frac{2w}8=\\frac{w}4$$ Below $0$ the CDF is $0$, and above $4$ it is $1$. The derivative of each piece gives the density. $$f_W(w)=\\begin{cases}w/4,&0<w<2\\\\1/4,&2<w<4\\end{cases}$$ So $P(W>3)=1-F_W(3)=1-\\tfrac34=\\tfrac14$. The mean takes one integral on each piece. $$E[W]=\\int_0^2\\frac{w^{2}}4\\,dw+\\int_2^4\\frac{w}4\\,dw=\\frac8{12}+\\frac{16-4}8=\\frac23+\\frac32=\\frac{13}6$$'],
- ['Check','Both pieces give $\\tfrac12$ at $w=2$, so there is no jump. The area is $\\int_0^2\\tfrac w4\\,dw+\\int_2^4\\tfrac14\\,dw=\\tfrac12+\\tfrac12=1$. $f_W$ jumps from $\\tfrac12$ to $\\tfrac14$ at $w=2$, so it is not defined there. The rule for $E[g(X,Y)]$ gives the mean a second way. On the square $[0,2]^{2}$, $\\iint\\max(x,y)\\,dx\\,dy=\\tfrac{16}3$. On $[2,4]\\times[0,2]$, $\\max(x,y)=x$ and the integral is $12$. So $E[W]=\\tfrac18\\big(\\tfrac{16}3+12\\big)=\\tfrac{13}6$.']
+ ['Check','Both pieces give $\\tfrac12$ at $w=2$, so there is no jump. The area is $\\int_0^2\\tfrac w4\\,dw+\\int_2^4\\tfrac14\\,dw=\\tfrac12+\\tfrac12=1$. $f_W$ jumps from $\\tfrac12$ to $\\tfrac14$ at $w=2$, where the CDF has no derivative. The rule for $E[g(X,Y)]$ gives the mean a second way. On the square $[0,2]^{2}$, $\\iint\\max(x,y)\\,dx\\,dy=\\tfrac{16}3$. On $[2,4]\\times[0,2]$, $\\max(x,y)=x$ and the integral is $12$. So $E[W]=\\tfrac18\\big(\\tfrac{16}3+12\\big)=\\tfrac{13}6$.']
 ]},
 {t:'box', kind:'err', hd:'Common error', html:'Use one formula for all $w$. The corner $(w,w)$ leaves the plate at $w=2$, so $\\tfrac{w^{2}}8$ stops there. At $w=4$ it would give $2$, not $1$.'},
 
@@ -786,7 +786,7 @@ window.C6 = [
  'Sum or integrate over it, one case of $w$ at a time.',
  'Differentiate where $F_W$ is smooth.'
 ]},
-{t:'box', kind:'warn', hd:'Check', html:'The pieces of $F_W$ meet with no jump, and $f_W$ has area $1$. At a break point $f_W$ is not defined.'},
+{t:'box', kind:'warn', hd:'Check', html:'The pieces of $F_W$ meet with no jump, and $f_W$ has area $1$. At a break point the CDF has no derivative, and the value of $f_W$ there changes no probability.'},
 {t:'p', text:'For example, take $X$ uniform on $(0,1)$ and $W=2X$. The event $\\{W\\le1\\}$ is $\\{X\\le\\tfrac12\\}$, so $F_W(1)=\\tfrac12$.'},
 
 {t:'h3', text:'Discrete and continuous side by side'},
@@ -819,7 +819,7 @@ window.C6 = [
  ['What are the CDFs of the maximum and the minimum?','$F_{\\max}(w)=F_{X,Y}(w,w)$ and $F_{\\min}(w)=1-P(X>w,Y>w)$. For independent $X$ and $Y$ they are $F_XF_Y$ and $1-(1-F_X)(1-F_Y)$.','YG 6.4'],
  ['What is the PDF of $X+Y$?','$f_W(w)=\\int f_{X,Y}(x,w-x)\\,dx$, the joint density along the line $x+y=w$.','YG 6.5'],
  ['What are the convolution integral and sum?','Independent: $(f_X*f_Y)(w)=\\int f_X(w-y)f_Y(y)\\,dy$. Independent and integer-valued: $P_W(w)=\\sum_kP_X(k)P_Y(w-k)$.','YG 6.5'],
- ['How is a derived CDF checked?','The pieces meet with no jump, and the density has area $1$. At a break point the density is not defined.','YG 6.2']
+ ['How is a derived CDF checked?','The pieces meet with no jump, and the density has area $1$. At a break point the CDF has no derivative, and the value of the density there changes no probability.','YG 6.2']
 ]},
 {t:'box', kind:'ok', hd:'Method', html:'Draw the set $\\{W\\le w\\}$ before any integral, and split $w$ into cases where the set changes shape. Check that the pieces meet and that the density has area $1$.'},
 
