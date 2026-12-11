@@ -54,18 +54,18 @@ CONTENT.SECTIONS = {
   M1: [
     { n:'1.0', title:'Opening',                          ids:['m1-open'] },
     { n:'1.1', title:'Experiments, outcomes and events', ids:[
-        'm1-experiment','m1-spaces','m1-events','m1-setops','m1-disjoint','m1-demorgan','m1-ex-sets',
+        'm1-experiment','m1-spaces','m1-events','m1-setops','m1-disjoint','m1-demorgan','m1-ex-sets','m1-ex-sets-b',
         'm1-real-sets','m1-lab-events','m1-code-sets'] },
     { n:'1.2', title:'Probability axioms',               ids:[
-        'm1-axioms','m1-consequences','m1-union','m1-equally','m1-ex-urn','m1-frequency',
+        'm1-axioms','m1-consequences','m1-union','m1-union-b','m1-equally','m1-ex-urn','m1-ex-urn-b','m1-frequency',
         'm1-real-axioms','m1-lab-freq','m1-code-axioms'] },
     { n:'1.3', title:'Conditional probability',          ids:[
-        'm1-cond','m1-ex-cond','m1-mult','m1-cond-prob','m1-real-cond','m1-lab-cond','m1-code-cond'] },
+        'm1-cond','m1-ex-cond','m1-ex-cond-b','m1-mult','m1-cond-prob','m1-real-cond','m1-lab-cond','m1-code-cond'] },
     { n:'1.4', title:'Partitions, total probability and Bayes\u2019 rule', ids:[
-        'm1-partition','m1-total','m1-bayes','m1-ex-channel','m1-ex-radar','m1-baserate',
+        'm1-partition','m1-total','m1-total-b','m1-bayes','m1-bayes-b','m1-ex-channel','m1-ex-channel-b','m1-ex-radar','m1-ex-radar-b','m1-baserate',
         'm1-real-bayes','m1-lab-bayes','m1-code-bayes'] },
     { n:'1.5', title:'Independence',                     ids:[
-        'm1-indep','m1-indep-disjoint','m1-ex-dice','m1-indep-comp','m1-mutual',
+        'm1-indep','m1-indep-disjoint','m1-ex-dice','m1-ex-dice-b','m1-indep-comp','m1-mutual',
         'm1-real-indep','m1-lab-indep','m1-code-indep'] },
     { n:'1.6', title:'Summary',                          ids:['m1-chain','m1-quick','m1-synth','m1-projects'] }
   ],
@@ -216,13 +216,14 @@ CONTENT.BOOK = {
      independence, including that independent and mutually exclusive are not
      synonyms. The opening, the summary and the code pages carry no anchor. */
   'm1-experiment':'1.1', 'm1-spaces':'1.1', 'm1-events':'1.1', 'm1-setops':'1.1', 'm1-disjoint':'1.1',
-  'm1-demorgan':'1.1', 'm1-ex-sets':'1.1', 'm1-real-sets':'1.1', 'm1-lab-events':'1.1',
-  'm1-axioms':'1.2', 'm1-consequences':'1.2', 'm1-union':'1.2', 'm1-equally':'1.2', 'm1-ex-urn':'1.2',
+  'm1-demorgan':'1.1', 'm1-ex-sets':'1.1', 'm1-ex-sets-b':'1.1', 'm1-real-sets':'1.1', 'm1-lab-events':'1.1',
+  'm1-axioms':'1.2', 'm1-consequences':'1.2', 'm1-union':'1.2', 'm1-union-b':'1.2', 'm1-equally':'1.2', 'm1-ex-urn':'1.2', 'm1-ex-urn-b':'1.2',
   'm1-frequency':'1.2', 'm1-real-axioms':'1.2', 'm1-lab-freq':'1.2',
-  'm1-cond':'1.3', 'm1-ex-cond':'1.3', 'm1-mult':'1.3', 'm1-cond-prob':'1.3', 'm1-real-cond':'1.3', 'm1-lab-cond':'1.3',
-  'm1-partition':'1.4', 'm1-total':'1.4', 'm1-bayes':'1.4', 'm1-ex-channel':'1.4', 'm1-ex-radar':'1.4',
+  'm1-cond':'1.3', 'm1-ex-cond':'1.3', 'm1-ex-cond-b':'1.3', 'm1-mult':'1.3', 'm1-cond-prob':'1.3', 'm1-real-cond':'1.3', 'm1-lab-cond':'1.3',
+  'm1-partition':'1.4', 'm1-total':'1.4', 'm1-total-b':'1.4', 'm1-bayes':'1.4', 'm1-bayes-b':'1.4', 'm1-ex-channel':'1.4',
+  'm1-ex-channel-b':'1.4', 'm1-ex-radar':'1.4', 'm1-ex-radar-b':'1.4',
   'm1-baserate':'1.4', 'm1-real-bayes':'1.4', 'm1-lab-bayes':'1.4',
-  'm1-indep':'1.5', 'm1-indep-disjoint':'1.5', 'm1-ex-dice':'1.5', 'm1-indep-comp':'1.5', 'm1-mutual':'1.5',
+  'm1-indep':'1.5', 'm1-indep-disjoint':'1.5', 'm1-ex-dice':'1.5', 'm1-ex-dice-b':'1.5', 'm1-indep-comp':'1.5', 'm1-mutual':'1.5',
   'm1-real-indep':'1.5', 'm1-lab-indep':'1.5',
   /* Module 2 is Chapter 2 of the book, read at its pages: 2.1 (p. 31) tree
      diagrams, with branch probabilities that are conditional and leaves that

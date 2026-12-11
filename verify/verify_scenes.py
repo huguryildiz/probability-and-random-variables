@@ -51,6 +51,7 @@ check("m1-ex-sets |A cap B|", 3, lambda: len(A & B))
 check("m1-ex-sets |A cup B|", 5, lambda: len(A | B))
 check("m1-ex-sets |A - B|", 1, lambda: len(A - B))
 check("m1-ex-sets |(A cup B)^c|", 3, lambda: len(set(words) - (A | B)))
+check("m1-ex-sets-b De Morgan A^c cap B^c", 3, lambda: len((set(words) - A) & (set(words) - B)))
 check("m1-setops A-B for {1,2,3} minus {2,4,6}", 2, lambda: len({1, 2, 3} - {2, 4, 6}))
 check("m1-real-sets sum 7 cells", 6, lambda: sum(1 for i, j in DICE if i + j == 7))
 
@@ -79,6 +80,7 @@ check("m1-ex-cond P(red | even)", "0.5",
       lambda: float(prob(BALLS, lambda s: red(s) and s % 2 == 0) / prob(BALLS, lambda s: s % 2 == 0)))
 check("m1-ex-cond P(red | >3)", "0.0",
       lambda: float(prob(BALLS, lambda s: red(s) and s > 3) / prob(BALLS, lambda s: s > 3)))
+check("m1-ex-cond-b P(red)", F(3, 5), lambda: F(sum(1 for b in range(1, 6) if b <= 3), 5))
 chips = ["G"] * 3 + ["D"] * 2
 pairs = [(a, b) for i, a in enumerate(chips) for j, b in enumerate(chips) if i != j]
 check("m1-mult P(both defective)", "0.1", lambda: float(prob(pairs, lambda p: p == ("D", "D"))))
@@ -99,6 +101,9 @@ sup = joint({1: 0.5, 2: 0.3, 3: 0.2},
             {1: {"D": 0.1, "ok": 0.9}, 2: {"D": 0.2, "ok": 0.8}, 3: {"D": 0.3, "ok": 0.7}})
 pD = sum(p for (h, o), p in sup.items() if o == "D")
 check("m1-total P(D)", "0.17", lambda: pD)
+check("m1-total-b term B1", "0.05", lambda: sup[(1, "D")])
+check("m1-total-b term B2", "0.06", lambda: sup[(2, "D")])
+check("m1-total-b term B3", "0.06", lambda: sup[(3, "D")])
 check("m1-bayes P(B3 | D)", "0.3529", lambda: sup[(3, "D")] / pD)
 check("m1-real-bayes P(B1 | D)", "0.2941", lambda: sup[(1, "D")] / pD)
 check("m1-real-bayes P(B2 | D)", "0.3529", lambda: sup[(2, "D")] / pD)
@@ -111,6 +116,16 @@ check("m1-ex-channel P(Y=1)", "0.38", lambda: pY1)
 check("m1-ex-channel P(X=0 | Y=0)", "0.8710", lambda: ch[(0, 0)] / pY0)
 check("m1-ex-channel P(X=1 | Y=1)", "0.8421", lambda: ch[(1, 1)] / pY1)
 check("m1-real-bayes channel P(X=1 | Y=0)", "0.1290", lambda: ch[(1, 0)] / pY0)
+# exact forms on m1-ex-channel-b, recomputed with fractions
+chF = joint({0: F(3, 5), 1: F(2, 5)}, {0: {0: F(9, 10), 1: F(1, 10)}, 1: {0: F(1, 5), 1: F(4, 5)}})
+pY0F = chF[(0, 0)] + chF[(1, 0)]
+pY1F = chF[(0, 1)] + chF[(1, 1)]
+check("m1-ex-channel term P(Y=0 | X=0)P(X=0)", "0.54", lambda: float(chF[(0, 0)]))
+check("m1-ex-channel term P(Y=0 | X=1)P(X=1)", "0.08", lambda: float(chF[(1, 0)]))
+check("m1-ex-channel-b P(X=0 | Y=0) exact", F(27, 31), lambda: chF[(0, 0)] / pY0F)
+check("m1-ex-channel-b P(X=1 | Y=1) exact", F(16, 19), lambda: chF[(1, 1)] / pY1F)
+check("m1-ex-channel-b P(Y=1 | X=1)P(X=1)", "0.32", lambda: float(chF[(1, 1)]))
+check("m1-ex-channel-b P(X=1 | Y=0) exact", F(4, 31), lambda: chF[(1, 0)] / pY0F)
 
 rd = joint({"A": 0.04, "Ac": 0.96}, {"A": {"B": 0.95, "Bc": 0.05}, "Ac": {"B": 0.03, "Bc": 0.97}})
 pB = rd[("A", "B")] + rd[("Ac", "B")]
@@ -120,6 +135,9 @@ check("m1-ex-radar P(error)", "0.0308", lambda: rd[("A", "Bc")] + rd[("Ac", "B")
 check("m1-ex-radar leaf A Bc", "0.002", lambda: rd[("A", "Bc")])
 check("m1-ex-radar leaf Ac B", "0.0288", lambda: rd[("Ac", "B")])
 check("m1-ex-radar leaf Ac Bc", "0.9312", lambda: rd[("Ac", "Bc")])
+check("m1-ex-radar leaf A B", "0.038", lambda: rd[("A", "B")])
+check("m1-ex-radar P(A | B) exact", F(95, 167), lambda: (F(95, 100) * F(4, 100)) / (F(95, 100) * F(4, 100) + F(3, 100) * F(96, 100)))
+check("m1-ex-radar-b P(correct)", "0.9692", lambda: rd[("A", "B")] + rd[("Ac", "Bc")])
 
 def screen(prev, sens=0.98, fpr=0.02):
     """Posterior P(H | +) from prevalence, sensitivity and false-positive rate."""
@@ -128,6 +146,9 @@ def screen(prev, sens=0.98, fpr=0.02):
 
 
 check("m1-baserate P(H | +)", "0.04676", lambda: screen(0.001))
+check("m1-baserate term 0.98(0.001)", "0.00098", lambda: 0.98 * 0.001)
+check("m1-baserate term 0.02(0.999)", "0.01998", lambda: 0.02 * 0.999)
+check("m1-baserate P(+)", "0.02096", lambda: 0.98 * 0.001 + 0.02 * 0.999)
 check("m1-baserate true positives per 1e5", 98, lambda: 1e5 * 0.001 * 0.98)
 check("m1-baserate false positives per 1e5", 1998, lambda: 1e5 * 0.999 * 0.02)
 check("m1-baserate FP to TP ratio about 20", 20, lambda: 1998 / 98, tol=0.03)
@@ -140,6 +161,10 @@ check("m1-real-bayes not-spam posterior", "0.1071", lambda: spam[("h", "w")] / (
 check("m1-indep P(A cup B) independent", "0.7", lambda: 0.4 + 0.5 - 0.4 * 0.5)
 check("m1-indep figure cell", "0.2", lambda: 0.4 * 0.5)
 check("m1-ex-dice P(A cap C)", 1 / 36, lambda: float(prob(DICE, lambda s: sum(s) == 8 and s[0] == 2)))
+check("m1-ex-dice P(A)", F(5, 36), lambda: prob(DICE, lambda s: sum(s) == 8))
+check("m1-ex-dice-b P(B)", F(1, 6), lambda: prob(DICE, lambda s: sum(s) == 7))
+check("m1-ex-dice-b P(B cap C)", F(1, 36), lambda: prob(DICE, lambda s: sum(s) == 7 and s[0] == 2))
+check("m1-ex-dice-b P(A | C)", F(1, 6), lambda: prob(DICE, lambda s: sum(s) == 8 and s[0] == 2) / prob(DICE, lambda s: s[0] == 2))
 check("m1-ex-dice P(A)P(C)", 5 / 216,
       lambda: float(prob(DICE, lambda s: sum(s) == 8) * prob(DICE, lambda s: s[0] == 2)))
 check("m1-ex-dice P(B cap C) - P(B)P(C)", "0.0",

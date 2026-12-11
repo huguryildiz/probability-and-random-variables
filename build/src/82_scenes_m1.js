@@ -461,12 +461,12 @@ const SC = [
   ]}
 ]},
 
-{ id:'m1-ex-sets', module:'M1', nav:'Worked example · events on bit words', title:'Worked example: events on 3-bit words',
-  objective:'Write a sample space and two events, and build their union, intersection and difference.',
-  keywords:'worked example bit words sample space events union intersection difference complement',
+{ id:'m1-ex-sets', module:'M1', nav:'Worked example · events on bit words (1/2)', title:'Worked example: events on 3-bit words (1/2)',
+  objective:'Write a sample space and two events, and build their union and intersection.',
+  keywords:'worked example bit words sample space events union intersection',
   slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 1 · Worked example'},
-  {t:'title', text:'Worked example: events on 3-bit words'},
+  {t:'title', text:'Worked example: events on 3-bit words (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:()=>figWords(),
       caption:'The eight 3-bit words. $A$ (teal ring) has first bit $1$. $B$ (violet) has at least two $1$s. Words in both are filled amber.'}
@@ -475,9 +475,33 @@ const SC = [
       ask:{key:'m1-ex-sets', q:'Predict the size of $A\\cap B$ first.', choices:['$2$','$3$','$4$'], answer:1,
         why:'Words that start with $1$ and have another $1$: $101$, $110$, $111$.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · list the events', tex:'\\begin{aligned}A&=\\{100,101,110,111\\}\\\\B&=\\{011,101,110,111\\}\\end{aligned}'}]},
+      {t:'eq', label:'Step 1 · List the events', tex:'\\begin{aligned}S&=\\{000,001,010,011,100,101,110,111\\}\\\\A&=\\{100,101,110,111\\}\\\\B&=\\{011,101,110,111\\}\\end{aligned}',
+        note:'$A$ keeps the four words that start with $1$. $B$ keeps the words with two or three $1$s.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$A\\cup B=\\{011,100,101,110,111\\}$, $A\\cap B=\\{101,110,111\\}$, $A-B=\\{100\\}$, and $(A\\cup B)^{c}=\\{000,001,010\\}$. Check: $5+3=8$ words, so the union and its complement fill $S$.'}]}
+      {t:'eq', label:'Step 2 · Union and intersection', tex:'\\begin{aligned}A\\cup B&=\\{011,100,101,110,111\\}\\\\A\\cap B&=\\{101,110,111\\}\\end{aligned}',
+        note:'The union takes every word in $A$ or in $B$, each once. The intersection takes the words in both lists.'}]}
+  ]}
+]},
+
+{ id:'m1-ex-sets-b', module:'M1', nav:'Worked example · events on bit words (2/2)', title:'Worked example: events on 3-bit words (2/2)',
+  objective:'Build the difference and the complement of the union, and check them against the sample space.',
+  keywords:'worked example bit words difference complement de morgan check',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 1 · Worked example'},
+  {t:'title', text:'Worked example: events on 3-bit words (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:()=>figWords(),
+      caption:'The same eight words. The words outside both rings make up $(A\\cup B)^{c}$.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · The difference', tex:'A-B=A\\cap B^{c}=\\{100\\}',
+      note:'Remove from $A$ the three words that are also in $B$. Only $100$ is left.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · The complement of the union', tex:'(A\\cup B)^{c}=S-(A\\cup B)=\\{000,001,010\\}',
+        note:'Remove the five words of $A\\cup B$ from the eight words of $S$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'$A\\cup B$ has $5$ words and its complement has $3$, and $5+3=8$. By De Morgan, $A^{c}\\cap B^{c}=\\{000,001,010,011\\}\\cap\\{000,001,010,100\\}=\\{000,001,010\\}$ too.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Counting a word twice in $A\\cup B$. The words $101$, $110$ and $111$ are in both events but appear once in the union.'}]}
   ]}
 ]},
 
@@ -536,17 +560,22 @@ codeScene('m1-code-sets', 'Events', 'Module 1 · Experiments, outcomes and event
 { id:'m1-consequences', module:'M1', nav:'Consequences of the axioms', title:'Consequences of the axioms',
   objective:'Derive the complement rule and the bounds that follow from the axioms.',
   keywords:'complement rule theorem null event probability at most one subset monotone',
-  src:'LN p.4', slide:true, steps:2, blocks:[
+  src:'LN p.4', slide:true, steps:3, blocks:[
   {t:'eyebrow', text:'Module 1 · Probability axioms'},
   {t:'title', text:'Consequences of the axioms'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:()=>venn({layout:'subset', shade:{a:'in', b:'mid'}, w:560, h:360}),
       caption:'$A$ inside $B$. Every outcome of $A$ is in $B$, so $B$ cannot be less likely than $A$.'}
   ], right:[
-    {t:'eq', label:'Step 1 · complement', tex:'S=A\\cup A^{c}\\ \\text{(disjoint)}\\ \\Rightarrow\\ 1=P(A)+P(A^{c})'},
+    {t:'eq', label:'Step 1 · The complement rule', tex:'\\begin{aligned}1=P(S)&=P(A\\cup A^{c})=P(A)+P(A^{c})\\\\P(A^{c})&=1-P(A)\\end{aligned}',
+      note:'$A$ and $A^{c}$ are disjoint and their union is $S$, so axioms 2 and 3 apply. Since $P(A^{c})\\ge0$ by axiom 1, also $P(A)\\le1$.'},
     {t:'reveal', at:1, items:[
-      {t:'note', kind:'ok', head:'Results', html:'$P(A^{c})=1-P(A)$, so $P(A)\\le1$ and $P(\\varnothing)=1-P(S)=0$. If $A\\subset B$, then $P(A)\\le P(B)$.'}]},
+      {t:'eq', label:'Step 2 · The null event', tex:'P(\\varnothing)=1-P(S)=1-1=0',
+        note:'$\\varnothing$ is the complement of $S$, so Step 1 applies with $A=S$.'}]},
     {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · A subset is no more likely', tex:'P(B)=P(A)+P(B\\cap A^{c})\\ge P(A)\\quad\\text{for }A\\subset B',
+        note:'For $A\\subset B$, $B$ splits into the disjoint pieces $A$ and $B\\cap A^{c}$. The second piece has probability $\\ge0$ by axiom 1.'}]},
+    {t:'reveal', at:3, items:[
       {t:'note', kind:'def', head:'Given', html:'A word is received with no bit error with probability $0.93$.<div class="nsep"></div>What is the probability of at least one bit error?',
         ask:{key:'m1-consequences', choices:['$0.07$','$0.93$','$1.93$'], answer:0,
           why:'"At least one error" is the complement of "no error": $1-0.93=0.07$.'}}]}
@@ -566,11 +595,33 @@ codeScene('m1-code-sets', 'Events', 'Module 1 · Experiments, outcomes and event
   ], right:[
     {t:'eq', result:true, label:'Key result · union', tex:'P(A\\cup B)=P(A)+P(B)-P(A\\cap B)'},
     {t:'reveal', at:1, items:[
-      {t:'note', kind:'def', head:'Derivation', html:'Split $A\\cup B$ into the disjoint pieces $A$ and $B\\cap A^{c}$, and $B$ into $B\\cap A$ and $B\\cap A^{c}$. Axiom 3 on each split gives the rule. Since $P(A\\cap B)\\ge0$, also $P(A\\cup B)\\le P(A)+P(B)$.'}]},
+      {t:'note', kind:'def', head:'The union bound', html:'$P(A\\cap B)\\ge0$, so $P(A\\cup B)\\le P(A)+P(B)$. The sum is an upper bound. Equality holds when $P(A\\cap B)=0$.'}]},
     {t:'reveal', at:2, items:[
       {t:'note', kind:'def', head:'Given', html:'$P(A)=0.5$, $P(B)=0.4$, $P(A\\cap B)=0.2$.<div class="nsep"></div>What is $P(A\\cup B)$?',
         ask:{key:'m1-union', choices:['$0.7$','$0.9$','$1.1$'], answer:0,
           why:'$0.5+0.4-0.2=0.7$. The sum $0.9$ counts the lens twice.'}}]}
+  ]}
+]},
+
+{ id:'m1-union-b', module:'M1', nav:'The probability of a union (derivation)', title:'The probability of a union (derivation)',
+  objective:'Derive the union rule for two events from axiom 3.',
+  keywords:'derivation union rule inclusion exclusion disjoint pieces axiom 3 subtract',
+  slide:true, steps:2, blocks:[
+  {t:'eyebrow', text:'Module 1 · Probability axioms'},
+  {t:'title', text:'The probability of a union (derivation)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figUnion,
+      frames:{labels:['$P(A)$','$P(A)+P(B)$','the lens twice']},
+      caption:'$A\\cup B$ is $A$ together with the part of $B$ outside $A$. $B$ itself is the lens $A\\cap B$ together with that same part.'}
+  ], right:[
+    {t:'eq', label:'Step 1 · Split the union into disjoint pieces', tex:'\\begin{aligned}A\\cup B&=A\\cup(B\\cap A^{c})\\\\P(A\\cup B)&=P(A)+P(B\\cap A^{c})\\end{aligned}',
+      note:'$A$ and $B\\cap A^{c}$ share no outcome, so axiom 3 adds their probabilities.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · Split $B$ the same way', tex:'\\begin{aligned}B&=(B\\cap A)\\cup(B\\cap A^{c})\\\\P(B\\cap A^{c})&=P(B)-P(A\\cap B)\\end{aligned}',
+        note:'The two pieces of $B$ are disjoint, so $P(B)=P(A\\cap B)+P(B\\cap A^{c})$. Solve it for the second piece.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · Substitute into Step 1', tex:'P(A\\cup B)=P(A)+P(B)-P(A\\cap B)',
+        note:'Put the second line of Step 2 into the second line of Step 1.'}]}
   ]}
 ]},
 
@@ -594,12 +645,12 @@ codeScene('m1-code-sets', 'Events', 'Module 1 · Experiments, outcomes and event
   ]}
 ]},
 
-{ id:'m1-ex-urn', module:'M1', nav:'Worked example · an urn', title:'Worked example: drawing from an urn',
-  objective:'Find probabilities by counting, and check the union rule against direct counting.',
-  keywords:'worked example urn balls numbered equally likely odd multiple of three union intersection counting',
+{ id:'m1-ex-urn', module:'M1', nav:'Worked example · an urn (1/2)', title:'Worked example: drawing from an urn (1/2)',
+  objective:'Find the probabilities of two events and of their intersection by counting.',
+  keywords:'worked example urn balls numbered equally likely odd multiple of three intersection counting',
   src:'LN p.5', slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 1 · Worked example'},
-  {t:'title', text:'Worked example: drawing from an urn'},
+  {t:'title', text:'Worked example: drawing from an urn (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:figUrn,
       caption:'Fifteen balls. Odd numbers are teal, multiples of $3$ violet, and the three that are both amber.'}
@@ -608,9 +659,33 @@ codeScene('m1-code-sets', 'Events', 'Module 1 · Experiments, outcomes and event
       ask:{key:'m1-ex-urn', q:'Predict $P(A\\cup B)$ first.', choices:['$13/15$','$2/3$','$1/5$'], answer:1,
         why:'$8+5-3=10$ balls, so $10/15=2/3$. Adding $8$ and $5$ counts $3$, $9$ and $15$ twice.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · count', tex:'P(A)=\\tfrac{8}{15},\\quad P(B)=\\tfrac{5}{15}=\\tfrac13,\\quad P(A\\cap B)=\\tfrac{|\\{3,9,15\\}|}{15}=\\tfrac15'}]},
+      {t:'eq', label:'Step 1 · List and count $A$ and $B$', tex:'\\begin{aligned}A&=\\{1,3,5,7,9,11,13,15\\}, & P(A)&=\\tfrac{8}{15}\\\\B&=\\{3,6,9,12,15\\}, & P(B)&=\\tfrac{5}{15}=\\tfrac13\\end{aligned}',
+        note:'The $15$ balls are equally likely, so $P(E)=|E|/15$ for every event $E$.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$P(A\\cup B)=\\tfrac8{15}+\\tfrac5{15}-\\tfrac3{15}=\\tfrac23$. $A\\cap B\\cap C=\\{3\\}$, so its probability is $\\tfrac1{15}$. Check: $A\\cup B=\\{1,3,5,6,7,9,11,12,13,15\\}$ has $10$ balls.'}]}
+      {t:'eq', label:'Step 2 · The intersection', tex:'A\\cap B=\\{3,9,15\\},\\qquad P(A\\cap B)=\\tfrac{3}{15}=\\tfrac15',
+        note:'Keep the multiples of $3$ that are odd.'}]}
+  ]}
+]},
+
+{ id:'m1-ex-urn-b', module:'M1', nav:'Worked example · an urn (2/2)', title:'Worked example: drawing from an urn (2/2)',
+  objective:'Apply the union rule, find a triple intersection, and check the union by direct counting.',
+  keywords:'worked example urn union rule triple intersection check counting',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 1 · Worked example'},
+  {t:'title', text:'Worked example: drawing from an urn (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figUrn,
+      caption:'The same fifteen balls. The three amber balls are counted in both $A$ and $B$.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · The union rule', tex:'\\begin{aligned}P(A\\cup B)&=P(A)+P(B)-P(A\\cap B)\\\\&=\\tfrac{8}{15}+\\tfrac{5}{15}-\\tfrac{3}{15}=\\tfrac{10}{15}=\\tfrac23\\end{aligned}',
+      note:'Subtract the intersection once, because $P(A)+P(B)$ counts the balls $3$, $9$ and $15$ twice.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · Add the event $C$', tex:'\\begin{aligned}C&=\\{1,2,3,4,5\\}\\\\A\\cap B\\cap C&=\\{3,9,15\\}\\cap C=\\{3\\},\\qquad P(A\\cap B\\cap C)=\\tfrac1{15}\\end{aligned}',
+        note:'$C$ holds the numbers less than $6$. Of the three amber balls, only the ball numbered $3$ belongs to $C$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'List the union: $A\\cup B=\\{1,3,5,6,7,9,11,12,13,15\\}$ has $10$ balls, so $P(A\\cup B)=10/15=2/3$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Writing $P(A\\cup B)=\\tfrac8{15}+\\tfrac5{15}=\\tfrac{13}{15}$. Axiom 3 adds probabilities only for disjoint events, and $A\\cap B$ is not empty.'}]}
   ]}
 ]},
 
@@ -696,12 +771,12 @@ codeScene('m1-code-axioms', 'Probabilities', 'Module 1 · Probability axioms',
   ]}
 ]},
 
-{ id:'m1-ex-cond', module:'M1', nav:'Worked example · conditioning on an urn', title:'Worked example: conditioning on an urn',
-  objective:'Compute conditional probabilities by counting inside the conditioning event.',
-  keywords:'worked example urn red blue balls conditional probability counting reduced sample space zero',
+{ id:'m1-ex-cond', module:'M1', nav:'Worked example · conditioning on an urn (1/2)', title:'Worked example: conditioning on an urn (1/2)',
+  objective:'Compute a conditional probability from the definition by counting.',
+  keywords:'worked example urn red blue balls conditional probability counting reduced sample space',
   src:'LN p.7', slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 1 · Worked example'},
-  {t:'title', text:'Worked example: conditioning on an urn'},
+  {t:'title', text:'Worked example: conditioning on an urn (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:figUrnRB,
       caption:'Five balls: red $1,2,3$ (filled teal, event $A$) and blue $4,5$. The even balls, event $B$, are ringed amber.'}
@@ -710,9 +785,33 @@ codeScene('m1-code-axioms', 'Probabilities', 'Module 1 · Probability axioms',
       ask:{key:'m1-ex-cond', q:'Predict $P(A\\mid B)$ first.', choices:['$1/2$','$3/5$','$1/5$'], answer:0,
         why:'$B=\\{2,4\\}$ holds one red ball out of two.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · $P(A\\mid B)$', tex:'P(A\\mid B)=\\frac{P(\\{2\\})}{P(\\{2,4\\})}=\\frac{1/5}{2/5}=\\frac12'}]},
+      {t:'eq', label:'Step 1 · List the events', tex:'\\begin{aligned}A&=\\{1,2,3\\}, & B&=\\{2,4\\}\\\\A\\cap B&=\\{2\\}, & P(B)&=\\tfrac25>0\\end{aligned}',
+        note:'The five balls are equally likely, so each has probability $1/5$. $P(B)>0$, so $P(A\\mid B)$ is defined.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$C=\\{4,5\\}$ holds no red ball, so $P(A\\mid C)=0/(2/5)=0$. Knowing $C$ rules $A$ out, although $P(A)=3/5$.'}]}
+      {t:'eq', label:'Step 2 · Apply the definition', tex:'P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}=\\frac{1/5}{2/5}=\\frac12',
+        note:'Inside $B$, one ball of two is red.'}]}
+  ]}
+]},
+
+{ id:'m1-ex-cond-b', module:'M1', nav:'Worked example · conditioning on an urn (2/2)', title:'Worked example: conditioning on an urn (2/2)',
+  objective:'Compute a conditional probability that is zero, and compare it with the unconditional one.',
+  keywords:'worked example urn conditional probability zero rules out reduced sample space check',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 1 · Worked example'},
+  {t:'title', text:'Worked example: conditioning on an urn (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figUrnRB,
+      caption:'The same five balls. $C$, the numbers above $3$, holds only the blue balls $4$ and $5$.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · List $C$ and $A\\cap C$', tex:'C=\\{4,5\\},\\qquad P(C)=\\tfrac25,\\qquad A\\cap C=\\varnothing',
+      note:'Both balls above $3$ are blue, so no outcome is red and above $3$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · Apply the definition', tex:'P(A\\mid C)=\\frac{P(A\\cap C)}{P(C)}=\\frac{0}{2/5}=0',
+        note:'Knowing $C$ rules $A$ out, although $P(A)=3/5$ before anything is known.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'Given $C$, the ball is blue for certain: $P(A^{c}\\mid C)=1-P(A\\mid C)=1$, and both balls of $C$ are blue.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Dividing by $P(S)=1$ instead of by $P(B)$. In Step 2 that gives $P(A\\cap B)=1/5$, not $P(A\\mid B)=1/2$.'}]}
   ]}
 ]},
 
@@ -726,7 +825,8 @@ codeScene('m1-code-axioms', 'Probabilities', 'Module 1 · Probability axioms',
     {t:'fig', frame:true, grow:true, svg:figMult,
       caption:'Two chips drawn without replacement from $3$ good (G) and $2$ defective (D). Each path multiplies its branches. The amber path is "both defective".'}
   ], right:[
-    {t:'eq', label:'Multiplication rule · $P(A),P(B)>0$', tex:'P(A\\cap B)=P(A\\mid B)\\,P(B)=P(B\\mid A)\\,P(A)'},
+    {t:'eq', label:'Multiplication rule · $P(A),P(B)>0$', tex:'P(A\\cap B)=P(A\\mid B)\\,P(B)=P(B\\mid A)\\,P(A)',
+      note:'Multiply the definition $P(A\\mid B)=P(A\\cap B)/P(B)$ by $P(B)$. The second form swaps the roles of $A$ and $B$.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'warn', head:'Reading a tree', html:'The first branch gives $P(A)$, the second $P(B\\mid A)$, and the path gives their product. Module 2 develops trees in full.'}]},
     {t:'reveal', at:2, items:[
@@ -824,11 +924,35 @@ codeScene('m1-code-cond', 'Conditional probability', 'Module 1 · Conditional pr
   ], right:[
     {t:'eq', result:true, label:'Key result · total probability', tex:'P(A)=\\sum_{i=1}^{m}P(A\\mid B_i)\\,P(B_i)'},
     {t:'reveal', at:1, items:[
-      {t:'note', kind:'def', head:'Derivation', html:'The $B_i$ form a partition with every $P(B_i)>0$. Apply axiom 3 to the disjoint pieces $A\\cap B_i$, then write each piece by the multiplication rule.'}]},
+      {t:'note', kind:'def', head:'A weighted average', html:'The $B_i$ form a partition, and every $P(B_i)>0$. Each $P(A\\mid B_i)$ is weighted by how often $B_i$ occurs.'}]},
     {t:'reveal', at:2, items:[
       {t:'note', kind:'def', head:'Given', html:'Suppliers $B_1,B_2,B_3$ provide $50\\%$, $30\\%$ and $20\\%$ of the resistors. Of these, $10\\%$, $20\\%$ and $30\\%$ are out of tolerance ($D$).<div class="nsep"></div>What is $P(D)$?',
         ask:{key:'m1-total', choices:['$0.17$','$0.20$','$0.60$'], answer:0,
           why:'$0.1(0.5)+0.2(0.3)+0.3(0.2)=0.05+0.06+0.06=0.17$.'}}]}
+  ]}
+]},
+
+{ id:'m1-total-b', module:'M1', nav:'The law of total probability (derivation)', title:'The law of total probability (derivation)',
+  objective:'Derive the law of total probability from axiom 3 and the multiplication rule.',
+  keywords:'derivation law of total probability partition disjoint pieces axiom 3 multiplication rule suppliers',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 1 · Partitions, total probability and Bayes’ rule'},
+  {t:'title', text:'The law of total probability (derivation)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figPartition,
+      caption:'The partition $B_1,\\dots,B_4$ cuts $A$ into the pieces $A\\cap B_i$. The pieces share no outcome, and together they make up $A$.'}
+  ], right:[
+    {t:'eq', label:'Step 1 · Split $A$ along the partition', tex:'A=(A\\cap B_1)\\cup(A\\cap B_2)\\cup\\cdots\\cup(A\\cap B_m)',
+      note:'The $B_i$ cover $S$, so every outcome of $A$ lies in some $B_i$. The $B_i$ are disjoint, so the pieces $A\\cap B_i$ are disjoint too.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · Apply axiom 3', tex:'P(A)=P(A\\cap B_1)+P(A\\cap B_2)+\\cdots+P(A\\cap B_m)',
+        note:'The probability of a union of disjoint events is the sum of their probabilities.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · Write each piece by the multiplication rule', tex:'\\begin{aligned}P(A\\cap B_i)&=P(A\\mid B_i)\\,P(B_i)\\\\P(A)&=\\sum_{i=1}^{m}P(A\\mid B_i)\\,P(B_i)\\end{aligned}',
+        note:'The multiplication rule needs $P(B_i)>0$ for every $i$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'eq', label:'Step 4 · The suppliers', tex:'\\begin{aligned}P(D)&=0.1(0.5)+0.2(0.3)+0.3(0.2)\\\\&=0.05+0.06+0.06\\\\&=0.17\\end{aligned}',
+        note:'Each term is the out-of-tolerance rate of a supplier times its share of the resistors.'}]}
   ]}
 ]},
 
@@ -852,12 +976,36 @@ codeScene('m1-code-cond', 'Conditional probability', 'Module 1 · Conditional pr
   ]}
 ]},
 
-{ id:'m1-ex-channel', module:'M1', nav:'Worked example · a binary channel', title:'Worked example: a binary channel',
-  objective:'Find the output probabilities and the input posteriors of a binary channel.',
-  keywords:'worked example binary channel crossover probability total probability bayes posterior received bit',
+{ id:'m1-bayes-b', module:'M1', nav:'Bayes’ rule (derivation)', title:'Bayes’ rule (derivation)',
+  objective:'Derive Bayes’ rule from the definition of conditional probability, then apply it to the suppliers.',
+  keywords:'derivation bayes rule definition conditional probability multiplication rule total probability suppliers posterior',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 1 · Partitions, total probability and Bayes’ rule'},
+  {t:'title', text:'Bayes’ rule (derivation)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:()=>figSuppliers(true),
+      caption:'Given $D$, only the amber parts remain. The posterior of $B_3$ is its amber area, $0.06$, divided by the whole amber area, $0.17$.'}
+  ], right:[
+    {t:'eq', label:'Step 1 · Start from the definition', tex:'P(B_i\\mid A)=\\frac{P(B_i\\cap A)}{P(A)},\\qquad P(A)>0',
+      note:'This is the definition of conditional probability, with $B_i$ as the event and $A$ as the event given.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · Rewrite the numerator', tex:'P(B_i\\cap A)=P(A\\mid B_i)\\,P(B_i)',
+        note:'The multiplication rule, with $P(B_i)>0$. The problem usually states $P(A\\mid B_i)$, not $P(B_i\\mid A)$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · Rewrite the denominator', tex:'P(B_i\\mid A)=\\frac{P(A\\mid B_i)\\,P(B_i)}{\\sum_{j=1}^{m}P(A\\mid B_j)\\,P(B_j)}',
+        note:'The $B_j$ form a partition, so $P(A)$ is given by the law of total probability.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'eq', label:'Step 4 · The suppliers', tex:'\\begin{aligned}P(B_3\\mid D)&=\\frac{0.3(0.2)}{0.1(0.5)+0.2(0.3)+0.3(0.2)}\\\\&=\\frac{0.06}{0.17}=\\frac{6}{17}\\approx0.3529\\end{aligned}',
+        note:'The posterior $0.3529$ is above the prior $0.2$, because $B_3$ has the highest rate of resistors out of tolerance.'}]}
+  ]}
+]},
+
+{ id:'m1-ex-channel', module:'M1', nav:'Worked example · a binary channel (1/2)', title:'Worked example: a binary channel (1/2)',
+  objective:'Find the output probabilities of a binary channel by total probability.',
+  keywords:'worked example binary channel crossover probability total probability received bit output',
   src:'LN p.8', slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 1 · Worked example'},
-  {t:'title', text:'Worked example: a binary channel'},
+  {t:'title', text:'Worked example: a binary channel (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:figChannel,
       caption:'The bit $X$ is sent and $Y$ is received. Straight arrows keep the bit. Crossed arrows flip it.'}
@@ -866,18 +1014,42 @@ codeScene('m1-code-cond', 'Conditional probability', 'Module 1 · Conditional pr
       ask:{key:'m1-ex-channel', q:'Predict $P(Y=0)$ first.', choices:['$0.54$','$0.62$','$0.60$'], answer:1,
         why:'A $0$ arrives two ways: sent and kept, $0.9(0.6)=0.54$, or sent as $1$ and flipped, $0.2(0.4)=0.08$.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · total probability', tex:'P(Y=0)=0.9(0.6)+0.2(0.4)=0.62,\\quad P(Y=1)=0.38'}]},
+      {t:'eq', label:'Step 1 · Total probability over the sent bit', tex:'\\begin{aligned}P(Y=0)&=P(Y=0\\mid X=0)\\,P(X=0)+P(Y=0\\mid X=1)\\,P(X=1)\\\\&=0.9(0.6)+0.2(0.4)\\\\&=0.54+0.08=0.62\\end{aligned}',
+        note:'$\\{X=0\\}$ and $\\{X=1\\}$ form a partition. $P(Y=0\\mid X=0)=1-0.1=0.9$, and $P(X=1)=1-0.6=0.4$.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$P(X=0\\mid Y=0)=0.54/0.62\\approx0.8710$ and $P(X=1\\mid Y=1)=0.8(0.4)/0.38\\approx0.8421$. A received $1$ is less trustworthy than a received $0$, because $1$s are sent less often.'}]}
+      {t:'eq', label:'Step 2 · The complement', tex:'P(Y=1)=1-P(Y=0)=1-0.62=0.38',
+        note:'The received bit is $0$ or $1$, so the two probabilities add to $1$.'}]}
   ]}
 ]},
 
-{ id:'m1-ex-radar', module:'M1', nav:'Worked example · radar detection', title:'Worked example: radar detection',
-  objective:'Find the posterior of a target after an alarm, and the probability of a wrong alarm decision.',
-  keywords:'worked example radar alarm aircraft present false alarm miss bayes total probability error',
+{ id:'m1-ex-channel-b', module:'M1', nav:'Worked example · a binary channel (2/2)', title:'Worked example: a binary channel (2/2)',
+  objective:'Find the input posteriors of a binary channel by Bayes’ rule, and check them.',
+  keywords:'worked example binary channel bayes posterior received bit decision check',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 1 · Worked example'},
+  {t:'title', text:'Worked example: a binary channel (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figChannel,
+      caption:'The same channel. Now $Y$ is known, and the question is which bit $X$ was sent.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · Bayes’ rule after $Y=0$', tex:'\\begin{aligned}P(X=0\\mid Y=0)&=\\frac{P(Y=0\\mid X=0)\\,P(X=0)}{P(Y=0)}\\\\&=\\frac{0.54}{0.62}=\\frac{27}{31}\\approx0.8710\\end{aligned}',
+      note:'The numerator is the first term of Step 1. The denominator is $P(Y=0)=0.62$ from Step 1.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · Bayes’ rule after $Y=1$', tex:'\\begin{aligned}P(X=1\\mid Y=1)&=\\frac{P(Y=1\\mid X=1)\\,P(X=1)}{P(Y=1)}\\\\&=\\frac{0.8(0.4)}{0.38}=\\frac{16}{19}\\approx0.8421\\end{aligned}',
+        note:'$P(Y=1\\mid X=1)=1-0.2=0.8$. A received $1$ is less certain than a received $0$, because $1$s are sent less often.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'The other posterior after $Y=0$ is $P(X=1\\mid Y=0)=0.08/0.62=4/31$. The two posteriors add to $27/31+4/31=1$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Dividing by $P(X=0)=0.6$, not by $P(Y=0)=0.62$. Given $Y=0$, the new sample space is $\\{Y=0\\}$.'}]}
+  ]}
+]},
+
+{ id:'m1-ex-radar', module:'M1', nav:'Worked example · radar detection (1/2)', title:'Worked example: radar detection (1/2)',
+  objective:'Find the probability of an alarm and the posterior of a target after an alarm.',
+  keywords:'worked example radar alarm aircraft present bayes total probability posterior',
   src:'LN p.9', slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 1 · Worked example'},
-  {t:'title', text:'Worked example: radar detection'},
+  {t:'title', text:'Worked example: radar detection (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:figRadar,
       caption:'First branch: an aircraft is present ($A$) or not. Second branch: an alarm ($B$) or none. The red paths are the two errors, a miss and a false alarm.'}
@@ -886,16 +1058,40 @@ codeScene('m1-code-cond', 'Conditional probability', 'Module 1 · Conditional pr
       ask:{key:'m1-ex-radar', q:'An alarm sounds. Is an aircraft more likely present than not?', choices:['yes, about $0.95$','yes, a little over one half','no'], answer:1,
         why:'$P(A\\mid B)\\approx0.5689$: false alarms from the many empty skies almost match the true alarms.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · posterior', tex:'P(B)=0.038+0.0288=0.0668,\\quad P(A\\mid B)=\\frac{0.038}{0.0668}\\approx0.5689'}]},
+      {t:'eq', label:'Step 1 · Total probability of an alarm', tex:'\\begin{aligned}P(B)&=P(B\\mid A)\\,P(A)+P(B\\mid A^{c})\\,P(A^{c})\\\\&=0.95(0.04)+0.03(0.96)\\\\&=0.038+0.0288=0.0668\\end{aligned}',
+        note:'$A$ and $A^{c}$ form a partition, and $P(A^{c})=1-0.04=0.96$.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'An error is a miss or a false alarm: $P(A\\cap B^{c})+P(A^{c}\\cap B)=0.002+0.0288=0.0308$. Most errors are false alarms.'}]}
+      {t:'eq', label:'Step 2 · Bayes’ rule', tex:'\\begin{aligned}P(A\\mid B)&=\\frac{P(B\\mid A)\\,P(A)}{P(B)}\\\\&=\\frac{0.038}{0.0668}=\\frac{95}{167}\\approx0.5689\\end{aligned}',
+        note:'The numerator is the first term of Step 1. An alarm makes an aircraft only a little more likely than not.'}]}
+  ]}
+]},
+
+{ id:'m1-ex-radar-b', module:'M1', nav:'Worked example · radar detection (2/2)', title:'Worked example: radar detection (2/2)',
+  objective:'Find the probability of a miss, of a false alarm, and of an error, and check the total.',
+  keywords:'worked example radar miss false alarm error probability check',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 1 · Worked example'},
+  {t:'title', text:'Worked example: radar detection (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figRadar,
+      caption:'The same tree. The two red paths are the errors: an aircraft with no alarm, and an alarm with no aircraft.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · The two error paths', tex:'\\begin{aligned}P(A\\cap B^{c})&=P(B^{c}\\mid A)\\,P(A)=0.05(0.04)=0.002\\\\P(A^{c}\\cap B)&=P(B\\mid A^{c})\\,P(A^{c})=0.03(0.96)=0.0288\\end{aligned}',
+      note:'Each path probability is the product of its branches. $P(B^{c}\\mid A)=1-0.95=0.05$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · The probability of an error', tex:'P(\\text{error})=P(A\\cap B^{c})+P(A^{c}\\cap B)=0.002+0.0288=0.0308',
+        note:'A miss and a false alarm are disjoint, so axiom 3 adds them. Most errors are false alarms.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'The correct paths give $0.038+0.97(0.96)=0.038+0.9312=0.9692$. With the errors, $0.9692+0.0308=1$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Reading $P(B\\mid A)=0.95$ as $P(A\\mid B)$. After an alarm, an aircraft is present with probability $0.5689$ only.'}]}
   ]}
 ]},
 
 { id:'m1-baserate', module:'M1', nav:'Rare events and the base rate', title:'Rare events and the base rate',
   objective:'Show why an accurate test for a rare condition still gives mostly false positives.',
   keywords:'base rate prevalence screening test sensitivity false positive natural frequencies bayes',
-  src:'LN p.10', slide:true, steps:2, blocks:[
+  src:'LN p.10', slide:true, steps:3, blocks:[
   {t:'eyebrow', text:'Module 1 · Partitions, total probability and Bayes\u2019 rule'},
   {t:'title', text:'Rare events and the base rate'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
@@ -905,8 +1101,12 @@ codeScene('m1-code-cond', 'Conditional probability', 'Module 1 · Conditional pr
   ], right:[
     {t:'note', kind:'def', head:'The test', html:'A condition $H$ is present in $1$ person in $1000$. The test is positive for $98\\%$ of those with $H$, and for $2\\%$ of those without it.'},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Posterior', tex:'P(H\\mid +)=\\frac{0.98(0.001)}{0.98(0.001)+0.02(0.999)}\\approx0.04676'}]},
+      {t:'eq', label:'Step 1 · Total probability of a positive test', tex:'\\begin{aligned}P(+)&=0.98(0.001)+0.02(0.999)\\\\&=0.00098+0.01998=0.02096\\end{aligned}',
+        note:'$H$ and $H^{c}$ form a partition, and $P(H^{c})=1-0.001=0.999$.'}]},
     {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 2 · Bayes’ rule', tex:'P(H\\mid +)=\\frac{0.98(0.001)}{P(+)}=\\frac{0.00098}{0.02096}\\approx0.04676',
+        note:'The numerator is the true positives, the first term of Step 1.'}]},
+    {t:'reveal', at:3, items:[
       {t:'note', kind:'err', head:'Common error', html:'Reading $P(+\\mid H)=0.98$ as $P(H\\mid +)$. The $2\\%$ false positives come from $999$ in $1000$ people, so they outnumber the true positives about $20$ to $1$.'}]}
   ]}
 ]},
@@ -983,12 +1183,12 @@ codeScene('m1-code-bayes', 'Bayes\u2019 rule', 'Module 1 · Partitions, total pr
   ]}
 ]},
 
-{ id:'m1-ex-dice', module:'M1', nav:'Worked example · two dice', title:'Worked example: independence on two dice',
-  objective:'Test two pairs of events on two dice for independence with the product rule.',
-  keywords:'worked example two dice independence sum first die product rule dependent independent',
+{ id:'m1-ex-dice', module:'M1', nav:'Worked example · two dice (1/2)', title:'Worked example: independence on two dice (1/2)',
+  objective:'Test a pair of events on two dice for independence with the product rule.',
+  keywords:'worked example two dice independence sum first die product rule dependent',
   src:'LN p.11–12', slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 1 · Worked example'},
-  {t:'title', text:'Worked example: independence on two dice'},
+  {t:'title', text:'Worked example: independence on two dice (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:figDiceIndep,
       caption:'$A$: sum $8$ (teal). $B$: sum $7$ (violet). $C$: first die $2$ (amber ring). $C$ meets each of $A$ and $B$ in exactly one cell.'}
@@ -997,16 +1197,40 @@ codeScene('m1-code-bayes', 'Bayes\u2019 rule', 'Module 1 · Partitions, total pr
       ask:{key:'m1-ex-dice', q:'Predict: which pair is independent?', choices:['$A$ and $C$','$B$ and $C$','neither'], answer:1,
         why:'Every first die leaves exactly one way to make $7$, so the first die says nothing about a sum of $7$.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · $A$ and $C$', tex:'P(A\\cap C)=\\tfrac1{36}\\ne P(A)P(C)=\\tfrac5{36}\\cdot\\tfrac16=\\tfrac5{216}'}]},
+      {t:'eq', label:'Step 1 · Count $A$, $C$ and $A\\cap C$', tex:'\\begin{aligned}A&=\\{(2,6),(3,5),(4,4),(5,3),(6,2)\\}, & P(A)&=\\tfrac5{36}\\\\C&=\\{(2,1),\\dots,(2,6)\\}, & P(C)&=\\tfrac6{36}=\\tfrac16\\\\A\\cap C&=\\{(2,6)\\}, & P(A\\cap C)&=\\tfrac1{36}\\end{aligned}',
+        note:'The $36$ ordered pairs are equally likely, so each probability is a count divided by $36$.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$A$ and $C$ are dependent: a first die of $1$ would rule out a sum of $8$. $P(B\\cap C)=\\tfrac1{36}=\\tfrac16\\cdot\\tfrac16=P(B)P(C)$, so $B$ and $C$ are independent.'}]}
+      {t:'eq', label:'Step 2 · Test the product rule', tex:'P(A)\\,P(C)=\\tfrac5{36}\\cdot\\tfrac16=\\tfrac5{216}\\ne\\tfrac6{216}=\\tfrac1{36}=P(A\\cap C)',
+        note:'The product rule fails, so $A$ and $C$ are dependent. A first die of $1$ would rule out a sum of $8$.'}]}
+  ]}
+]},
+
+{ id:'m1-ex-dice-b', module:'M1', nav:'Worked example · two dice (2/2)', title:'Worked example: independence on two dice (2/2)',
+  objective:'Test a second pair of events on two dice for independence, and check by conditioning.',
+  keywords:'worked example two dice independence sum seven first die product rule independent check',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 1 · Worked example'},
+  {t:'title', text:'Worked example: independence on two dice (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figDiceIndep,
+      caption:'The violet diagonal is $B$, a sum of $7$. It meets every column once, so it meets the amber column $C$ in one cell.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · Count $B$ and $B\\cap C$', tex:'\\begin{aligned}B&=\\{(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)\\}, & P(B)&=\\tfrac6{36}=\\tfrac16\\\\B\\cap C&=\\{(2,5)\\}, & P(B\\cap C)&=\\tfrac1{36}\\end{aligned}',
+      note:'Every first die leaves exactly one second die that makes $7$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · Test the product rule', tex:'P(B)\\,P(C)=\\tfrac16\\cdot\\tfrac16=\\tfrac1{36}=P(B\\cap C)',
+        note:'The product rule holds, so $B$ and $C$ are independent.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'Condition on $C$: $P(B\\mid C)=\\tfrac{1/36}{1/6}=\\tfrac16=P(B)$, but $P(A\\mid C)=\\tfrac{1/36}{1/6}=\\tfrac16\\ne\\tfrac5{36}=P(A)$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Calling $A$ and $C$ independent because the two dice are independent. An event about the sum can still depend on the first die.'}]}
   ]}
 ]},
 
 { id:'m1-indep-comp', module:'M1', nav:'Independence and complements', title:'Independence and complements',
   objective:'Show that independence of A and B carries over to their complements.',
   keywords:'independence complements a and b complement neither at least one product',
-  slide:true, steps:2, blocks:[
+  slide:true, steps:3, blocks:[
   {t:'eyebrow', text:'Module 1 · Independence'},
   {t:'title', text:'Independence and complements'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
@@ -1014,10 +1238,15 @@ codeScene('m1-code-bayes', 'Bayes\u2019 rule', 'Module 1 · Partitions, total pr
         colTex:['A','A^{c}'], cols:['in','ink'], rowTex:[['B',0.2,'mid'],['B^{c}',0.7,'out']], top:'P(A)=0.3,\\ P(B)=0.4'}),
       caption:'Each of the four cells has the product of its column width and its row height. The green cell is "neither", with area $0.7\\times0.6=0.42$.'}
   ], right:[
-    {t:'eq', label:'Derivation', tex:'P(A\\cap B^{c})=P(A)-P(A)P(B)=P(A)\\,P(B^{c})'},
+    {t:'eq', label:'Step 1 · $A$ and $B^{c}$', tex:'\\begin{aligned}P(A\\cap B^{c})&=P(A)-P(A\\cap B)\\\\&=P(A)-P(A)\\,P(B)\\\\&=P(A)\\big(1-P(B)\\big)=P(A)\\,P(B^{c})\\end{aligned}',
+      note:'Split $A$ into $A\\cap B$ and $A\\cap B^{c}$, then use independence.'},
     {t:'reveal', at:1, items:[
-      {t:'note', kind:'ok', head:'Result', html:'If $A$ and $B$ are independent, so are $A$ and $B^{c}$, $A^{c}$ and $B$, and $A^{c}$ and $B^{c}$. Then $P(\\text{at least one})=1-P(A^{c})P(B^{c})$.'}]},
+      {t:'eq', label:'Step 2 · $A^{c}$ and $B$, then $A^{c}$ and $B^{c}$', tex:'\\begin{aligned}P(A^{c}\\cap B)&=P(A^{c})\\,P(B)\\\\P(A^{c}\\cap B^{c})&=P(A^{c})\\,P(B^{c})\\end{aligned}',
+        note:'Line 1 is Step 1 with $A$ and $B$ swapped. Line 2 is Step 1 for the pair $B$, $A^{c}$.'}]},
     {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · At least one of the two', tex:'P(A\\cup B)=1-P(A^{c}\\cap B^{c})=1-P(A^{c})\\,P(B^{c})',
+        note:'The complement rule with De Morgan, then Step 2.'}]},
+    {t:'reveal', at:3, items:[
       {t:'note', kind:'def', head:'Given', html:'Two links fail independently, with probabilities $0.3$ and $0.4$.<div class="nsep"></div>What is the probability that at least one fails?',
         ask:{key:'m1-indep-comp', choices:['$0.12$','$0.58$','$0.70$'], answer:1,
           why:'Neither fails with probability $0.7\\times0.6=0.42$, so at least one fails with $1-0.42=0.58$.'}}]}
@@ -1027,7 +1256,7 @@ codeScene('m1-code-bayes', 'Bayes\u2019 rule', 'Module 1 · Partitions, total pr
 { id:'m1-mutual', module:'M1', nav:'Independence of several events', title:'Independence of several events',
   objective:'Define mutual independence and show that pairwise independence is not enough.',
   keywords:'mutual independence several events pairwise independent counterexample two coins',
-  src:'LN p.11', slide:true, steps:2, blocks:[
+  src:'LN p.11', slide:true, steps:3, blocks:[
   {t:'eyebrow', text:'Module 1 · Independence'},
   {t:'title', text:'Independence of several events'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
@@ -1036,8 +1265,12 @@ codeScene('m1-code-bayes', 'Bayes\u2019 rule', 'Module 1 · Partitions, total pr
   ], right:[
     {t:'note', kind:'def', head:'Mutual independence', html:'$A_1,\\dots,A_n$ are <b>mutually independent</b> when the product rule holds for every subcollection: every pair, every triple, and so on.'},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Pairwise, not mutual', tex:'P(A\\cap B)=\\tfrac14=P(A)P(B),\\quad P(A\\cap B\\cap C)=\\tfrac14\\ne\\tfrac18'}]},
+      {t:'eq', label:'Step 1 · Every pair passes', tex:'\\begin{aligned}P(A)&=P(B)=P(C)=\\tfrac24=\\tfrac12\\\\P(A\\cap B)&=P(A\\cap C)=P(B\\cap C)=P(\\{\\text{HH}\\})=\\tfrac14=\\tfrac12\\cdot\\tfrac12\\end{aligned}',
+        note:'Each event holds two of the four equally likely outcomes, and any two of them share only HH.'}]},
     {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 2 · The triple fails', tex:'P(A\\cap B\\cap C)=P(\\{\\text{HH}\\})=\\tfrac14\\ne\\tfrac18=P(A)\\,P(B)\\,P(C)',
+        note:'The product rule fails for the triple, so the three events are not mutually independent.'}]},
+    {t:'reveal', at:3, items:[
       {t:'note', kind:'def', head:'Given', html:'In the two-coin example, $A$ and $B$ have occurred.<div class="nsep"></div>What is $P(C\\mid A\\cap B)$?',
         ask:{key:'m1-mutual', choices:['$1/2$','$1/4$','$1$'], answer:2,
           why:'$A\\cap B=\\{\\text{HH}\\}$, and the faces agree, so $C$ is certain. Each pair is independent, but $A$ and $B$ together decide $C$.'}}]}
