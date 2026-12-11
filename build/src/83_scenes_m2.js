@@ -346,12 +346,12 @@ const SC = [
   ]}
 ]},
 
-{ id:'m2-ex-lights', module:'M2', nav:'Worked example: two traffic lights', title:'Worked example: two traffic lights',
-  objective:'Find unconditional and conditional probabilities from the leaves of a two-stage tree.',
-  keywords:'worked example traffic lights tree complement wait conditional probability leaves',
+{ id:'m2-ex-lights', module:'M2', nav:'Worked example: two traffic lights (1/2)', title:'Worked example: two traffic lights (1/2)',
+  objective:'Label a two-stage tree and find the probabilities of its leaves.',
+  keywords:'worked example traffic lights tree branch probabilities leaves product',
   slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 2 · Worked example'},
-  {t:'title', text:'Worked example: two traffic lights'},
+  {t:'title', text:'Worked example: two traffic lights (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:figLights,
       frames:{labels:['the tree','$G_2$','$W$','$G_1\\mid R_2$']},
@@ -361,9 +361,34 @@ const SC = [
       ask:{key:'m2-ex-lights', q:'Predict $P(G_2)$ first.', choices:['$0.56$','$0.6$','$0.48$'], answer:0,
         why:'$0.48+0.08=0.56$: green then green, and red then green, both end with a green second light.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · the leaves', tex:'\\begin{aligned}P(G_1G_2)&=0.48, & P(G_1R_2)&=0.12\\\\P(R_1G_2)&=0.08, & P(R_1R_2)&=0.32\\end{aligned}'}]},
+      {t:'eq', label:'Step 1 · The branch probabilities', tex:'\\begin{aligned}P(G_1)&=0.6, & P(R_1)&=1-0.6=0.4\\\\P(R_2\\mid G_1)&=1-0.8=0.2, & P(G_2\\mid R_1)&=1-0.8=0.2\\end{aligned}',
+        note:'The branches leaving one node add to $1$, so each missing branch is $1$ minus the given one.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$P(W)=1-P(G_1G_2)=0.52$. $P(R_2)=0.12+0.32=0.44$, so $P(G_1\\mid R_2)=0.12/0.44=3/11\\approx0.2727$. Check: the four leaves add to $1$.'}]}
+      {t:'eq', label:'Step 2 · Multiply along each path', tex:'\\begin{aligned}P(G_1G_2)&=0.6(0.8)=0.48, & P(G_1R_2)&=0.6(0.2)=0.12\\\\P(R_1G_2)&=0.4(0.2)=0.08, & P(R_1R_2)&=0.4(0.8)=0.32\\end{aligned}',
+        note:'A leaf is a first-stage branch times the conditional branch after it.'}]}
+  ]}
+]},
+
+{ id:'m2-ex-lights-b', module:'M2', nav:'Worked example: two traffic lights (2/2)', title:'Worked example: two traffic lights (2/2)',
+  objective:'Find unconditional and conditional probabilities by adding leaves of a tree.',
+  keywords:'worked example traffic lights tree complement wait conditional probability leaves check',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 2 · Worked example'},
+  {t:'title', text:'Worked example: two traffic lights (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figLights,
+      frames:{labels:['the tree','$G_2$','$W$','$G_1\\mid R_2$']},
+      caption:'Step through the frames. Each one marks the leaves of the event asked about.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · Add the leaves of each event', tex:'\\begin{aligned}P(G_2)&=P(G_1G_2)+P(R_1G_2)=0.48+0.08=0.56\\\\P(W)&=1-P(G_1G_2)=1-0.48=0.52\\end{aligned}',
+      note:'$W$, waiting at one light or more, is every path except green then green.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · Condition on $R_2$', tex:'\\begin{aligned}P(R_2)&=0.12+0.32=0.44\\\\P(G_1\\mid R_2)&=\\frac{P(G_1R_2)}{P(R_2)}=\\frac{0.12}{0.44}=\\frac{3}{11}\\approx0.2727\\end{aligned}',
+        note:'The denominator adds the leaves that end in $R_2$. The numerator keeps the one of them that starts with $G_1$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'The four leaves add to $0.48+0.12+0.08+0.32=1$, and $P(G_2)+P(R_2)=0.56+0.44=1$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Reading $P(G_1\\mid R_2)$ off the tree as $P(R_2\\mid G_1)=0.2$. The tree gives the second light given the first, not the reverse.'}]}
   ]}
 ]},
 
@@ -377,7 +402,7 @@ const SC = [
     {t:'fig', frame:true, grow:true, svg:()=>figMachines('fail'),
       caption:'A part fails. The amber and green leaves make up $F$. The green leaf is the part of $F$ that came from $M_3$.'}
   ], right:[
-    {t:'eq', label:'Posterior from the leaves · $P(F)>0$', tex:'P(M_3\\mid F)=\\frac{P(M_3\\cap F)}{P(F)}=\\frac{0.04}{0.025+0.03+0.04}'},
+    {t:'eq', label:'Posterior from the leaves · $P(F)>0$', tex:'\\begin{aligned}P(M_3\\mid F)&=\\frac{P(M_3\\cap F)}{P(F)}=\\frac{0.04}{0.025+0.03+0.04}\\\\&=\\frac{0.04}{0.095}=\\frac{8}{19}\\approx0.4211\\end{aligned}'},
     {t:'note', kind:'def', head:'Bayes’ rule on a tree', html:'The denominator adds the leaves in the observed event. The numerator adds those leaves that also lie in the event asked about. This is Bayes’ rule from Module 1, read off the tree.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'warn', head:'Undefined case', html:'If the leaves of the observed event add to $0$, the conditional probability is not defined.'}]},
@@ -388,12 +413,12 @@ const SC = [
   ]}
 ]},
 
-{ id:'m2-ex-retry', module:'M2', nav:'Worked example: attempts until success', title:'Worked example: attempts until success',
+{ id:'m2-ex-retry', module:'M2', nav:'Worked example: attempts until success (1/2)', title:'Worked example: attempts until success (1/2)',
   objective:'Draw a tree that stops at the first success and find the probability of each outcome.',
-  keywords:'worked example retransmission attempts first success tree stops early complement packet',
+  keywords:'worked example retransmission attempts first success tree stops early packet leaves',
   slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 2 · Worked example'},
-  {t:'title', text:'Worked example: attempts until success'},
+  {t:'title', text:'Worked example: attempts until success (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:()=>figRetry(false, true),
       caption:'The tree stops on a path as soon as a sending arrives (S). Arrival leaves are green, and the leaf with three failures (F) is red.'}
@@ -402,9 +427,33 @@ const SC = [
       ask:{key:'m2-ex-retry', q:'Predict $P(\\text{arrives})$ first.', choices:['$0.7$','$0.973$','$0.91$'], answer:1,
         why:'The packet is lost only if all three sendings fail: $1-0.3^{3}=0.973$.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · the leaves', tex:'0.7,\\quad 0.3(0.7)=0.21,\\quad 0.3^{2}(0.7)=0.063,\\quad 0.3^{3}=0.027'}]},
+      {t:'eq', label:'Step 1 · The four leaves', tex:'\\begin{aligned}P(S_1)&=0.7\\\\P(F_1S_2)&=0.3(0.7)=0.21\\\\P(F_1F_2S_3)&=0.3^{2}(0.7)=0.09(0.7)=0.063\\\\P(F_1F_2F_3)&=0.3^{3}=0.027\\end{aligned}',
+        note:'A sending fails with probability $1-0.7=0.3$. The sendings are independent, so each path is a product.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$P(\\text{arrives})=0.7+0.21+0.063=0.973$. A third sending is used when the first two fail: $0.3^{2}=0.09$. Check: $0.973+0.027=1$.'}]}
+      {t:'eq', label:'Step 2 · The packet arrives', tex:'\\begin{aligned}P(\\text{arrives})&=P(S_1)+P(F_1S_2)+P(F_1F_2S_3)\\\\&=0.7+0.21+0.063=0.973\\end{aligned}',
+        note:'The three arrival leaves are disjoint paths, so their probabilities add.'}]}
+  ]}
+]},
+
+{ id:'m2-ex-retry-b', module:'M2', nav:'Worked example: attempts until success (2/2)', title:'Worked example: attempts until success (2/2)',
+  objective:'Find the probability that a third sending is used, and check the tree by its complement.',
+  keywords:'worked example retransmission third sending complement check packet lost',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 2 · Worked example'},
+  {t:'title', text:'Worked example: attempts until success (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:()=>figRetry(false, true),
+      caption:'The same tree. A third sending is used on both paths that start with two failures.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · A third sending is used', tex:'\\begin{aligned}P(F_1F_2)&=P(F_1F_2S_3)+P(F_1F_2F_3)\\\\&=0.063+0.027=0.09=0.3^{2}\\end{aligned}',
+      note:'The third sending happens exactly when the first two fail, whatever the third one does.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · The arrival by its complement', tex:'P(\\text{arrives})=1-P(F_1F_2F_3)=1-0.027=0.973',
+        note:'The packet is lost only on the path with three failures.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'The four leaves add to $0.7+0.21+0.063+0.027=1$, and Step 4 agrees with Step 2.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Writing $P(\\text{arrives})=0.7^{3}=0.343$. The packet needs one arrival, not three.'}]}
   ]}
 ]},
 
@@ -476,6 +525,30 @@ codeScene('m2-code-tree', 'Tree diagrams', E21,
   ]}
 ]},
 
+{ id:'m2-perm-b', module:'M2', nav:'Permutations (derivation)', title:'Permutations (derivation)',
+  objective:'Derive the number of k-permutations from the fundamental principle of counting.',
+  keywords:'derivation permutation k-permutation fundamental principle factorial runners without replacement',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:E22},
+  {t:'title', text:'Permutations (derivation)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:()=>figSlots([['first, second and third place', [8,7,6], '336']]),
+      caption:'Each slot holds the number of objects still free when it is filled. One object leaves the pool with every slot.'}
+  ], right:[
+    {t:'eq', label:'Step 1 · Count the choices slot by slot', tex:'n,\\quad n-1,\\quad n-2,\\quad\\dots,\\quad n-(k-1)',
+      note:'The first slot has $n$ choices. Each later slot has one fewer, because a chosen object cannot be chosen again.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · Apply the fundamental principle', tex:'(n)_k=n(n-1)(n-2)\\cdots(n-k+1)',
+        note:'Each slot has the same number of choices whatever was chosen before, so the counts multiply.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · Write it with factorials', tex:'(n)_k=\\frac{n(n-1)\\cdots(n-k+1)\\,(n-k)!}{(n-k)!}=\\frac{n!}{(n-k)!}',
+        note:'Multiply and divide by $(n-k)!$. The top is then $n!$. With $k=n$ this gives $n!/0!=n!$, since $0!=1$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'eq', label:'Step 4 · The runners', tex:'(8)_3=8\\cdot7\\cdot6=336=\\frac{8!}{5!}',
+        note:'Three places from $8$ runners: $k=3$ slots, so the product stops at $n-k+1=6$.'}]}
+  ]}
+]},
+
 { id:'m2-comb', module:'M2', nav:'Combinations', title:'Combinations',
   objective:'Count unordered samples drawn without replacement, and relate them to permutations.',
   keywords:'combination n choose k binomial coefficient unordered subset symmetry permutation',
@@ -487,13 +560,37 @@ codeScene('m2-code-tree', 'Tree diagrams', E21,
       caption:'Choosing $2$ of $A,B,C,D$. Each of the six sets appears in $2!$ orders, which gives the $12$ ordered samples.'}
   ], right:[
     {t:'eq', label:'$n$ choose $k$', tex:'\\binom nk=\\frac{(n)_k}{k!}=\\frac{n!}{k!\\,(n-k)!}'},
-    {t:'note', kind:'def', head:'Derivation', html:'An ordered sample is a set of $k$ objects followed by an order of those $k$. So $(n)_k=\\binom nk\\,k!$.'},
+    {t:'note', kind:'def', head:'Order does not count', html:'A <b>combination</b> is a set of $k$ objects. The samples $\\{A,B\\}$ and $\\{B,A\\}$ are the same combination.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'def', head:'Symmetry and range', html:'Choosing $k$ objects to keep is choosing $n-k$ to leave out, so $\\binom nk=\\binom n{n-k}$. For $k<0$ or $k>n$, $\\binom nk=0$.'}]},
     {t:'reveal', at:2, items:[
       {t:'note', kind:'def', head:'Given', html:'A test bench holds $3$ of $9$ boards, and the order does not count.<div class="nsep"></div>How many sets of boards are possible?',
         ask:{key:'m2-comb', choices:['$27$','$84$','$504$'], answer:1,
           why:'$\\binom93=504/3!=84$. The number $504=(9)_3$ counts ordered samples.'}}]}
+  ]}
+]},
+
+{ id:'m2-comb-b', module:'M2', nav:'Combinations (derivation)', title:'Combinations (derivation)',
+  objective:'Derive the number of combinations by counting ordered samples in two ways.',
+  keywords:'derivation combination n choose k ordered samples two ways k factorial symmetry boards',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:E22},
+  {t:'title', text:'Combinations (derivation)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figCombPerm,
+      caption:'The $12$ ordered samples of $2$ from $A,B,C,D$, grouped by set. Each of the $6$ sets appears $2!=2$ times.'}
+  ], right:[
+    {t:'eq', label:'Step 1 · Count ordered samples in two stages', tex:'(n)_k=\\binom nk\\cdot k!',
+      note:'An ordered sample is a set of $k$ objects, then an order of those $k$. The set has $\\binom nk$ choices and the order has $k!$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · Solve for the combinations', tex:'\\binom nk=\\frac{(n)_k}{k!}=\\frac{n!}{k!\\,(n-k)!}',
+        note:'Divide both sides by $k!$, then use $(n)_k=n!/(n-k)!$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · Symmetry', tex:'\\binom n{n-k}=\\frac{n!}{(n-k)!\\,\\big(n-(n-k)\\big)!}=\\frac{n!}{(n-k)!\\,k!}=\\binom nk',
+        note:'Put $n-k$ in place of $k$ in Step 2. The two factorials below swap places.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'eq', label:'Step 4 · The boards', tex:'\\binom93=\\frac{(9)_3}{3!}=\\frac{9\\cdot8\\cdot7}{3\\cdot2\\cdot1}=\\frac{504}{6}=84',
+        note:'Each set of $3$ boards appears in $3!=6$ orders among the $504$ ordered samples.'}]}
   ]}
 ]},
 
@@ -532,11 +629,35 @@ codeScene('m2-code-tree', 'Tree diagrams', E21,
     {t:'eq', label:'Multinomial coefficient · $n_0+\\dots+n_{m-1}=n$', tex:'\\binom{n}{n_0,\\dots,n_{m-1}}=\\frac{n!}{n_0!\\,n_1!\\cdots n_{m-1}!}'},
     {t:'note', kind:'def', head:'Binary words', html:'A length-$n$ word with $n_1$ ones is a choice of $n_1$ positions. So there are $\\binom n{n_1}$ such words.'},
     {t:'reveal', at:1, items:[
-      {t:'note', kind:'def', head:'More symbols', html:'With $m$ symbols, choose the $n_0$ places of the first symbol, then $n_1$ of the remaining places for the second, and so on. The product of these binomial coefficients cancels to the multinomial coefficient.'}]},
+      {t:'note', kind:'def', head:'More symbols', html:'With $m$ symbols, choose the places of one symbol at a time. Each choice is a binomial coefficient.'}]},
     {t:'reveal', at:2, items:[
       {t:'note', kind:'def', head:'Given', html:'A sequence of length $6$ holds three $a$, two $b$ and one $c$.<div class="nsep"></div>How many such sequences are there?',
         ask:{key:'m2-multinom', choices:['$60$','$120$','$720$'], answer:0,
           why:'$6!/(3!\\,2!\\,1!)=720/12=60$.'}}]}
+  ]}
+]},
+
+{ id:'m2-multinom-b', module:'M2', nav:'Words with fixed counts (derivation)', title:'Words with fixed counts (derivation)',
+  objective:'Derive the multinomial coefficient by placing one symbol at a time.',
+  keywords:'derivation multinomial coefficient binomial coefficients product cancel places symbols',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:E22},
+  {t:'title', text:'Words with fixed counts (derivation)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:()=>figWords5(2),
+      caption:'Two symbols, $n=5$: placing the two $1$s fixes the word, since the $0$s fill the rest. With more symbols the same step repeats.'}
+  ], right:[
+    {t:'eq', label:'Step 1 · Place one symbol at a time', tex:'\\binom{n}{n_0}\\binom{n-n_0}{n_1}\\binom{n-n_0-n_1}{n_2}\\cdots',
+      note:'Choose $n_0$ of the $n$ places for the first symbol. Then choose $n_1$ of the $n-n_0$ places left, and so on.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · Write each factor with factorials', tex:'\\begin{aligned}&\\frac{n!}{n_0!\\,(n-n_0)!}\\cdot\\frac{(n-n_0)!}{n_1!\\,(n-n_0-n_1)!}\\\\&\\quad\\cdot\\frac{(n-n_0-n_1)!}{n_2!\\,(n-n_0-n_1-n_2)!}\\cdots\\end{aligned}',
+        note:'Use $\\binom ab=a!/\\big(b!\\,(a-b)!\\big)$ for every factor.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · Cancel', tex:'\\binom{n}{n_0,\\dots,n_{m-1}}=\\frac{n!}{n_0!\\,n_1!\\cdots n_{m-1}!}',
+        note:'Each bottom factor $(n-n_0-\\cdots)!$ cancels the top of the next factor. The last one is $0!=1$, because the counts add to $n$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'eq', label:'Step 4 · Three $a$, two $b$, one $c$', tex:'\\binom63\\binom32\\binom11=20\\cdot3\\cdot1=60=\\frac{6!}{3!\\,2!\\,1!}',
+        note:'$3$ places of $6$ for the $a$s, then $2$ of the $3$ left for the $b$s. The $c$ takes the last place.'}]}
   ]}
 ]},
 
@@ -561,12 +682,12 @@ codeScene('m2-code-tree', 'Tree diagrams', E21,
   ]}
 ]},
 
-{ id:'m2-ex-pin', module:'M2', nav:'Worked example: a lock code', title:'Worked example: a lock code',
-  objective:'Find probabilities for a random code by counting with and without repetition.',
-  keywords:'worked example pin code lock digits repetition distinct at least one arrangement',
+{ id:'m2-ex-pin', module:'M2', nav:'Worked example: a lock code (1/2)', title:'Worked example: a lock code (1/2)',
+  objective:'Count the codes with and without repetition, and find the probability that all digits differ.',
+  keywords:'worked example pin code lock digits repetition distinct permutation',
   slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 2 · Worked example'},
-  {t:'title', text:'Worked example: a lock code'},
+  {t:'title', text:'Worked example: a lock code (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:()=>figSlots([['every code', [8,8,8,8], '4096', 'in'], ['four different digits', [8,7,6,5], '1680', 'out']]),
       caption:'All codes against the codes with four different digits. Each slot holds the number of choices for that symbol.'}
@@ -575,18 +696,42 @@ codeScene('m2-code-tree', 'Tree diagrams', E21,
       ask:{key:'m2-ex-pin', q:'Predict $P(\\text{all differ})$ first.', choices:['$105/256$','$1/2$','$1/24$'], answer:0,
         why:'$(8)_4/8^{4}=1680/4096=105/256\\approx0.4102$.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · the counts', tex:'|S|=8^{4}=4096,\\quad (8)_4=1680,\\quad 7^{4}=2401\\ \\text{codes with no } 8'}]},
+      {t:'eq', label:'Step 1 · All codes', tex:'|S|=8\\cdot8\\cdot8\\cdot8=8^{4}=4096',
+        note:'Each of the $4$ symbols has $8$ choices, and digits may repeat. Every code is equally likely.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$P(\\text{at least one }8)=1-2401/4096=1695/4096\\approx0.4138$. Two $5$s and two $3$s fill the four slots in $\\binom42=6$ ways, so one try succeeds with probability $1/6$.'}]}
+      {t:'eq', label:'Step 2 · Four different digits', tex:'\\begin{aligned}(8)_4&=8\\cdot7\\cdot6\\cdot5=1680\\\\P(\\text{all differ})&=\\frac{1680}{4096}=\\frac{105}{256}\\approx0.4102\\end{aligned}',
+        note:'Each new symbol must avoid the digits already used, so the choices fall by one each time.'}]}
   ]}
 ]},
 
-{ id:'m2-ex-hand', module:'M2', nav:'Worked example: a card hand two ways', title:'Worked example: a card hand two ways',
-  objective:'Find one probability both by counting hands and by multiplying along a tree.',
-  keywords:'worked example cards hand no hearts combinations tree without replacement two ways',
+{ id:'m2-ex-pin-b', module:'M2', nav:'Worked example: a lock code (2/2)', title:'Worked example: a lock code (2/2)',
+  objective:'Find the probability of at least one 8 by the complement, and count the arrangements of a code with repeated digits.',
+  keywords:'worked example pin code at least one complement arrangements repeated digits multinomial',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 2 · Worked example'},
+  {t:'title', text:'Worked example: a lock code (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:()=>figSlots([['every code', [8,8,8,8], '4096', 'in'], ['codes with no digit 8', [7,7,7,7], '2401', 'out']]),
+      caption:'All codes against the codes with no $8$. A code with no $8$ has $7$ choices in every slot.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · At least one $8$, by the complement', tex:'\\begin{aligned}P(\\text{no }8)&=\\frac{7^{4}}{8^{4}}=\\frac{2401}{4096}\\\\P(\\text{at least one }8)&=1-\\frac{2401}{4096}=\\frac{1695}{4096}\\approx0.4138\\end{aligned}',
+      note:'"At least one $8$" is the complement of "no $8$", which is simpler to count.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · The digits $5,5,3,3$ in some order', tex:'\\binom42=\\frac{4!}{2!\\,2!}=6,\\qquad P(\\text{open in one try})=\\frac16',
+        note:'Choose the $2$ places of the $5$s. The $3$s fill the rest. The $6$ codes are equally likely.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'List them: $5533$, $5353$, $5335$, $3553$, $3535$, $3355$. That is $6$ codes.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Counting $4!=24$ orders of $5,5,3,3$. Swapping the two $5$s gives the same code, so divide by $2!\\,2!$.'}]}
+  ]}
+]},
+
+{ id:'m2-ex-hand', module:'M2', nav:'Worked example: a card hand two ways (1/2)', title:'Worked example: a card hand two ways (1/2)',
+  objective:'Find the probability of a hand with no hearts by counting hands.',
+  keywords:'worked example cards hand no hearts combinations counting',
   src:'LN p.6', slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 2 · Worked example'},
-  {t:'title', text:'Worked example: a card hand two ways'},
+  {t:'title', text:'Worked example: a card hand two ways (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:figHand,
       caption:'Each stage is the next card: a heart (H) or not (N). Only the path N, N, N, N has no heart.'}
@@ -595,10 +740,33 @@ codeScene('m2-code-tree', 'Tree diagrams', E21,
       ask:{key:'m2-ex-hand', q:'Which expression is right?', choices:['$(3/4)^{4}$','$\\binom{39}4/\\binom{52}4$','$39/52$'], answer:1,
         why:'The four cards are distinct, so count unordered hands. $(3/4)^{4}$ would hold with replacement.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Way 1 · counting hands', tex:'\\frac{\\binom{39}{4}}{\\binom{52}{4}}=\\frac{82\\,251}{270\\,725}=\\frac{6327}{20\\,825}\\approx0.3038'}]},
+      {t:'eq', label:'Step 1 · Count the hands', tex:'\\begin{aligned}\\binom{52}{4}&=\\frac{52\\cdot51\\cdot50\\cdot49}{4!}=270\\,725\\\\\\binom{39}{4}&=\\frac{39\\cdot38\\cdot37\\cdot36}{4!}=82\\,251\\end{aligned}',
+        note:'A hand is an unordered set of $4$ cards. A hand with no hearts takes all $4$ cards from the $52-13=39$ others.'}]},
     {t:'reveal', at:2, items:[
-      {t:'eq', label:'Way 2 · the tree', tex:'\\frac{39}{52}\\cdot\\frac{38}{51}\\cdot\\frac{37}{50}\\cdot\\frac{36}{49}\\approx0.3038'},
-      {t:'note', kind:'ok', head:'Solution', html:'Both ways give $0.3038$. The tree multiplies the conditional probabilities along the one path with no heart.'}]}
+      {t:'eq', label:'Step 2 · Way 1, the ratio', tex:'P(\\text{no hearts})=\\frac{82\\,251}{270\\,725}=\\frac{6327}{20\\,825}\\approx0.3038',
+        note:'All hands are equally likely. Both counts are unordered, and the fraction cancels by $13$.'}]}
+  ]}
+]},
+
+{ id:'m2-ex-hand-b', module:'M2', nav:'Worked example: a card hand two ways (2/2)', title:'Worked example: a card hand two ways (2/2)',
+  objective:'Find the same probability by multiplying along a tree, and check that the two ways agree.',
+  keywords:'worked example cards hand no hearts tree without replacement conditional product check',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 2 · Worked example'},
+  {t:'title', text:'Worked example: a card hand two ways (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figHand,
+      caption:'The same deal as a tree. The path N, N, N, N is the only one with no heart.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · Way 2, the branches of the path', tex:'\\begin{aligned}P(N_1)&=\\tfrac{39}{52}, & P(N_2\\mid N_1)&=\\tfrac{38}{51}\\\\P(N_3\\mid N_1N_2)&=\\tfrac{37}{50}, & P(N_4\\mid N_1N_2N_3)&=\\tfrac{36}{49}\\end{aligned}',
+      note:'After each card that is not a heart, one fewer such card and one fewer card are left.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · Multiply along the path', tex:'\\frac{39\\cdot38\\cdot37\\cdot36}{52\\cdot51\\cdot50\\cdot49}=\\frac{1\\,974\\,024}{6\\,497\\,400}\\approx0.3038',
+        note:'This is the multiplication rule, applied once for each card.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'Both ways give $0.3038$. Each hand is $4!$ ordered deals, and this factor cancels between the top and the bottom.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Writing $(39/52)^{4}=(3/4)^{4}\\approx0.3164$. That holds only if each card is put back before the next one.'}]}
   ]}
 ]},
 
@@ -660,13 +828,37 @@ codeScene('m2-code-count', 'Counting', E22,
       caption:'The probability of $k$ successes in $n=10$ trials with $p=0.3$. The green bar is $P(K=3)\\approx0.2668$.'}
   ], right:[
     {t:'eq', label:'Binomial probability · fixed $n$, independent trials, one $p$', tex:'P(K=k)=\\binom nk p^{k}(1-p)^{n-k},\\quad k=0,1,\\dots,n'},
-    {t:'note', kind:'def', head:'Derivation', html:'Each of the $\\binom nk$ sequences with $k$ successes has probability $p^{k}(1-p)^{n-k}$. The sequences are mutually exclusive, so their probabilities add.'},
+    {t:'note', kind:'def', head:'The count $K$', html:'$K$ is the number of successes in the $n$ trials. It takes the values $0,1,\\dots,n$.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'warn', head:'Most likely is not likely', html:'The most likely count is near $np$. Its own probability can still be small: with $n=100$ and $p=0.5$, $P(K=50)\\approx0.07959$.'}]},
     {t:'reveal', at:2, items:[
       {t:'note', kind:'def', head:'Given', html:'$n=10$ trials with $p=0.3$.<div class="nsep"></div>Which count $k$ is most likely?',
         ask:{key:'m2-binomial', choices:['$2$','$3$','$5$'], answer:1,
           why:'The bars peak at $k=3=np$: $P(K=3)\\approx0.2668$ is above $P(K=2)\\approx0.2335$.'}}]}
+  ]}
+]},
+
+{ id:'m2-binomial-b', module:'M2', nav:'The binomial probability (derivation)', title:'The binomial probability (derivation)',
+  objective:'Derive the binomial probability from independent trials, counting and axiom 3.',
+  keywords:'derivation binomial probability sequences k successes independence count axiom 3 sum',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:E23},
+  {t:'title', text:'The binomial probability (derivation)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:()=>figWords5(3, '10110'),
+      caption:'The $10$ sequences of $5$ trials with exactly $3$ successes. The event $\\{K=3\\}$ is the union of these $10$ sequences.'}
+  ], right:[
+    {t:'eq', label:'Step 1 · One sequence with $k$ successes', tex:'P(\\text{one such sequence})=p^{k}(1-p)^{n-k}',
+      note:'The trials are mutually independent, so the probability is a product. It has $k$ factors $p$ and $n-k$ factors $1-p$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · Count the sequences', tex:'\\#\\{\\text{sequences with }k\\text{ successes}\\}=\\binom nk',
+        note:'A sequence is fixed by the $k$ places of its successes, chosen from $n$ places.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · Add the disjoint sequences', tex:'P(K=k)=\\binom nk\\,p^{k}(1-p)^{n-k}',
+        note:'Two different sequences cannot both occur, so axiom 3 adds their equal probabilities.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'eq', label:'Step 4 · $n=10$, $p=0.3$, $k=3$', tex:'\\begin{aligned}P(K=3)&=\\binom{10}3(0.3)^{3}(0.7)^{7}\\\\&\\approx120(0.027)(0.08235)\\approx0.2668\\end{aligned}',
+        note:'$\\binom{10}3=\\tfrac{10\\cdot9\\cdot8}{3!}=120$ and $0.7^{7}\\approx0.08235$.'}]}
   ]}
 ]},
 
@@ -681,7 +873,8 @@ codeScene('m2-code-count', 'Counting', E22,
       caption:'Each scan detects a target with probability $0.2$, independently. The chance of at least one detection in $n$ scans first reaches $0.95$ at $n=14$.'}
   ], right:[
     {t:'eq', label:'At least one', tex:'P(K\\ge1)=1-P(K=0)=1-(1-p)^{n}'},
-    {t:'note', kind:'def', head:'The smallest $n$', html:'For $0<p<1$ and $0<q<1$, $1-(1-p)^{n}\\ge q$ holds when $n\\ge\\ln(1-q)/\\ln(1-p)$, rounded up to a whole number. The inequality turns because $\\ln(1-p)<0$.'},
+    {t:'eq', label:'The smallest $n$ · $0<p<1$, $0<q<1$', tex:'\\begin{aligned}1-(1-p)^{n}&\\ge q\\\\(1-p)^{n}&\\le1-q\\\\n\\ln(1-p)&\\le\\ln(1-q)\\\\n&\\ge\\frac{\\ln(1-q)}{\\ln(1-p)}\\end{aligned}',
+      note:'Subtract $1$ and multiply by $-1$, which turns the inequality. Take $\\ln$, which keeps the order, with $\\ln(a^{n})=n\\ln a$. Divide by $\\ln(1-p)<0$, which turns it again. Round $n$ up.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'warn', head:'Check both sides', html:'With $p=0.2$ and $q=0.95$ the bound is $13.43$. Then $1-0.8^{13}\\approx0.9450$ falls short, and $1-0.8^{14}\\approx0.9560$ reaches the target.'}]},
     {t:'reveal', at:2, items:[
@@ -702,7 +895,7 @@ codeScene('m2-code-count', 'Counting', E22,
       caption:'One sequence of $10$ packets: $5$ audio (A), $3$ video (V) and $2$ text (T). It is one of $2520$ orders with the same counts.'}
   ], right:[
     {t:'eq', label:'Multinomial probability · $n_0+\\dots+n_{m-1}=n$', tex:'P(n_0,\\dots,n_{m-1})=\\binom{n}{n_0,\\dots,n_{m-1}}p_0^{n_0}\\cdots p_{m-1}^{n_{m-1}}'},
-    {t:'note', kind:'def', head:'Derivation', html:'Each sequence with the given counts has probability $p_0^{n_0}\\cdots p_{m-1}^{n_{m-1}}$. The multinomial coefficient counts those sequences.'},
+    {t:'note', kind:'def', head:'The symbols', html:'Each trial has $m$ outcomes. Outcome $i$ has probability $p_i$, and $n_i$ counts the trials that give it.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'warn', head:'Two outcomes', html:'With $m=2$ outcomes a trial the formula is the binomial probability.'}]},
     {t:'reveal', at:2, items:[
@@ -712,23 +905,71 @@ codeScene('m2-code-count', 'Counting', E22,
   ]}
 ]},
 
-{ id:'m2-ex-packet', module:'M2', nav:'Worked example: an error-correcting code', title:'Worked example: an error-correcting code',
-  objective:'Find the probability that a coded packet is decoded correctly as a sum of binomial terms.',
+{ id:'m2-multi-prob-b', module:'M2', nav:'More than two outcomes a trial (derivation)', title:'More than two outcomes a trial (derivation)',
+  objective:'Derive the multinomial probability the same way as the binomial one, and apply it to packets.',
+  keywords:'derivation multinomial probability sequences count multinomial coefficient packets audio video text',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:E23},
+  {t:'title', text:'More than two outcomes a trial (derivation)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:figMultiSeq,
+      caption:'One sequence of $10$ packets with counts $5$, $3$, $2$. Every reordering of it has the same probability.'}
+  ], right:[
+    {t:'eq', label:'Step 1 · One sequence with the given counts', tex:'P(\\text{one such sequence})=p_0^{n_0}\\,p_1^{n_1}\\cdots p_{m-1}^{n_{m-1}}',
+      note:'The trials are independent, so the probability is a product with one factor for each trial.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · Count and add the sequences', tex:'P(n_0,\\dots,n_{m-1})=\\binom{n}{n_0,\\dots,n_{m-1}}p_0^{n_0}\\cdots p_{m-1}^{n_{m-1}}',
+        note:'The multinomial coefficient counts the sequences. They are disjoint, so axiom 3 adds their equal probabilities.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · The packets, the count', tex:'\\binom{10}{5,3,2}=\\frac{10!}{5!\\,3!\\,2!}=\\frac{3\\,628\\,800}{120\\cdot6\\cdot2}=2520',
+        note:'$5$ audio, $3$ video and $2$ text packets in $10$ places.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'eq', label:'Step 4 · The packets, the probability', tex:'\\begin{aligned}(0.5)^{5}(0.3)^{3}(0.2)^{2}&=0.03125(0.027)(0.04)=0.00003375\\\\P(5,3,2)&=2520(0.00003375)=0.08505\\end{aligned}',
+        note:'One sequence is very unlikely. The $2520$ orders together make the count fairly likely.'}]}
+  ]}
+]},
+
+{ id:'m2-ex-packet', module:'M2', nav:'Worked example: an error-correcting code (1/2)', title:'Worked example: an error-correcting code (1/2)',
+  objective:'Write the event of correct decoding as a sum of binomial terms, and find its first term.',
   keywords:'worked example packet bits error correcting code binomial sum at most t errors',
   slide:true, steps:2, blocks:[
   {t:'eyebrow', text:'Module 2 · Worked example'},
-  {t:'title', text:'Worked example: an error-correcting code'},
+  {t:'title', text:'Worked example: an error-correcting code (1/2)'},
   {t:'cols', ratio:'c-5-7', fill:true, left:[
     {t:'fig', frame:true, grow:true, svg:()=>figBinom({n:20, p:0.02, kmax:6, ylabel:'P(K=k)', key:k=> k<=2 ? 'out' : 'err'}),
       caption:'The probability of $k$ bit errors in $20$ bits. The code corrects the green cases and fails on the red ones, which are too small to see.'}
   ], right:[
-    {t:'note', kind:'def', head:'Given', html:'A packet of $20$ bits is sent. Each bit is in error with probability $0.02$, independently. The code corrects up to $2$ bit errors.<div class="nsep"></div>Find the probability that the packet is decoded correctly, and compare it with no code.',
+    {t:'note', kind:'def', head:'Given', html:'A packet of $20$ bits is sent. Each bit is in error with probability $0.02$, independently. Decoding succeeds exactly when at most $2$ bits are in error.<div class="nsep"></div>Find the probability that the packet is decoded correctly, and compare it with no code.',
       ask:{key:'m2-ex-packet', q:'Predict the answer first.', choices:['$0.6676$','$0.9929$','$0.9400$'], answer:1,
         why:'Almost every packet has $0$, $1$ or $2$ errors.'}},
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · the event and its sum', tex:'C=\\{K\\le2\\},\\qquad P(C)=\\sum_{k=0}^{2}\\binom{20}{k}(0.02)^{k}(0.98)^{20-k}'}]},
+      {t:'eq', label:'Step 1 · The event and its sum', tex:'\\begin{aligned}C&=\\{K\\le2\\}=\\{K=0\\}\\cup\\{K=1\\}\\cup\\{K=2\\}\\\\P(C)&=\\sum_{k=0}^{2}\\binom{20}{k}(0.02)^{k}(0.98)^{20-k}\\end{aligned}',
+        note:'$K$, the number of bit errors, is binomial with $n=20$ and $p=0.02$. The three counts are disjoint, so their probabilities add.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'The three terms are $0.6676$, $0.2725$ and $0.05283$, so $P(C)\\approx0.9929$. Without the code a packet needs $K=0$, which has probability $0.98^{20}\\approx0.6676$.'}]}
+      {t:'eq', label:'Step 2 · No error', tex:'P(K=0)=\\binom{20}0(0.02)^{0}(0.98)^{20}=0.98^{20}\\approx0.6676',
+        note:'$\\binom{20}0=1$ and $(0.02)^{0}=1$. Every bit is right.'}]}
+  ]}
+]},
+
+{ id:'m2-ex-packet-b', module:'M2', nav:'Worked example: an error-correcting code (2/2)', title:'Worked example: an error-correcting code (2/2)',
+  objective:'Find the remaining binomial terms, add them, and compare the code with no code.',
+  keywords:'worked example packet binomial terms one two errors sum decoded correctly compare no code',
+  slide:true, steps:3, blocks:[
+  {t:'eyebrow', text:'Module 2 · Worked example'},
+  {t:'title', text:'Worked example: an error-correcting code (2/2)'},
+  {t:'cols', ratio:'c-5-7', fill:true, left:[
+    {t:'fig', frame:true, grow:true, svg:()=>figBinom({n:20, p:0.02, kmax:6, ylabel:'P(K=k)', key:k=> k<=2 ? 'out' : 'err'}),
+      caption:'The three green bars are the terms of the sum. The red bars, $k\\ge3$, are where the code fails.'}
+  ], right:[
+    {t:'eq', label:'Step 3 · One and two errors', tex:'\\begin{aligned}P(K=1)&=20(0.02)(0.98)^{19}\\approx0.4(0.6812)\\approx0.2725\\\\P(K=2)&=190(0.02)^{2}(0.98)^{18}\\approx0.076(0.6951)\\approx0.05283\\end{aligned}',
+      note:'$\\binom{20}1=20$ and $\\binom{20}2=\\tfrac{20\\cdot19}{2}=190$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · Add the three terms', tex:'P(C)\\approx0.6676+0.2725+0.05283\\approx0.9929',
+        note:'Without the code a packet needs $K=0$, which has probability $0.6676$ only.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'The code fails with probability $1-0.9929\\approx0.0071$, the red bars. They are too small to see, as the figure shows.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Leaving out $\\binom{20}{k}$: $0.02(0.98)^{19}\\approx0.01362$ is one sequence with one error, not all $20$ of them.'}]}
   ]}
 ]},
 

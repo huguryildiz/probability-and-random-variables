@@ -73,13 +73,13 @@ CONTENT.SECTIONS = {
   M2: [
     { n:'2.0', title:'Opening',                          ids:['m2-open'] },
     { n:'2.1', title:'Tree diagrams',                    ids:[
-        'm2-sequential','m2-tree','m2-ex-lights','m2-backwards','m2-ex-retry',
+        'm2-sequential','m2-tree','m2-ex-lights','m2-ex-lights-b','m2-backwards','m2-ex-retry','m2-ex-retry-b',
         'm2-real-trees','m2-lab-tree','m2-code-tree'] },
     { n:'2.2', title:'Counting methods',                 ids:[
-        'm2-fundamental','m2-perm','m2-comb','m2-replace','m2-multinom','m2-count-prob',
-        'm2-ex-pin','m2-ex-hand','m2-real-count','m2-lab-count','m2-code-count'] },
+        'm2-fundamental','m2-perm','m2-perm-b','m2-comb','m2-comb-b','m2-replace','m2-multinom','m2-multinom-b',
+        'm2-count-prob','m2-ex-pin','m2-ex-pin-b','m2-ex-hand','m2-ex-hand-b','m2-real-count','m2-lab-count','m2-code-count'] },
     { n:'2.3', title:'Independent trials',               ids:[
-        'm2-trials','m2-binomial','m2-atleast','m2-multi-prob','m2-ex-packet',
+        'm2-trials','m2-binomial','m2-binomial-b','m2-atleast','m2-multi-prob','m2-multi-prob-b','m2-ex-packet','m2-ex-packet-b',
         'm2-real-trials','m2-lab-binom','m2-code-trials'] },
     { n:'2.4', title:'Summary',                          ids:['m2-chain','m2-quick','m2-synth','m2-projects'] }
   ],
@@ -89,21 +89,21 @@ CONTENT.SECTIONS = {
     { n:'3.1', title:'Definitions',                      ids:[
         'm3-rv','m3-range','m3-events','m3-real-rv','m3-lab-map','m3-code-rv'] },
     { n:'3.2', title:'Probability mass function',        ids:[
-        'm3-pmf','m3-pmf-props','m3-ex-const','m3-ex-tests','m3-real-pmf','m3-lab-pmf','m3-code-pmf'] },
+        'm3-pmf','m3-pmf-props','m3-ex-const','m3-ex-const-b','m3-ex-tests','m3-ex-tests-b','m3-real-pmf','m3-lab-pmf','m3-code-pmf'] },
     { n:'3.3', title:'Families of discrete random variables', ids:[
-        'm3-bern-unif','m3-geometric','m3-binomial','m3-pascal','m3-poisson','m3-ex-arrivals',
+        'm3-bern-unif','m3-geometric','m3-binomial','m3-pascal','m3-pascal-b','m3-poisson','m3-ex-arrivals','m3-ex-arrivals-b',
         'm3-real-families','m3-lab-families','m3-code-families'] },
     { n:'3.4', title:'Cumulative distribution function', ids:[
-        'm3-cdf','m3-cdf-props','m3-cdf-interval','m3-ex-cdf','m3-ex-geocdf','m3-real-cdf','m3-lab-cdf','m3-code-cdf'] },
+        'm3-cdf','m3-cdf-props','m3-cdf-interval','m3-ex-cdf','m3-ex-cdf-b','m3-ex-geocdf','m3-ex-geocdf-b','m3-real-cdf','m3-lab-cdf','m3-code-cdf'] },
     { n:'3.5', title:'Averages and expected value',      ids:[
-        'm3-averages','m3-mean','m3-mean-freq','m3-mean-families','m3-poisson-limit','m3-ex-mean',
+        'm3-averages','m3-mean','m3-mean-freq','m3-mean-families','m3-mean-geo-b','m3-poisson-limit','m3-poisson-limit-b','m3-ex-mean','m3-ex-mean-b',
         'm3-real-mean','m3-lab-mean','m3-code-mean'] },
     { n:'3.6', title:'Functions of a random variable',   ids:[
-        'm3-derived','m3-derived-pmf','m3-ex-parking','m3-real-derived','m3-lab-derived','m3-code-derived'] },
+        'm3-derived','m3-derived-pmf','m3-ex-parking','m3-ex-parking-b','m3-real-derived','m3-lab-derived','m3-code-derived'] },
     { n:'3.7', title:'Expected value of a derived random variable', ids:[
-        'm3-eg','m3-linear','m3-g-of-mean','m3-ex-stock','m3-real-eg','m3-lab-stock','m3-code-eg'] },
+        'm3-eg','m3-linear','m3-g-of-mean','m3-ex-stock','m3-ex-stock-b','m3-real-eg','m3-lab-stock','m3-code-eg'] },
     { n:'3.8', title:'Variance and standard deviation',  ids:[
-        'm3-var','m3-var-short','m3-var-lin','m3-var-families','m3-ex-var','m3-real-var','m3-lab-var','m3-code-var'] },
+        'm3-var','m3-var-short','m3-var-lin','m3-var-families','m3-ex-var','m3-ex-var-b','m3-real-var','m3-lab-var','m3-code-var'] },
     { n:'3.9', title:'Summary',                          ids:['m3-chain','m3-families','m3-quick','m3-synth','m3-projects'] }
   ],
 
@@ -113,38 +113,38 @@ CONTENT.SECTIONS = {
   M4: [
     { n:'4.0', title:'Opening',                          ids:['m4-open'] },
     { n:'4.1', title:'Continuous sample space',          ids:[
-        'm4-cont','m4-point-zero','m4-ex-window','m4-real-cont','m4-lab-sectors','m4-code-cont'] },
+        'm4-cont','m4-point-zero','m4-ex-window','m4-ex-window-b','m4-real-cont','m4-lab-sectors','m4-code-cont'] },
     { n:'4.2', title:'Cumulative distribution function', ids:[
-        'm4-cdf','m4-cdf-props','m4-ex-max','m4-ex-cdf','m4-real-cdf','m4-lab-cdf','m4-code-cdf'] },
+        'm4-cdf','m4-cdf-props','m4-ex-max','m4-ex-max-b','m4-ex-cdf','m4-ex-cdf-b','m4-real-cdf','m4-lab-cdf','m4-code-cdf'] },
     { n:'4.3', title:'Probability density function',     ids:[
-        'm4-pdf','m4-pdf-props','m4-ex-const','m4-ex-maxpdf','m4-endpoints','m4-real-pdf','m4-lab-density','m4-code-pdf'] },
+        'm4-pdf','m4-pdf-props','m4-ex-const','m4-ex-const-b','m4-ex-maxpdf','m4-ex-maxpdf-b','m4-endpoints','m4-real-pdf','m4-lab-density','m4-code-pdf'] },
     { n:'4.4', title:'Expected values',                  ids:[
-        'm4-mean','m4-eg','m4-rules','m4-ex-var','m4-ex-sym','m4-real-mean','m4-lab-balance','m4-code-mean'] },
+        'm4-mean','m4-eg','m4-rules','m4-rules-b','m4-ex-var','m4-ex-var-b','m4-ex-sym','m4-ex-sym-b','m4-real-mean','m4-lab-balance','m4-code-mean'] },
     { n:'4.5', title:'Families of continuous random variables', ids:[
-        'm4-uniform','m4-exponential','m4-ex-gaps','m4-memoryless','m4-real-families','m4-lab-families','m4-code-families'] },
+        'm4-uniform','m4-uniform-b','m4-exponential','m4-exponential-b','m4-ex-gaps','m4-ex-gaps-b','m4-memoryless','m4-real-families','m4-lab-families','m4-code-families'] },
     { n:'4.6', title:'Gaussian random variables',        ids:[
-        'm4-gauss','m4-gauss-lin','m4-phi','m4-standardise','m4-sigma','m4-ex-noise','m4-real-gauss','m4-lab-gauss','m4-code-gauss'] },
+        'm4-gauss','m4-gauss-lin','m4-phi','m4-standardise','m4-sigma','m4-ex-noise','m4-ex-noise-b','m4-real-gauss','m4-lab-gauss','m4-code-gauss'] },
     { n:'4.7', title:'Summary',                          ids:['m4-chain','m4-families','m4-quick','m4-synth','m4-projects'] }
   ],
 
   M5: [
     { n:'5.0', title:'Opening',                          ids:['m5-open'] },
     { n:'5.1', title:'Joint cumulative distribution function', ids:[
-        'm5-jcdf','m5-jcdf-props','m5-rect','m5-ex-jcdf','m5-real-jcdf','m5-lab-jcdf','m5-code-jcdf'] },
+        'm5-jcdf','m5-jcdf-props','m5-rect','m5-ex-jcdf','m5-ex-jcdf-b','m5-real-jcdf','m5-lab-jcdf','m5-code-jcdf'] },
     { n:'5.2', title:'Joint probability mass function',  ids:[
-        'm5-jpmf','m5-ex-picks','m5-jpmf-events','m5-ex-const','m5-real-jpmf','m5-lab-jpmf','m5-code-jpmf'] },
+        'm5-jpmf','m5-ex-picks','m5-ex-picks-b','m5-jpmf-events','m5-ex-const','m5-ex-const-b','m5-real-jpmf','m5-lab-jpmf','m5-code-jpmf'] },
     { n:'5.3', title:'Marginal PMF',                     ids:[
-        'm5-margin','m5-ex-margin','m5-same-margins','m5-real-margin','m5-lab-margin','m5-code-margin'] },
+        'm5-margin','m5-ex-margin','m5-ex-margin-b','m5-same-margins','m5-real-margin','m5-lab-margin','m5-code-margin'] },
     { n:'5.4', title:'Joint probability density function', ids:[
-        'm5-jpdf','m5-prob-region','m5-limits','m5-ex-jcdf-tri','m5-ex-jpdf','m5-ex-disc','m5-real-jpdf','m5-lab-jpdf','m5-code-jpdf'] },
+        'm5-jpdf','m5-prob-region','m5-limits','m5-ex-jcdf-tri','m5-ex-jcdf-tri-b','m5-ex-jpdf','m5-ex-jpdf-b','m5-ex-disc','m5-ex-disc-b','m5-real-jpdf','m5-lab-jpdf','m5-code-jpdf'] },
     { n:'5.5', title:'Marginal PDF',                     ids:[
-        'm5-margin-pdf','m5-ex-margin-tri','m5-ex-margin-rect','m5-ex-margin-curve','m5-real-margin-pdf','m5-lab-mpdf','m5-code-mpdf'] },
+        'm5-margin-pdf','m5-ex-margin-tri','m5-ex-margin-tri-b','m5-ex-margin-rect','m5-ex-margin-rect-b','m5-ex-margin-curve','m5-ex-margin-curve-b','m5-real-margin-pdf','m5-lab-mpdf','m5-code-mpdf'] },
     { n:'5.6', title:'Independent random variables',     ids:[
-        'm5-indep','m5-ex-indep-pmf','m5-ex-indep-pdf','m5-support','m5-ex-lifetimes','m5-real-indep','m5-lab-indep','m5-code-indep'] },
+        'm5-indep','m5-ex-indep-pmf','m5-ex-indep-pmf-b','m5-ex-indep-pdf','m5-ex-indep-pdf-b','m5-support','m5-ex-lifetimes','m5-ex-lifetimes-b','m5-real-indep','m5-lab-indep','m5-code-indep'] },
     { n:'5.7', title:'Expected value of a function of two random variables', ids:[
-        'm5-eg','m5-linear','m5-var-sum','m5-ex-trip','m5-ex-eg-pdf','m5-real-eg','m5-lab-eg','m5-code-eg'] },
+        'm5-eg','m5-linear','m5-linear-b','m5-var-sum','m5-ex-trip','m5-ex-trip-b','m5-ex-eg-pdf','m5-ex-eg-pdf-b','m5-real-eg','m5-lab-eg','m5-code-eg'] },
     { n:'5.8', title:'Covariance, correlation and independence', ids:[
-        'm5-cov','m5-cov-short','m5-rho','m5-ex-rho','m5-indep-uncorr','m5-uncorr','m5-ex-signal','m5-real-cov','m5-lab-cov','m5-code-cov'] },
+        'm5-cov','m5-cov-short','m5-rho','m5-rho-b','m5-ex-rho','m5-ex-rho-b','m5-indep-uncorr','m5-uncorr','m5-ex-signal','m5-ex-signal-b','m5-real-cov','m5-lab-cov','m5-code-cov'] },
     /* Sections 5.9 and 5.10 of the book (bivariate Gaussian and more than two
        variables) are not taught, as in the lecture notes; the summary takes
        the next number, 5.9. */
@@ -158,15 +158,15 @@ CONTENT.SECTIONS = {
   M6: [
     { n:'6.0', title:'Opening',                          ids:['m6-open'] },
     { n:'6.1', title:'PMF of a function of two discrete random variables', ids:[
-        'm6-pmf2','m6-ex-merge','m6-ex-picks','m6-ex-minmax-pmf','m6-real-pmf2','m6-lab-pmf2','m6-code-pmf2'] },
+        'm6-pmf2','m6-ex-merge','m6-ex-merge-b','m6-ex-picks','m6-ex-picks-b','m6-ex-minmax-pmf','m6-ex-minmax-pmf-b','m6-real-pmf2','m6-lab-pmf2','m6-code-pmf2'] },
     { n:'6.2', title:'Functions yielding continuous random variables', ids:[
-        'm6-cdf-method','m6-scale','m6-ex-scale','m6-ex-mirror','m6-ex-square','m6-ex-recip',
+        'm6-cdf-method','m6-scale','m6-scale-b','m6-ex-scale','m6-ex-scale-b','m6-ex-mirror','m6-ex-mirror-b','m6-ex-square','m6-ex-square-b','m6-ex-recip','m6-ex-recip-b',
         'm6-real-cdf1','m6-lab-cdfm','m6-code-cdf1'] },
     { n:'6.4', title:'Continuous functions of two continuous random variables', ids:[
-        'm6-cdf2','m6-maxmin','m6-ex-max','m6-ex-min','m6-ex-ratio','m6-ex-prod',
+        'm6-cdf2','m6-maxmin','m6-ex-max','m6-ex-max-b','m6-ex-min','m6-ex-min-b','m6-ex-ratio','m6-ex-ratio-b','m6-ex-prod','m6-ex-prod-b',
         'm6-real-two','m6-lab-maxmin','m6-code-two'] },
     { n:'6.5', title:'PDF of the sum of two random variables', ids:[
-        'm6-sum','m6-ex-sum-dep','m6-conv','m6-ex-conv-unif','m6-ex-conv-pmf','m6-ex-exp-sum',
+        'm6-sum','m6-ex-sum-dep','m6-ex-sum-dep-b','m6-conv','m6-conv-b','m6-ex-conv-unif','m6-ex-conv-unif-b','m6-ex-conv-pmf','m6-ex-conv-pmf-b','m6-ex-exp-sum','m6-ex-exp-sum-b',
         'm6-real-sum','m6-lab-sum','m6-code-sum'] },
     { n:'6.6', title:'Summary',                          ids:['m6-chain','m6-formulas','m6-quick','m6-synth','m6-projects'] }
   ],
@@ -177,19 +177,19 @@ CONTENT.SECTIONS = {
   M7: [
     { n:'7.0', title:'Opening',                          ids:['m7-open'] },
     { n:'7.1', title:'Conditioning a random variable by an event', ids:[
-        'm7-event','m7-ex-ramp','m7-partition','m7-ex-defects','m7-ex-chip','m7-ex-memoryless',
+        'm7-event','m7-ex-ramp','m7-ex-ramp-b','m7-partition','m7-ex-defects','m7-ex-defects-b','m7-ex-chip','m7-ex-chip-b','m7-ex-memoryless','m7-ex-memoryless-b',
         'm7-real-event','m7-lab-event','m7-code-event'] },
     { n:'7.2', title:'Conditional expected value given an event', ids:[
-        'm7-ev-def','m7-ex-ev-pdf','m7-total-ev','m7-ex-residual','m7-ex-var-up','m7-ex-var-mix',
+        'm7-ev-def','m7-ex-ev-pdf','m7-ex-ev-pdf-b','m7-total-ev','m7-total-ev-b','m7-ex-residual','m7-ex-residual-b','m7-ex-var-up','m7-ex-var-up-b','m7-ex-var-mix','m7-ex-var-mix-b',
         'm7-real-ev','m7-lab-ev','m7-code-ev'] },
     { n:'7.3', title:'Conditioning two random variables by an event', ids:[
-        'm7-joint-event','m7-ex-table','m7-ex-xy4','m7-dep-by-event',
+        'm7-joint-event','m7-ex-table','m7-ex-table-b','m7-ex-xy4','m7-ex-xy4-b','m7-dep-by-event',
         'm7-real-joint','m7-lab-joint','m7-code-joint'] },
     { n:'7.4', title:'Conditioning by a random variable', ids:[
-        'm7-by-rv','m7-ex-slice','m7-ex-machines','m7-ex-noise','m7-indep-cond',
+        'm7-by-rv','m7-ex-slice','m7-ex-slice-b','m7-ex-machines','m7-ex-machines-b','m7-ex-noise','m7-ex-noise-b','m7-indep-cond',
         'm7-real-rv','m7-lab-rv','m7-code-rv'] },
     { n:'7.5', title:'Conditional expected value given a random variable', ids:[
-        'm7-ev-given-rv','m7-ex-curve','m7-iterated','m7-ex-iter-cont','m7-ex-random-rate',
+        'm7-ev-given-rv','m7-ex-curve','m7-ex-curve-b','m7-iterated','m7-ex-iter-cont','m7-ex-iter-cont-b','m7-ex-random-rate','m7-ex-random-rate-b',
         'm7-real-iter','m7-lab-iter','m7-code-iter'] },
     { n:'7.6', title:'Summary',                          ids:['m7-chain','m7-formulas','m7-quick','m7-synth','m7-projects'] }
   ]
@@ -231,11 +231,12 @@ CONTENT.BOOK = {
      k-permutations, combinations, sampling with replacement and the
      multinomial coefficient; 2.3 (p. 44) independent trials, the binomial
      and multinomial probabilities. */
-  'm2-sequential':'2.1', 'm2-tree':'2.1', 'm2-ex-lights':'2.1', 'm2-backwards':'2.1', 'm2-ex-retry':'2.1',
+  'm2-sequential':'2.1', 'm2-tree':'2.1', 'm2-ex-lights':'2.1', 'm2-ex-lights-b':'2.1', 'm2-backwards':'2.1', 'm2-ex-retry':'2.1', 'm2-ex-retry-b':'2.1',
   'm2-real-trees':'2.1', 'm2-lab-tree':'2.1',
-  'm2-fundamental':'2.2', 'm2-perm':'2.2', 'm2-comb':'2.2', 'm2-replace':'2.2', 'm2-multinom':'2.2',
-  'm2-count-prob':'2.2', 'm2-ex-pin':'2.2', 'm2-ex-hand':'2.2', 'm2-real-count':'2.2', 'm2-lab-count':'2.2',
-  'm2-trials':'2.3', 'm2-binomial':'2.3', 'm2-atleast':'2.3', 'm2-multi-prob':'2.3', 'm2-ex-packet':'2.3',
+  'm2-fundamental':'2.2', 'm2-perm':'2.2', 'm2-perm-b':'2.2', 'm2-comb':'2.2', 'm2-comb-b':'2.2', 'm2-replace':'2.2', 'm2-multinom':'2.2', 'm2-multinom-b':'2.2',
+  'm2-count-prob':'2.2', 'm2-ex-pin':'2.2', 'm2-ex-pin-b':'2.2', 'm2-ex-hand':'2.2', 'm2-ex-hand-b':'2.2', 'm2-real-count':'2.2', 'm2-lab-count':'2.2',
+  'm2-trials':'2.3', 'm2-binomial':'2.3', 'm2-binomial-b':'2.3', 'm2-atleast':'2.3', 'm2-multi-prob':'2.3', 'm2-multi-prob-b':'2.3',
+  'm2-ex-packet':'2.3', 'm2-ex-packet-b':'2.3',
   'm2-real-trials':'2.3', 'm2-lab-binom':'2.3',
   /* Module 3 is Chapter 3 of the book, read at its pages: 3.1 (p. 53)
      random variables and discrete random variables; 3.2 (p. 56) the PMF and
@@ -246,13 +247,13 @@ CONTENT.BOOK = {
      of a derived random variable and of aX+b; 3.8 (p. 82) variance, the
      least-squares guess, moments and the family variances. */
   'm3-rv':'3.1', 'm3-range':'3.1', 'm3-events':'3.1', 'm3-real-rv':'3.1', 'm3-lab-map':'3.1',
-  'm3-pmf':'3.2', 'm3-pmf-props':'3.2', 'm3-ex-const':'3.2', 'm3-ex-tests':'3.2', 'm3-real-pmf':'3.2', 'm3-lab-pmf':'3.2',
-  'm3-bern-unif':'3.3', 'm3-geometric':'3.3', 'm3-binomial':'3.3', 'm3-pascal':'3.3', 'm3-poisson':'3.3', 'm3-ex-arrivals':'3.3', 'm3-real-families':'3.3', 'm3-lab-families':'3.3',
-  'm3-cdf':'3.4', 'm3-cdf-props':'3.4', 'm3-cdf-interval':'3.4', 'm3-ex-cdf':'3.4', 'm3-ex-geocdf':'3.4', 'm3-real-cdf':'3.4', 'm3-lab-cdf':'3.4',
-  'm3-averages':'3.5', 'm3-mean':'3.5', 'm3-mean-freq':'3.5', 'm3-mean-families':'3.5', 'm3-poisson-limit':'3.5', 'm3-ex-mean':'3.5', 'm3-real-mean':'3.5', 'm3-lab-mean':'3.5',
-  'm3-derived':'3.6', 'm3-derived-pmf':'3.6', 'm3-ex-parking':'3.6', 'm3-real-derived':'3.6', 'm3-lab-derived':'3.6',
-  'm3-eg':'3.7', 'm3-linear':'3.7', 'm3-g-of-mean':'3.7', 'm3-ex-stock':'3.7', 'm3-real-eg':'3.7', 'm3-lab-stock':'3.7',
-  'm3-var':'3.8', 'm3-var-short':'3.8', 'm3-var-lin':'3.8', 'm3-var-families':'3.8', 'm3-ex-var':'3.8', 'm3-real-var':'3.8', 'm3-lab-var':'3.8',
+  'm3-pmf':'3.2', 'm3-pmf-props':'3.2', 'm3-ex-const':'3.2', 'm3-ex-const-b':'3.2', 'm3-ex-tests':'3.2', 'm3-ex-tests-b':'3.2', 'm3-real-pmf':'3.2', 'm3-lab-pmf':'3.2',
+  'm3-bern-unif':'3.3', 'm3-geometric':'3.3', 'm3-binomial':'3.3', 'm3-pascal':'3.3', 'm3-pascal-b':'3.3', 'm3-poisson':'3.3', 'm3-ex-arrivals':'3.3', 'm3-ex-arrivals-b':'3.3', 'm3-real-families':'3.3', 'm3-lab-families':'3.3',
+  'm3-cdf':'3.4', 'm3-cdf-props':'3.4', 'm3-cdf-interval':'3.4', 'm3-ex-cdf':'3.4', 'm3-ex-cdf-b':'3.4', 'm3-ex-geocdf':'3.4', 'm3-ex-geocdf-b':'3.4', 'm3-real-cdf':'3.4', 'm3-lab-cdf':'3.4',
+  'm3-averages':'3.5', 'm3-mean':'3.5', 'm3-mean-freq':'3.5', 'm3-mean-families':'3.5', 'm3-mean-geo-b':'3.5', 'm3-poisson-limit':'3.5', 'm3-poisson-limit-b':'3.5', 'm3-ex-mean':'3.5', 'm3-ex-mean-b':'3.5', 'm3-real-mean':'3.5', 'm3-lab-mean':'3.5',
+  'm3-derived':'3.6', 'm3-derived-pmf':'3.6', 'm3-ex-parking':'3.6', 'm3-ex-parking-b':'3.6', 'm3-real-derived':'3.6', 'm3-lab-derived':'3.6',
+  'm3-eg':'3.7', 'm3-linear':'3.7', 'm3-g-of-mean':'3.7', 'm3-ex-stock':'3.7', 'm3-ex-stock-b':'3.7', 'm3-real-eg':'3.7', 'm3-lab-stock':'3.7',
+  'm3-var':'3.8', 'm3-var-short':'3.8', 'm3-var-lin':'3.8', 'm3-var-families':'3.8', 'm3-ex-var':'3.8', 'm3-ex-var-b':'3.8', 'm3-real-var':'3.8', 'm3-lab-var':'3.8',
   /* Module 4 is Chapter 4 of the book, read at its pages: 4.1 (p. 106) the
      continuous sample space and P(X = x) = 0; 4.2 (p. 109) the CDF and the
      definition of a continuous random variable; 4.3 (p. 111) the PDF, its
@@ -261,47 +262,47 @@ CONTENT.BOOK = {
      families; 4.6 (p. 125) Gaussian random variables, Phi and Q. The
      memoryless property is not in the book's text, so its scene carries no
      anchor. */
-  'm4-cont':'4.1', 'm4-point-zero':'4.1', 'm4-ex-window':'4.1', 'm4-real-cont':'4.1', 'm4-lab-sectors':'4.1',
-  'm4-cdf':'4.2', 'm4-cdf-props':'4.2', 'm4-ex-max':'4.2', 'm4-ex-cdf':'4.2', 'm4-real-cdf':'4.2', 'm4-lab-cdf':'4.2',
-  'm4-pdf':'4.3', 'm4-pdf-props':'4.3', 'm4-ex-const':'4.3', 'm4-ex-maxpdf':'4.3', 'm4-endpoints':'4.3', 'm4-real-pdf':'4.3', 'm4-lab-density':'4.3',
-  'm4-mean':'4.4', 'm4-eg':'4.4', 'm4-rules':'4.4', 'm4-ex-var':'4.4', 'm4-ex-sym':'4.4', 'm4-real-mean':'4.4', 'm4-lab-balance':'4.4',
-  'm4-uniform':'4.5', 'm4-exponential':'4.5', 'm4-ex-gaps':'4.5', 'm4-real-families':'4.5', 'm4-lab-families':'4.5',
-  'm4-gauss':'4.6', 'm4-gauss-lin':'4.6', 'm4-phi':'4.6', 'm4-standardise':'4.6', 'm4-sigma':'4.6', 'm4-ex-noise':'4.6', 'm4-real-gauss':'4.6', 'm4-lab-gauss':'4.6',
+  'm4-cont':'4.1', 'm4-point-zero':'4.1', 'm4-ex-window':'4.1', 'm4-ex-window-b':'4.1', 'm4-real-cont':'4.1', 'm4-lab-sectors':'4.1',
+  'm4-cdf':'4.2', 'm4-cdf-props':'4.2', 'm4-ex-max':'4.2', 'm4-ex-max-b':'4.2', 'm4-ex-cdf':'4.2', 'm4-ex-cdf-b':'4.2', 'm4-real-cdf':'4.2', 'm4-lab-cdf':'4.2',
+  'm4-pdf':'4.3', 'm4-pdf-props':'4.3', 'm4-ex-const':'4.3', 'm4-ex-const-b':'4.3', 'm4-ex-maxpdf':'4.3', 'm4-ex-maxpdf-b':'4.3', 'm4-endpoints':'4.3', 'm4-real-pdf':'4.3', 'm4-lab-density':'4.3',
+  'm4-mean':'4.4', 'm4-eg':'4.4', 'm4-rules':'4.4', 'm4-rules-b':'4.4', 'm4-ex-var':'4.4', 'm4-ex-var-b':'4.4', 'm4-ex-sym':'4.4', 'm4-ex-sym-b':'4.4', 'm4-real-mean':'4.4', 'm4-lab-balance':'4.4',
+  'm4-uniform':'4.5', 'm4-uniform-b':'4.5', 'm4-exponential':'4.5', 'm4-exponential-b':'4.5', 'm4-ex-gaps':'4.5', 'm4-ex-gaps-b':'4.5', 'm4-real-families':'4.5', 'm4-lab-families':'4.5',
+  'm4-gauss':'4.6', 'm4-gauss-lin':'4.6', 'm4-phi':'4.6', 'm4-standardise':'4.6', 'm4-sigma':'4.6', 'm4-ex-noise':'4.6', 'm4-ex-noise-b':'4.6', 'm4-real-gauss':'4.6', 'm4-lab-gauss':'4.6',
   /* Module 5 is Chapter 5 of the book, read at its pages: 5.1 (p. 149) the
      joint CDF and its properties; 5.2 (p. 152) the joint PMF; 5.3 (p. 155)
      marginal PMFs; 5.4 (p. 157) the joint PDF; 5.5 (p. 163) marginal PDFs;
      5.6 (p. 164) independent variables; 5.7 (p. 167) expected values of
      functions of two; 5.8 (p. 170) covariance, correlation, independence
      and the signal-plus-noise example. */
-  'm5-jcdf':'5.1', 'm5-jcdf-props':'5.1', 'm5-rect':'5.1', 'm5-ex-jcdf':'5.1', 'm5-real-jcdf':'5.1', 'm5-lab-jcdf':'5.1',
-  'm5-jpmf':'5.2', 'm5-ex-picks':'5.2', 'm5-jpmf-events':'5.2', 'm5-ex-const':'5.2', 'm5-real-jpmf':'5.2', 'm5-lab-jpmf':'5.2',
-  'm5-margin':'5.3', 'm5-ex-margin':'5.3', 'm5-same-margins':'5.3', 'm5-real-margin':'5.3', 'm5-lab-margin':'5.3',
-  'm5-jpdf':'5.4', 'm5-prob-region':'5.4', 'm5-limits':'5.4', 'm5-ex-jcdf-tri':'5.4', 'm5-ex-jpdf':'5.4', 'm5-ex-disc':'5.4', 'm5-real-jpdf':'5.4', 'm5-lab-jpdf':'5.4',
-  'm5-margin-pdf':'5.5', 'm5-ex-margin-tri':'5.5', 'm5-ex-margin-rect':'5.5', 'm5-ex-margin-curve':'5.5', 'm5-real-margin-pdf':'5.5', 'm5-lab-mpdf':'5.5',
-  'm5-indep':'5.6', 'm5-ex-indep-pmf':'5.6', 'm5-ex-indep-pdf':'5.6', 'm5-support':'5.6', 'm5-ex-lifetimes':'5.6', 'm5-real-indep':'5.6', 'm5-lab-indep':'5.6',
-  'm5-eg':'5.7', 'm5-linear':'5.7', 'm5-var-sum':'5.7', 'm5-ex-trip':'5.7', 'm5-ex-eg-pdf':'5.7', 'm5-real-eg':'5.7', 'm5-lab-eg':'5.7',
-  'm5-cov':'5.8', 'm5-cov-short':'5.8', 'm5-rho':'5.8', 'm5-ex-rho':'5.8', 'm5-indep-uncorr':'5.8', 'm5-uncorr':'5.8', 'm5-ex-signal':'5.8', 'm5-real-cov':'5.8', 'm5-lab-cov':'5.8',
+  'm5-jcdf':'5.1', 'm5-jcdf-props':'5.1', 'm5-rect':'5.1', 'm5-ex-jcdf':'5.1', 'm5-ex-jcdf-b':'5.1', 'm5-real-jcdf':'5.1', 'm5-lab-jcdf':'5.1',
+  'm5-jpmf':'5.2', 'm5-ex-picks':'5.2', 'm5-ex-picks-b':'5.2', 'm5-jpmf-events':'5.2', 'm5-ex-const':'5.2', 'm5-ex-const-b':'5.2', 'm5-real-jpmf':'5.2', 'm5-lab-jpmf':'5.2',
+  'm5-margin':'5.3', 'm5-ex-margin':'5.3', 'm5-ex-margin-b':'5.3', 'm5-same-margins':'5.3', 'm5-real-margin':'5.3', 'm5-lab-margin':'5.3',
+  'm5-jpdf':'5.4', 'm5-prob-region':'5.4', 'm5-limits':'5.4', 'm5-ex-jcdf-tri':'5.4', 'm5-ex-jcdf-tri-b':'5.4', 'm5-ex-jpdf':'5.4', 'm5-ex-jpdf-b':'5.4', 'm5-ex-disc':'5.4', 'm5-ex-disc-b':'5.4', 'm5-real-jpdf':'5.4', 'm5-lab-jpdf':'5.4',
+  'm5-margin-pdf':'5.5', 'm5-ex-margin-tri':'5.5', 'm5-ex-margin-tri-b':'5.5', 'm5-ex-margin-rect':'5.5', 'm5-ex-margin-rect-b':'5.5', 'm5-ex-margin-curve':'5.5', 'm5-ex-margin-curve-b':'5.5', 'm5-real-margin-pdf':'5.5', 'm5-lab-mpdf':'5.5',
+  'm5-indep':'5.6', 'm5-ex-indep-pmf':'5.6', 'm5-ex-indep-pmf-b':'5.6', 'm5-ex-indep-pdf':'5.6', 'm5-ex-indep-pdf-b':'5.6', 'm5-support':'5.6', 'm5-ex-lifetimes':'5.6', 'm5-ex-lifetimes-b':'5.6', 'm5-real-indep':'5.6', 'm5-lab-indep':'5.6',
+  'm5-eg':'5.7', 'm5-linear':'5.7', 'm5-linear-b':'5.7', 'm5-var-sum':'5.7', 'm5-ex-trip':'5.7', 'm5-ex-trip-b':'5.7', 'm5-ex-eg-pdf':'5.7', 'm5-ex-eg-pdf-b':'5.7', 'm5-real-eg':'5.7', 'm5-lab-eg':'5.7',
+  'm5-cov':'5.8', 'm5-cov-short':'5.8', 'm5-rho':'5.8', 'm5-rho-b':'5.8', 'm5-ex-rho':'5.8', 'm5-ex-rho-b':'5.8', 'm5-indep-uncorr':'5.8', 'm5-uncorr':'5.8', 'm5-ex-signal':'5.8', 'm5-ex-signal-b':'5.8', 'm5-real-cov':'5.8', 'm5-lab-cov':'5.8',
   /* Module 6 is Chapter 6 of the book, read at its pages: 6.1 (p. 204) the
      PMF of a function of two discrete variables; 6.2 (p. 205) functions
      yielding continuous variables, the two-step method, aX and X+b; 6.4
      (p. 214) continuous functions of two continuous variables, the maximum;
      6.5 (p. 217) the PDF of a sum, convolution. Section 6.3 (p. 211) and 6.6
      (p. 219) are not taught. */
-  'm6-pmf2':'6.1', 'm6-ex-merge':'6.1', 'm6-ex-picks':'6.1', 'm6-ex-minmax-pmf':'6.1', 'm6-real-pmf2':'6.1', 'm6-lab-pmf2':'6.1',
-  'm6-cdf-method':'6.2', 'm6-scale':'6.2', 'm6-ex-scale':'6.2', 'm6-ex-mirror':'6.2', 'm6-ex-square':'6.2', 'm6-ex-recip':'6.2', 'm6-real-cdf1':'6.2', 'm6-lab-cdfm':'6.2',
-  'm6-cdf2':'6.4', 'm6-maxmin':'6.4', 'm6-ex-max':'6.4', 'm6-ex-min':'6.4', 'm6-ex-ratio':'6.4', 'm6-ex-prod':'6.4', 'm6-real-two':'6.4', 'm6-lab-maxmin':'6.4',
-  'm6-sum':'6.5', 'm6-ex-sum-dep':'6.5', 'm6-conv':'6.5', 'm6-ex-conv-unif':'6.5', 'm6-ex-conv-pmf':'6.5', 'm6-ex-exp-sum':'6.5', 'm6-real-sum':'6.5', 'm6-lab-sum':'6.5',
+  'm6-pmf2':'6.1', 'm6-ex-merge':'6.1', 'm6-ex-merge-b':'6.1', 'm6-ex-picks':'6.1', 'm6-ex-picks-b':'6.1', 'm6-ex-minmax-pmf':'6.1', 'm6-ex-minmax-pmf-b':'6.1', 'm6-real-pmf2':'6.1', 'm6-lab-pmf2':'6.1',
+  'm6-cdf-method':'6.2', 'm6-scale':'6.2', 'm6-scale-b':'6.2', 'm6-ex-scale':'6.2', 'm6-ex-scale-b':'6.2', 'm6-ex-mirror':'6.2', 'm6-ex-mirror-b':'6.2', 'm6-ex-square':'6.2', 'm6-ex-square-b':'6.2', 'm6-ex-recip':'6.2', 'm6-ex-recip-b':'6.2', 'm6-real-cdf1':'6.2', 'm6-lab-cdfm':'6.2',
+  'm6-cdf2':'6.4', 'm6-maxmin':'6.4', 'm6-ex-max':'6.4', 'm6-ex-max-b':'6.4', 'm6-ex-min':'6.4', 'm6-ex-min-b':'6.4', 'm6-ex-ratio':'6.4', 'm6-ex-ratio-b':'6.4', 'm6-ex-prod':'6.4', 'm6-ex-prod-b':'6.4', 'm6-real-two':'6.4', 'm6-lab-maxmin':'6.4',
+  'm6-sum':'6.5', 'm6-ex-sum-dep':'6.5', 'm6-ex-sum-dep-b':'6.5', 'm6-conv':'6.5', 'm6-conv-b':'6.5', 'm6-ex-conv-unif':'6.5', 'm6-ex-conv-unif-b':'6.5', 'm6-ex-conv-pmf':'6.5', 'm6-ex-conv-pmf-b':'6.5', 'm6-ex-exp-sum':'6.5', 'm6-ex-exp-sum-b':'6.5', 'm6-real-sum':'6.5', 'm6-lab-sum':'6.5',
   /* Module 7 is Chapter 7 of the book, read at its pages: 7.1 (p. 227)
      conditioning by an event, the partition theorem; 7.2 (p. 233) the
      conditional mean and variance; 7.3 (p. 236) two variables given an event;
      7.4 (p. 240) conditioning by a random variable; 7.5 (p. 245) the
      conditional mean given a random variable and iterated expectation.
      Sections 7.6 (p. 248) and 7.7 (p. 251) are not taught. */
-  'm7-event':'7.1', 'm7-ex-ramp':'7.1', 'm7-partition':'7.1', 'm7-ex-defects':'7.1', 'm7-ex-chip':'7.1', 'm7-ex-memoryless':'7.1', 'm7-real-event':'7.1', 'm7-lab-event':'7.1',
-  'm7-ev-def':'7.2', 'm7-ex-ev-pdf':'7.2', 'm7-total-ev':'7.2', 'm7-ex-residual':'7.2', 'm7-ex-var-up':'7.2', 'm7-ex-var-mix':'7.2', 'm7-real-ev':'7.2', 'm7-lab-ev':'7.2',
-  'm7-joint-event':'7.3', 'm7-ex-table':'7.3', 'm7-ex-xy4':'7.3', 'm7-dep-by-event':'7.3', 'm7-real-joint':'7.3', 'm7-lab-joint':'7.3',
-  'm7-by-rv':'7.4', 'm7-ex-slice':'7.4', 'm7-ex-machines':'7.4', 'm7-ex-noise':'7.4', 'm7-indep-cond':'7.4', 'm7-real-rv':'7.4', 'm7-lab-rv':'7.4',
-  'm7-ev-given-rv':'7.5', 'm7-ex-curve':'7.5', 'm7-iterated':'7.5', 'm7-ex-iter-cont':'7.5', 'm7-ex-random-rate':'7.5', 'm7-real-iter':'7.5', 'm7-lab-iter':'7.5'
+  'm7-event':'7.1', 'm7-ex-ramp':'7.1', 'm7-ex-ramp-b':'7.1', 'm7-partition':'7.1', 'm7-ex-defects':'7.1', 'm7-ex-defects-b':'7.1', 'm7-ex-chip':'7.1', 'm7-ex-chip-b':'7.1', 'm7-ex-memoryless':'7.1', 'm7-ex-memoryless-b':'7.1', 'm7-real-event':'7.1', 'm7-lab-event':'7.1',
+  'm7-ev-def':'7.2', 'm7-ex-ev-pdf':'7.2', 'm7-ex-ev-pdf-b':'7.2', 'm7-total-ev':'7.2', 'm7-total-ev-b':'7.2', 'm7-ex-residual':'7.2', 'm7-ex-residual-b':'7.2', 'm7-ex-var-up':'7.2', 'm7-ex-var-up-b':'7.2', 'm7-ex-var-mix':'7.2', 'm7-ex-var-mix-b':'7.2', 'm7-real-ev':'7.2', 'm7-lab-ev':'7.2',
+  'm7-joint-event':'7.3', 'm7-ex-table':'7.3', 'm7-ex-table-b':'7.3', 'm7-ex-xy4':'7.3', 'm7-ex-xy4-b':'7.3', 'm7-dep-by-event':'7.3', 'm7-real-joint':'7.3', 'm7-lab-joint':'7.3',
+  'm7-by-rv':'7.4', 'm7-ex-slice':'7.4', 'm7-ex-slice-b':'7.4', 'm7-ex-machines':'7.4', 'm7-ex-machines-b':'7.4', 'm7-ex-noise':'7.4', 'm7-ex-noise-b':'7.4', 'm7-indep-cond':'7.4', 'm7-real-rv':'7.4', 'm7-lab-rv':'7.4',
+  'm7-ev-given-rv':'7.5', 'm7-ex-curve':'7.5', 'm7-ex-curve-b':'7.5', 'm7-iterated':'7.5', 'm7-ex-iter-cont':'7.5', 'm7-ex-iter-cont-b':'7.5', 'm7-ex-random-rate':'7.5', 'm7-ex-random-rate-b':'7.5', 'm7-real-iter':'7.5', 'm7-lab-iter':'7.5'
 };
 
 /* ---- derivation --------------------------------------------------------

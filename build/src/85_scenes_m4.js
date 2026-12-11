@@ -440,14 +440,15 @@ slide('m4-point-zero', 'A single value has probability zero', E41,
   {t:'fig', frame:true, grow:true, svg:figSectors, frames:{labels:['$n=4$','$n=8$','$n=16$','$n=32$']},
     caption:'A dart lands anywhere on the board, no direction preferred. Step through the frames: the board is cut into more and more equal sectors, and the amber one holds the dart.'},
   [ {t:'eq', label:'One sector', tex:'P(\\text{the dart lands in a given sector})=\\tfrac1n'},
-    {t:'note', kind:'def', head:'The argument', html:'The angle $X$ of the dart lies in one sector for every $n$. So $P(X=x)\\le1/n$ for every $n$. Letting $n$ grow, $P(X=x)=0$.'},
+    {t:'eq', label:'The argument', tex:'0\\le P(X=x)\\le P(\\text{the sector that holds }x)=\\tfrac1n\\quad\\text{for every } n',
+      note:'$\\{X=x\\}$ lies inside the sector that holds $x$. The bound holds for every $n$, so letting $n$ grow gives $P(X=x)=0$.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'err', head:'Common error', html:'Reading probability zero as impossible. The dart does land at some angle. Each single angle has probability $0$.'}]},
     {t:'reveal', at:2, items:[
       given('m4-point-zero', 'The board is cut into $50$ equal sectors.<div class="nsep"></div>The sector that holds the dart has probability',
         ['$1/50$','$1/25$','$0$'], 0, 'Fifty equal sectors share probability $1$.')]} ]),
 
-slide('m4-ex-window', 'Worked example: a shrinking time window', EW,
+slide('m4-ex-window', 'Worked example: a shrinking time window (1/2)', EW,
   'Compute the probability of shrinking windows around one time and its limit.',
   'worked example bus arrival window uniform probability interval limit zero',
   {t:'fig', frame:true, grow:true, svg:figWindow,
@@ -455,9 +456,25 @@ slide('m4-ex-window', 'Worked example: a shrinking time window', EW,
   [ given('m4-ex-window', 'A bus arrives at a time spread evenly over the ten minutes from 7:55 to 8:05.<div class="nsep"></div>Find the chance it arrives within $\\pm1$, $\\pm0.5$ and $\\pm0.01$ min of 8:00, and exactly at 8:00.',
       ['$0.2$','$0.1$','$0.02$'], 0, 'A window of $2$ minutes is $2/10$ of the whole range.', 'Predict the first value.'),
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · length over length', tex:'\\begin{aligned}P(|T|\\le1)&=\\tfrac{2}{10}=0.2\\\\P(|T|\\le0.5)&=\\tfrac{1}{10}=0.1\\\\P(|T|\\le0.01)&=\\tfrac{0.02}{10}=0.002\\end{aligned}'}]},
+      {t:'eq', label:'Step 1 · The model', tex:'T \\text{ uniform on } [-5,5]\\ \\text{min},\\qquad P(T\\in I)=\\frac{\\text{length of } I}{10}',
+        note:'Measure $T$ in minutes from 8:00. Spread evenly over $10$ minutes means a probability proportional to length, for any interval $I$ inside $[-5,5]$.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'With $T$ in minutes from 8:00, a window of half width $h$ has probability $2h/10$. As $h\\to0$ this tends to $0$, so $P(T=0)=0$. Probability lives in intervals.'}]} ]),
+      {t:'eq', label:'Step 2 · The two wider windows', tex:'\\begin{aligned}P(|T|\\le1)&=\\tfrac{2}{10}=0.2\\\\P(|T|\\le0.5)&=\\tfrac{1}{10}=0.1\\end{aligned}',
+        note:'A window of half width $h$ has length $2h$.'}]} ]),
+
+slide('m4-ex-window-b', 'Worked example: a shrinking time window (2/2)', EW,
+  'Shrink the window to a single instant and find the probability of that instant.',
+  'worked example uniform window shrink single value probability zero limit',
+  {t:'fig', frame:true, grow:true, svg:figWindow, caption:'The same arrival time. As the window narrows, its probability shrinks with its length.'},
+  [ {t:'eq', label:'Step 3 · A very narrow window', tex:'P(|T|\\le h)=\\frac{2h}{10},\\qquad P(|T|\\le0.01)=\\frac{0.02}{10}=0.002',
+      note:'The same rule, for any half width $0\\le h\\le5$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · Exactly 8:00', tex:'0\\le P(T=0)\\le P(|T|\\le h)=\\frac{2h}{10}\\to0\\quad(h\\downarrow0)',
+        note:'$\\{T=0\\}$ lies inside every window, so its probability is at most $2h/10$ for every $h$. So $P(T=0)=0$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'Halving the window halves the probability: $0.2$, $0.1$, then $0.002$ for a window $100$ times narrower than $\\pm1$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Reading $P(T=0)=0$ as: the bus never comes at 8:00. Every single time has probability $0$, yet the bus does arrive at some time.'}]} ], {steps:3}),
 
 realGallery({ id:'m4-real-cont', nav:'Continuous quantities around us', title:'Continuous quantities around us', eyebrow:E41,
   objective:'Recognise everyday quantities whose values fill an interval.',
@@ -504,7 +521,7 @@ slide('m4-cdf-props', 'Properties of the CDF', E42,
       given('m4-cdf-props', 'The dart CDF in the figure.<div class="nsep"></div>What is $P(0.2\\le X<0.7)$?',
         ['$0.5$','$0.7$','$0.3$'], 0, 'The endpoints carry no probability: $0.7-0.2=0.5$.')]} ]),
 
-slide('m4-ex-max', 'Worked example: the larger of two spins', EW,
+slide('m4-ex-max', 'Worked example: the larger of two spins (1/2)', EW,
   'Find a CDF from the event it describes, using probability as area in the unit square.',
   'worked example cdf maximum two spins unit square area y squared',
   {t:'fig', frame:true, grow:true, svg:figMaxSquare,
@@ -512,11 +529,27 @@ slide('m4-ex-max', 'Worked example: the larger of two spins', EW,
   [ given('m4-ex-max', 'The dart is spun twice, independently, and $Y$ is the larger of the two fractions of a turn.<div class="nsep"></div>Find $F_Y(y)$, $P(Y\\le1/2)$ and $P(1/2<Y\\le3/4)$.',
       ['$1/4$','$1/2$','$3/4$'], 0, 'Both spins must be at most $1/2$: $(1/2)^{2}$.', 'Predict $P(Y\\le1/2)$ first.'),
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · both spins at most $y$', tex:'\\begin{aligned}F_Y(y)&=P(\\text{first}\\le y,\\ \\text{second}\\le y)\\\\&=y\\cdot y=y^{2},\\quad 0\\le y\\le1\\end{aligned}'}]},
+      {t:'eq', label:'Step 1 · The event $\\{Y\\le y\\}$', tex:'\\{Y\\le y\\}=\\{\\text{first}\\le y\\}\\cap\\{\\text{second}\\le y\\}',
+        note:'The larger spin is at most $y$ exactly when both spins are at most $y$.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$F_Y(y)=0$ for $y<0$, $y^{2}$ on $[0,1]$, $1$ for $y>1$. $P(Y\\le\\tfrac12)=\\tfrac14$ and $P(\\tfrac12<Y\\le\\tfrac34)=\\tfrac9{16}-\\tfrac4{16}=\\tfrac5{16}$. Check: $F_Y$ rises from $0$ to $1$ with no jump.'}]} ]),
+      {t:'eq', label:'Step 2 · Multiply, then add the cases', tex:'\\begin{aligned}F_Y(y)&=P(\\text{first}\\le y)\\,P(\\text{second}\\le y)=y\\cdot y=y^{2},\\quad 0\\le y\\le1\\\\F_Y(y)&=0\\ \\ (y<0),\\qquad F_Y(y)=1\\ \\ (y>1)\\end{aligned}',
+        note:'The spins are independent, and each has $P(\\text{spin}\\le y)=y$ on $[0,1]$.'}]} ]),
 
-slide('m4-ex-cdf', 'Worked example: a CDF by cases', EW,
+slide('m4-ex-max-b', 'Worked example: the larger of two spins (2/2)', EW,
+  'Find two probabilities from the CDF of the larger spin, and check the CDF.',
+  'worked example maximum cdf interval check',
+  {t:'fig', frame:true, grow:true, svg:figMaxSquare, caption:'The same square. $F_Y(y)$ is the area $y^{2}$ of the corner square $[0,y]^{2}$.'},
+  [ {t:'eq', label:'Step 3 · At most one half', tex:'P(Y\\le\\tfrac12)=F_Y(\\tfrac12)=\\big(\\tfrac12\\big)^{2}=\\tfrac14',
+      note:'Both spins must land in the first half of a turn.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · An interval', tex:'P(\\tfrac12<Y\\le\\tfrac34)=F_Y(\\tfrac34)-F_Y(\\tfrac12)=\\tfrac9{16}-\\tfrac4{16}=\\tfrac5{16}',
+        note:'The interval rule.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'$F_Y(0)=0$ and $F_Y(1)=1$. $F_Y$ never decreases and has no jump, as a continuous CDF must.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Taking $F_Y(y)=y$, the CDF of one spin. The larger of two spins is more likely to be large.'}]} ], {steps:3}),
+
+slide('m4-ex-cdf', 'Worked example: a CDF by cases (1/2)', EW,
   'Read probabilities and the median from a CDF given by cases.',
   'worked example cdf by cases interval probability quantile median',
   {t:'fig', frame:true, grow:true, svg:()=>figCdfQ({marks:[{x:1, key:'h'},{x:3/Math.SQRT2, key:'out'}]}),
@@ -524,10 +557,25 @@ slide('m4-ex-cdf', 'Worked example: a CDF by cases', EW,
   [ given('m4-ex-cdf', '$F_X(x)=0$ for $x<0$, $x^{2}/9$ for $0\\le x\\le3$, and $1$ for $x>3$.<div class="nsep"></div>Find $P(X\\le1)$, $P(-1<X\\le2)$, $P(X>2.5)$ and the median.',
       ['$1/9$','$1/3$','$1$'], 0, '$F_X(1)=1/9$.', 'Predict $P(X\\le1)$ first.'),
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · differences of the CDF', tex:'\\begin{aligned}P(-1<X\\le2)&=F_X(2)-F_X(-1)=\\tfrac49-0=\\tfrac49\\\\P(X>2.5)&=1-F_X(2.5)=1-\\tfrac{6.25}{9}=\\tfrac{11}{36}\\end{aligned}'},
-      {t:'note', kind:'def', head:'Quantile', html:'The <b>$q$-quantile</b> is a value $a$ with $F_X(a)=q$. The <b>median</b> is the $1/2$-quantile.'}]},
+      {t:'eq', label:'Step 1 · At most one', tex:'P(X\\le1)=F_X(1)=\\tfrac{1^{2}}9=\\tfrac19',
+        note:'$1$ lies in $[0,3]$, so use the middle case of $F_X$.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$P(X\\le1)=\\tfrac19$, $P(-1<X\\le2)=\\tfrac49$, $P(X>2.5)=\\tfrac{11}{36}\\approx0.3056$. The median solves $a^{2}/9=\\tfrac12$: $a=3/\\sqrt2\\approx2.121$. The left end $-1$ lies below the support, where $F_X=0$.'}]} ]),
+      {t:'eq', label:'Step 2 · An interval that starts below the support', tex:'P(-1<X\\le2)=F_X(2)-F_X(-1)=\\tfrac49-0=\\tfrac49',
+        note:'$-1$ lies below $0$, where $F_X=0$.'}]} ]),
+
+slide('m4-ex-cdf-b', 'Worked example: a CDF by cases (2/2)', EW,
+  'Find a tail probability and the median from a CDF given by cases.',
+  'worked example cdf tail median quantile check',
+  {t:'fig', frame:true, grow:true, svg:()=>figCdfQ({marks:[{x:1, key:'h'},{x:3/Math.SQRT2, key:'out'}]}), caption:'The same CDF. The median is where the curve crosses the height $1/2$.'},
+  [ {t:'eq', label:'Step 3 · The tail above $2.5$', tex:'P(X>2.5)=1-F_X(2.5)=1-\\tfrac{6.25}9=\\tfrac{2.75}9=\\tfrac{11}{36}\\approx0.3056',
+      note:'The complement of $\\{X\\le2.5\\}$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · The median', tex:'\\tfrac{a^{2}}9=\\tfrac12,\\qquad a^{2}=4.5,\\qquad a=\\sqrt{4.5}=\\tfrac3{\\sqrt2}\\approx2.121',
+        note:'The median is the value $a$ with $F_X(a)=1/2$. Keep the root in $[0,3]$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'$F_X(3/\\sqrt2)=\\tfrac{(3/\\sqrt2)^{2}}9=\\tfrac{9/2}9=\\tfrac12$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Taking the midpoint $1.5$ of $[0,3]$ as the median. $F_X(1.5)=0.25$, not $0.5$.'}]} ], {steps:3}),
 
 realGallery({ id:'m4-real-cdf', nav:'CDFs around us', title:'CDFs around us', eyebrow:E42,
   objective:'Read probabilities from the CDFs of everyday continuous quantities.',
@@ -567,14 +615,15 @@ slide('m4-pdf-props', 'Properties of the PDF', E43,
   {t:'fig', frame:true, grow:true, svg:figAreas, frames:{labels:['$P(1<X\\le2)$','$F_X(2)$','$F_X(1)$']},
     caption:'Step through the frames for $f_X(x)=2x/9$. The area from $1$ to $2$ is the area left of $2$ minus the area left of $1$.'},
   [ {t:'eq', label:'Properties', tex:'\\begin{aligned}&f_X(x)\\ge0,\\quad \\int_{-\\infty}^{\\infty}f_X(x)\\,dx=1,\\quad F_X(x)=\\int_{-\\infty}^{x}f_X(u)\\,du\\\\&P(x_1<X\\le x_2)=\\int_{x_1}^{x_2}f_X(x)\\,dx\\end{aligned}'},
-    {t:'note', kind:'def', head:'Origin of the properties', html:'$F_X$ never decreases, so its slope is not negative. Integrating the slope gives back $F_X$.'},
+    {t:'eq', label:'From the CDF', tex:'\\begin{aligned}\\int_{x_1}^{x_2}f_X(x)\\,dx&=F_X(x_2)-F_X(x_1)=P(x_1<X\\le x_2)\\\\\\int_{-\\infty}^{\\infty}f_X(x)\\,dx&=F_X(\\infty)-F_X(-\\infty)=1-0=1\\end{aligned}',
+      note:'For a continuous $X$, $F_X$ is the integral of its slope $f_X=dF_X/dx$. A slope of a nondecreasing $F_X$ is never negative.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'warn', head:'Area, not height', html:'A probability is always an area under $f_X$, never a value of $f_X$ read off the curve.'}]},
     {t:'reveal', at:2, items:[
       given('m4-pdf-props', 'The density $f_X(x)=2x/9$ on $[0,3]$.<div class="nsep"></div>What is $P(1<X\\le2)$?',
         ['$1/9$','$1/3$','$4/9$'], 1, '$\\int_1^2 2x/9\\,dx=(4-1)/9=1/3$.')]} ]),
 
-slide('m4-ex-const', 'Worked example: a PDF up to a constant', EW,
+slide('m4-ex-const', 'Worked example: a PDF up to a constant (1/2)', EW,
   'Find the constant of a PDF, a probability, and the CDF by cases.',
   'worked example pdf constant normalise integral cdf by cases continuity check',
   {t:'fig', frame:true, grow:true, svg:()=>figRamp({shade:[{a:0, b:1, key:'out'}]}),
@@ -582,12 +631,27 @@ slide('m4-ex-const', 'Worked example: a PDF up to a constant', EW,
   [ given('m4-ex-const', '$X$ has PDF $f_X(x)=c(3-x)$ for $0\\le x\\le3$ and $0$ otherwise.<div class="nsep"></div>Find $c$, $P(X\\le1)$ and the CDF.',
       ['$2/9$','$1/3$','$1/9$'], 0, 'The triangle has base $3$ and height $3c$, so its area is $9c/2$.', 'Predict $c$ first.'),
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · total area $1$', tex:'\\int_0^3 c(3-x)\\,dx=c\\left[3x-\\tfrac{x^{2}}2\\right]_0^3=\\tfrac{9c}2=1,\\quad c=\\tfrac29'},
-      {t:'eq', label:'Step 2 · the CDF on $[0,3]$', tex:'\\begin{aligned}F_X(x)&=\\int_0^x\\tfrac29(3-u)\\,du\\\\&=\\tfrac29\\left(3x-\\tfrac{x^{2}}2\\right)=\\tfrac{6x-x^{2}}9\\end{aligned}'}]},
+      {t:'eq', label:'Step 1 · The total area is $1$', tex:'\\begin{aligned}\\int_0^3 c(3-x)\\,dx&=c\\left[3x-\\tfrac{x^{2}}2\\right]_0^3=c\\left(9-\\tfrac92\\right)=\\tfrac{9c}2\\\\\\tfrac{9c}2&=1,\\qquad c=\\tfrac29\\end{aligned}',
+        note:'A PDF has area $1$. The antiderivative of $3-x$ is $3x-x^{2}/2$.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$c=\\tfrac29$, $P(X\\le1)=F_X(1)=\\tfrac59$. $F_X$ is $0$ below $0$ and $1$ above $3$. Check: $F_X(3)=1$, so $F_X$ has no jump.'}]} ]),
+      {t:'eq', label:'Step 2 · The CDF on $[0,3]$', tex:'\\begin{aligned}F_X(x)&=\\int_0^x\\tfrac29(3-u)\\,du=\\tfrac29\\left(3x-\\tfrac{x^{2}}2\\right)\\\\&=\\tfrac{6x-x^{2}}9\\end{aligned}',
+        note:'Integrate the PDF from the left end of the support up to $x$.'}]} ]),
 
-slide('m4-ex-maxpdf', 'Worked example: the density of the larger spin', EW,
+slide('m4-ex-const-b', 'Worked example: a PDF up to a constant (2/2)', EW,
+  'Write the CDF for every x, use it for a probability, and check it.',
+  'worked example pdf constant cdf cases probability check',
+  {t:'fig', frame:true, grow:true, svg:()=>figRamp({shade:[{a:0, b:1, key:'out'}]}), caption:'The ramp $f_X(x)=\\tfrac29(3-x)$. The green area up to $x=1$ is $F_X(1)$.'},
+  [ {t:'eq', label:'Step 3 · The CDF at every $x$', tex:'F_X(x)=\\begin{cases}0, & x<0\\\\(6x-x^{2})/9, & 0\\le x\\le3\\\\1, & x>3\\end{cases}',
+      note:'No area lies below $0$, and all of it lies below $3$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · At most one', tex:'P(X\\le1)=F_X(1)=\\tfrac{6-1}9=\\tfrac59',
+        note:'Put $x=1$ into the middle case.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'$F_X(0)=0$ and $F_X(3)=(18-9)/9=1$, so $F_X$ joins the outer cases with no jump.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Taking $c(3)(3)=1$, so $c=1/9$. The region under the line is a triangle, with half that area.'}]} ], {steps:3}),
+
+slide('m4-ex-maxpdf', 'Worked example: the density of the larger spin (1/2)', EW,
   'Differentiate a CDF to a PDF and compute a probability two ways.',
   'worked example pdf derivative maximum two spins area cdf compare',
   {t:'fig', frame:true, grow:true, svg:figMaxPdf,
@@ -595,9 +659,25 @@ slide('m4-ex-maxpdf', 'Worked example: the density of the larger spin', EW,
   [ given('m4-ex-maxpdf', '$Y$ is the larger of two spins, with $F_Y(y)=y^{2}$ on $[0,1]$.<div class="nsep"></div>Find $f_Y$ and $P(Y>1/2)$.',
       ['$1/4$','$1/2$','$3/4$'], 2, 'The larger spin tends to be large: $1-(1/2)^{2}$.', 'Predict $P(Y>1/2)$ first.'),
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · differentiate and integrate', tex:'\\begin{aligned}f_Y(y)&=\\tfrac{d}{dy}y^{2}=2y,\\quad 0<y<1\\\\P(Y>\\tfrac12)&=\\int_{1/2}^{1}2y\\,dy=\\left[y^{2}\\right]_{1/2}^{1}=\\tfrac34\\end{aligned}'}]},
+      {t:'eq', label:'Step 1 · Differentiate the CDF', tex:'f_Y(y)=\\frac{d}{dy}\\,y^{2}=2y,\\quad 0<y<1,\\qquad f_Y(y)=0\\ \\text{elsewhere}',
+        note:'The PDF is the slope of the CDF. Outside $[0,1]$ the CDF is flat.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$f_Y(y)=2y$ on $[0,1]$ and $0$ elsewhere. $P(Y>\\tfrac12)=\\tfrac34$, and from the CDF $1-F_Y(\\tfrac12)=1-\\tfrac14=\\tfrac34$ as well. One spin gives $\\tfrac12$.'}]} ]),
+      {t:'eq', label:'Step 2 · Check the area', tex:'\\int_0^1 2y\\,dy=\\big[y^{2}\\big]_0^1=1',
+        note:'A PDF must have area $1$.'}]} ]),
+
+slide('m4-ex-maxpdf-b', 'Worked example: the density of the larger spin (2/2)', EW,
+  'Find a probability as an area under the density, and check it with the CDF.',
+  'worked example density maximum area probability check',
+  {t:'fig', frame:true, grow:true, svg:figMaxPdf, caption:'The density $f_Y(y)=2y$. The shaded area above $1/2$ is $P(Y>1/2)$.'},
+  [ {t:'eq', label:'Step 3 · The area above one half', tex:'P(Y>\\tfrac12)=\\int_{1/2}^{1}2y\\,dy=\\big[y^{2}\\big]_{1/2}^{1}=1-\\tfrac14=\\tfrac34',
+      note:'A probability is an area under the PDF.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · The same from the CDF', tex:'P(Y>\\tfrac12)=1-F_Y(\\tfrac12)=1-\\tfrac14=\\tfrac34',
+        note:'The complement of $\\{Y\\le\\tfrac12\\}$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'One spin is above $1/2$ with probability $1/2$. The larger of two is above it more often, $3/4$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Reading $f_Y(\\tfrac12)=1$ as a probability. A density value is not a probability. Only an area is.'}]} ], {steps:3}),
 
 slide('m4-endpoints', 'Endpoints: continuous against discrete', E43,
   'Compare the four events between two numbers for a continuous and for a discrete random variable.',
@@ -670,7 +750,23 @@ slide('m4-rules', 'Rules for expected value and variance', E44,
       given('m4-rules', 'A voltage $V$ is spread evenly over $[-1,1]$ V, density $1/2$.<div class="nsep"></div>The average power $E[V^{2}]$ in a $1\\,\\Omega$ resistor is',
         ['$0$','$1/3$','$1/2$'], 1, '$\\int_{-1}^{1}v^{2}\\cdot\\tfrac12\\,dv=\\tfrac13$.')]} ]),
 
-slide('m4-ex-var', 'Worked example: the variance of the ramp', EW,
+slide('m4-rules-b', 'Rules for expected value and variance (derivation)', E44,
+  'Derive the linear rule, the variance shortcut and the variance of aX + b with integrals.',
+  'derivation expected value linear rule variance shortcut integral average power',
+  {t:'fig', frame:true, grow:true, svg:figSecond, caption:'Each rule splits one integral against $f_X$ into simpler ones. The ramp gives $E[X^{2}]=3/2$.'},
+  [ {t:'eq', label:'Step 1 · The linear rule', tex:'\\begin{aligned}E[aX+b]&=\\int_{-\\infty}^{\\infty}(ax+b)f_X(x)\\,dx\\\\&=a\\int_{-\\infty}^{\\infty}xf_X(x)\\,dx+b\\int_{-\\infty}^{\\infty}f_X(x)\\,dx=aE[X]+b\\end{aligned}',
+      note:'Split the integral, and use $\\int f_X(x)\\,dx=1$. All integrals run over the whole line and are assumed finite.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · The variance shortcut', tex:'\\begin{aligned}\\operatorname{Var}[X]&=\\int_{-\\infty}^{\\infty}(x-\\mu_X)^{2}f_X(x)\\,dx\\\\&=\\int x^{2}f_X\\,dx-2\\mu_X\\int xf_X\\,dx+\\mu_X^{2}\\int f_X\\,dx=E[X^{2}]-\\mu_X^{2}\\end{aligned}',
+        note:'Expand the square. The middle integral is $\\mu_X$, so the last two terms give $-2\\mu_X^{2}+\\mu_X^{2}$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · Scale and shift', tex:'\\operatorname{Var}[aX+b]=E\\big[(aX+b-a\\mu_X-b)^{2}\\big]=a^{2}E\\big[(X-\\mu_X)^{2}\\big]=a^{2}\\operatorname{Var}[X]',
+        note:'Use Step 1 for the mean of $aX+b$. The shift $b$ cancels.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'eq', label:'Step 4 · The average power', tex:'E[V^{2}]=\\int_{-1}^{1}v^{2}\\cdot\\tfrac12\\,dv=\\tfrac12\\left[\\tfrac{v^{3}}3\\right]_{-1}^{1}=\\tfrac12\\cdot\\tfrac23=\\tfrac13',
+        note:'The voltage $V$ is uniform on $[-1,1]$ V with density $\\tfrac12$.'}]} ], {steps:3}),
+
+slide('m4-ex-var', 'Worked example: the variance of the ramp (1/2)', EW,
   'Compute the second moment, the variance and the standard deviation of a continuous random variable.',
   'worked example variance second moment standard deviation ramp integral',
   {t:'fig', frame:true, grow:true, svg:figSecond,
@@ -678,11 +774,27 @@ slide('m4-ex-var', 'Worked example: the variance of the ramp', EW,
   [ given('m4-ex-var', 'The ramp $f_X(x)=\\tfrac29(3-x)$ on $[0,3]$, with $E[X]=1$.<div class="nsep"></div>Find $E[X^{2}]$, $\\operatorname{Var}[X]$ and $\\sigma_X$.',
       ['$1/2$','$3/2$','$1$'], 0, '$E[X^{2}]=3/2$ and $3/2-1^{2}=1/2$.', 'Predict the variance first.'),
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · the second moment', tex:'\\begin{aligned}E[X^{2}]&=\\int_0^3 x^{2}\\cdot\\tfrac29(3-x)\\,dx\\\\&=\\tfrac29\\left[x^{3}-\\tfrac{x^{4}}4\\right]_0^3\\\\&=\\tfrac29\\left(27-\\tfrac{81}4\\right)=\\tfrac32\\end{aligned}'}]},
+      {t:'eq', label:'Step 1 · Set up the second moment', tex:'E[X^{2}]=\\int_0^3x^{2}\\cdot\\tfrac29(3-x)\\,dx=\\tfrac29\\int_0^3(3x^{2}-x^{3})\\,dx',
+        note:'Use $E[g(X)]$ with $g(x)=x^{2}$, and multiply out.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$\\operatorname{Var}[X]=E[X^{2}]-(E[X])^{2}=\\tfrac32-1=\\tfrac12$, and $\\sigma_X=\\sqrt{1/2}\\approx0.7071$. Check: the variance is positive and $\\sigma_X$ is smaller than the range $3$.'}]} ]),
+      {t:'eq', label:'Step 2 · Integrate', tex:'\\begin{aligned}E[X^{2}]&=\\tfrac29\\left[x^{3}-\\tfrac{x^{4}}4\\right]_0^3=\\tfrac29\\left(27-\\tfrac{81}4\\right)\\\\&=\\tfrac29\\cdot\\tfrac{27}4=\\tfrac32\\end{aligned}',
+        note:'The antiderivatives of $3x^{2}$ and $x^{3}$ are $x^{3}$ and $x^{4}/4$.'}]} ]),
 
-slide('m4-ex-sym', 'Worked example: a symmetric density', EW,
+slide('m4-ex-var-b', 'Worked example: the variance of the ramp (2/2)', EW,
+  'Find the variance by the shortcut, then the standard deviation, and check by the definition.',
+  'worked example variance shortcut standard deviation check definition',
+  {t:'fig', frame:true, grow:true, svg:figSecond, caption:'The green area under $x^{2}f_X(x)$ is $E[X^{2}]=3/2$. The ramp itself has mean $1$.'},
+  [ {t:'eq', label:'Step 3 · The variance', tex:'\\operatorname{Var}[X]=E[X^{2}]-(E[X])^{2}=\\tfrac32-1^{2}=\\tfrac12',
+      note:'The shortcut, with $E[X]=1$ from the expected-value slide.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · The standard deviation', tex:'\\sigma_X=\\sqrt{\\tfrac12}\\approx0.7071',
+        note:'$\\sigma_X$ is in the units of $X$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'By the definition: $(x-1)^{2}(3-x)=-x^{3}+5x^{2}-7x+3$, and $\\int_0^3$ of it is $-\\tfrac{81}4+45-\\tfrac{63}2+9=\\tfrac94$. Then $\\tfrac29\\cdot\\tfrac94=\\tfrac12$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Stopping at $E[X^{2}]=\\tfrac32$. The variance subtracts $(E[X])^{2}=1$.'}]} ], {steps:3}),
+
+slide('m4-ex-sym', 'Worked example: a symmetric density (1/2)', EW,
   'Use symmetry for the mean, then find the second moment and the standard deviation.',
   'worked example symmetric density mean zero second moment standard deviation common error',
   {t:'fig', frame:true, grow:true, svg:figSym,
@@ -690,10 +802,25 @@ slide('m4-ex-sym', 'Worked example: a symmetric density', EW,
   [ given('m4-ex-sym', '$Y$ has PDF $f_Y(y)=\\tfrac52y^{4}$ for $-1\\le y\\le1$ and $0$ otherwise.<div class="nsep"></div>Find $E[Y]$, $E[Y^{2}]$ and $\\sigma_Y$.',
       ['$0$','$1/2$','$5/7$'], 0, 'The density is symmetric about $0$.', 'Predict $E[Y]$ first.'),
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · the second moment', tex:'\\begin{aligned}E[Y^{2}]&=\\int_{-1}^{1}y^{2}\\cdot\\tfrac52y^{4}\\,dy\\\\&=\\tfrac52\\left[\\tfrac{y^{7}}7\\right]_{-1}^{1}=\\tfrac52\\cdot\\tfrac27=\\tfrac57\\end{aligned}'},
-      {t:'note', kind:'err', head:'Common error', html:'Taking $E[Y^{2}]$ as $(E[Y])^{2}=0$. In general $E[g(Y)]\\ne g(E[Y])$.'}]},
+      {t:'eq', label:'Step 1 · Check the area', tex:'\\int_{-1}^{1}\\tfrac52y^{4}\\,dy=\\tfrac52\\left[\\tfrac{y^{5}}5\\right]_{-1}^{1}=\\tfrac52\\cdot\\tfrac25=1',
+        note:'The density is a valid PDF.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'$E[Y]=0$, $E[Y^{2}]=\\tfrac57$, so $\\operatorname{Var}[Y]=\\tfrac57$ and $\\sigma_Y=\\sqrt{5/7}\\approx0.8452$. Most of the area sits near $\\pm1$, so $\\sigma_Y$ is large.'}]} ]),
+      {t:'eq', label:'Step 2 · The mean', tex:'E[Y]=\\int_{-1}^{1}y\\cdot\\tfrac52y^{4}\\,dy=\\tfrac52\\left[\\tfrac{y^{6}}6\\right]_{-1}^{1}=\\tfrac52\\left(\\tfrac16-\\tfrac16\\right)=0',
+        note:'The integrand $y^{5}$ is odd, so the two halves cancel.'}]} ]),
+
+slide('m4-ex-sym-b', 'Worked example: a symmetric density (2/2)', EW,
+  'Find the second moment, the variance and the standard deviation of a symmetric density.',
+  'worked example symmetric density second moment variance check',
+  {t:'fig', frame:true, grow:true, svg:figSym, caption:'The density $\\tfrac52y^{4}$. Most of its area sits near $\\pm1$, far from the mean $0$.'},
+  [ {t:'eq', label:'Step 3 · The second moment', tex:'E[Y^{2}]=\\int_{-1}^{1}y^{2}\\cdot\\tfrac52y^{4}\\,dy=\\tfrac52\\left[\\tfrac{y^{7}}7\\right]_{-1}^{1}=\\tfrac52\\cdot\\tfrac27=\\tfrac57',
+      note:'Here the integrand $y^{6}$ is even, so the halves add.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · Variance and standard deviation', tex:'\\operatorname{Var}[Y]=\\tfrac57-0^{2}=\\tfrac57,\\qquad\\sigma_Y=\\sqrt{5/7}\\approx0.8452',
+        note:'The shortcut, with $E[Y]=0$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'$|Y|\\le1$, so $\\sigma_Y$ must be below $1$. It is close to $1$ because the area sits near $\\pm1$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Taking $E[Y^{2}]$ as $(E[Y])^{2}=0$. In general $E[g(Y)]\\ne g(E[Y])$.'}]} ], {steps:3}),
 
 realGallery({ id:'m4-real-mean', nav:'Expected values around us', title:'Expected values around us', eyebrow:E44,
   objective:'See expected values of everyday continuous quantities as balance points of their densities.',
@@ -720,12 +847,28 @@ slide('m4-uniform', 'Uniform random variables', E45,
   {t:'fig', frame:true, grow:true, svg:figUnif,
     caption:'A delay uniform on $[-2,6]$ minutes has density $1/8$. The mean is the midpoint $2$. The green area is $P(X>4)=1/4$.'},
   [ {t:'eq', label:'Uniform $(a,b)$, $b>a$', tex:'\\begin{aligned}f_X(x)&=\\tfrac1{b-a},\\quad a\\le x<b\\\\F_X(x)&=\\tfrac{x-a}{b-a},\\quad a<x\\le b\\end{aligned}'},
-    {t:'note', kind:'def', head:'Mean and variance', html:'$E[X]=\\int_a^b \\tfrac{x}{b-a}\\,dx=\\tfrac{a+b}2$. With $E[X^{2}]=\\tfrac{a^{2}+ab+b^{2}}3$, $\\operatorname{Var}[X]=\\tfrac{(b-a)^{2}}{12}$.'},
+    {t:'note', kind:'def', head:'Mean and variance', html:'$E[X]=\\tfrac{a+b}2$, the midpoint, and $\\operatorname{Var}[X]=\\tfrac{(b-a)^{2}}{12}$. The next slide derives both.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'warn', head:'The delay', html:'For $a=-2$, $b=6$: $E[X]=2$ min, $\\operatorname{Var}[X]=64/12=16/3$ min$^{2}$, $\\sigma_X\\approx2.309$ min.'}]},
     {t:'reveal', at:2, items:[
       given('m4-uniform', 'The delay of the figure.<div class="nsep"></div>What is $P(X>4)$?',
         ['$1/8$','$1/4$','$1/2$'], 1, 'Length $2$ of $8$: $2/8=1/4$.')]} ]),
+
+slide('m4-uniform-b', 'Uniform random variables (derivation)', E45,
+  'Derive the mean and the variance of a uniform random variable.',
+  'derivation uniform mean variance second moment integral delay',
+  {t:'fig', frame:true, grow:true, svg:figUnif, caption:'The uniform density on $[a,b]$. Its balance point is the midpoint.'},
+  [ {t:'eq', label:'Step 1 · The mean', tex:'E[X]=\\int_a^b\\frac{x}{b-a}\\,dx=\\frac{b^{2}-a^{2}}{2(b-a)}=\\frac{(b-a)(b+a)}{2(b-a)}=\\frac{a+b}2',
+      note:'The antiderivative of $x$ is $x^{2}/2$. Factor $b^{2}-a^{2}$ and cancel $b-a$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · The second moment', tex:'E[X^{2}]=\\int_a^b\\frac{x^{2}}{b-a}\\,dx=\\frac{b^{3}-a^{3}}{3(b-a)}=\\frac{a^{2}+ab+b^{2}}3',
+        note:'Use $b^{3}-a^{3}=(b-a)(a^{2}+ab+b^{2})$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · The variance', tex:'\\begin{aligned}\\operatorname{Var}[X]&=\\frac{a^{2}+ab+b^{2}}3-\\frac{(a+b)^{2}}4\\\\&=\\frac{4a^{2}+4ab+4b^{2}-3a^{2}-6ab-3b^{2}}{12}=\\frac{(b-a)^{2}}{12}\\end{aligned}',
+        note:'The shortcut, over the common denominator $12$. The top is $a^{2}-2ab+b^{2}$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'eq', label:'Step 4 · The delay, $a=-2$, $b=6$', tex:'E[X]=\\tfrac{-2+6}2=2,\\qquad\\operatorname{Var}[X]=\\tfrac{8^{2}}{12}=\\tfrac{16}3,\\qquad\\sigma_X\\approx2.309\\ \\text{min}',
+        note:'$\\sigma_X=\\sqrt{16/3}=4/\\sqrt3$.'}]} ], {steps:3}),
 
 slide('m4-exponential', 'Exponential random variables', E45,
   'Use the PDF, CDF, mean and variance of an exponential random variable.',
@@ -735,12 +878,28 @@ slide('m4-exponential', 'Exponential random variables', E45,
   [ {t:'eq', label:'Exponential $(\\lambda)$, $\\lambda>0$', tex:'f_X(x)=\\lambda e^{-\\lambda x},\\quad x\\ge0'},
     {t:'eq', label:'The CDF', tex:'\\begin{aligned}F_X(x)&=\\int_0^x\\lambda e^{-\\lambda u}\\,du=\\left[-e^{-\\lambda u}\\right]_0^x\\\\&=1-e^{-\\lambda x},\\quad x\\ge0\\end{aligned}'},
     {t:'reveal', at:1, items:[
-      {t:'note', kind:'def', head:'Mean and variance', html:'$E[X]=1/\\lambda$ and $\\operatorname{Var}[X]=1/\\lambda^{2}$. So $\\lambda$ is a rate and $1/\\lambda$ the mean of $X$. A tail is $P(X>x)=e^{-\\lambda x}$.'}]},
+      {t:'note', kind:'def', head:'Mean and variance', html:'$E[X]=1/\\lambda$ and $\\operatorname{Var}[X]=1/\\lambda^{2}$, derived on the next slide. So $\\lambda$ is a rate and $1/\\lambda$ the mean of $X$.'}]},
     {t:'reveal', at:2, items:[
       given('m4-exponential', '$X$ is exponential with $\\lambda=0.5$.<div class="nsep"></div>What is $P(X>2)$?',
         ['$e^{-1}\\approx0.3679$','$e^{-2}\\approx0.1353$','$0.5$'], 0, '$e^{-0.5\\times2}=e^{-1}$.')]} ]),
 
-slide('m4-ex-gaps', 'Worked example: gaps between requests', EW,
+slide('m4-exponential-b', 'Exponential random variables (derivation)', E45,
+  'Derive the mean, the second moment and the variance of an exponential random variable by parts.',
+  'derivation exponential mean variance integration by parts tail',
+  {t:'fig', frame:true, grow:true, svg:figExp, caption:'The exponential density. Its long right tail pulls the mean $1/\\lambda$ to the right of the peak at $0$.'},
+  [ {t:'eq', label:'Step 1 · The mean, by parts', tex:'\\begin{aligned}E[X]&=\\int_0^\\infty x\\,\\lambda e^{-\\lambda x}\\,dx=\\Big[-xe^{-\\lambda x}\\Big]_0^\\infty+\\int_0^\\infty e^{-\\lambda x}\\,dx\\\\&=0+\\Big[-\\tfrac1\\lambda e^{-\\lambda x}\\Big]_0^\\infty=\\frac1\\lambda\\end{aligned}',
+      note:'Take $u=x$ and $dv=\\lambda e^{-\\lambda x}dx$, so $v=-e^{-\\lambda x}$. The bracket is $0$ at both ends, since $xe^{-\\lambda x}\\to0$ as $x\\to\\infty$.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 2 · The second moment, by parts', tex:'E[X^{2}]=\\int_0^\\infty x^{2}\\lambda e^{-\\lambda x}dx=\\Big[-x^{2}e^{-\\lambda x}\\Big]_0^\\infty+\\int_0^\\infty2x\\,e^{-\\lambda x}\\,dx=\\frac2\\lambda\\,E[X]=\\frac2{\\lambda^{2}}',
+        note:'Now $u=x^{2}$, and $x^{2}e^{-\\lambda x}\\to0$ as $x\\to\\infty$. The last integral is $\\tfrac2\\lambda\\int_0^\\infty x\\,\\lambda e^{-\\lambda x}dx$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'eq', label:'Step 3 · The variance', tex:'\\operatorname{Var}[X]=E[X^{2}]-(E[X])^{2}=\\frac2{\\lambda^{2}}-\\frac1{\\lambda^{2}}=\\frac1{\\lambda^{2}}',
+        note:'The shortcut. So $\\sigma_X=1/\\lambda$, equal to the mean.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'eq', label:'Step 4 · The tail, $\\lambda=0.5$', tex:'P(X>x)=1-F_X(x)=e^{-\\lambda x},\\qquad P(X>2)=e^{-0.5\\times2}=e^{-1}\\approx0.3679',
+        note:'The complement of the CDF, for $x\\ge0$.'}]} ], {steps:3}),
+
+slide('m4-ex-gaps', 'Worked example: gaps between requests (1/2)', EW,
   'Compute an exponential probability with the rate and the time in matching units.',
   'worked example exponential gap rate units minutes hours common error',
   {t:'fig', frame:true, grow:true, svg:figGaps,
@@ -748,10 +907,25 @@ slide('m4-ex-gaps', 'Worked example: gaps between requests', EW,
   [ given('m4-ex-gaps', 'Requests reach a server at $12$ an hour. The gap between two requests is assumed exponential with that rate.<div class="nsep"></div>Find the chance that a gap is shorter than $3$ minutes.',
       ['$0.4512$','$0.5488$','$1$'], 0, '$1-e^{-0.2\\times3}=1-e^{-0.6}$.', 'Predict the answer first.'),
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · in minutes', tex:'\\begin{aligned}\\lambda&=\\tfrac{12}{60}=0.2\\ \\text{per minute}\\\\P(T<3)&=1-e^{-0.2\\times3}=1-e^{-0.6}\\approx0.4512\\end{aligned}'},
-      {t:'note', kind:'err', head:'Common error', html:'Using $\\lambda=12$ with $t=3$. That reads $3$ hours: $1-e^{-36}$. The rate and the time must share one unit.'}]},
+      {t:'eq', label:'Step 1 · The rate in minutes', tex:'\\lambda=\\frac{12}{60}=0.2\\ \\text{per minute}',
+        note:'The question asks about minutes, so convert the rate first.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'In hours: $\\lambda=12$ and $t=0.05$ h, so $1-e^{-12\\times0.05}=1-e^{-0.6}\\approx0.4512$ again. The answer does not depend on the unit chosen.'}]} ]),
+      {t:'eq', label:'Step 2 · The CDF at $3$ minutes', tex:'P(T<3)=F_T(3)=1-e^{-0.2\\times3}=1-e^{-0.6}\\approx1-0.5488=0.4512',
+        note:'For a continuous $T$, $P(T<3)=P(T\\le3)$.'}]} ]),
+
+slide('m4-ex-gaps-b', 'Worked example: gaps between requests (2/2)', EW,
+  'Repeat the calculation in hours and check it with the complement.',
+  'worked example exponential units hours minutes complement check',
+  {t:'fig', frame:true, grow:true, svg:figGaps, caption:'The exponential density of a gap, with mean $5$ minutes. The shaded area below $3$ minutes is $0.4512$.'},
+  [ {t:'eq', label:'Step 3 · The same in hours', tex:'\\lambda=12\\ \\text{per hour},\\quad t=\\tfrac{3}{60}=0.05\\ \\text{h},\\quad 1-e^{-12\\times0.05}=1-e^{-0.6}\\approx0.4512',
+      note:'The product $\\lambda t$ has no unit, so it is the same in any unit.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · A gap of $3$ minutes or more', tex:'P(T\\ge3)=e^{-0.6}\\approx0.5488',
+        note:'The exponential tail.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'$0.4512+0.5488=1$. The answer $0.4512$ is below $\\tfrac12$, so a gap under $3$ minutes is less likely than not.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Using $\\lambda=12$ with $t=3$. That reads $3$ hours: $1-e^{-36}$. The rate and the time must share one unit.'}]} ], {steps:3}),
 
 slide('m4-memoryless', 'The memoryless property', E45,
   'State and prove the memoryless property of an exponential random variable.',
@@ -843,7 +1017,8 @@ slide('m4-sigma', 'One, two and three standard deviations', E46,
   'gaussian standard deviations 68 95 99.7 three sigma event Q table',
   {t:'fig', frame:true, grow:true, svg:figSigma,
     caption:'The standard normal with the bands $\\pm1$, $\\pm2$, $\\pm3$. Each band holds $2\\Phi(k)-1$ of the probability.'},
-  [ {t:'eq', label:'Within $k$ standard deviations', tex:'P(|X-\\mu|\\le k\\sigma)=2\\Phi(k)-1'},
+  [ {t:'eq', label:'Within $k$ standard deviations', tex:'\\begin{aligned}P(|X-\\mu|\\le k\\sigma)&=P(-k\\le Z\\le k)=\\Phi(k)-\\Phi(-k)\\\\&=\\Phi(k)-\\big(1-\\Phi(k)\\big)=2\\Phi(k)-1\\end{aligned}',
+      note:'Take $k\\ge0$ and divide by $\\sigma$, so $Z=(X-\\mu)/\\sigma$. Then use $\\Phi(-k)=1-\\Phi(k)$.'},
     {t:'note', kind:'def', head:'Three values', html:'For $k=1,2,3$: about $0.6827$, $0.9545$ and $0.9973$. These hold for every Gaussian. For other densities they need not hold.'},
     {t:'reveal', at:1, items:[
       {t:'note', kind:'warn', head:'From the table', html:'The table gives $2(0.8413)-1=0.6826$ for $k=1$, because the table rounds. A three-sigma event has $Q(3)\\approx0.00135$, with $Q(z)=P(Z>z)$.'}]},
@@ -851,7 +1026,7 @@ slide('m4-sigma', 'One, two and three standard deviations', E46,
       given('m4-sigma', '$X$ is Gaussian with mean $50$ and $\\sigma=5$.<div class="nsep"></div>$P(40<X\\le60)$ is about',
         ['$0.6827$','$0.9545$','$0.9973$'], 1, '$40$ and $60$ are two standard deviations from the mean.')]} ]),
 
-slide('m4-ex-noise', 'Worked example: noise and a wrong decision', EW,
+slide('m4-ex-noise', 'Worked example: noise and a wrong decision (1/2)', EW,
   'Find the chance that Gaussian noise flips a received symbol, using Q.',
   'worked example gaussian noise symbol error Q function receiver additive',
   {t:'fig', frame:true, grow:true, svg:figNoise,
@@ -859,9 +1034,25 @@ slide('m4-ex-noise', 'Worked example: noise and a wrong decision', EW,
   [ given('m4-ex-noise', 'A symbol $+1$ V is sent and noise $N$, Gaussian $(0,\\sigma)$, is added. The receiver decides $-1$ when $1+N<0$.<div class="nsep"></div>Find the error probability for $\\sigma=0.5$ and $\\sigma=0.25$, with $Q(z)=P(Z>z)$.',
       ['$Q(2)$','$Q(0.5)$','$\\Phi(2)$'], 0, 'The noise must fall below $-1$, which is $2$ standard deviations.', 'Predict the form for $\\sigma=0.5$.'),
     {t:'reveal', at:1, items:[
-      {t:'eq', label:'Step 1 · standardise the noise', tex:'\\begin{aligned}P(1+N<0)&=P(N<-1)=\\Phi\\!\\left(-\\tfrac1\\sigma\\right)\\\\&=Q\\!\\left(\\tfrac1\\sigma\\right)\\end{aligned}'}]},
+      {t:'eq', label:'Step 1 · The error event', tex:'\\{1+N<0\\}=\\{N<-1\\}',
+        note:'The receiver errs when the noise pushes the received value below $0$.'}]},
     {t:'reveal', at:2, items:[
-      {t:'note', kind:'ok', head:'Solution', html:'For $\\sigma=0.5$: $Q(2)\\approx0.02275$. For $\\sigma=0.25$: $Q(4)\\approx3.17\\times10^{-5}$. Halving the noise cuts the errors by a factor near $700$.'}]} ]),
+      {t:'eq', label:'Step 2 · Standardise the noise', tex:'P(N<-1)=P\\Big(Z<-\\frac1\\sigma\\Big)=\\Phi\\Big(-\\frac1\\sigma\\Big)=Q\\Big(\\frac1\\sigma\\Big)',
+        note:'$Z=N/\\sigma$ is Gaussian $(0,1)$, and $\\Phi(-z)=1-\\Phi(z)=Q(z)$.'}]} ]),
+
+slide('m4-ex-noise-b', 'Worked example: noise and a wrong decision (2/2)', EW,
+  'Evaluate the error probability for two noise levels and compare them.',
+  'worked example gaussian noise q function error probability compare',
+  {t:'fig', frame:true, grow:true, svg:figNoise, caption:'The received value $1+N$. The red area below $0$ is the error probability.'},
+  [ {t:'eq', label:'Step 3 · $\\sigma=0.5$', tex:'Q\\Big(\\frac1{0.5}\\Big)=Q(2)=1-\\Phi(2)\\approx1-0.97725=0.02275',
+      note:'Read $\\Phi(2)$ from the table.'},
+    {t:'reveal', at:1, items:[
+      {t:'eq', label:'Step 4 · $\\sigma=0.25$', tex:'Q\\Big(\\frac1{0.25}\\Big)=Q(4)\\approx3.17\\times10^{-5}',
+        note:'$\\Phi(4)$ is too close to $1$ for the table, so use a table of $Q$.'}]},
+    {t:'reveal', at:2, items:[
+      {t:'note', kind:'ok', head:'Check', html:'$0.02275/(3.17\\times10^{-5})\\approx718$. Halving the noise cuts the errors by a factor near $700$.'}]},
+    {t:'reveal', at:3, items:[
+      {t:'note', kind:'err', head:'Common error', html:'Dividing by the variance: $1/\\sigma^{2}=4$ for $\\sigma=0.5$. Standardise with $\\sigma$, not $\\sigma^{2}$.'}]} ], {steps:3}),
 
 realGallery({ id:'m4-real-gauss', nav:'Gaussians around us', title:'Gaussians around us', eyebrow:E46,
   objective:'Recognise Gaussian models of noise and measurement and compute their probabilities.',

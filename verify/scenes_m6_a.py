@@ -216,6 +216,49 @@ def run(check):
     check("m6-real-cdf1 cm f_W", F(1, 30),
           lambda: fr(sp.diff(sp.integrate(sp.Rational(10, 3), (x, sp.Rational(6, 5), w / 100)), w)))
 
+    # ---- worked examples split over two scenes, and the scaling derivation
+    MERGE = {(0, 5): F("0.08"), (0, 10): F("0.12"), (1, 5): F("0.15"), (1, 10): F("0.10"),
+             (2, 5): F("0.20"), (2, 10): F("0.15"), (3, 5): F("0.12"), (3, 10): F("0.08")}
+    PWm = pmf_of(MERGE, lambda a, b: a * b)
+    for v, pr in ((0, "0.20"), (5, "0.15"), (10, "0.30"), (15, "0.12"), (20, "0.15"), (30, "0.08")):
+        check(f"m6-ex-merge P_W({v})", pr, lambda v=v: PWm[v])
+    check("m6-ex-merge-b E[W] from P_W", "10.95", lambda: sum(k * p for k, p in PWm.items()))
+    check("m6-ex-merge-b E[W] from cells", "10.95", lambda: sum(a * b * p for (a, b), p in MERGE.items()))
+    check("m6-ex-merge-b P_W sums to 1", 1, lambda: sum(PWm.values()))
+    PK = {(0, 0): F("0.04"), (1, 0): F("0.16"), (1, 1): F("0.16"), (2, 2): F("0.64")}
+    check("m6-ex-picks E[W^2]", "11.04", lambda: sum((a + b) ** 2 * p for (a, b), p in PK.items()))
+    check("m6-ex-picks-b 3.04^2", "9.2416", lambda: F("3.04") ** 2)
+    check("m6-ex-picks-b Var", "1.7984", lambda: F("11.04") - F("3.04") ** 2)
+    check("m6-ex-picks-b P_{X-Y}(0)", "0.84", lambda: pmf_of(PK, lambda a, b: a - b)[0])
+    check("m6-ex-picks-b P_{X-Y}(1)", "0.16", lambda: pmf_of(PK, lambda a, b: a - b)[1])
+    G16 = {(a, b): F(1, 16) for a in range(1, 5) for b in range(1, 5)}
+    PMX, PMN = pmf_of(G16, max), pmf_of(G16, min)
+    for m in range(1, 5):
+        check(f"m6-ex-minmax-pmf band max {m}", F(2 * m - 1, 16), lambda m=m: PMX[m])
+        check(f"m6-ex-minmax-pmf band min {m}", F(9 - 2 * m, 16), lambda m=m: PMN[m])
+    check("m6-ex-minmax-pmf-b E[max]", "3.125", lambda: sum(k * p for k, p in PMX.items()))
+    check("m6-ex-minmax-pmf-b E[min]", "1.875", lambda: sum(k * p for k, p in PMN.items()))
+    check("m6-ex-minmax-pmf-b sum", 5, lambda: sum(k * p for k, p in PMX.items()) + sum(k * p for k, p in PMN.items()))
+    a_ = sp.symbols("a", positive=True)
+    check("m6-ex-scale F_W", 0, lambda: sp.simplify(sp.integrate(3 * x**2, (x, 0, w / a_)) - (w / a_) ** 3))
+    check("m6-ex-scale-b f_W", 0, lambda: sp.simplify(sp.diff((w / a_) ** 3, w) - 3 * w**2 / a_**3))
+    check("m6-ex-scale-b P(W>3) a=4", F(37, 64), lambda: 1 - F(27, 64))
+    check("m6-ex-scale-b 37/64", "0.5781", lambda: 37 / 64)
+    check("m6-ex-scale-b E[W] a=4", 3, lambda: sp.integrate(3 * w**3 / 64, (w, 0, 4)))
+    check("m6-ex-mirror-b P(W<0)", "0.08208", lambda: exp(-2.5))
+    check("m6-ex-mirror-b F_W(6)", "0.3679", lambda: exp(-1))
+    check("m6-ex-mirror-b f_W", 0, lambda: sp.simplify(sp.diff(sp.exp(-(10 - w) / 4), w) - sp.exp(-(10 - w) / 4) / 4))
+    check("m6-ex-square F_W(4)", F(3, 5), lambda: F(2 + 1, 5))
+    check("m6-ex-square-b E[W] first piece", F(2, 15), lambda: fr(sp.integrate(sp.sqrt(w) / 5, (w, 0, 1))))
+    check("m6-ex-square-b E[W] second piece", F(63, 15), lambda: fr(sp.integrate(sp.sqrt(w) / 10, (w, 1, 16))))
+    check("m6-ex-square-b E[X^2]", F(13, 3), lambda: fr(sp.integrate(x**2 / 5, (x, -1, 4))))
+    check("m6-ex-recip range low", "0.24", lambda: F(12, 50))
+    check("m6-ex-recip range high", "0.6", lambda: F(12, 20))
+    check("m6-ex-recip-b f_I", 0, lambda: sp.simplify(sp.diff((50 - 12 / w) / 30, w) - sp.Rational(2, 5) / w**2))
+    check("m6-ex-recip-b P(I>0.5)", F(2, 15), lambda: 1 - F(50 - 24, 30))
+    check("m6-ex-recip-b 2/15", "0.1333", lambda: 2 / 15)
+    check("m6-ex-recip-b E[I]", "0.3665", lambda: 0.4 * log(2.5))
+    check("m6-ex-recip-b 12/E[R]", "0.3429", lambda: 12 / 35)
 
 if __name__ == "__main__":
     import sys
