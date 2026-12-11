@@ -35,4 +35,6 @@ python3 conv/build_slides.py /tmp/deckc3 --deck out/c3.html --title "EE 304 · C
 
 `build_slides.py` writes `project/deck.json`, `project/deck.css`, `project/slides/*.html` and the drawings as SVG files. Publish only the files that changed, in patch mode, to the existing artifact. A deck holds at most 512 files.
 
+The drawings land in `svg/`, but slides refer to them as `project/ds/figs/assets/<name>.svg`: copy them there before publishing. The source cover has no logo; add the uploaded logo (`<img src="/_blob/<id>">`, top right) to the converted cover slide each time it is republished.
+
 A transient Chrome failure in `build_slides.py` goes away on a retry.
