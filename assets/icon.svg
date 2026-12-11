@@ -1,7 +1,24 @@
 <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Probability and Random Variables">
   <!-- The course mark: the five bars of a binomial PMF (n = 4, p = 1/2) with the
        bell curve that approximates them, the discrete-to-continuous step the course takes. -->
+  <style>
+    /* One 6s cycle sends a bright head with a soft tail along the mark, then rests.
+       Scoped to svg:root so it plays only when the file is shown on its own; the
+       overlays rest invisible, so a still, a favicon or an inlined copy is unchanged. */
+    .prv-head, .prv-tail { fill: none; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+    .prv-head { stroke: #fff3d6; stroke-width: 2.6; stroke-dasharray: 5 300; }
+    .prv-tail { stroke: #f0b24a; stroke-width: 4.2; stroke-dasharray: 18 300;
+                filter: url(#prv-blur); }
+    svg:root .prv-head { animation: prv-head 6s cubic-bezier(.4,0,.5,1) infinite; }
+    svg:root .prv-tail { animation: prv-tail 6s cubic-bezier(.4,0,.5,1) infinite; }
+    @keyframes prv-head { 0% { stroke-dashoffset: 5; opacity: 0 } 3%, 31% { opacity: .95 }
+                         34%, 100% { stroke-dashoffset: -100; opacity: 0 } }
+    @keyframes prv-tail { 0% { stroke-dashoffset: 18; opacity: 0 } 3%, 31% { opacity: .6 }
+                         34%, 100% { stroke-dashoffset: -100; opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { svg:root .prv-head, svg:root .prv-tail { animation: none; } }
+  </style>
   <defs>
+    <filter id="prv-blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="0.9"/></filter>
     <linearGradient id="prv-bar" x1="0" y1="14" x2="0" y2="35" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#5fd3e0"/><stop offset="1" stop-color="#2a8f9c"/>
     </linearGradient>
@@ -16,4 +33,6 @@
   <path d="M27.8 35 V21.7 H32.2 V35 Z" fill="url(#prv-bar)"/>
   <path d="M33.8 35 V31.7 H38.2 V35 Z" fill="url(#prv-bar)"/>
   <path d="M 9.00 34.06 L 9.75 33.73 L 10.50 33.31 L 11.25 32.77 L 12.00 32.12 L 12.75 31.33 L 13.50 30.39 L 14.25 29.31 L 15.00 28.08 L 15.75 26.72 L 16.50 25.25 L 17.25 23.69 L 18.00 22.08 L 18.75 20.47 L 19.50 18.92 L 20.25 17.48 L 21.00 16.20 L 21.75 15.15 L 22.50 14.36 L 23.25 13.87 L 24.00 13.70 L 24.75 13.87 L 25.50 14.36 L 26.25 15.15 L 27.00 16.20 L 27.75 17.48 L 28.50 18.92 L 29.25 20.47 L 30.00 22.08 L 30.75 23.69 L 31.50 25.25 L 32.25 26.72 L 33.00 28.08 L 33.75 29.31 L 34.50 30.39 L 35.25 31.33 L 36.00 32.12 L 36.75 32.77 L 37.50 33.31 L 38.25 33.73 L 39.00 34.06" stroke="#f0b24a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="prv-tail" pathLength="100" d="M 9.00 34.06 L 9.75 33.73 L 10.50 33.31 L 11.25 32.77 L 12.00 32.12 L 12.75 31.33 L 13.50 30.39 L 14.25 29.31 L 15.00 28.08 L 15.75 26.72 L 16.50 25.25 L 17.25 23.69 L 18.00 22.08 L 18.75 20.47 L 19.50 18.92 L 20.25 17.48 L 21.00 16.20 L 21.75 15.15 L 22.50 14.36 L 23.25 13.87 L 24.00 13.70 L 24.75 13.87 L 25.50 14.36 L 26.25 15.15 L 27.00 16.20 L 27.75 17.48 L 28.50 18.92 L 29.25 20.47 L 30.00 22.08 L 30.75 23.69 L 31.50 25.25 L 32.25 26.72 L 33.00 28.08 L 33.75 29.31 L 34.50 30.39 L 35.25 31.33 L 36.00 32.12 L 36.75 32.77 L 37.50 33.31 L 38.25 33.73 L 39.00 34.06"/>
+  <path class="prv-head" pathLength="100" d="M 9.00 34.06 L 9.75 33.73 L 10.50 33.31 L 11.25 32.77 L 12.00 32.12 L 12.75 31.33 L 13.50 30.39 L 14.25 29.31 L 15.00 28.08 L 15.75 26.72 L 16.50 25.25 L 17.25 23.69 L 18.00 22.08 L 18.75 20.47 L 19.50 18.92 L 20.25 17.48 L 21.00 16.20 L 21.75 15.15 L 22.50 14.36 L 23.25 13.87 L 24.00 13.70 L 24.75 13.87 L 25.50 14.36 L 26.25 15.15 L 27.00 16.20 L 27.75 17.48 L 28.50 18.92 L 29.25 20.47 L 30.00 22.08 L 30.75 23.69 L 31.50 25.25 L 32.25 26.72 L 33.00 28.08 L 33.75 29.31 L 34.50 30.39 L 35.25 31.33 L 36.00 32.12 L 36.75 32.77 L 37.50 33.31 L 38.25 33.73 L 39.00 34.06"/>
 </svg>
