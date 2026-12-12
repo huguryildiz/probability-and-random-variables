@@ -103,10 +103,16 @@ hr.thick{ border-top:2pt solid var(--accent); width:56pt; margin:6pt 0 14pt; }
 .ex .katex-display{ break-inside:avoid; }
 .ex .h{ font-family:var(--mono); font-size:8pt; letter-spacing:.12em;
   text-transform:uppercase; color:var(--accent); margin-bottom:6pt; }
-.ex dl{ margin:0; display:grid; grid-template-columns:52pt minmax(0,1fr); gap:4pt 11pt; }
+/* Block flow, not a grid: Chromium keeps a label with what follows it in block
+   flow, but lets a grid row break straight after a step label. A short label
+   floats in the 52pt column; a step label takes the whole line above its working. */
+.ex dl{ margin:0; display:flow-root; }
 .ex dt{ font-family:var(--mono); font-size:7.8pt; letter-spacing:.1em;
-  text-transform:uppercase; color:var(--slate); padding-top:1.5pt; }
-.ex dd{ margin:0; }
+  text-transform:uppercase; color:var(--slate); padding-top:1.5pt;
+  float:left; clear:left; width:52pt; break-after:avoid; }
+.ex dd{ margin:0 0 4pt 63pt; break-before:avoid; }
+.ex dd:last-child{ margin-bottom:0; }
+.ex dt.wide{ float:none; width:auto; margin-bottom:4pt; }
 .ex dd p:last-child{ margin-bottom:0; }
 
 /* figures */
