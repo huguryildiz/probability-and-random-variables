@@ -74,8 +74,10 @@ details; do not duplicate their full text here.
   mathematics or laboratory logic, or when the owner asks. Report actual gate numbers.
 - Commit rebuilt tracked `dist/` files with the sources that produced them. Commit and push to `main`
   only when the owner asks. No pull requests or AI attribution in commits.
-- This repository, `digital-communications` and `signals-and-systems` share one engine.
-  `build/src/40_core.js` is kept byte-identical in all three; `60_plot.js`, `90_app.js`,
+- Six course repositories under `~/Documents/GitHub` are siblings and share one engine:
+  `signals-and-systems`, `probability-and-random-variables`, `communication-systems`,
+  `digital-communications`, `quantum-computing` and `optimization-for-communication-networks`.
+  `build/src/40_core.js` is kept byte-identical in all six; `60_plot.js`, `90_app.js`,
   `10_style.css`, `notes/src/notes.css`, `notes/src/render.js`, `notes/topdf.js`, and `web/` share
   their machinery but carry course-specific parts. A fix to shared machinery goes into every sibling in
   the same working session, each rebuilt and checked, and each commit message names the sync.
