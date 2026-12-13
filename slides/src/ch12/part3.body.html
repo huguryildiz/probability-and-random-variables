@@ -130,9 +130,9 @@
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(A\,|\,B) = \frac{\overbrace{P(B\,|\,A)}^{\B{0.99}}\;\overbrace{P(A)}^{\B{0.05}}}{\underbrace{P(B)}_{\B{0.069}}} = \R{0.72}</div></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(B) &= \underbrace{P(B\,|\,A)}_{\B{0.99}}\underbrace{P(A)}_{\B{0.05}}\\ &\quad + \underbrace{P(B\,|\,A^c)}_{\B{0.02}}\underbrace{P(A^c)}_{\B{0.95}} = 0.069\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">P(B^c) = 1 - P(B) = 1 - 0.069 = 0.931</div></div></div>
+   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(A\,|\,B) = \frac{\overbrace{P(B\,|\,A)}^{\B{0.99}}\;\overbrace{P(A)}^{\B{0.05}}}{\underbrace{P(B)}_{\B{0.0685}}} \approx \R{0.72}</div></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(B) &= \underbrace{P(B\,|\,A)}_{\B{0.99}}\underbrace{P(A)}_{\B{0.05}}\\ &\quad + \underbrace{P(B\,|\,A^c)}_{\B{0.02}}\underbrace{P(A^c)}_{\B{0.95}} = 0.0685\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">P(B^c) = 1 - P(B) = 1 - 0.0685 = 0.9315</div></div></div>
   </div>
  </div>
  <aside>Notes p.16, part (a). P(Bᶜ) is needed in part (b).</aside>
@@ -150,7 +150,7 @@
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:54px;margin:0">\begin{aligned}&P(A^c\,|\,B^c)\\ &\quad= \frac{\overbrace{P(B^c\,|\,A^c)}^{\B{0.98}}\;\overbrace{P(A^c)}^{\B{0.95}}}{\underbrace{P(B^c)}_{\B{0.931}}} = \R{0.99946}\end{aligned}</div></div></div>
+   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:54px;margin:0">\begin{aligned}&P(A^c\,|\,B^c)\\ &\quad= \frac{\overbrace{P(B^c\,|\,A^c)}^{\B{0.98}}\;\overbrace{P(A^c)}^{\B{0.95}}}{\underbrace{P(B^c)}_{\B{0.9315}}} \approx \R{0.99946}\end{aligned}</div></div></div>
   </div>
  </div>
  <aside>Notes p.16, part (b).</aside>
@@ -507,7 +507,7 @@
     <p class="lead"><span class="m">A=\{</span> sum of two rolls <span class="m">=3\,\}</span></p>
     <p class="lead" style="margin-top:14px"><span class="m">B=\{</span> first die roll <span class="m">=4\,\}</span></p>
     <div class="M" style="font-size:54px;margin:0;margin-top:50px">P(A)=\frac{|\{(1,2),(2,1)\}|}{36}=\frac{1}{18}</div>
-    <div class="f"><div class="M" style="font-size:54px;margin:0;margin-top:30px">P(A\,|\,B)=\frac{0}{36}=0</div></div>
+    <div class="f"><div class="M" style="font-size:54px;margin:0;margin-top:30px">P(A\,|\,B)=\frac{|A\cap B|}{|B|}=\frac{0}{6}=0</div></div>
    </div>
    <div class="result M f" style="font-size:60px;margin:0">\begin{array}{c}P(A\,|\,B)\overset{?}{=}P(A)\\[8pt] 0\;\ne\;1/18\end{array}</div>
   </div>
@@ -527,8 +527,8 @@
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(A\cap C)=\frac{|\{(4,2)\}|}{\underbrace{|\{(1,1),(1,2),\ldots,(6,6)\}|}_{\B{|S|=36}}}=\frac{1}{36}</div><div class="M" style="font-size:46px;margin:0;margin-top:14px">P(A\,|\,C)=P(A)</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\begin{aligned}P(A\cap C)&\overset{?}{=}P(A)\,P(C)\\ \frac{1}{36}\;&\R{\overset{?}{\ne}}\;\frac{5}{36}\cdot\frac{1}{6}\;\;\R{\ne}\end{aligned}</div></div></div>
+   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(A\cap C)=\frac{|\{(4,2)\}|}{\underbrace{|\{(1,1),(1,2),\ldots,(6,6)\}|}_{\B{|S|=36}}}=\frac{1}{36}</div><div class="M" style="font-size:46px;margin:0;margin-top:14px">P(A\,|\,C)=\frac{1}{6}\;\ne\;P(A)=\frac{5}{36}</div></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\begin{aligned}P(A\cap C)&\overset{?}{=}P(A)\,P(C)\\ \frac{1}{36}\;&\R{\overset{?}{\ne}}\;\frac{5}{36}\cdot\frac{1}{6}\end{aligned}</div></div></div>
    <p class="lead f" style="margin-top:16px;font-size:42px"><span class="m">\R{A}</span><span class="term"> and </span><span class="m">\R{C}</span><span class="term"> are not independent.</span></p>
   </div>
  </div>

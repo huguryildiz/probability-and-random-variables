@@ -178,7 +178,7 @@
   <p class="lead f" style="margin-top:24px"><span class="term">Universal Set</span> <span class="m">(U)\equiv</span> Sample Space <span class="m">(S)</span></p>
   <div class="f" style="display:flex;gap:120px;align-items:flex-start;margin-top:70px">
    <div class="M" style="font-size:64px;margin:0">U=\{\underbrace{1,2}_{\B{\text{elements}}},3,4,5,6\}</div>
-   <div class="M" style="font-size:64px;margin:0">\{1\}\underbrace{\in}_{\B{\text{in}}} U\qquad \{2\}\in U</div>
+   <div class="M" style="font-size:64px;margin:0">1\underbrace{\in}_{\B{\text{in}}} U\qquad 2\in U</div>
   </div>
  </div>
  <aside>Notes p.2.</aside>
@@ -200,7 +200,7 @@
  <div class="stage">
   <div style="display:grid;grid-template-columns:420px 1fr 380px;row-gap:30px;column-gap:40px;align-items:center">
    <p class="lead"><span class="term">(3) Difference:</span></p><p class="lead"><span class="m">A\setminus B</span><br>Outcomes that are in <span class="m">A</span>, but not in <span class="m">B</span>.</p><svg class="venn" width="380" height="228" viewBox="0 0 200 120" aria-label="Venn diagram: A minus B shaded"><defs><mask id="p1-df"><rect width="200" height="120" fill="#fff"/><circle cx="125" cy="72" r="42" fill="#000"/></mask></defs><text x="34" y="24">A</text><text x="152" y="24">B</text><circle class="rg" cx="75" cy="72" r="42" mask="url(#p1-df)"/><circle class="o" cx="75" cy="72" r="42"/><circle class="o" cx="125" cy="72" r="42"/></svg>
-   <p class="lead f"><span class="term">(4) Complement:</span></p><p class="lead f"><span class="m">A^c\longrightarrow</span> “NOT IN” <span class="m">A</span></p><div class="f"><svg class="venn" width="380" height="228" viewBox="0 0 200 120" aria-label="Venn diagram: drawn in the notes for the complement: the part of B outside A shaded"><defs><mask id="p1-cp"><rect width="200" height="120" fill="#fff"/><circle cx="75" cy="72" r="42" fill="#000"/></mask></defs><text x="34" y="24">A</text><text x="152" y="24">B</text><circle class="rg" cx="125" cy="72" r="42" mask="url(#p1-cp)"/><circle class="o" cx="75" cy="72" r="42"/><circle class="o" cx="125" cy="72" r="42"/></svg></div>
+   <p class="lead f"><span class="term">(4) Complement:</span></p><p class="lead f"><span class="m">A^c\longrightarrow</span> “NOT IN” <span class="m">A</span></p><div class="f"><svg class="venn" width="380" height="228" viewBox="0 0 200 120" aria-label="Venn diagram: the sample space S drawn as a box; everything in S outside A is shaded"><defs><mask id="p1-cp"><rect width="200" height="120" fill="#fff"/><circle cx="75" cy="72" r="42" fill="#000"/></mask></defs><rect class="rg" x="4" y="4" width="192" height="112" mask="url(#p1-cp)"/><rect class="o" x="4" y="4" width="192" height="112"/><text x="34" y="24">A</text><text x="152" y="24">B</text><text x="178" y="108">S</text><circle class="o" cx="75" cy="72" r="42"/><circle class="o" cx="125" cy="72" r="42"/></svg></div>
   </div>
  </div>
  <aside>Notes p.3.</aside>
@@ -384,7 +384,7 @@
 <section class="slide" data-p="4–5">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Three axioms of probability</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
  <div class="stage">
-  <p class="lead">Let <span class="m">E</span> be a random experiment with the sample space, <span class="m">S</span>. The probability of <span class="m">E</span>, <span class="m">P(E)</span> satisfies the following axioms:</p>
+  <p class="lead">Let <span class="m">S</span> be the sample space of a random experiment. For every event <span class="m">E\subseteq S</span>, the probability <span class="m">P(E)</span> satisfies the following axioms:</p>
   <div style="display:grid;grid-template-columns:1fr 660px;gap:40px;align-items:center;margin-top:30px">
    <div>
     <div style="display:flex;gap:30px;align-items:baseline"><p class="lead"><b>(1)</b></p><div class="M" style="font-size:52px;margin:0">P(E)\ge 0</div><p class="ann">: non-negative</p></div>
