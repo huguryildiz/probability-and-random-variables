@@ -92,81 +92,9 @@
  <aside>Notes p.101. The PMF sums to 1.</aside>
 </section>
 
-<section class="slide tint" data-p="101">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Total lost packets</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A router counts lost packets on two links in one second: <i>X</i> on link 1 and <i>Y</i> on link 2. Their joint PMF is in the table. Let <i>W</i> = <i>X</i> + <i>Y</i> be the total number of lost packets.</p>
-   <table class="tbl" style="font-size:30px;line-height:1.3;margin:14px 0 6px;background:#FFFFFF;width:auto"><tr><th><i>p<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>)</th><th><i>x</i>&nbsp;=&nbsp;0</th><th><i>x</i>&nbsp;=&nbsp;1</th><th><i>x</i>&nbsp;=&nbsp;2</th></tr><tr><td><i>y</i>&nbsp;=&nbsp;0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr><tr><td><i>y</i>&nbsp;=&nbsp;1</td><td>0.25</td><td>0.20</td><td>0.10</td></tr></table>
-   <p class="q on"><b>(a)</b> Find the range <i>S<sub>W</sub></i> and the PMF <i>p<sub>W</sub></i>(<i>w</i>).</p>
-   <p class="q"><b>(b)</b> Find <i>P</i>[<i>W</i> ≥ 2].</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">S_W=\{0+0,\ \ldots,\ 2+1\}=\R{\{0,1,2,3\}}</div><p class="ann" style="margin-top:6px">smallest sum 0 + 0, largest sum 2 + 1</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\begin{aligned}&amp;w=0:\ (0,0)\\ &amp;w=1:\ (1,0),\,(0,1)\\ &amp;w=2:\ (2,0),\,(1,1)\\ &amp;w=3:\ (2,1)\end{aligned}</div><p class="ann" style="margin-top:6px">group the pairs (x, y) with x + y = w</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="101">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Total lost packets</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A router counts lost packets on two links in one second: <i>X</i> on link 1 and <i>Y</i> on link 2. Their joint PMF is in the table. Let <i>W</i> = <i>X</i> + <i>Y</i> be the total number of lost packets.</p>
-   <table class="tbl" style="font-size:30px;line-height:1.3;margin:14px 0 6px;background:#FFFFFF;width:auto"><tr><th><i>p<sub>X,Y</sub></i>(<i>x</i>, <i>y</i>)</th><th><i>x</i>&nbsp;=&nbsp;0</th><th><i>x</i>&nbsp;=&nbsp;1</th><th><i>x</i>&nbsp;=&nbsp;2</th></tr><tr><td><i>y</i>&nbsp;=&nbsp;0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr><tr><td><i>y</i>&nbsp;=&nbsp;1</td><td>0.25</td><td>0.20</td><td>0.10</td></tr></table>
-   <p class="q on"><b>(a)</b> Find the range <i>S<sub>W</sub></i> and the PMF <i>p<sub>W</sub></i>(<i>w</i>).</p>
-   <p class="q on"><b>(b)</b> Find <i>P</i>[<i>W</i> ≥ 2].</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\begin{aligned}p_W(0)&amp;=0.10,\quad p_W(1)=0.20+0.25=0.45\\ p_W(2)&amp;=0.15+0.20=0.35,\quad p_W(3)=0.10\end{aligned}</div><p class="ann" style="margin-top:6px">sum the joint PMF over each group; check: 0.10 + 0.45 + 0.35 + 0.10 = 1</p></div></div>
-   <div class="nstep f" style="margin-top:10px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\R{p_W(w)=\begin{cases}0.10, &amp; w=0\\ 0.45, &amp; w=1\\ 0.35, &amp; w=2\\ 0.10, &amp; w=3\\ 0, &amp; \text{o.w.}\end{cases}}</div></div></div>
-   <div class="nstep f" style="margin-top:10px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0px 0 0">P[W\ge 2]=p_W(2)+p_W(3)=\R{0.45}</div></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="101">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Larger face of two dice</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Two fair 4-sided dice are rolled independently; <i>X</i> and <i>Y</i> are the faces, each in {1, 2, 3, 4}. Let <i>W</i> = max(<i>X</i>, <i>Y</i>).</p>
-   <p class="q on"><b>(a)</b> Find the PMF <i>p<sub>W</sub></i>(<i>w</i>).</p>
-   <p class="q"><b>(b)</b> Find <i>P</i>[<i>W</i> ≤ 2].</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0px 0 0">p_{X,Y}(x,y)=\tfrac14\cdot\tfrac14=\tfrac{1}{16},\quad x,y\in\{1,2,3,4\}</div><p class="ann" style="margin-top:6px">independent rolls: the joint PMF is the product of the marginals</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}\max(x,y)=w:\ &amp;(w,1),\ldots,(w,w)\\ &amp;(1,w),\ldots,(w{-}1,w)\end{aligned}</div><p class="ann" style="margin-top:6px">w pairs with x = w, plus w − 1 pairs with y = w and x &lt; w</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">p_W(w)=\frac{w+(w-1)}{16}=\R{\frac{2w-1}{16}}</div><p class="ann" style="margin-top:6px">w = 1, 2, 3, 4; values 1/16, 3/16, 5/16, 7/16; they sum to 16/16 = 1</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="101">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Larger face of two dice</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Two fair 4-sided dice are rolled independently; <i>X</i> and <i>Y</i> are the faces, each in {1, 2, 3, 4}. Let <i>W</i> = max(<i>X</i>, <i>Y</i>).</p>
-   <p class="q"><b>(a)</b> Find the PMF <i>p<sub>W</sub></i>(<i>w</i>).</p>
-   <p class="q on"><b>(b)</b> Find <i>P</i>[<i>W</i> ≤ 2].</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:45px;margin:0px 0 0">P[W\le 2]=p_W(1)+p_W(2)=\frac{1}{16}+\frac{3}{16}</div></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">5</span><div><div class="M" style="font-size:52px;margin:0px 0 0">P[W\le 2]=\frac{4}{16}=\R{\frac14}</div><p class="ann" style="margin-top:6px">check: max ≤ 2 means both faces are in {1, 2}: (2/4)·(2/4) = 1/4</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="101">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PMF of Functions of Two Discrete RVs</p></div><h2>Summary</h2><p class="st">PMF of W = g(X, Y)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

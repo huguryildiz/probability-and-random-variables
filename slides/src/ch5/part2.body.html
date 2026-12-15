@@ -188,61 +188,8 @@
  <aside>Notes p.86, Example 5.9, method (3): areas instead of integrals.</aside>
 </section>
 
-<section class="slide tint" data-p="82">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF and PDF of Continuous RVs</p></div><h2>Normalising a joint PDF</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint PDF <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <i>c</i>(<i>x</i> + <i>y</i>) for 0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 2, and 0 otherwise.</p>
-   <p class="q on"><b>(a)</b> Find the constant <i>c</i>.</p>
-   <p class="q on"><b>(b)</b> Find <i>P</i>(<i>X</i> ≤ 0.5, <i>Y</i> ≤ 1).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}&amp;\int_0^2\!\int_0^1(x+y)\,dx\,dy=\int_0^2\Big(\tfrac12+y\Big)dy\\ &amp;=1+2=3\ \Rightarrow\ 3c=1\ \Rightarrow\ \R{c=\tfrac13}\end{aligned}</div><p class="ann" style="margin-top:6px">inner integral x²/2 + xy from 0 to 1; property (3): the PDF integrates to 1</p></div></div>
-   <div class="nstep f" style="margin-top:10px"><span class="n">2</span><div><div class="M" style="font-size:36px;margin:0;">\begin{aligned}&amp;P(X\le0.5,Y\le1)=\tfrac13\int_0^1\!\int_0^{0.5}(x+y)\,dx\,dy\\ &amp;=\tfrac13\int_0^1\big(0.125+0.5y\big)dy=\R{0.125}\end{aligned}</div><p class="ann" style="margin-top:6px">the region is the rectangle [0, 0.5] × [0, 1] inside the support</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="85">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF and PDF of Continuous RVs</p></div><h2>Exponential joint PDF</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint PDF <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = 6<i>e</i><sup>−2<i>x</i>−3<i>y</i></sup> for <i>x</i> ≥ 0, <i>y</i> ≥ 0, and 0 otherwise.</p>
-   <p class="q on"><b>(a)</b> Find the joint CDF <i>F</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>).</p>
-   <p class="q"><b>(b)</b> Find <i>P</i>(<i>X</i> &lt; <i>Y</i>).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}F_{X,Y}(x,y)&amp;=\int_0^{y}\!\int_0^{x}6e^{-2u-3v}\,du\,dv\\ &amp;\qquad x,y\ge0\end{aligned}</div><p class="ann" style="margin-top:6px">the PDF is 0 for u &lt; 0 or v &lt; 0, so both integrals start at 0</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0;">=\int_0^{x}2e^{-2u}du\int_0^{y}3e^{-3v}dv</div><p class="ann" style="margin-top:6px">the integrand is a product of a function of u and a function of v</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}&amp;=\R{(1-e^{-2x})(1-e^{-3y})},\ \ x,y\ge0\\ &amp;\phantom{=}\ \R{0}\ \text{otherwise}\end{aligned}</div><p class="ann" style="margin-top:6px">check: F(∞, ∞) = 1 ✓</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="86">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF and PDF of Continuous RVs</p></div><h2>Exponential joint PDF</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint PDF <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = 6<i>e</i><sup>−2<i>x</i>−3<i>y</i></sup> for <i>x</i> ≥ 0, <i>y</i> ≥ 0, and 0 otherwise.</p>
-   <p class="q"><b>(a)</b> Find the joint CDF <i>F</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>).</p>
-   <p class="q on"><b>(b)</b> Find <i>P</i>(<i>X</i> &lt; <i>Y</i>).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep f"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0;">\{X&lt;Y\}:\ \ 0\le x&lt;\infty,\ \ x&lt;y&lt;\infty</div><p class="ann" style="margin-top:6px">region above the line y = x in the first quadrant; for a fixed x, y runs from x upward</p></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0;">P(X&lt;Y)=\int_0^{\infty}2e^{-2x}\Big[\int_x^{\infty}3e^{-3y}dy\Big]dx</div><p class="ann" style="margin-top:6px">inner integral over y first</p></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">6</span><div><div class="M" style="font-size:44px;margin:0;">=\int_0^{\infty}2e^{-2x}e^{-3x}dx=\frac{2}{5}=\R{0.4}</div><p class="ann" style="margin-top:6px">∫ 3e<sup>−3y</sup> dy from x to ∞ = e<sup>−3x</sup></p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="80–86">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF and PDF of Continuous RVs</p></div><h2>Summary</h2><p class="st">Joint CDF, joint PDF and regions</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -359,63 +306,8 @@
  <aside>Notes p.88. Home exercise; the notes give no solution.</aside>
 </section>
 
-<section class="slide tint" data-p="88">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Marginal PDFs</p></div><h2>Finishing Example 5.10</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Finish Example 5.10, where <i>f</i><sub><i>X</i></sub>(<i>x</i>) = (5/8)(1 − <i>x</i><sup>4</sup>) for −1 ≤ <i>x</i> ≤ 1 and <i>f</i><sub><i>Y</i></sub>(<i>y</i>) = (5/2)<i>y</i><sup>3/2</sup> for 0 ≤ <i>y</i> ≤ 1.</p>
-   <p class="q on"><b>(a)</b> Check that both marginal PDFs integrate to 1.</p>
-   <p class="q"><b>(b)</b> Find <i>P</i>(<i>Y</i> &gt; 0.5).</p>
-   <p class="q"><b>(c)</b> Find <i>P</i>(|<i>X</i>| ≤ 0.5).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}\int_{-1}^{1}\tfrac58(1-x^4)\,dx&amp;=\tfrac58\Big[x-\tfrac{x^5}{5}\Big]_{-1}^{1}\\ &amp;=\tfrac58\cdot\tfrac85=\R{1}\ \checkmark\end{aligned}</div><p class="ann" style="margin-top:6px">[x − x⁵/5] from −1 to 1 = 4/5 − (−4/5) = 8/5</p></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0;">\int_{0}^{1}\tfrac52\,y^{3/2}\,dy=\tfrac52\cdot\tfrac25\Big[y^{5/2}\Big]_0^1=\R{1}\ \checkmark</div><p class="ann" style="margin-top:6px">the antiderivative of y<sup>3/2</sup> is (2/5) y<sup>5/2</sup></p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="88">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Marginal PDFs</p></div><h2>Finishing Example 5.10</h2><p class="st">Extra example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Finish Example 5.10, where <i>f</i><sub><i>X</i></sub>(<i>x</i>) = (5/8)(1 − <i>x</i><sup>4</sup>) for −1 ≤ <i>x</i> ≤ 1 and <i>f</i><sub><i>Y</i></sub>(<i>y</i>) = (5/2)<i>y</i><sup>3/2</sup> for 0 ≤ <i>y</i> ≤ 1.</p>
-   <p class="q"><b>(a)</b> Check that both marginal PDFs integrate to 1.</p>
-   <p class="q on"><b>(b)</b> Find <i>P</i>(<i>Y</i> &gt; 0.5).</p>
-   <p class="q on"><b>(c)</b> Find <i>P</i>(|<i>X</i>| ≤ 0.5).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
-   <div class="nstep f"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}P(Y&gt;0.5)&amp;=\int_{0.5}^{1}\tfrac52\,y^{3/2}dy\\ &amp;=1-0.5^{5/2}\approx\R{0.8232}\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0;">P(|X|\le0.5)=\int_{-0.5}^{0.5}\tfrac58(1-x^4)\,dx</div><p class="ann" style="margin-top:6px">use f<sub>X</sub>: the event only involves X</p></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">5</span><div><div class="M" style="font-size:40px;margin:0;">=\tfrac58\Big[x-\tfrac{x^5}{5}\Big]_{-0.5}^{0.5}=\tfrac58\cdot\tfrac{79}{80}=\tfrac{79}{128}\approx\R{0.6172}</div><p class="ann" style="margin-top:6px">[x − x⁵/5] from −0.5 to 0.5 = 1 − 1/80 = 79/80</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="87">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Marginal PDFs</p></div><h2>Marginals of the triangular PDF</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">As in Example 5.8, <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = 2 for 0 ≤ <i>y</i> ≤ <i>x</i> ≤ 1, and 0 otherwise.</p>
-   <p class="q on"><b>(a)</b> Find the marginal PDF <i>f</i><sub><i>X</i></sub>(<i>x</i>).</p>
-   <p class="q on"><b>(b)</b> Find the marginal PDF <i>f</i><sub><i>Y</i></sub>(<i>y</i>).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0;">f_X(x)=\int_{0}^{x}2\,dy=\R{2x},\quad 0\le x\le1</div><p class="ann" style="margin-top:6px">for a fixed x, y runs from 0 up to the line y = x</p></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0;">f_Y(y)=\int_{y}^{1}2\,dx=\R{2(1-y)},\quad 0\le y\le1</div><p class="ann" style="margin-top:6px">for a fixed y, x runs from the line x = y to 1</p></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0;">\int_0^1 2x\,dx=1,\qquad \int_0^1 2(1-y)\,dy=1\ \ \checkmark</div><p class="ann" style="margin-top:6px">both are valid PDFs; both are 0 outside [0, 1]</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="87–88">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Marginal PDFs</p></div><h2>Summary</h2><p class="st">Integrate out the other variable</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

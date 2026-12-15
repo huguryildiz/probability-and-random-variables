@@ -300,62 +300,8 @@
  <aside>Notes p.73.</aside>
 </section>
 
-<section class="slide tint" data-p="73">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Gaussian RVs</p></div><h2>Probabilities of N(10, σ = 2)</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx"><i>X</i> ~ <i>N</i>(<i>μ</i>, <i>σ</i>) with <i>μ</i> = 10 and <i>σ</i> = 2. Use the Φ table.</p>
-   <p class="q on" data-q="a"><b>(a)</b> Find P[<i>X</i> &lt; 13].</p>
-   <p class="q on" data-q="b"><b>(b)</b> Find P[8 &lt; <i>X</i> &lt; 12].</p>
-   <p class="q on" data-q="c"><b>(c)</b> Find P[<i>X</i> &gt; 7].</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:39px;margin:0">P(X&lt;13)=\Phi\Big(\frac{13-10}{2}\Big)=\Phi(1.5)=\R{0.9332}</div><p class="ann" style="margin-top:4px">F<sub>X</sub>(x) = Φ((x − μ)/σ)</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:43px;margin:0">\begin{aligned}P(8&lt;X&lt;12)&amp;=\Phi(1)-\Phi(-1)\\ &amp;=2(0.8413)-1=\R{0.6826}\end{aligned}</div><p class="ann" style="margin-top:4px">the interval μ ± σ</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0">P(X&gt;7)=1-\Phi(-1.5)=\Phi(1.5)=\R{0.9332}</div><p class="ann" style="margin-top:4px">Φ(−z) = 1 − Φ(z)</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added. Written with N(μ, σ), σ = 2.</aside>
-</section>
 
-<section class="slide tint" data-p="73">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Gaussian RVs</p></div><h2>Reading the Φ table backwards</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Exam scores are modelled as <i>X</i> ~ <i>N</i>(<i>μ</i>, <i>σ</i>) with <i>μ</i> = 50 and standard deviation <i>σ</i> = 5.</p>
-   <p class="q on" data-q="a"><b>(a)</b> Find the score <i>x</i> with P[<i>X</i> ≤ <i>x</i>] = 0.9599.</p>
-   <p class="q on" data-q="b"><b>(b)</b> Find P[<i>X</i> &gt; 60].</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">\Phi\Big(\frac{x-50}{5}\Big)=0.9599\ \Rightarrow\ \frac{x-50}{5}=1.75</div><p class="ann" style="margin-top:4px">find 0.9599 inside the Φ table: z = 1.75</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div class="M" style="font-size:46px;margin:0">x=50+5(1.75)=\R{58.75}</div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">\begin{aligned}P(X&gt;60)&amp;=1-\Phi\Big(\frac{60-50}{5}\Big)\\ &amp;=1-0.97725=\R{0.02275}\end{aligned}</div><p class="ann" style="margin-top:4px">Φ(2.00) = 0.97725</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added. Written with N(μ, σ), σ = 5.</aside>
-</section>
 
-<section class="slide tint" data-p="73">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Gaussian RVs</p></div><h2>Small tail probabilities with Q(z)</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A receiver sees <i>X</i> = 2 + noise, so <i>X</i> ~ <i>N</i>(<i>μ</i>, <i>σ</i>) with <i>μ</i> = 2 and <i>σ</i> = 0.5. It decides wrongly when <i>X</i> &lt; 0. Use the <i>Q</i> table.</p>
-   <p class="q on" data-q="a"><b>(a)</b> Find P[<i>X</i> &lt; 0] in terms of <i>Q</i>(·).</p>
-   <p class="q on" data-q="b"><b>(b)</b> Find P[<i>X</i> &gt; 3.6].</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(X&lt;0)&amp;=\Phi\Big(\frac{0-2}{0.5}\Big)=\Phi(-4)\\ &amp;=1-\Phi(4)=Q(4)=\R{3.17\cdot10^{-5}}\end{aligned}</div><p class="ann" style="margin-top:4px">Φ(−z) = 1 − Φ(z) = Q(z); Q(4.00) from the Q table</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(X&gt;3.6)&amp;=Q\Big(\frac{3.6-2}{0.5}\Big)\\ &amp;=Q(3.2)=\R{6.87\cdot10^{-4}}\end{aligned}</div><p class="ann" style="margin-top:4px">P(X &gt; x) = 1 − Φ((x − μ)/σ) = Q((x − μ)/σ)</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added. Written with N(μ, σ), σ = 0.5.</aside>
-</section>
 
 <section class="slide dark" data-p="64–73">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Gaussian RVs</p></div><h2>Summary</h2><p class="st">The Gaussian random variable</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

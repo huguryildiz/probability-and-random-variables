@@ -227,58 +227,8 @@
  <aside>Notes p.26 (margin example).</aside>
 </section>
 
-<section class="slide tint" data-p="22–24">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Red balls in two draws</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">An urn holds 3 red and 2 blue balls. Two balls are drawn at random <b>without replacement</b>. Let <i>X</i> be the number of red balls drawn.</p>
-   <p class="q on"><b>(a)</b> Find the range <i>S<sub>X</sub></i> and the PMF of <i>X</i>.</p><p class="q"><b>(b)</b> Check that the PMF is valid and find <i>P</i>(<i>X</i> ≥ 1).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">S_X=\{0,1,2\},\qquad \binom{5}{2}=10</div><p class="ann" style="margin-top:6px">10 equally likely pairs: choose 2 of the 5 balls; order is not needed</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}p_X(0)&amp;=\tfrac{\binom{2}{2}}{10}=\R{0.1}\\ p_X(1)&amp;=\tfrac{\binom31\binom21}{10}=\R{0.6}\\ p_X(2)&amp;=\tfrac{\binom32}{10}=\R{0.3}\end{aligned}</div><p class="ann" style="margin-top:6px">count the pairs with 0, 1 or 2 red balls</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="22–24">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Red balls in two draws</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">An urn holds 3 red and 2 blue balls. Two balls are drawn at random <b>without replacement</b>. Let <i>X</i> be the number of red balls drawn.</p>
-   <p class="q"><b>(a)</b> Find the range <i>S<sub>X</sub></i> and the PMF of <i>X</i>.</p><p class="q on"><b>(b)</b> Check that the PMF is valid and find <i>P</i>(<i>X</i> ≥ 1).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x=0}^{2}p_X(x)=0.1+0.6+0.3=1\ \ \B{\checkmark}</div><p class="ann" style="margin-top:6px">property (2): the PMF is valid</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(X\ge1)&amp;=p_X(1)+p_X(2)\\&amp;=0.6+0.3=\R{0.9}\end{aligned}</div><p class="ann" style="margin-top:6px">property (3) with B = {1, 2}</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0">P(X\ge1)=1-p_X(0)=1-0.1=\R{0.9}</div><p class="ann" style="margin-top:6px">the same result from the complement</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="25–26">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>A PMF proportional to x²</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A random variable <i>X</i> has PMF <i>p<sub>X</sub></i>(<i>x</i>) = <i>c x</i><sup>2</sup> for <i>x</i> = 1, 2, 3, and 0 otherwise.</p>
-   <p class="q on"><b>(a)</b> Find <i>c</i>.</p><p class="q on"><b>(b)</b> Find <i>P</i>(<i>X</i> ≥ 2).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">c\,(1^2+2^2+3^2)=14c=1\ \longrightarrow\ \R{c=\tfrac{1}{14}}</div><p class="ann" style="margin-top:6px">validity of the PMF, as in Quiz 3.2</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">p_X(1)=\tfrac{1}{14},\quad p_X(2)=\tfrac{4}{14},\quad p_X(3)=\tfrac{9}{14}</div></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">P(X\ge2)=\tfrac{4}{14}+\tfrac{9}{14}=\R{\tfrac{13}{14}}\approx 0.929</div><p class="ann" style="margin-top:6px">or 1 − p<sub>X</sub>(1) = 1 − 1/14</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="22–26">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Random Variables and the PMF</p></div><h2>Summary</h2><p class="st">Random variables and the PMF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

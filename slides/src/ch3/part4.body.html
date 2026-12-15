@@ -191,40 +191,7 @@
  <aside>Notes p.39. The value 0.3164 for P(Y ≥ 5) is computed for the slide from the margin sketch.</aside>
 </section>
 
-<section class="slide tint" data-p="36–37">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>CDF of a die roll</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A fair six-sided die is rolled once. Let <i>X</i> be the face value.</p>
-   <p class="q on"><b>(a)</b> Find the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p><p class="q on"><b>(b)</b> Use the CDF to find <i>P</i>(2 &lt; <i>X</i> ≤ 5).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">F_X(x)=\begin{cases}0, &amp; x&lt;1\\ k/6, &amp; k\le x&lt;k+1\\ &amp; (k=1,\ldots,5)\\ 1, &amp; x\ge6\end{cases}</div><p class="ann" style="margin-top:6px">each face adds a jump of 1/6</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:39px;margin:0">P(2&lt;X\le5)=F_X(5)-F_X(2)=\tfrac56-\tfrac26=\R{\tfrac12}</div><p class="ann" style="margin-top:6px">the faces 3, 4, 5</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="36–37">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>From the CDF back to the PMF</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A discrete random variable <i>X</i> has CDF</p><p class="gx" style="margin-top:12px"><i>F<sub>X</sub></i>(<i>x</i>) = 0 for <i>x</i> &lt; −1; 0.2 for −1 ≤ <i>x</i> &lt; 0; 0.5 for 0 ≤ <i>x</i> &lt; 2; 1 for <i>x</i> ≥ 2.</p>
-   <p class="q on"><b>(a)</b> Find the PMF of <i>X</i>.</p><p class="q on"><b>(b)</b> Find <i>P</i>(<i>X</i> &gt; 0) and <i>P</i>(−1 &lt; <i>X</i> ≤ 2).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}p_X(-1)&amp;=0.2-0=\R{0.2}\\ p_X(0)&amp;=0.5-0.2=\R{0.3}\\ p_X(2)&amp;=1-0.5=\R{0.5}\end{aligned}</div><p class="ann" style="margin-top:6px">each jump of the staircase is a PMF value</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">P(X&gt;0)=1-F_X(0)=1-0.5=\R{0.5}</div></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}P(-1&lt;X\le2)&amp;=F_X(2)-F_X(-1)\\&amp;=1-0.2=\R{0.8}\end{aligned}</div><p class="ann" style="margin-top:6px">the values 0 and 2: 0.3 + 0.5</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="36–39">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Summary</h2><p class="st">The CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

@@ -210,100 +210,10 @@
  <aside>Notes p.116: the CDF and PDF of W.</aside>
 </section>
 
-<section class="slide tint" data-p="113">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two uniform RVs</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx"><i>X</i> and <i>Y</i> are independent, each uniform on (0, 1). Let <i>W</i> = <i>X</i> + <i>Y</i>.</p>
-   <p class="q on"><b>(a)</b> Use the convolution integral to find <i>f<sub>W</sub></i>(<i>w</i>).</p>
-   <p class="q"><b>(b)</b> Find <i>P</i>[<i>W</i> ≤ 1.5].</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0px 0 0">f_X(x)f_Y(w-x)=1\ \text{ when }\ \begin{cases}0\le x\le 1\\ w-1\le x\le w\end{cases}</div><p class="ann" style="margin-top:6px">f<sub>Y</sub>(w − x) = 1 needs 0 ≤ w − x ≤ 1</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">0\le w\le 1:\ \ f_W(w)=\int_0^w 1\,dx=w</div><p class="ann" style="margin-top:6px">the overlap of [0, 1] and [w − 1, w] is [0, w]</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">1&lt;w\le 2:\ \ f_W(w)=\int_{w-1}^1 1\,dx=2-w</div><p class="ann" style="margin-top:6px">the overlap is [w − 1, 1]</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="113">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two uniform RVs</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx"><i>X</i> and <i>Y</i> are independent, each uniform on (0, 1). Let <i>W</i> = <i>X</i> + <i>Y</i>.</p>
-   <p class="q on"><b>(a)</b> Use the convolution integral to find <i>f<sub>W</sub></i>(<i>w</i>).</p>
-   <p class="q on"><b>(b)</b> Find <i>P</i>[<i>W</i> ≤ 1.5].</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\R{f_W(w)=\begin{cases}w, &amp; 0\le w\le 1\\ 2-w, &amp; 1&lt;w\le 2\\ 0, &amp; \text{o.w.}\end{cases}}</div><p class="ann" style="margin-top:6px">the triangle of the convolution sketch</p></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">5</span><div><svg width="458" height="202" viewBox="0 0 520 230" aria-label="Triangle PDF of W on 0 to 2 with peak 1 at w = 1; the tail from 1.5 to 2 is shaded" style="flex:none;overflow:visible"><rect x="110" y="24" width="380" height="110" fill="#FFFFFF" stroke="#23264A" stroke-width="2"/><line x1="110.0" y1="24" x2="110.0" y2="134" stroke="#E4E8F2" stroke-width="1.5"/><text x="110.0" y="168" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="300.0" y1="24" x2="300.0" y2="134" stroke="#E4E8F2" stroke-width="1.5"/><text x="300.0" y="168" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><line x1="395.0" y1="24" x2="395.0" y2="134" stroke="#E4E8F2" stroke-width="1.5"/><text x="395.0" y="168" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1.5</text><line x1="490.0" y1="24" x2="490.0" y2="134" stroke="#E4E8F2" stroke-width="1.5"/><text x="490.0" y="168" text-anchor="middle" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">2</text><line x1="110" y1="134.0" x2="490" y2="134.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="144.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0</text><line x1="110" y1="79.0" x2="490" y2="79.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="89.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">0.5</text><line x1="110" y1="24.0" x2="490" y2="24.0" stroke="#E4E8F2" stroke-width="1.5"/><text x="98" y="34.0" text-anchor="end" style="font:400 28px 'Source Sans 3',Arial,sans-serif;fill:#23264A">1</text><rect x="110" y="24" width="380" height="110" fill="none" stroke="#23264A" stroke-width="2"/><polygon points="395.0,134.0 490.0,134.0 395.0,79.0" fill="#FBD5D5"/><polyline points="110.0,134.0 300.0,24.0 490.0,134.0" fill="none" stroke="#C8102E" stroke-width="4" stroke-linejoin="round"/><text x="300.0" y="218" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">w</text><text transform="translate(34 79.0) rotate(-90)" text-anchor="middle" style="font:italic 400 30px 'Times New Roman',serif;fill:#23264A">f<tspan baseline-shift="sub" font-size="22">W</tspan>(w)</text></svg><p class="ann" style="margin-top:6px">P[W &gt; 1.5] is the shaded triangle: base 0.5, height 0.5, area 0.125</p></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0px 0 0">P[W\le 1.5]=1-\tfrac12(0.5)(0.5)=\R{0.875}</div></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="113">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two dice</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Two fair 6-sided dice are rolled independently; <i>X</i> and <i>Y</i> are the faces and <i>W</i> = <i>X</i> + <i>Y</i>.</p>
-   <p class="q on"><b>(a)</b> Use the convolution sum to find <i>p<sub>W</sub></i>(4) and <i>p<sub>W</sub></i>(7).</p>
-   <p class="q on"><b>(b)</b> Find <i>P</i>[<i>W</i> ≥ 10].</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:36px;margin:0px 0 0">\begin{aligned}p_W(w)&amp;=\sum_{k}p_X(k)\,p_Y(w-k)\\ p_X(k)\,p_Y(w-k)&amp;=\tfrac16\cdot\tfrac16=\tfrac{1}{36}\end{aligned}</div><p class="ann" style="margin-top:6px">each term is 1/6 · 1/6 when both k and w − k are faces 1, …, 6</p></div></div>
-   <div class="nstep f" style="margin-top:4px"><span class="n">2</span><div><div class="M" style="font-size:36px;margin:0px 0 0">\begin{aligned}p_W(4)&amp;:\ k=1,2,3\ \Rightarrow\ \R{\tfrac{3}{36}=\tfrac{1}{12}}\\ p_W(7)&amp;:\ k=1,\ldots,6\ \Rightarrow\ \R{\tfrac{6}{36}=\tfrac16}\end{aligned}</div><p class="ann" style="margin-top:6px">count the k that keep w − k in {1, …, 6}</p></div></div>
-   <div class="nstep f" style="margin-top:4px"><span class="n">3</span><div><div class="M" style="font-size:36px;margin:0px 0 0">\begin{aligned}P[W\ge 10]&amp;=p_W(10)+p_W(11)+p_W(12)\\ &amp;=\tfrac{3+2+1}{36}=\R{\tfrac16}\end{aligned}</div><p class="ann" style="margin-top:6px">in general p<sub>W</sub>(w) = (6 − |w − 7|)/36, w = 2, …, 12</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="114">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Total time of two jobs</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Two jobs run one after the other. Their durations <i>X</i> and <i>Y</i> (in hours) are independent, each with PDF 2<i>e</i><sup>−2<i>t</i></sup>, <i>t</i> ≥ 0. Let <i>W</i> = <i>X</i> + <i>Y</i> be the total time.</p>
-   <p class="q on"><b>(a)</b> Find <i>f<sub>W</sub></i>(<i>w</i>) with the convolution integral.</p>
-   <p class="q"><b>(b)</b> Find <i>F<sub>W</sub></i>(<i>w</i>) and <i>P</i>[<i>W</i> ≤ 1].</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:43px;margin:0px 0 0">f_W(w)=\int_0^w 2e^{-2x}\cdot 2e^{-2(w-x)}\,dx,\quad w\ge 0</div><p class="ann" style="margin-top:6px">both factors are nonzero only for 0 ≤ x ≤ w</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0px 0 0">2e^{-2x}\cdot 2e^{-2(w-x)}=4e^{-2w}</div><p class="ann" style="margin-top:6px">the x terms cancel: the integrand does not depend on x</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:43px;margin:0px 0 0">f_W(w)=4e^{-2w}\int_0^w dx=\R{4w\,e^{-2w}},\ \ w\ge 0</div></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="114">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Total time of two jobs</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Two jobs run one after the other. Their durations <i>X</i> and <i>Y</i> (in hours) are independent, each with PDF 2<i>e</i><sup>−2<i>t</i></sup>, <i>t</i> ≥ 0. Let <i>W</i> = <i>X</i> + <i>Y</i> be the total time.</p>
-   <p class="q"><b>(a)</b> Find <i>f<sub>W</sub></i>(<i>w</i>) with the convolution integral.</p>
-   <p class="q on"><b>(b)</b> Find <i>F<sub>W</sub></i>(<i>w</i>) and <i>P</i>[<i>W</i> ≤ 1].</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}F_W(w)&amp;=\int_0^w 4t\,e^{-2t}\,dt\\ &amp;=\R{1-(1+2w)\,e^{-2w}},\ \ w\ge 0\end{aligned}</div><p class="ann" style="margin-top:6px">integration by parts; check: F<sub>W</sub>(0) = 0 and F<sub>W</sub> → 1</p></div></div>
-   <div class="nstep f" style="margin-top:18px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\begin{aligned}\frac{d}{dw}F_W(w)&amp;=2(1+2w)e^{-2w}-2e^{-2w}\\ &amp;=4w\,e^{-2w}\ \checkmark\end{aligned}</div><p class="ann" style="margin-top:6px">the derivative gives back the PDF of part (a)</p></div></div>
-   <div class="nstep f" style="margin-top:18px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0px 0 0">P[W\le 1]=1-3e^{-2}=\R{0.5940}</div></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="111–116">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Summary</h2><p class="st">Sum and convolution</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

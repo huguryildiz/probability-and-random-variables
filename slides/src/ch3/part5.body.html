@@ -164,55 +164,8 @@
  <aside>Notes p.43.</aside>
 </section>
 
-<section class="slide tint" data-p="39–40">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>A dice game</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">You pay $3 to roll a fair die. You win $10 if a 6 appears, $2 if a 4 or a 5 appears, and nothing otherwise. Let <i>W</i> be your net gain in dollars.</p>
-   <p class="q on"><b>(a)</b> Find the PMF of <i>W</i>.</p><p class="q on"><b>(b)</b> Find E[<i>W</i>]. Is the game fair?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">p_W(w)=\begin{cases}3/6, &amp; w=-3\ \ (\text{faces }1,2,3)\\ 2/6, &amp; w=-1\ \ (\text{faces }4,5)\\ 1/6, &amp; w=7\ \ \ \ (\text{face }6)\\ 0, &amp; \text{o.w.}\end{cases}</div><p class="ann" style="margin-top:6px">net gain = prize − 3</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}E[W]&amp;=(-3)\tfrac36+(-1)\tfrac26+7\cdot\tfrac16\\&amp;=\tfrac{-4}{6}=\R{-0.67}\end{aligned}</div><p class="ann" style="margin-top:6px">on average you lose about 67 cents per game: not fair</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="41">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>The square of a random variable</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx"><i>X</i> is uniform on {−2, −1, 0, 1, 2}, and <i>Y</i> = <i>X</i><sup>2</sup>.</p>
-   <p class="q on"><b>(a)</b> Find the PMF of <i>Y</i>.</p><p class="q"><b>(b)</b> Find E[<i>Y</i>] in two ways.</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}p_Y(0)&amp;=p_X(0)=\R{0.2}\\ p_Y(1)&amp;=p_X(-1)+p_X(1)=\R{0.4}\\ p_Y(4)&amp;=p_X(-2)+p_X(2)=\R{0.4}\end{aligned}</div><p class="ann" style="margin-top:6px">p<sub>Y</sub>(y) = Σ p<sub>X</sub>(x) over x with x² = y</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="41">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>The square of a random variable</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx"><i>X</i> is uniform on {−2, −1, 0, 1, 2}, and <i>Y</i> = <i>X</i><sup>2</sup>.</p>
-   <p class="q"><b>(a)</b> Find the PMF of <i>Y</i>.</p><p class="q on"><b>(b)</b> Find E[<i>Y</i>] in two ways.</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}E[Y]&amp;=\sum_y y\,p_Y(y)\\&amp;=0(0.2)+1(0.4)+4(0.4)=\R{2}\end{aligned}</div><p class="ann" style="margin-top:6px">first way: from the PMF of Y</p></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:37px;margin:0">E[Y]=\sum_x x^{2}p_X(x)=\tfrac15(4+1+0+1+4)=\R{2}</div><p class="ann" style="margin-top:6px">second way: E[g(X)] directly</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="39–43">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Expected Value</p></div><h2>Summary</h2><p class="st">Expected value</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

@@ -240,63 +240,8 @@
  <aside>Notes p.64. The integral is e^(−0.7) = 0.4966.</aside>
 </section>
 
-<section class="slide tint" data-p="64">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Exp(0.5) probabilities</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx"><i>X</i> ~ Exp(0.5).</p>
-   <p class="q on" data-q="a"><b>(a)</b> Find P[<i>X</i> &gt; 2].</p>
-   <p class="q on" data-q="b"><b>(b)</b> Find P[1 &lt; <i>X</i> &lt; 3].</p>
-   <p class="q on" data-q="c"><b>(c)</b> Find E[<i>X</i>] and Var[<i>X</i>].</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(X&gt;2)=e^{-0.5\cdot 2}=e^{-1}\approx\R{0.3679}</div><p class="ann" style="margin-top:4px">P(X &gt; x) = e<sup>−λx</sup></p></div></div>
-   <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(1&lt;X&lt;3)&amp;=F_X(3)-F_X(1)\\ &amp;=e^{-0.5}-e^{-1.5}\\ &amp;\approx 0.6065-0.2231=\R{0.3834}\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div class="M" style="font-size:43px;margin:0">E[X]=\frac{1}{0.5}=\R{2},\qquad \mathrm{Var}(X)=\frac{1}{0.5^2}=\R{4}</div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="64">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Median of an exponential RV</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Calls reach a help desk at an average rate of 0.2 calls per minute. The time <i>T</i> (minutes) between two calls is exponential with this rate.</p>
-   <p class="q on" data-q="a"><b>(a)</b> Find the median <i>m</i> of <i>T</i>: the value with P[<i>T</i> ≤ <i>m</i>] = 1/2.</p>
-   <p class="q on" data-q="b"><b>(b)</b> Compare <i>m</i> with E[<i>T</i>].</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:43px;margin:0">T\sim\mathrm{Exp}(0.2):\quad F_T(m)=1-e^{-0.2m}=\tfrac12</div><p class="ann" style="margin-top:4px">CDF of the exponential r.v.</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;e^{-0.2m}=\tfrac12\\ &amp;\Rightarrow\ m=\frac{\ln 2}{0.2}=5\ln 2\approx\R{3.47\ \text{min}}\end{aligned}</div><p class="ann" style="margin-top:4px">take the natural log of both sides</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">E[T]=\frac{1}{0.2}=\R{5\ \text{min}}&gt;m</div><p class="ann" style="margin-top:4px">long waits are rare but pull the mean above the median</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added. m = 5 ln 2 = 3.466.</aside>
-</section>
 
-<section class="slide tint" data-p="64">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>A lamp that has already worked</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">The lifetime of a lamp is exponential with a mean of 1000 hours. The lamp has already worked for 400 hours.</p>
-   <p class="q on" data-q="a"><b>(a)</b> Find the probability that it works for at least 500 more hours.</p>
-   <p class="q on" data-q="b"><b>(b)</b> Compare with the same probability for a new lamp.</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:46px;margin:0">E[X]=\frac{1}{\lambda}=1000\ \Rightarrow\ \lambda=\frac{1}{1000}</div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:45px;margin:0">\begin{aligned}&amp;P(X&gt;900\,|\,X&gt;400)\\ &amp;\quad=P(X&gt;500)=e^{-500/1000}\approx\R{0.6065}\end{aligned}</div><p class="ann" style="margin-top:4px">memoryless property with t = 400, h = 500</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">\text{new lamp: }P(X&gt;500)\approx\R{0.6065}</div><p class="ann" style="margin-top:4px">the same: the 400 hours already worked do not count</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="59–64">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Summary</h2><p class="st">The exponential (λ) random variable</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

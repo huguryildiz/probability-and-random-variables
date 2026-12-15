@@ -201,66 +201,8 @@
  <aside>Notes p.54, home exercise. The steps on the right only set up the problem; they do not solve it.</aside>
 </section>
 
-<section class="slide tint" data-p="54">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>A parabolic PDF</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A random variable <i>X</i> has the PDF</p>
-   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <i>c</i>(1 − <i>x</i><sup>2</sup>) for −1 ≤ <i>x</i> ≤ 1,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
-   <p class="q on" data-q="a"><b>(a)</b> Find the constant <i>c</i>.</p>
-   <p class="q on" data-q="b"><b>(b)</b> Find P[0 ≤ <i>X</i> ≤ 1/2].</p>
-   <p class="q" data-q="c"><b>(c)</b> Find the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}\int_{-1}^{1}c(1-x^2)\,dx&amp;=c\Big[x-\tfrac{x^3}{3}\Big]_{-1}^{1}\\ &amp;=c\cdot\tfrac43=1\ \Rightarrow\ \R{c=\tfrac34}\end{aligned}</div><p class="ann" style="margin-top:4px">property (3): total area 1</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(0\le X\le\tfrac12)&amp;=\tfrac34\int_0^{1/2}(1-x^2)\,dx\\ &amp;=\tfrac34\Big(\tfrac12-\tfrac{1}{24}\Big)=\R{\tfrac{11}{32}}\end{aligned}</div><p class="ann" style="margin-top:4px">property (4); 11/32 ≈ 0.344</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="54">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>A parabolic PDF</h2><p class="st">Extra example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A random variable <i>X</i> has the PDF</p>
-   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <i>c</i>(1 − <i>x</i><sup>2</sup>) for −1 ≤ <i>x</i> ≤ 1,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
-   <p class="q" data-q="a"><b>(a)</b> Find the constant <i>c</i>.</p>
-   <p class="q" data-q="b"><b>(b)</b> Find P[0 ≤ <i>X</i> ≤ 1/2].</p>
-   <p class="q on" data-q="c"><b>(c)</b> Find the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
-   <div class="nstep f"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}F_X(x)&amp;=\int_{-1}^{x}\tfrac34(1-u^2)\,du\\ &amp;=\tfrac34\Big[u-\tfrac{u^3}{3}\Big]_{-1}^{x}=\tfrac34\Big(x-\tfrac{x^3}{3}+\tfrac23\Big)\end{aligned}</div><p class="ann" style="margin-top:4px">for −1 ≤ x ≤ 1; the PDF is 0 below −1</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">\R{F_X(x)=\begin{cases}0, &amp; x&lt;-1\\ \tfrac{2+3x-x^3}{4}, &amp; -1\le x\le 1\\ 1, &amp; x&gt;1\end{cases}}</div><p class="ann" style="margin-top:4px">check: F<sub>X</sub>(−1) = 0, F<sub>X</sub>(1) = 1, F<sub>X</sub>(0) = 1/2 by symmetry</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="54">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>A PDF with an infinite range</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A random variable <i>X</i> has the PDF</p>
-   <p class="gx" style="margin:8px 0 0 30px"><i>f<sub>X</sub></i>(<i>x</i>) = <i>c</i>/<i>x</i><sup>2</sup> for <i>x</i> ≥ 1,<br><i>f<sub>X</sub></i>(<i>x</i>) = 0 otherwise.</p>
-   <p class="q on" data-q="a"><b>(a)</b> Find the constant <i>c</i>.</p>
-   <p class="q on" data-q="b"><b>(b)</b> Find the CDF <i>F<sub>X</sub></i>(<i>x</i>).</p>
-   <p class="q on" data-q="c"><b>(c)</b> Find P[<i>X</i> &gt; 4] and P[2 ≤ <i>X</i> ≤ 4].</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:44px;margin:0">\int_1^{\infty}\frac{c}{x^2}\,dx=c\Big[-\frac1x\Big]_1^{\infty}=c=1\ \Rightarrow\ \R{c=1}</div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">F_X(x)=\int_1^{x}\frac{du}{u^2}=\R{1-\frac1x},\quad x\ge 1</div><p class="ann" style="margin-top:4px">and F<sub>X</sub>(x) = 0 for x &lt; 1</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div class="M" style="font-size:44px;margin:0">\begin{aligned}&amp;P(X&gt;4)=1-F_X(4)=\R{\tfrac14}\\ &amp;P(2\le X\le 4)=\tfrac34-\tfrac12=\R{\tfrac14}\end{aligned}</div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="50–54">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Summary</h2><p class="st">The PDF and its properties</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

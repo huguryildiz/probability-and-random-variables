@@ -67,48 +67,7 @@
  <aside>Notes p.90, Problem 5.5.2, part (c).</aside>
 </section>
 
-<section class="slide tint" data-p="89">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Independent RVs</p></div><h2>Independence from a table</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Random variables <i>X</i> ∈ {0, 1, 2} and <i>Y</i> ∈ {0, 1} have the joint PMF in the table (marginals <i>p</i><sub><i>X</i></sub> = 0.15, 0.50, 0.35 and <i>p</i><sub><i>Y</i></sub> = 0.45, 0.55).</p>
-   <p class="q on">Are <i>X</i> and <i>Y</i> independent?</p>
-   <table class="tbl" style="font-size:30px;line-height:1.8;background:#FFFFFF;margin-top:14px">
-    <tr><th></th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th><i>x</i> = 2</th></tr>
-    <tr><td><i>y</i> = 0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr>
-    <tr><td><i>y</i> = 1</td><td>0.05</td><td>0.30</td><td>0.20</td></tr>
-   </table>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0;">p_{X,Y}(0,0)\overset{?}{=}p_X(0)\,p_Y(0)</div><p class="ann" style="margin-top:6px">test one cell; one failure is enough</p></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0;">0.10\ \ne\ 0.15\times0.45=0.0675</div></div></div>
-   <p class="lead f" style="margin-top:24px"><span class="term">X and Y are not independent.</span></p>
-   <p class="ann f" style="margin-top:10px">the product rule must hold for every pair (x, y)</p>
-  </div>
- </div>
- <aside>Extra example, added. Same table as in the Joint PMF section.</aside>
-</section>
 
-<section class="slide tint" data-p="90">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Independent RVs</p></div><h2>Independence of continuous RVs</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Two joint PDFs: <br><b>(i)</b> <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = 6<i>e</i><sup>−2<i>x</i>−3<i>y</i></sup> for <i>x</i>, <i>y</i> ≥ 0; <br><b>(ii)</b> <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = 2 for 0 ≤ <i>y</i> ≤ <i>x</i> ≤ 1. Both are 0 otherwise.</p>
-   <p class="q on"><b>(a)</b> Are <i>X</i> and <i>Y</i> independent in (i)?</p>
-   <p class="q on"><b>(b)</b> Are <i>X</i> and <i>Y</i> independent in (ii)?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;6e^{-2x-3y}=\underbrace{2e^{-2x}}_{\B{f_X(x),\ x\ge0}}\cdot\underbrace{3e^{-3y}}_{\B{f_Y(y),\ y\ge0}}\\ &amp;\Rightarrow\ \R{\text{independent}}\end{aligned}</div><p class="ann" style="margin-top:6px">each factor integrates to 1, so each one is a marginal PDF</p></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;f_X(x)\,f_Y(y)=2x\cdot2(1-y)\ne 2\\ &amp;\Rightarrow\ \R{\text{not independent}}\end{aligned}</div><p class="ann" style="margin-top:6px">marginals from the Marginal PDFs section: f<sub>X</sub> = 2x, f<sub>Y</sub> = 2(1 − y) on [0, 1]</p></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">(0.2,\,0.8):\ \ f_{X,Y}=0\ne f_X\,f_Y=0.16</div><p class="ann" style="margin-top:6px">a triangular support is not a rectangle: knowing X limits the values of Y</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="89–90">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Independent RVs</p></div><h2>Summary</h2><p class="st">Independence of random variables</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -206,48 +165,7 @@
  <aside>Notes p.91–92, Example 5.15. The expected time is not the time at the expected speed and length.</aside>
 </section>
 
-<section class="slide tint" data-p="90">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Expected values from a joint PMF</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Random variables <i>X</i> ∈ {0, 1, 2} and <i>Y</i> ∈ {0, 1} have the joint PMF in the table (marginals <i>p</i><sub><i>X</i></sub> = 0.15, 0.50, 0.35 and <i>p</i><sub><i>Y</i></sub> = 0.45, 0.55).</p>
-   <p class="q on"><b>(a)</b> Find E[<i>X</i> + <i>Y</i>] from the double sum.</p>
-   <p class="q on"><b>(b)</b> Find E[<i>XY</i>].</p>
-   <table class="tbl" style="font-size:30px;line-height:1.8;background:#FFFFFF;margin-top:14px">
-    <tr><th></th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th><i>x</i> = 2</th></tr>
-    <tr><td><i>y</i> = 0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr>
-    <tr><td><i>y</i> = 1</td><td>0.05</td><td>0.30</td><td>0.20</td></tr>
-   </table>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}E[X+Y]&amp;=0(0.10)+1(0.20)+2(0.15)\\ &amp;\quad+1(0.05)+2(0.30)+3(0.20)\\ &amp;=\R{1.75}\end{aligned}</div><p class="ann" style="margin-top:6px">g(x, y) = x + y in each cell, times its probability</p></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0;">E[X]+E[Y]=1.2+0.55=1.75\ \ \checkmark</div><p class="ann" style="margin-top:6px">linearity: E[X] = 0(0.15) + 1(0.50) + 2(0.35), E[Y] = 0.55</p></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0;">E[XY]=1\cdot1\,(0.30)+2\cdot1\,(0.20)=\R{0.70}</div><p class="ann" style="margin-top:6px">every cell with x = 0 or y = 0 gives xy = 0</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="92">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Download time</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A file of <i>L</i> megabytes is downloaded at <i>R</i> Mb/s, so the time is <i>T</i> = 8<i>L</i>/<i>R</i> seconds. <i>L</i> = 1 or 3 with probabilities 0.7 and 0.3; <i>R</i> = 2 or 4 with probability 0.5 each; <i>L</i> and <i>R</i> are independent.</p>
-   <p class="q on"><b>(a)</b> Find E[<i>T</i>].</p>
-   <p class="q on"><b>(b)</b> Compare it with <i>g</i>(E[<i>R</i>], E[<i>L</i>]).</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}E[T]&amp;=\tfrac{8\cdot1}{2}(0.35)+\tfrac{8\cdot1}{4}(0.35)\\ &amp;\quad+\tfrac{8\cdot3}{2}(0.15)+\tfrac{8\cdot3}{4}(0.15)\\ &amp;=1.4+0.7+1.8+0.9=\R{4.8\ \text{s}}\end{aligned}</div><p class="ann" style="margin-top:6px">p<sub>L,R</sub>(l, r) = p<sub>L</sub>(l) p<sub>R</sub>(r): 0.7 × 0.5 = 0.35 and 0.3 × 0.5 = 0.15</p></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}E[L]&amp;=1(0.7)+3(0.3)=1.6\\ E[R]&amp;=2(0.5)+4(0.5)=3\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0;">g(E[R],E[L])=\frac{8\times1.6}{3}=\tfrac{64}{15}\approx\R{4.27\ \text{s}}\ \ne\ 4.8\ \text{s}</div><p class="ann" style="margin-top:6px">the expected time is longer: slow downloads weigh more</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="90–92">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Summary</h2><p class="st">Expected value of g(X, Y)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -637,69 +555,8 @@
  <aside>Notes p.100, Quiz 5.8 (B), parts (c), (d) and (e).</aside>
 </section>
 
-<section class="slide tint" data-p="94">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Correlation coefficient from a table</h2><p class="st">Extra example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Random variables <i>X</i> ∈ {0, 1, 2} and <i>Y</i> ∈ {0, 1} have the joint PMF in the table (marginals <i>p</i><sub><i>X</i></sub> = 0.15, 0.50, 0.35 and <i>p</i><sub><i>Y</i></sub> = 0.45, 0.55).</p>
-   <p class="q on"><b>(a)</b> Find Cov(<i>X</i>, <i>Y</i>) and ρ<sub><i>X,Y</i></sub>.</p>
-   <p class="q on"><b>(b)</b> Find Var(<i>X</i> + <i>Y</i>).</p>
-   <table class="tbl" style="font-size:30px;line-height:1.8;background:#FFFFFF;margin-top:14px">
-    <tr><th></th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th><i>x</i> = 2</th></tr>
-    <tr><td><i>y</i> = 0</td><td>0.10</td><td>0.20</td><td>0.15</td></tr>
-    <tr><td><i>y</i> = 1</td><td>0.05</td><td>0.30</td><td>0.20</td></tr>
-   </table>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}\text{Cov}(X,Y)&amp;=E[XY]-E[X]E[Y]\\ &amp;=0.70-1.2\times0.55=\R{0.04}\end{aligned}</div><p class="ann" style="margin-top:6px">E[XY] = 0.70, E[X] = 1.2 and E[Y] = 0.55 from the previous section</p></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}\text{Var}(X)&amp;=1.9-1.2^2=0.46\\ \text{Var}(Y)&amp;=0.55-0.55^2=0.2475\\ \rho_{X,Y}&amp;=\frac{0.04}{\sqrt{0.46\times0.2475}}\approx\R{0.119}\end{aligned}</div><p class="ann" style="margin-top:6px">E[X²] = 1(0.50) + 4(0.35) = 1.9; E[Y²] = E[Y] since y² = y</p></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">3</span><div><div class="M" style="font-size:36px;margin:0;">\text{Var}(X+Y)=0.46+0.2475+2(0.04)=\R{0.7875}</div><p class="ann" style="margin-top:6px">variance of a sum; weakly positively correlated</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="95">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Negatively correlated RVs</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint PDF <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <i>x</i> + <i>y</i> for 0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 1, and 0 otherwise.</p>
-   <p class="q on"><b>(a)</b> Find E[<i>X</i>], E[<i>Y</i>] and E[<i>XY</i>].</p>
-   <p class="q"><b>(b)</b> Find Cov(<i>X</i>, <i>Y</i>) and ρ<sub><i>X,Y</i></sub>.</p>
-   <p class="q"><b>(c)</b> Are <i>X</i> and <i>Y</i> independent?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">f_X(x)=\int_0^1(x+y)\,dy=x+\tfrac12,\ \ 0\le x\le1</div><p class="ann" style="margin-top:6px">by symmetry f<sub>Y</sub>(y) = y + 1/2 on [0, 1]</p></div></div>
-   <div class="nstep f" style="margin-top:8px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">E[X]=\int_0^1 x\big(x+\tfrac12\big)dx=\R{\tfrac{7}{12}}=E[Y]</div><p class="ann" style="margin-top:6px">1/3 + 1/4 = 7/12</p></div></div>
-   <div class="nstep f" style="margin-top:10px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}E[XY]&amp;=\int_0^1\!\!\int_0^1 xy(x+y)\,dx\,dy\\ &amp;=\tfrac13\cdot\tfrac12+\tfrac12\cdot\tfrac13=\R{\tfrac13}\end{aligned}</div><p class="ann" style="margin-top:6px">∫∫ x²y dx dy = (1/3)(1/2), and the same for xy²</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="96">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Negatively correlated RVs</h2><p class="st">Extra example · parts (b) and (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Random variables <i>X</i> and <i>Y</i> have joint PDF <i>f</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>) = <i>x</i> + <i>y</i> for 0 ≤ <i>x</i> ≤ 1, 0 ≤ <i>y</i> ≤ 1, and 0 otherwise.</p>
-   <p class="q"><b>(a)</b> Find E[<i>X</i>], E[<i>Y</i>] and E[<i>XY</i>].</p>
-   <p class="q on"><b>(b)</b> Find Cov(<i>X</i>, <i>Y</i>) and ρ<sub><i>X,Y</i></sub>.</p>
-   <p class="q on"><b>(c)</b> Are <i>X</i> and <i>Y</i> independent?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
-   <div class="nstep f"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0;">\text{Cov}(X,Y)=\tfrac13-\Big(\tfrac{7}{12}\Big)^2=\tfrac{48-49}{144}=\R{-\tfrac{1}{144}}</div></div></div>
-   <div class="nstep f" style="margin-top:18px"><span class="n">5</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}E[X^2]&amp;=\int_0^1x^2\big(x+\tfrac12\big)dx=\tfrac14+\tfrac16=\tfrac{5}{12}\\ \text{Var}(X)&amp;=\tfrac{5}{12}-\tfrac{49}{144}=\tfrac{11}{144}=\text{Var}(Y)\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:18px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0;">\rho_{X,Y}=\frac{-1/144}{11/144}=\R{-\tfrac{1}{11}}</div><p class="ann" style="margin-top:6px">(c) not independent: independent RVs are uncorrelated, so Cov ≠ 0 rules out independence</p></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide dark" data-p="92–100">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Summary</h2><p class="st">Covariance, correlation and independence</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

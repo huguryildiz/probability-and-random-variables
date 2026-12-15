@@ -59,42 +59,7 @@
  <aside>Derivation, added. Justifies P(X=1 | Y=0) = 1 − 0.61 on the previous slide.</aside>
 </section>
 
-<section class="slide tint" data-p="15">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Asymmetric binary channel</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A binary link sends <i>X</i> ∈ {0, 1} and receives <i>Y</i>. The source sends 0 with probability <span class="hlg">0.7</span>. A sent 0 is flipped to 1 with probability <span class="hlg">0.1</span>. A sent 1 is flipped to 0 with probability <span class="hlg">0.2</span>.</p>
-   <p class="q on" style="margin-top:18px"><b>(a)</b> <i>P</i>(<i>Y</i>=1) = ? &nbsp; <i>P</i>(<i>Y</i>=0) = ?</p>
-   <p class="q"><b>(b)</b> <i>P</i>(<i>X</i>=1 | <i>Y</i>=1) = ? &nbsp; <i>P</i>(<i>X</i>=0 | <i>Y</i>=0) = ?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Total probability theorem over the inputs {X=0}, {X=1}</p><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(Y=1)&=P(Y=1\,|\,X=0)\,P(X=0)\\ &\quad+P(Y=1\,|\,X=1)\,P(X=1)\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">P(Y=1 | X=1) = 1 − 0.2 = 0.8; P(X=1) = 1 − 0.7 = 0.3</p><div class="M" style="font-size:44px;margin:0">\begin{aligned}&=(0.1)(0.7)+(0.8)(0.3)\\ &=0.07+0.24=\R{0.31}\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">Complement rule</p><div class="M" style="font-size:39px;margin:0">P(Y=0)=1-P(Y=1)=1-0.31=\R{0.69}</div></div></div>
-  </div>
- </div>
- <aside>Extra example, added. New numbers; the flip probabilities differ for 0 and 1.</aside>
-</section>
 
-<section class="slide tint" data-p="15">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Asymmetric binary channel</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A binary link sends <i>X</i> ∈ {0, 1} and receives <i>Y</i>. The source sends 0 with probability <span class="hlg">0.7</span>. A sent 0 is flipped to 1 with probability <span class="hlg">0.1</span>. A sent 1 is flipped to 0 with probability <span class="hlg">0.2</span>.</p>
-   <p class="q" style="margin-top:18px"><b>(a)</b> <i>P</i>(<i>Y</i>=1) = ? &nbsp; <i>P</i>(<i>Y</i>=0) = ?</p>
-   <p class="q on"><b>(b)</b> <i>P</i>(<i>X</i>=1 | <i>Y</i>=1) = ? &nbsp; <i>P</i>(<i>X</i>=0 | <i>Y</i>=0) = ?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Bayes’ rule: P(Y=1 | X=1) P(X=1) / P(Y=1)</p><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(X=1\,|\,Y=1)&=\frac{(0.8)(0.3)}{0.31}\\ &=\frac{24}{31}\approx\R{0.774}\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Bayes’ rule; P(Y=0 | X=0) = 1 − 0.1 = 0.9</p><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(X=0\,|\,Y=0)&=\frac{(0.9)(0.7)}{0.69}\\ &=\frac{21}{23}\approx\R{0.913}\end{aligned}</div></div></div>
-  </div>
- </div>
- <aside>Extra example, added. For these source and flip probabilities, a received 1 is less reliable than a received 0.</aside>
-</section>
 
 <section class="slide tint" data-p="15">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Radar detection</h2><p class="st">Example · events and data</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -340,109 +305,10 @@
  <aside>Notes p.19. The circled signs: a sum adds, a product multiplies.</aside>
 </section>
 
-<section class="slide tint" data-p="19">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Two coins</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Toss <span class="hlg">two fair coins</span>: <i>S</i> = {HH, HT, TH, TT}, all equally likely.</p>
-   <p class="gx" style="margin-top:10px"><i>H</i><sub>1</sub> = {first coin heads},<br><i>H</i><sub>2</sub> = {second coin heads},<br><i>D</i> = {the two coins differ}.</p>
-   <p class="q on" style="margin-top:12px"><b>(a)</b> Are <i>H</i><sub>1</sub> and <i>D</i> independent?</p>
-   <p class="q"><b>(b)</b> Does <i>P</i>(<i>H</i><sub>1</sub> ∩ <i>H</i><sub>2</sub> ∩ <i>D</i>) = <i>P</i>(<i>H</i><sub>1</sub>)<i>P</i>(<i>H</i><sub>2</sub>)<i>P</i>(<i>D</i>)?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Equally likely outcomes</p><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(H_1)&=\frac{|\{HH,HT\}|}{4}=\frac12\\ P(D)&=\frac{|\{HT,TH\}|}{4}=\frac12\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Check the independence condition</p><div class="M" style="font-size:44px;margin:0">P(H_1\cap D)=\frac{|\{HT\}|}{4}=\frac14=\frac12\cdot\frac12</div></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">The same count gives H<sub>2</sub>, D and H<sub>1</sub>, H<sub>2</sub> independent</p><div class="M" style="font-size:44px;margin:0">\R{H_1\text{ and }D\text{ are independent}}</div></div></div>
-  </div>
- </div>
- <aside>Extra example, added. Each pair of the three events is independent.</aside>
-</section>
 
-<section class="slide tint" data-p="19">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Two coins</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">Toss <span class="hlg">two fair coins</span>: <i>S</i> = {HH, HT, TH, TT}, all equally likely.</p>
-   <p class="gx" style="margin-top:10px"><i>H</i><sub>1</sub> = {first coin heads},<br><i>H</i><sub>2</sub> = {second coin heads},<br><i>D</i> = {the two coins differ}.</p>
-   <p class="q" style="margin-top:18px"><b>(a)</b> Are <i>H</i><sub>1</sub> and <i>D</i> independent?</p>
-   <p class="q on"><b>(b)</b> Does <i>P</i>(<i>H</i><sub>1</sub> ∩ <i>H</i><sub>2</sub> ∩ <i>D</i>) = <i>P</i>(<i>H</i><sub>1</sub>)<i>P</i>(<i>H</i><sub>2</sub>)<i>P</i>(<i>D</i>)?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Both heads means the coins agree</p><div class="M" style="font-size:44px;margin:0">H_1\cap H_2=\{HH\},\qquad \{HH\}\cap D=\emptyset</div></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">P(H_1\cap H_2\cap D)=0</div></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">P(H_1)\,P(H_2)\,P(D)=\frac12\cdot\frac12\cdot\frac12=\frac18</div></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">0\ne\frac18:\;\R{\text{not mutually independent}}</div></div></div>
-   <p class="lead f" style="margin-top:32px;font-size:38px">Each pair is independent, yet the three events together are not.</p>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="19">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Reliability of components</h2><p class="st">Extra example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A device has three components that work or fail <span class="hlg">independently</span>. They work with probabilities <span class="hlg">0.80, 0.90 and 0.95</span>. <i>W<sub>i</sub></i> = {component <i>i</i> works}.</p>
-   <p class="q on" style="margin-top:18px"><b>(a)</b> Series: the device works only if all three work. Find <i>P</i>(works).</p>
-   <p class="q"><b>(b)</b> Parallel: the device works if at least one works. Find <i>P</i>(works).</p>
-   <p class="q"><b>(c)</b> Parallel, with identical components that each work with probability 0.7. How many are needed for <i>P</i>(works) ≥ 0.99?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Series: every component must work</p><div class="M" style="font-size:46px;margin:0">P(\text{works})=P(W_1\cap W_2\cap W_3)</div></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Mutual independence</p><div class="M" style="font-size:46px;margin:0">=P(W_1)\,P(W_2)\,P(W_3)</div></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">=(0.80)(0.90)(0.95)=\R{0.684}</div></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="19">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Reliability of components</h2><p class="st">Extra example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A device has three components that work or fail <span class="hlg">independently</span>. They work with probabilities <span class="hlg">0.80, 0.90 and 0.95</span>. <i>W<sub>i</sub></i> = {component <i>i</i> works}.</p>
-   <p class="q" style="margin-top:18px"><b>(a)</b> Series: the device works only if all three work. Find <i>P</i>(works).</p>
-   <p class="q on"><b>(b)</b> Parallel: the device works if at least one works. Find <i>P</i>(works).</p>
-   <p class="q"><b>(c)</b> Parallel, with identical components that each work with probability 0.7. How many are needed for <i>P</i>(works) ≥ 0.99?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Complement rule: “at least one works” fails only if all fail</p><div class="M" style="font-size:46px;margin:0">P(\text{works})=1-P(W_1^c\cap W_2^c\cap W_3^c)</div></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Complements of independent events are independent</p><div class="M" style="font-size:46px;margin:0">=1-P(W_1^c)\,P(W_2^c)\,P(W_3^c)</div></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">=1-(0.20)(0.10)(0.05)</div></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">=1-0.001=\R{0.999}</div></div></div>
-  </div>
- </div>
- <aside>Extra example, added. The complement result was derived for two events; it extends to three in the same way.</aside>
-</section>
 
-<section class="slide tint" data-p="19">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Reliability of components</h2><p class="st">Extra example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A device has three components that work or fail <span class="hlg">independently</span>. They work with probabilities <span class="hlg">0.80, 0.90 and 0.95</span>. <i>W<sub>i</sub></i> = {component <i>i</i> works}.</p>
-   <p class="q" style="margin-top:18px"><b>(a)</b> Series: the device works only if all three work. Find <i>P</i>(works).</p>
-   <p class="q"><b>(b)</b> Parallel: the device works if at least one works. Find <i>P</i>(works).</p>
-   <p class="q on"><b>(c)</b> Parallel, with identical components that each work with probability 0.7. How many are needed for <i>P</i>(works) ≥ 0.99?</p>
-  </div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Same steps as (b) with n components</p><div class="M" style="font-size:46px;margin:0">\begin{aligned}P(\text{works})=1-(0.3)^n&\ge 0.99\\ \iff(0.3)^n&\le 0.01\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Not enough</p><div class="M" style="font-size:46px;margin:0">n=3:\;(0.3)^3=0.027>0.01</div></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">n=4:\;(0.3)^4=0.0081\le 0.01</div></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">4</span><div><p class="ann" style="margin:0 0 6px">Smallest n; then P(works) = 1 − 0.0081 = 0.9919</p><div class="M" style="font-size:46px;margin:0">\R{n=4}</div></div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
 <section class="slide tint" data-p="19">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Two dice</h2><p class="st">Example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

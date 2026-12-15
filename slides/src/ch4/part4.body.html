@@ -124,45 +124,7 @@
  <aside>Notes p.59. x and x⁵ are odd functions on the symmetric range, so their integrals are 0.</aside>
 </section>
 
-<section class="slide tint" data-p="59">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Uniform RVs</p></div><h2>Uniform on (2, 8)</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx"><i>X</i> is a continuous uniform (2, 8) random variable.</p>
-   <p class="q on" data-q="a"><b>(a)</b> Write the PDF and find P[3 &lt; <i>X</i> &lt; 5].</p>
-   <p class="q on" data-q="b"><b>(b)</b> Find P[<i>X</i> &gt; 6.5].</p>
-   <p class="q on" data-q="c"><b>(c)</b> Find E[<i>X</i>] and Var[<i>X</i>].</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:44px;margin:0">\begin{aligned}&amp;f_X(x)=\tfrac{1}{6},\quad 2\le x\le 8\\ &amp;P(3&lt;X&lt;5)=\tfrac{5-3}{6}=\R{\tfrac13}\end{aligned}</div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">P(X&gt;6.5)=\tfrac{8-6.5}{6}=\R{\tfrac14}</div><p class="ann" style="margin-top:4px">for a uniform r.v. a probability is (length of the interval) / (b − a)</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div class="M" style="font-size:42px;margin:0">E[X]=\tfrac{2+8}{2}=\R{5},\qquad \mathrm{Var}(X)=\tfrac{(8-2)^2}{12}=\R{3}</div></div>
-  </div>
- </div>
- <aside>Extra example, added.</aside>
-</section>
 
-<section class="slide tint" data-p="59">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Uniform RVs</p></div><h2>Waiting for a bus</h2><p class="st">Extra example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
-  <div class="panel">
-   <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
-   <p class="gx">A bus comes every 12 minutes. A passenger arrives at a random time, so the waiting time <i>W</i> (minutes) is uniform (0, 12).</p>
-   <p class="q on" data-q="a"><b>(a)</b> Find P[<i>W</i> &lt; 4].</p>
-   <p class="q on" data-q="b"><b>(b)</b> The passenger has already waited 6 minutes. Find P[<i>W</i> &gt; 9 | <i>W</i> &gt; 6].</p>
-   <p class="q on" data-q="c"><b>(c)</b> Find E[<i>W</i>] and <i>σ<sub>W</sub></i>.</p>
-</div>
-  <div class="solv">
-   <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:44px;margin:0">P(W&lt;4)=\int_0^4\tfrac{1}{12}\,dw=\R{\tfrac13}</div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:39px;margin:0">P(W&gt;9\,|\,W&gt;6)=\frac{P(W&gt;9)}{P(W&gt;6)}=\frac{3/12}{6/12}=\R{\tfrac12}</div><p class="ann" style="margin-top:4px">{W &gt; 9} ∩ {W &gt; 6} = {W &gt; 9}; a fresh passenger has P(W &gt; 3) = 3/4, so waiting changes the odds</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div class="M" style="font-size:44px;margin:0">\begin{aligned}&amp;E[W]=\tfrac{0+12}{2}=\R{6}\\ &amp;\sigma_W=\sqrt{\tfrac{12^2}{12}}=\sqrt{12}=\R{3.46}\end{aligned}</div></div>
-  </div>
- </div>
- <aside>Extra example, added. Compare with the memoryless property of the exponential r.v. in section 5.</aside>
-</section>
 
 <section class="slide dark" data-p="57–59">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Uniform RVs</p></div><h2>Summary</h2><p class="st">The uniform (a, b) random variable</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
