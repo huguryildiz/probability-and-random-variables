@@ -127,7 +127,7 @@
 </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep f"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">E[Y^2]=\int y^2 f_Y(y)\,dy=\int_0^{\infty}y^2\,\tfrac15\,e^{-\frac15 y}\,dy</div><p class="ann" style="margin-top:4px;color:#C8102E">Integration by parts! Tricky</p></div></div>
+   <div class="nstep f"><span class="n">3</span><div><div class="M" style="font-size:43px;margin:0">E[Y^2]=\int y^2 f_Y(y)\,dy=\int_0^{\infty}y^2\,\tfrac15\,e^{-\frac15 y}\,dy</div><p class="ann" style="margin-top:4px;color:#C8102E">Integration by parts! Tricky</p></div></div>
    <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><p class="ann" style="margin:0 0 6px;color:#1F7A4D">Trick:</p><div class="M" style="font-size:44px;margin:0">\begin{aligned}&amp;\underbrace{\mathrm{Var}(Y)}_{\B{=25}}=E[Y^2]-(\underbrace{E[Y]}_{\B{5}})^2\\ &amp;E[Y]=\frac{1}{\lambda}=\frac{1}{1/5}=5\end{aligned}</div></div></div>
    <div class="nstep f" style="margin-top:30px"><span class="n">5</span><div class="M" style="font-size:46px;margin:0">\R{E[Y^2]=50}</div></div>
   </div>
@@ -163,9 +163,9 @@
 </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION · 1st way</p></div>
-   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:42px;margin:0">\begin{aligned}1\ \text{hour}=60\ \text{minutes}&amp;\quad 15\ \text{customers}\\ 1\ \text{minute}&amp;\quad \tfrac14\ \text{customers}\\ \Rightarrow\ \lambda&amp;=\tfrac14\ \text{customers / minute}\end{aligned}</div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">X\sim\mathrm{Exp}(1/4)</div><p class="ann" style="margin-top:4px">the arrival time between consecutive customers (in minutes)</p></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(X&lt;3\ \text{minutes})&amp;=\int_0^3 f_X(x)\,dx\\ &amp;=\int_0^3\tfrac14\,e^{-\frac14 x}\,dx=\R{0.53}\end{aligned}</div></div>
+   <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:40px;margin:0">\begin{aligned}1\ \text{hour}=60\ \text{minutes}&amp;\quad 15\ \text{customers}\\ 1\ \text{minute}&amp;\quad \tfrac14\ \text{customers}\\ \Rightarrow\ \lambda&amp;=\tfrac14\ \text{customers / minute}\end{aligned}</div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">X\sim\mathrm{Exp}(1/4)</div><p class="ann" style="margin-top:4px">the arrival time between consecutive customers (in minutes)</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(X&lt;3\ \text{minutes})&amp;=\int_0^3 f_X(x)\,dx\\ &amp;=\int_0^3\tfrac14\,e^{-\frac14 x}\,dx=\R{0.53}\end{aligned}</div></div>
   </div>
  </div>
  <aside>Notes p.62.</aside>
@@ -182,7 +182,7 @@
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION · 2nd way</p></div>
    <div class="nstep f"><span class="n">4</span><div class="M" style="font-size:44px;margin:0">3\ \text{minute}=\tfrac{3}{60}\ \text{hours}</div></div>
    <div class="nstep f" style="margin-top:26px"><span class="n">5</span><div><div class="M" style="font-size:44px;margin:0">Y\sim\mathrm{Exp}(15)</div><p class="ann" style="margin-top:4px">the arrival time between consecutive customers (in hours)</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">6</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(Y&lt;\tfrac{3}{60}\ \text{hours})&amp;=\int_0^{3/60}f_Y(y)\,dy\\ &amp;=\int_0^{3/60}15\,e^{-15y}\,dy=\R{0.53}\end{aligned}</div><p class="ann" style="margin-top:4px">same answer in either unit: 1 − e<sup>−3/4</sup></p></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">6</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}P(Y&lt;\tfrac{3}{60}\ \text{hours})&amp;=\int_0^{3/60}f_Y(y)\,dy\\ &amp;=\int_0^{3/60}15\,e^{-15y}\,dy=\R{0.53}\end{aligned}</div><p class="ann" style="margin-top:4px">same answer in either unit: 1 − e<sup>−3/4</sup></p></div></div>
   </div>
  </div>
  <aside>Notes p.62.</aside>
@@ -206,7 +206,7 @@
 <section class="slide" data-p="63">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Memoryless property: proof</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
  <div class="stage">
-  <div class="M" style="font-size:46px;margin:0">\text{LHS: }P(X&gt;t+h\,|\,X&gt;t)=\frac{\overbrace{P(\{X&gt;t+h\}\cap\{X&gt;t\})}^{\B{=P(X&gt;t+h)}}}{P(X&gt;t)}=\frac{P(X&gt;t+h)}{P(X&gt;t)}</div>
+  <div class="M" style="font-size:45px;margin:0">\text{LHS: }P(X&gt;t+h\,|\,X&gt;t)=\frac{\overbrace{P(\{X&gt;t+h\}\cap\{X&gt;t\})}^{\B{=P(X&gt;t+h)}}}{P(X&gt;t)}=\frac{P(X&gt;t+h)}{P(X&gt;t)}</div>
   <p class="ann f" style="margin:10px 0 0">every time beyond t + h is also beyond t</p>
   <div class="M f" style="font-size:46px;margin:40px 0 0">\begin{aligned}&amp;\bullet\ F_X(x)=P(X\le x)=1-e^{-\lambda x}\\ &amp;\phantom{\bullet\ }P(X&gt;x)=1-P(X\le x)=1-(1-e^{-\lambda x})=\R{e^{-\lambda x}}\end{aligned}</div>
  </div>
@@ -233,8 +233,8 @@
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
    <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;E[X]=\frac{1}{\lambda}=10\ \Rightarrow\ \lambda=1/10\\ &amp;X\sim\mathrm{Exp}(1/10)\end{aligned}</div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">P(X&gt;17\,|\,X&gt;10)=P(X&gt;7)</div><p class="ann" style="margin-top:4px">memoryless property with t = 10, h = 7</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;=\int_7^{\infty}f_X(x)\,dx\\ &amp;=\int_7^{\infty}\tfrac{1}{10}\,e^{-\frac{1}{10}x}\,dx\approx\R{0.5}\end{aligned}</div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">P(X&gt;17\,|\,X&gt;10)=P(X&gt;7)</div><p class="ann" style="margin-top:4px">memoryless property with t = 10, h = 7</p></div></div>
+   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;=\int_7^{\infty}f_X(x)\,dx\\ &amp;=\int_7^{\infty}\tfrac{1}{10}\,e^{-\frac{1}{10}x}\,dx\approx\R{0.5}\end{aligned}</div></div>
   </div>
  </div>
  <aside>Notes p.64. The integral is e^(−0.7) = 0.4966.</aside>
@@ -253,8 +253,8 @@
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
    <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(X&gt;2)=e^{-0.5\cdot 2}=e^{-1}\approx\R{0.3679}</div><p class="ann" style="margin-top:4px">P(X &gt; x) = e<sup>−λx</sup></p></div></div>
-   <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(1&lt;X&lt;3)&amp;=F_X(3)-F_X(1)\\ &amp;=e^{-0.5}-e^{-1.5}\\ &amp;\approx 0.6065-0.2231=\R{0.3834}\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div class="M" style="font-size:44px;margin:0">E[X]=\frac{1}{0.5}=\R{2},\qquad \mathrm{Var}(X)=\frac{1}{0.5^2}=\R{4}</div></div>
+   <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(1&lt;X&lt;3)&amp;=F_X(3)-F_X(1)\\ &amp;=e^{-0.5}-e^{-1.5}\\ &amp;\approx 0.6065-0.2231=\R{0.3834}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div class="M" style="font-size:43px;margin:0">E[X]=\frac{1}{0.5}=\R{2},\qquad \mathrm{Var}(X)=\frac{1}{0.5^2}=\R{4}</div></div>
   </div>
  </div>
  <aside>Extra example, added.</aside>
@@ -271,7 +271,7 @@
 </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">T\sim\mathrm{Exp}(0.2):\quad F_T(m)=1-e^{-0.2m}=\tfrac12</div><p class="ann" style="margin-top:4px">CDF of the exponential r.v.</p></div></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:43px;margin:0">T\sim\mathrm{Exp}(0.2):\quad F_T(m)=1-e^{-0.2m}=\tfrac12</div><p class="ann" style="margin-top:4px">CDF of the exponential r.v.</p></div></div>
    <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;e^{-0.2m}=\tfrac12\\ &amp;\Rightarrow\ m=\frac{\ln 2}{0.2}=5\ln 2\approx\R{3.47\ \text{min}}\end{aligned}</div><p class="ann" style="margin-top:4px">take the natural log of both sides</p></div></div>
    <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">E[T]=\frac{1}{0.2}=\R{5\ \text{min}}&gt;m</div><p class="ann" style="margin-top:4px">long waits are rare but pull the mean above the median</p></div></div>
   </div>
@@ -291,7 +291,7 @@
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
    <div class="nstep f"><span class="n">1</span><div class="M" style="font-size:46px;margin:0">E[X]=\frac{1}{\lambda}=1000\ \Rightarrow\ \lambda=\frac{1}{1000}</div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\begin{aligned}&amp;P(X&gt;900\,|\,X&gt;400)\\ &amp;\quad=P(X&gt;500)=e^{-500/1000}\approx\R{0.6065}\end{aligned}</div><p class="ann" style="margin-top:4px">memoryless property with t = 400, h = 500</p></div></div>
+   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:45px;margin:0">\begin{aligned}&amp;P(X&gt;900\,|\,X&gt;400)\\ &amp;\quad=P(X&gt;500)=e^{-500/1000}\approx\R{0.6065}\end{aligned}</div><p class="ann" style="margin-top:4px">memoryless property with t = 400, h = 500</p></div></div>
    <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">\text{new lamp: }P(X&gt;500)\approx\R{0.6065}</div><p class="ann" style="margin-top:4px">the same: the 400 hours already worked do not count</p></div></div>
   </div>
  </div>

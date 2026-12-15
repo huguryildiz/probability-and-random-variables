@@ -39,9 +39,9 @@
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}&amp;\int\!\!\int f_{X,Y}(x,y)\,dx\,dy=\int_0^1\!\!\int_0^1 cx\,dx\,dy=1\\ &amp;\Rightarrow\ \R{c=2}\end{aligned}</div><p class="ann" style="margin-top:6px">∫∫ cx dx dy = c/2 over the unit square</p></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}f_X(x)&amp;=\int f_{X,Y}(x,y)\,dy=\int_0^1 2x\,dy\\ &amp;=2x\,[y]_0^1=2x\end{aligned}</div><p class="ann" style="margin-top:6px">for a fixed x, y runs from y = 0 to y = 1 &nbsp;·&nbsp; ∫₀¹ 2x dx = 2[x²/2]₀¹ = 1 ✓</p></div></div>
-   <div class="nstep f" style="margin-top:8px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0;">f_X(x)=\begin{cases}\R{2x}, &amp; 0&lt;x&lt;1\\ 0, &amp; \text{o.w.}\end{cases}</div></div></div>
+   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}&amp;\int\!\!\int f_{X,Y}(x,y)\,dx\,dy=\int_0^1\!\!\int_0^1 cx\,dx\,dy=1\\ &amp;\Rightarrow\ \R{c=2}\end{aligned}</div><p class="ann" style="margin-top:6px">∫∫ cx dx dy = c/2 over the unit square</p></div></div>
+   <div class="nstep f" style="margin-top:4px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0;">\begin{aligned}f_X(x)&amp;=\int f_{X,Y}(x,y)\,dy=\int_0^1 2x\,dy\\ &amp;=2x\,[y]_0^1=2x\end{aligned}</div><p class="ann" style="margin-top:6px">for a fixed x, y runs from y = 0 to y = 1 &nbsp;·&nbsp; ∫₀¹ 2x dx = 2[x²/2]₀¹ = 1 ✓</p></div></div>
+   <div class="nstep f" style="margin-top:2px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0;">f_X(x)=\begin{cases}\R{2x}, &amp; 0&lt;x&lt;1\\ 0, &amp; \text{o.w.}\end{cases}</div></div></div>
   </div>
  </div>
  <aside>Notes p.89, Problem 5.5.2, parts (a) and (b).</aside>
@@ -103,8 +103,8 @@
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a), (b)</p></div>
    <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;6e^{-2x-3y}=\underbrace{2e^{-2x}}_{\B{f_X(x),\ x\ge0}}\cdot\underbrace{3e^{-3y}}_{\B{f_Y(y),\ y\ge0}}\\ &amp;\Rightarrow\ \R{\text{independent}}\end{aligned}</div><p class="ann" style="margin-top:6px">each factor integrates to 1, so each one is a marginal PDF</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;f_X(x)\,f_Y(y)=2x\cdot2(1-y)\ne 2\\ &amp;\Rightarrow\ \R{\text{not independent}}\end{aligned}</div><p class="ann" style="margin-top:6px">marginals from the Marginal PDFs section: f<sub>X</sub> = 2x, f<sub>Y</sub> = 2(1 − y) on [0, 1]</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">(0.2,\,0.8):\ \ f_{X,Y}=0\ne f_X\,f_Y=0.16</div><p class="ann" style="margin-top:6px">a triangular support is not a rectangle: knowing X limits the values of Y</p></div></div>
+   <div class="nstep f" style="margin-top:16px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;f_X(x)\,f_Y(y)=2x\cdot2(1-y)\ne 2\\ &amp;\Rightarrow\ \R{\text{not independent}}\end{aligned}</div><p class="ann" style="margin-top:6px">marginals from the Marginal PDFs section: f<sub>X</sub> = 2x, f<sub>Y</sub> = 2(1 − y) on [0, 1]</p></div></div>
+   <div class="nstep f" style="margin-top:16px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">(0.2,\,0.8):\ \ f_{X,Y}=0\ne f_X\,f_Y=0.16</div><p class="ann" style="margin-top:6px">a triangular support is not a rectangle: knowing X limits the values of Y</p></div></div>
   </div>
  </div>
  <aside>Extra example, added.</aside>
@@ -168,7 +168,7 @@
  <div class="ex">
   <div class="panel long" style="padding:20px 28px">
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE 5.15</p></div>
-   <p class="gx" style="font-size:28px;line-height:1.2">A company website has three pages. They require <span class="hlg">750 kilobytes, 1500 kilobytes</span>, and <span class="hlg">2500 kilobytes for</span> transmission. The transmission speed can <span class="hlg">be 5 Mb/s</span> for external requests or <span class="hlg">10 Mb/s</span> for internal requests. Requests arrive randomly from inside and outside the company <span class="hlg">independently of page</span> length, which is also random. The probability models for transmission speed, <i>R</i>, and page length, <i>L</i>, are: <i>P</i><sub><i>R</i></sub>(<i>r</i>) = 0.4 (<i>r</i> = 5 Mbps), 0.6 (<i>r</i> = 10 Mbps), 0 otherwise; <i>P</i><sub><i>L</i></sub>(<i>l</i>) = 0.3 (<i>l</i> = 750 KB), 0.5 (<i>l</i> = 1500), 0.2 (<i>l</i> = 2500), 0 otherwise.</p>
+   <p class="gx" style="font-size:28px;line-height:1.15">A company website has three pages. They require <span class="hlg">750 kilobytes, 1500 kilobytes</span>, and <span class="hlg">2500 kilobytes for</span> transmission. The transmission speed can <span class="hlg">be 5 Mb/s</span> for external requests or <span class="hlg">10 Mb/s</span> for internal requests. Requests arrive randomly from inside and outside the company <span class="hlg">independently of page</span> length, which is also random. The probability models for transmission speed, <i>R</i>, and page length, <i>L</i>, are: <i>P</i><sub><i>R</i></sub>(<i>r</i>) = 0.4 (<i>r</i> = 5 Mbps), 0.6 (<i>r</i> = 10 Mbps), 0 otherwise; <i>P</i><sub><i>L</i></sub>(<i>l</i>) = 0.3 (<i>l</i> = 750 KB), 0.5 (<i>l</i> = 1500), 0.2 (<i>l</i> = 2500), 0 otherwise.</p>
    <p class="q">Write an expression for the transmission time <i>g</i>(<i>R</i>, <i>L</i>) seconds. Derive the expected transmission time E[<i>g</i>(<i>R</i>, <i>L</i>)]. Does E[<i>g</i>(<i>R</i>, <i>L</i>)] = <i>g</i>(E[<i>R</i>], E[<i>L</i>])?</p>
   </div>
   <div class="solv">
@@ -444,7 +444,7 @@
   <div style="display:flex;justify-content:center"><div class="result M" style="font-size:50px;margin:0">\text{UNCORRELATED}\ \not\Rightarrow\ \text{INDEPENDENCE}</div></div>
   <div style="display:grid;grid-template-columns:auto 1fr;gap:50px;align-items:center;margin-top:36px">
    <table class="tbl" style="font-size:34px;line-height:1.8;background:#FFFFFF">
-    <tr><th><i>p</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>)</th><th><i>x</i> = −1</th><th><i>x</i> = 0</th><th><i>x</i> = 1</th><th style="background:#FFF1A6"><i>p</i><sub><i>Y</i></sub>(<i>y</i>)</th></tr>
+    <tr><th><i>p</i><sub><i>X,Y</i></sub>(<i>x</i>, <i>y</i>)</th><th><i>x</i>&nbsp;=&nbsp;−1</th><th><i>x</i>&nbsp;=&nbsp;0</th><th><i>x</i>&nbsp;=&nbsp;1</th><th style="background:#FFF1A6"><i>p</i><sub><i>Y</i></sub>(<i>y</i>)</th></tr>
     <tr><td><i>y</i> = 0</td><td>0</td><td>0.5</td><td>0</td><td style="background:#FFF1A6">0.5</td></tr>
     <tr><td><i>y</i> = 1</td><td>0.25</td><td>0</td><td>0.25</td><td style="background:#FFF1A6">0.5</td></tr>
     <tr style="background:#FFF1A6"><td><i>p</i><sub><i>X</i></sub>(<i>x</i>)</td><td>0.25</td><td>0.5</td><td>0.25</td><td></td></tr>
@@ -674,8 +674,8 @@
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
    <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">f_X(x)=\int_0^1(x+y)\,dy=x+\tfrac12,\ \ 0\le x\le1</div><p class="ann" style="margin-top:6px">by symmetry f<sub>Y</sub>(y) = y + 1/2 on [0, 1]</p></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">E[X]=\int_0^1 x\big(x+\tfrac12\big)dx=\R{\tfrac{7}{12}}=E[Y]</div><p class="ann" style="margin-top:6px">1/3 + 1/4 = 7/12</p></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}E[XY]&amp;=\int_0^1\!\!\int_0^1 xy(x+y)\,dx\,dy\\ &amp;=\tfrac13\cdot\tfrac12+\tfrac12\cdot\tfrac13=\R{\tfrac13}\end{aligned}</div><p class="ann" style="margin-top:6px">∫∫ x²y dx dy = (1/3)(1/2), and the same for xy²</p></div></div>
+   <div class="nstep f" style="margin-top:8px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">E[X]=\int_0^1 x\big(x+\tfrac12\big)dx=\R{\tfrac{7}{12}}=E[Y]</div><p class="ann" style="margin-top:6px">1/3 + 1/4 = 7/12</p></div></div>
+   <div class="nstep f" style="margin-top:10px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}E[XY]&amp;=\int_0^1\!\!\int_0^1 xy(x+y)\,dx\,dy\\ &amp;=\tfrac13\cdot\tfrac12+\tfrac12\cdot\tfrac13=\R{\tfrac13}\end{aligned}</div><p class="ann" style="margin-top:6px">∫∫ x²y dx dy = (1/3)(1/2), and the same for xy²</p></div></div>
   </div>
  </div>
  <aside>Extra example, added.</aside>

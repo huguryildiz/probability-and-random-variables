@@ -151,8 +151,8 @@
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
    <div class="nstep f"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}\{X\le2,Y\le0.5\}=\;&amp;\{X\le1,Y\le0.5\}\\ \cup\;&amp;\{1&lt;X\le2,Y\le0.5\}\end{aligned}</div><p class="ann" style="margin-top:6px">the two events on the right are disjoint</p></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}P(1&lt;X\le2,\,Y\le0.5)&amp;=F_{X,Y}(2,0.5)\\ &amp;\quad-F_{X,Y}(1,0.5)\end{aligned}</div><p class="ann" style="margin-top:6px">axiom 3, then move F(1, 0.5) to the other side</p></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;=(e^{-1}-e^{-2})(1-e^{-1})\\ &amp;\approx0.2325\times0.6321\approx\R{0.1470}\end{aligned}</div><p class="ann" style="margin-top:6px">(1 − e<sup>−2</sup>) − (1 − e<sup>−1</sup>) = e<sup>−1</sup> − e<sup>−2</sup></p></div></div>
+   <div class="nstep f" style="margin-top:8px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}P(1&lt;X\le2,\,Y\le0.5)&amp;=F_{X,Y}(2,0.5)\\ &amp;\quad-F_{X,Y}(1,0.5)\end{aligned}</div><p class="ann" style="margin-top:6px">axiom 3, then move F(1, 0.5) to the other side</p></div></div>
+   <div class="nstep f" style="margin-top:8px"><span class="n">6</span><div><div class="M" style="font-size:42px;margin:0;">\begin{aligned}&amp;=(e^{-1}-e^{-2})(1-e^{-1})\\ &amp;\approx0.2325\times0.6321\approx\R{0.1470}\end{aligned}</div><p class="ann" style="margin-top:6px">(1 − e<sup>−2</sup>) − (1 − e<sup>−1</sup>) = e<sup>−1</sup> − e<sup>−2</sup></p></div></div>
   </div>
  </div>
  <aside>Extra example, added.</aside>
@@ -226,9 +226,9 @@
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Marginal PMF from the joint PMF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
  <div class="stage" style="">
    <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0;">\{X=x\}=\bigcup_{y\in S_Y}\{X=x,\ Y=y\}</div><p class="ann" style="margin-top:6px">every outcome with X = x has exactly one value of Y</p></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">\{X=x,Y=y_1\}\cap\{X=x,Y=y_2\}=\emptyset,\ \ y_1\ne y_2</div><p class="ann" style="margin-top:6px">Y cannot take two values at once: the pieces are disjoint</p></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0;">p_X(x)=P(X=x)=\R{\sum_{y\in S_Y}p_{X,Y}(x,y)}</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint events (p<sub>Y</sub> is the same with X and Y swapped)</p></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0;">\sum_{x}p_X(x)=\sum_{y}\sum_{x}p_{X,Y}(x,y)=1</div><p class="ann" style="margin-top:6px">the events {X = x} partition S, so their probabilities add to P(S) = 1</p></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">\{X=x,Y=y_1\}\cap\{X=x,Y=y_2\}=\emptyset,\ \ y_1\ne y_2</div><p class="ann" style="margin-top:6px">Y cannot take two values at once: the pieces are disjoint</p></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0;">p_X(x)=P(X=x)=\R{\sum_{y\in S_Y}p_{X,Y}(x,y)}</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint events (p<sub>Y</sub> is the same with X and Y swapped)</p></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0;">\sum_{x}p_X(x)=\sum_{y}\sum_{x}p_{X,Y}(x,y)=1</div><p class="ann" style="margin-top:6px">the events {X = x} partition S, so their probabilities add to P(S) = 1</p></div></div>
 
  </div>
  <aside>Derivation, added.</aside>
@@ -320,7 +320,7 @@
    <p class="q"><b>(d)</b> P[<i>G</i> &gt; <i>Q</i>]</p>
   </div>
   <div class="solv">
-   <table class="tbl" style="font-size:40px;line-height:2;background:#FFFFFF">
+   <table class="tbl" style="font-size:38px;line-height:2;background:#FFFFFF">
     <tr><th><i>P</i><sub><i>Q,G</i></sub>(<i>q</i>, <i>g</i>)</th><th><i>g</i> = 0</th><th><i>g</i> = 1</th><th><i>g</i> = 2</th><th><i>g</i> = 3</th></tr>
     <tr><td><i>q</i> = 0</td><td>0.06</td><td>0.18</td><td>0.24</td><td>0.12</td></tr>
     <tr><td><i>q</i> = 1</td><td>0.04</td><td>0.12</td><td>0.16</td><td>0.08</td></tr>

@@ -251,7 +251,7 @@
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b), (c)</p></div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;\R{A\setminus B=\{1,3,5\}},\quad \R{B\setminus A=\{6,8,10\}}\\ &amp;\R{A^c=\{6,7,8,9,10\}}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:47px;margin:0">\begin{aligned}&amp;\R{A\setminus B=\{1,3,5\}},\quad \R{B\setminus A=\{6,8,10\}}\\ &amp;\R{A^c=\{6,7,8,9,10\}}\end{aligned}</div></div></div>
    <div class="nstep f" style="margin-top:40px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;A\cap B=\{2,4\}\ne\emptyset\\ &amp;A\cap C=\emptyset,\quad B\cap C=\emptyset\\ &amp;\longrightarrow\ \R{(A,C)\text{ and }(B,C)\text{ are disjoint}}\end{aligned}</div><p class="ann" style="margin-top:6px">(A, B) is not disjoint: 2 and 4 are in both</p></div></div>
   </div>
  </div>
@@ -360,7 +360,7 @@
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
    <div class="nstep f" style="margin-top:0px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;A\cap B=\{3,4\}\\ &amp;\longrightarrow\ (A\cap B)^c=\{1,2,5,6,7,8\}\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:40px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0">\begin{aligned}&amp;A^c\cup B^c=\{5,6,7,8\}\cup\{1,2,7,8\}\\ &amp;\phantom{A^c\cup B^c}=\{1,2,5,6,7,8\}\ \R{=(A\cap B)^c}\end{aligned}</div><p class="ann" style="margin-top:6px">A<sup>c</sup> and B<sup>c</sup> from part (a)</p></div></div>
+   <div class="nstep f" style="margin-top:40px"><span class="n">4</span><div><div class="M" style="font-size:47px;margin:0">\begin{aligned}&amp;A^c\cup B^c=\{5,6,7,8\}\cup\{1,2,7,8\}\\ &amp;\phantom{A^c\cup B^c}=\{1,2,5,6,7,8\}\ \R{=(A\cap B)^c}\end{aligned}</div><p class="ann" style="margin-top:6px">A<sup>c</sup> and B<sup>c</sup> from part (a)</p></div></div>
   </div>
  </div>
  <aside>Extra example, added.</aside>
@@ -395,7 +395,7 @@
    <div class="f">
     <svg class="venn" style="display:block;margin:0 0 6px 60px" width="390" height="240" viewBox="0 0 260 160" aria-label="Venn diagram: two overlapping sets A and B"><text x="44" y="28">A</text><text x="200" y="28">B</text><circle class="o" cx="100" cy="90" r="56"/><circle class="o" cx="160" cy="90" r="56"/></svg>
     <p class="lead">For any sets <span class="m">A</span> and <span class="m">B</span><br>(follows from the axioms)</p>
-    <div class="M" style="font-size:36px;margin:16px 0 0 0">P(A\cup B)=P(A)+P(B)-P(A\cap B)</div>
+    <div class="M" style="font-size:34px;margin:16px 0 0 0">P(A\cup B)=P(A)+P(B)-P(A\cap B)</div>
    </div>
   </div>
  </div>
@@ -475,10 +475,10 @@
 <section class="slide" data-p="6">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorem 2: P(A) ≤ 1</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
  <div class="stage">
-   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(A)=1-P(A^c)</div><p class="ann" style="margin-top:6px">complement rule</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">P(A^c)\ge 0</div><p class="ann" style="margin-top:6px">axiom 1, applied to the event A<sup>c</sup></p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(A)=1-\underbrace{P(A^c)}_{\ge 0}\le 1\ \Longrightarrow\ \R{P(A)\le 1}</div><p class="ann" style="margin-top:6px">subtracting a non-negative number from 1 gives at most 1</p></div></div>
-  <div style="margin-top:40px"><div class="tbox green f"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Light bulb icon"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p>Worth keeping</p></div><div class="tbody"><p>With axiom 1: <span class="m">0\le P(A)\le 1</span> for every event <span class="m">A</span>.</p></div></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(A)=1-P(A^c)</div><p class="ann" style="margin-top:6px">complement rule</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">P(A^c)\ge 0</div><p class="ann" style="margin-top:6px">axiom 1, applied to the event A<sup>c</sup></p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(A)=1-\underbrace{P(A^c)}_{\ge 0}\le 1\ \Longrightarrow\ \R{P(A)\le 1}</div><p class="ann" style="margin-top:6px">subtracting a non-negative number from 1 gives at most 1</p></div></div>
+  <div style="margin-top:20px"><div class="tbox green f"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Light bulb icon"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p>Worth keeping</p></div><div class="tbody"><p>With axiom 1: <span class="m">0\le P(A)\le 1</span> for every event <span class="m">A</span>.</p></div></div></div>
  </div>
  <aside>Derivation, added.</aside>
 </section>
@@ -513,10 +513,10 @@
 <section class="slide" data-p="6">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorem 4: union of two events</h2><p class="st">Derivation · part 2</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
  <div class="stage">
-   <div class="nstep f" style="margin-top:36px"><span class="n">5</span><div><div class="M" style="font-size:46px;margin:0">P(A\cup B)=P(A)+P(B)-P(A\cap B)</div><p class="ann" style="margin-top:6px">put step 4 into step 2</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0">P(A\cap B)\ge 0</div><p class="ann" style="margin-top:6px">axiom 1</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">7</span><div><div class="M" style="font-size:46px;margin:0">\R{P(A\cup B)\le P(A)+P(B)}</div><p class="ann" style="margin-top:6px">dropping the term −P(A ∩ B) ≤ 0 cannot make the right side smaller</p></div></div>
-  <div style="margin-top:40px"><div class="tbox green f"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Light bulb icon"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p>Worth keeping</p></div><div class="tbody"><p>If <span class="m">A\cap B=\emptyset</span>, step 5 gives back axiom 3: <span class="m">P(A\cup B)=P(A)+P(B)</span>.</p></div></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">5</span><div><div class="M" style="font-size:46px;margin:0">P(A\cup B)=P(A)+P(B)-P(A\cap B)</div><p class="ann" style="margin-top:6px">put step 4 into step 2</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0">P(A\cap B)\ge 0</div><p class="ann" style="margin-top:6px">axiom 1</p></div></div>
+   <div class="nstep f" style="margin-top:20px"><span class="n">7</span><div><div class="M" style="font-size:46px;margin:0">\R{P(A\cup B)\le P(A)+P(B)}</div><p class="ann" style="margin-top:6px">dropping the term −P(A ∩ B) ≤ 0 cannot make the right side smaller</p></div></div>
+  <div style="margin-top:20px"><div class="tbox green f"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Light bulb icon"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p>Worth keeping</p></div><div class="tbody"><p>If <span class="m">A\cap B=\emptyset</span>, step 5 gives back axiom 3: <span class="m">P(A\cup B)=P(A)+P(B)</span>.</p></div></div></div>
  </div>
  <aside>Derivation, added.</aside>
 </section>
@@ -617,10 +617,10 @@
 <section class="slide" data-p="6">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Equal-likely outcomes</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
  <div class="stage">
-   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">S=\{s_1\}\cup\{s_2\}\cup\cdots\cup\{s_n\},\quad\text{disjoint}</div><p class="ann" style="margin-top:6px">two different single outcomes share no element</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">1=P(S)=P(s_1)+P(s_2)+\cdots+P(s_n)</div><p class="ann" style="margin-top:6px">axiom 2, then the extension to m disjoint sets with m = n</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(s_i)=p\ \text{ for all } i\ \Longrightarrow\ 1=np\ \Longrightarrow\ \R{p=\dfrac{1}{n}}</div><p class="ann" style="margin-top:6px">equal-likely: every outcome has the same probability p</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">P(A)=|A|\cdot\dfrac{1}{n}=\R{\dfrac{|A|}{|S|}}</div><p class="ann" style="margin-top:6px">extension again, over the |A| outcomes in A; used in the urn example</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">S=\{s_1\}\cup\{s_2\}\cup\cdots\cup\{s_n\},\quad\text{disjoint}</div><p class="ann" style="margin-top:6px">two different single outcomes share no element</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">1=P(S)=P(s_1)+P(s_2)+\cdots+P(s_n)</div><p class="ann" style="margin-top:6px">axiom 2, then the extension to m disjoint sets with m = n</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(s_i)=p\ \text{ for all } i\ \Longrightarrow\ 1=np\ \Longrightarrow\ \R{p=\dfrac{1}{n}}</div><p class="ann" style="margin-top:6px">equal-likely: every outcome has the same probability p</p></div></div>
+   <div class="nstep f" style="margin-top:22px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">P(A)=|A|\cdot\dfrac{1}{n}=\R{\dfrac{|A|}{|S|}}</div><p class="ann" style="margin-top:6px">extension again, over the |A| outcomes in A; used in the urn example</p></div></div>
  </div>
  <aside>Derivation, added. The last line is the rule the urn example uses.</aside>
 </section>

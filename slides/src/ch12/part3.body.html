@@ -3,19 +3,19 @@
  <div class="ex">
   <div class="panel">
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · BINARY SYMMETRIC CHANNELS</p></div>
-   <p class="gx">Consider a digital binary comm. system. Input <i>X</i>, output <i>Y</i>.</p>
-   <p class="gx" style="margin-top:10px"><span class="hlg">ε = 0.3</span> &nbsp;&nbsp; <span class="hlg"><i>P</i>(<i>X</i>=0) = 0.4</span> &nbsp;&nbsp; <span class="hlg"><i>P</i>(<i>X</i>=1) = 0.6</span></p>
-   <p class="gx" style="margin-top:10px;font-size:28px;line-height:1.3"><i>P</i>(<i>Y</i>=0 | <i>X</i>=0) = 1 − ε = 0.7<br><i>P</i>(<i>Y</i>=1 | <i>X</i>=0) = ε = 0.3<br><i>P</i>(<i>Y</i>=0 | <i>X</i>=1) = ε = 0.3<br><i>P</i>(<i>Y</i>=1 | <i>X</i>=1) = 1 − ε = 0.7</p>
-   <p class="gx" style="margin-top:10px">Compute the following probabilities</p>
-   <p class="q"><b>(a)</b> <i>P</i>(<i>Y</i>=0) = ?</p>
-   <p class="q"><b>(b)</b> <i>P</i>(<i>Y</i>=1) = ?</p>
-   <p class="q on"><b>(c)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=0) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=0) = ?</p>
-   <p class="q"><b>(d)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=1) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=1) = ? &nbsp;<span style="color:#E9B824">Home Exercise</span></p>
+   <p class="gx" style="font-size:25px;line-height:1.3">Consider a digital binary comm. system. Input <i>X</i>, output <i>Y</i>.</p>
+   <p class="gx" style="font-size:25px;line-height:1.3;margin-top:4px"><span class="hlg">ε = 0.3</span> &nbsp;&nbsp; <span class="hlg"><i>P</i>(<i>X</i>=0) = 0.4</span> &nbsp;&nbsp; <span class="hlg"><i>P</i>(<i>X</i>=1) = 0.6</span></p>
+   <p class="gx" style="font-size:25px;line-height:1.3;margin-top:4px"><i>P</i>(<i>Y</i>=0 | <i>X</i>=0) = 1 − ε = 0.7<br><i>P</i>(<i>Y</i>=1 | <i>X</i>=0) = ε = 0.3<br><i>P</i>(<i>Y</i>=0 | <i>X</i>=1) = ε = 0.3<br><i>P</i>(<i>Y</i>=1 | <i>X</i>=1) = 1 − ε = 0.7</p>
+   <p class="gx" style="font-size:25px;line-height:1.3;margin-top:4px">Compute the following probabilities</p>
+   <p class="q" style="font-size:25px;line-height:1.3"><b>(a)</b> <i>P</i>(<i>Y</i>=0) = ?</p>
+   <p class="q" style="font-size:25px;line-height:1.3"><b>(b)</b> <i>P</i>(<i>Y</i>=1) = ?</p>
+   <p class="q on" style="font-size:25px;line-height:1.3"><b>(c)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=0) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=0) = ?</p>
+   <p class="q" style="font-size:25px;line-height:1.3"><b>(d)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=1) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=1) = ? &nbsp;<span style="color:#E9B824">Home Exercise</span></p>
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
    <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}&P(\overbrace{X=0}^{\B{B}}\,|\,\overbrace{Y=0}^{\B{A}})\\ &\quad= \frac{\overbrace{P(Y=0\,|\,X=0)}^{\B{0.7}}\;\overbrace{P(X=0)}^{\B{0.4}}}{\underbrace{P(Y=0)}_{\B{0.46}}} = \R{0.61}\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Bayes’ Rule</p><div class="M" style="font-size:46px;margin:0">P(B\,|\,A) = \frac{P(A\,|\,B)\,P(B)}{P(A)}</div></div></div>
+   <div class="nstep f" style="margin-top:4px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Bayes’ Rule</p><div class="M" style="font-size:46px;margin:0">P(B\,|\,A) = \frac{P(A\,|\,B)\,P(B)}{P(A)}</div></div></div>
   </div>
  </div>
  <aside>Notes p.15, part (c), first probability. Problem stated on notes p.13; parts (a), (b) solved on p.14.</aside>
@@ -26,20 +26,20 @@
  <div class="ex">
   <div class="panel">
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE · BINARY SYMMETRIC CHANNELS</p></div>
-   <p class="gx">Consider a digital binary comm. system. Input <i>X</i>, output <i>Y</i>.</p>
-   <p class="gx" style="margin-top:10px"><span class="hlg">ε = 0.3</span> &nbsp;&nbsp; <span class="hlg"><i>P</i>(<i>X</i>=0) = 0.4</span> &nbsp;&nbsp; <span class="hlg"><i>P</i>(<i>X</i>=1) = 0.6</span></p>
-   <p class="gx" style="margin-top:10px;font-size:28px;line-height:1.3"><i>P</i>(<i>Y</i>=0 | <i>X</i>=0) = 1 − ε = 0.7<br><i>P</i>(<i>Y</i>=1 | <i>X</i>=0) = ε = 0.3<br><i>P</i>(<i>Y</i>=0 | <i>X</i>=1) = ε = 0.3<br><i>P</i>(<i>Y</i>=1 | <i>X</i>=1) = 1 − ε = 0.7</p>
-   <p class="gx" style="margin-top:10px">Compute the following probabilities</p>
-   <p class="q"><b>(a)</b> <i>P</i>(<i>Y</i>=0) = ?</p>
-   <p class="q"><b>(b)</b> <i>P</i>(<i>Y</i>=1) = ?</p>
-   <p class="q on"><b>(c)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=0) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=0) = ?</p>
-   <p class="q"><b>(d)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=1) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=1) = ? &nbsp;<span style="color:#E9B824">Home Exercise</span></p>
+   <p class="gx" style="font-size:25px;line-height:1.3">Consider a digital binary comm. system. Input <i>X</i>, output <i>Y</i>.</p>
+   <p class="gx" style="font-size:25px;line-height:1.3;margin-top:4px"><span class="hlg">ε = 0.3</span> &nbsp;&nbsp; <span class="hlg"><i>P</i>(<i>X</i>=0) = 0.4</span> &nbsp;&nbsp; <span class="hlg"><i>P</i>(<i>X</i>=1) = 0.6</span></p>
+   <p class="gx" style="font-size:25px;line-height:1.3;margin-top:4px"><i>P</i>(<i>Y</i>=0 | <i>X</i>=0) = 1 − ε = 0.7<br><i>P</i>(<i>Y</i>=1 | <i>X</i>=0) = ε = 0.3<br><i>P</i>(<i>Y</i>=0 | <i>X</i>=1) = ε = 0.3<br><i>P</i>(<i>Y</i>=1 | <i>X</i>=1) = 1 − ε = 0.7</p>
+   <p class="gx" style="font-size:25px;line-height:1.3;margin-top:4px">Compute the following probabilities</p>
+   <p class="q" style="font-size:25px;line-height:1.3"><b>(a)</b> <i>P</i>(<i>Y</i>=0) = ?</p>
+   <p class="q" style="font-size:25px;line-height:1.3"><b>(b)</b> <i>P</i>(<i>Y</i>=1) = ?</p>
+   <p class="q on" style="font-size:25px;line-height:1.3"><b>(c)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=0) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=0) = ?</p>
+   <p class="q" style="font-size:25px;line-height:1.3"><b>(d)</b> <i>P</i>(<i>X</i>=0 | <i>Y</i>=1) = ? &nbsp; <i>P</i>(<i>X</i>=1 | <i>Y</i>=1) = ? &nbsp;<span style="color:#E9B824">Home Exercise</span></p>
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
    <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(X=1\,|\,Y=0) = 1 - 0.61 = \R{0.39}</div></div></div>
-   <div class="nstep f" style="margin-top:48px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">= \frac{\overbrace{P(Y=0\,|\,X=1)}^{\B{0.3}}\;\overbrace{P(X=1)}^{\B{0.6}}}{\underbrace{P(Y=0)}_{\B{0.46}}} = \R{0.39}</div></div></div>
-   <p class="lead f" style="margin-top:24px;font-size:40px">There is a 61% chance that the input is equal to 0 when we receive 0 at the output.</p>
+   <div class="nstep f" style="margin-top:4px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">= \frac{\overbrace{P(Y=0\,|\,X=1)}^{\B{0.3}}\;\overbrace{P(X=1)}^{\B{0.6}}}{\underbrace{P(Y=0)}_{\B{0.46}}} = \R{0.39}</div></div></div>
+   <p class="lead f" style="margin-top:4px;font-size:40px">There is a 61% chance that the input is equal to 0 when we receive 0 at the output.</p>
   </div>
  </div>
  <aside>Notes p.15, part (c), second probability. Part (d) is not solved in the notes.</aside>
@@ -70,9 +70,9 @@
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Total probability theorem over the inputs {X=0}, {X=1}</p><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(Y=1)&=P(Y=1\,|\,X=0)\,P(X=0)\\ &\quad+P(Y=1\,|\,X=1)\,P(X=1)\end{aligned}</div></div></div>
+   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Total probability theorem over the inputs {X=0}, {X=1}</p><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(Y=1)&=P(Y=1\,|\,X=0)\,P(X=0)\\ &\quad+P(Y=1\,|\,X=1)\,P(X=1)\end{aligned}</div></div></div>
    <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">P(Y=1 | X=1) = 1 − 0.2 = 0.8; P(X=1) = 1 − 0.7 = 0.3</p><div class="M" style="font-size:44px;margin:0">\begin{aligned}&=(0.1)(0.7)+(0.8)(0.3)\\ &=0.07+0.24=\R{0.31}\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">Complement rule</p><div class="M" style="font-size:44px;margin:0">P(Y=0)=1-P(Y=1)=1-0.31=\R{0.69}</div></div></div>
+   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">Complement rule</p><div class="M" style="font-size:39px;margin:0">P(Y=0)=1-P(Y=1)=1-0.31=\R{0.69}</div></div></div>
   </div>
  </div>
  <aside>Extra example, added. New numbers; the flip probabilities differ for 0 and 1.</aside>
@@ -98,13 +98,13 @@
 
 <section class="slide tint" data-p="15">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Radar detection</h2><p class="st">Example · events and data</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
+ <div class="ex" style="grid-template-columns:630px 1fr">
   <div class="panel">
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
-   <p class="gx">A radar is built to detect aircraft. <span class="hlg">When an aircraft is present, the radar raises an alarm with probability 0.99.</span> <span class="hlg">When no aircraft is present, it raises an alarm with probability 0.02.</span> <span class="hlg">An aircraft is present with probability 0.05.</span></p>
-   <p class="q" style="margin-top:18px"><b>(a)</b> Given an alarm, what is the probability that an aircraft is present? &nbsp;<i>P</i>(<i>A</i> | <i>B</i>)</p>
-   <p class="q"><b>(b)</b> Given no alarm, what is the probability that no aircraft is present? &nbsp;<i>P</i>(<i>A</i>ᶜ | <i>B</i>ᶜ)</p>
-   <p class="q"><b>(c)</b> What is the probability that the radar <span class="hlg">makes an error in raising alarms</span>?</p>
+   <p class="gx" style="font-size:28px;line-height:1.3">A radar is built to detect aircraft. <span class="hlg">When an aircraft is present, the radar raises an alarm with probability 0.99.</span> <span class="hlg">When no aircraft is present, it raises an alarm with probability 0.02.</span> <span class="hlg">An aircraft is present with probability 0.05.</span></p>
+   <p class="q" style="font-size:28px;line-height:1.3;margin-top:18px"><b>(a)</b> Given an alarm, what is the probability that an aircraft is present? &nbsp;<i>P</i>(<i>A</i> | <i>B</i>)</p>
+   <p class="q" style="font-size:28px;line-height:1.3"><b>(b)</b> Given no alarm, what is the probability that no aircraft is present? &nbsp;<i>P</i>(<i>A</i>ᶜ | <i>B</i>ᶜ)</p>
+   <p class="q" style="font-size:28px;line-height:1.3"><b>(c)</b> What is the probability that the radar <span class="hlg">makes an error in raising alarms</span>?</p>
   </div>
   <div class="solv">
    <p class="evl" style="font-size:40px;line-height:1.45;margin:0"><span class="m">A=\{</span> an aircraft is present <span class="m">\}</span><br><span class="m">A^c=\{</span> an aircraft is NOT present <span class="m">\}</span><br><span class="m">B=\{</span> radar generates an alarm <span class="m">\}</span><br><span class="m">B^c=\{</span> radar does not generate an alarm <span class="m">\}</span>.</p>
@@ -120,19 +120,19 @@
 
 <section class="slide tint" data-p="16">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Radar detection</h2><p class="st">Example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
+ <div class="ex" style="grid-template-columns:630px 1fr">
   <div class="panel">
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
-   <p class="gx">A radar is built to detect aircraft. <span class="hlg">When an aircraft is present, the radar raises an alarm with probability 0.99.</span> <span class="hlg">When no aircraft is present, it raises an alarm with probability 0.02.</span> <span class="hlg">An aircraft is present with probability 0.05.</span></p>
-   <p class="q on" style="margin-top:18px"><b>(a)</b> Given an alarm, what is the probability that an aircraft is present? &nbsp;<i>P</i>(<i>A</i> | <i>B</i>)</p>
-   <p class="q"><b>(b)</b> Given no alarm, what is the probability that no aircraft is present? &nbsp;<i>P</i>(<i>A</i>ᶜ | <i>B</i>ᶜ)</p>
-   <p class="q"><b>(c)</b> What is the probability that the radar <span class="hlg">makes an error in raising alarms</span>?</p>
+   <p class="gx" style="font-size:28px;line-height:1.3">A radar is built to detect aircraft. <span class="hlg">When an aircraft is present, the radar raises an alarm with probability 0.99.</span> <span class="hlg">When no aircraft is present, it raises an alarm with probability 0.02.</span> <span class="hlg">An aircraft is present with probability 0.05.</span></p>
+   <p class="q on" style="font-size:28px;line-height:1.3;margin-top:8px"><b>(a)</b> Given an alarm, what is the probability that an aircraft is present? &nbsp;<i>P</i>(<i>A</i> | <i>B</i>)</p>
+   <p class="q" style="font-size:28px;line-height:1.3"><b>(b)</b> Given no alarm, what is the probability that no aircraft is present? &nbsp;<i>P</i>(<i>A</i>ᶜ | <i>B</i>ᶜ)</p>
+   <p class="q" style="font-size:28px;line-height:1.3"><b>(c)</b> What is the probability that the radar <span class="hlg">makes an error in raising alarms</span>?</p>
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
    <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(A\,|\,B) = \frac{\overbrace{P(B\,|\,A)}^{\B{0.99}}\;\overbrace{P(A)}^{\B{0.05}}}{\underbrace{P(B)}_{\B{0.0685}}} \approx \R{0.72}</div></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(B) &= \underbrace{P(B\,|\,A)}_{\B{0.99}}\underbrace{P(A)}_{\B{0.05}}\\ &\quad + \underbrace{P(B\,|\,A^c)}_{\B{0.02}}\underbrace{P(A^c)}_{\B{0.95}} = 0.0685\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">P(B^c) = 1 - P(B) = 1 - 0.0685 = 0.9315</div></div></div>
+   <div class="nstep f" style="margin-top:8px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(B) &= \underbrace{P(B\,|\,A)}_{\B{0.99}}\underbrace{P(A)}_{\B{0.05}}\\ &\quad + \underbrace{P(B\,|\,A^c)}_{\B{0.02}}\underbrace{P(A^c)}_{\B{0.95}} = 0.0685\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:8px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">P(B^c) = 1 - P(B) = 1 - 0.0685 = 0.9315</div></div></div>
   </div>
  </div>
  <aside>Notes p.16, part (a). P(Bᶜ) is needed in part (b).</aside>
@@ -140,13 +140,13 @@
 
 <section class="slide tint" data-p="16">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Radar detection</h2><p class="st">Example · part (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
+ <div class="ex" style="grid-template-columns:630px 1fr">
   <div class="panel">
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
-   <p class="gx">A radar is built to detect aircraft. <span class="hlg">When an aircraft is present, the radar raises an alarm with probability 0.99.</span> <span class="hlg">When no aircraft is present, it raises an alarm with probability 0.02.</span> <span class="hlg">An aircraft is present with probability 0.05.</span></p>
-   <p class="q" style="margin-top:18px"><b>(a)</b> Given an alarm, what is the probability that an aircraft is present? &nbsp;<i>P</i>(<i>A</i> | <i>B</i>)</p>
-   <p class="q on"><b>(b)</b> Given no alarm, what is the probability that no aircraft is present? &nbsp;<i>P</i>(<i>A</i>ᶜ | <i>B</i>ᶜ)</p>
-   <p class="q"><b>(c)</b> What is the probability that the radar <span class="hlg">makes an error in raising alarms</span>?</p>
+   <p class="gx" style="font-size:28px;line-height:1.3">A radar is built to detect aircraft. <span class="hlg">When an aircraft is present, the radar raises an alarm with probability 0.99.</span> <span class="hlg">When no aircraft is present, it raises an alarm with probability 0.02.</span> <span class="hlg">An aircraft is present with probability 0.05.</span></p>
+   <p class="q" style="font-size:28px;line-height:1.3;margin-top:18px"><b>(a)</b> Given an alarm, what is the probability that an aircraft is present? &nbsp;<i>P</i>(<i>A</i> | <i>B</i>)</p>
+   <p class="q on" style="font-size:28px;line-height:1.3"><b>(b)</b> Given no alarm, what is the probability that no aircraft is present? &nbsp;<i>P</i>(<i>A</i>ᶜ | <i>B</i>ᶜ)</p>
+   <p class="q" style="font-size:28px;line-height:1.3"><b>(c)</b> What is the probability that the radar <span class="hlg">makes an error in raising alarms</span>?</p>
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
@@ -158,13 +158,13 @@
 
 <section class="slide tint" data-p="16">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Radar detection</h2><p class="st">Example · part (c)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="ex">
+ <div class="ex" style="grid-template-columns:630px 1fr">
   <div class="panel">
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
-   <p class="gx">A radar is built to detect aircraft. <span class="hlg">When an aircraft is present, the radar raises an alarm with probability 0.99.</span> <span class="hlg">When no aircraft is present, it raises an alarm with probability 0.02.</span> <span class="hlg">An aircraft is present with probability 0.05.</span></p>
-   <p class="q" style="margin-top:18px"><b>(a)</b> Given an alarm, what is the probability that an aircraft is present? &nbsp;<i>P</i>(<i>A</i> | <i>B</i>)</p>
-   <p class="q"><b>(b)</b> Given no alarm, what is the probability that no aircraft is present? &nbsp;<i>P</i>(<i>A</i>ᶜ | <i>B</i>ᶜ)</p>
-   <p class="q on"><b>(c)</b> What is the probability that the radar <span class="hlg">makes an error in raising alarms</span>?</p>
+   <p class="gx" style="font-size:28px;line-height:1.3">A radar is built to detect aircraft. <span class="hlg">When an aircraft is present, the radar raises an alarm with probability 0.99.</span> <span class="hlg">When no aircraft is present, it raises an alarm with probability 0.02.</span> <span class="hlg">An aircraft is present with probability 0.05.</span></p>
+   <p class="q" style="font-size:28px;line-height:1.3;margin-top:18px"><b>(a)</b> Given an alarm, what is the probability that an aircraft is present? &nbsp;<i>P</i>(<i>A</i> | <i>B</i>)</p>
+   <p class="q" style="font-size:28px;line-height:1.3"><b>(b)</b> Given no alarm, what is the probability that no aircraft is present? &nbsp;<i>P</i>(<i>A</i>ᶜ | <i>B</i>ᶜ)</p>
+   <p class="q on" style="font-size:28px;line-height:1.3"><b>(c)</b> What is the probability that the radar <span class="hlg">makes an error in raising alarms</span>?</p>
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (c)</p></div>
@@ -182,8 +182,8 @@
  <div class="ex">
   <div class="panel">
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">HOME EXERCISE · PROBLEM 2.1.6</p></div>
-   <p class="gx">In the general population, one person in 5000 carries HIV. A test for HIV returns either <span class="hlg">a positive (+)</span> or <span class="hlg">a negative (−)</span> result, and <span class="hlg">the test is right 99% of the time.</span> Find <i>P</i>[− | <i>H</i>] → 0.01, the probability that a person who carries the virus tests negative. Find <i>P</i>[<i>H</i> | +], the probability that a person picked at random carries the virus when the test is positive.</p>
-   <p class="q" style="margin-top:18px"><i>P</i>(<i>H</i>ᶜ | +) = ? &nbsp;&nbsp; <i>P</i>(<i>H</i> | −) = ? &nbsp;&nbsp; <i>P</i>(<i>H</i>ᶜ | −) = ?</p>
+   <p class="gx" style="font-size:28px;line-height:1.3">In the general population, one person in 5000 carries HIV. A test for HIV returns either <span class="hlg">a positive (+)</span> or <span class="hlg">a negative (−)</span> result, and <span class="hlg">the test is right 99% of the time.</span> Find <i>P</i>[− | <i>H</i>] → 0.01, the probability that a person who carries the virus tests negative. Find <i>P</i>[<i>H</i> | +], the probability that a person picked at random carries the virus when the test is positive.</p>
+   <p class="q" style="font-size:28px;line-height:1.3;margin-top:18px"><i>P</i>(<i>H</i>ᶜ | +) = ? &nbsp;&nbsp; <i>P</i>(<i>H</i> | −) = ? &nbsp;&nbsp; <i>P</i>(<i>H</i>ᶜ | −) = ?</p>
   </div>
   <div class="solv">
    <div style="display:grid;grid-template-columns:110px 1fr;row-gap:10px;font-size:40px;align-items:baseline">
@@ -192,7 +192,7 @@
     <span class="m">H\,:</span><span><span class="m">\{</span> human carries the HIV virus <span class="m">\}</span></span>
     <span class="m">H^c:</span><span><span class="m">\{</span> human does not carry the HIV virus <span class="m">\}</span></span>
    </div>
-   <div class="f" style="margin-top:44px"><div class="M" style="font-size:46px;margin:0">\begin{array}{ll}P(+\,|\,H)=99\%=0.99 & \quad P(-\,|\,H)=0.01\\[10pt] P(-\,|\,H^c)=99\%=0.99 & \quad P(+\,|\,H^c)=0.01\\[10pt] P(H)=1/5000 & \quad P(H^c)=1-\dfrac{1}{5000}\end{array}</div>
+   <div class="f" style="margin-top:44px"><div class="M" style="font-size:39px;margin:0">\begin{array}{ll}P(+\,|\,H)=99\%=0.99 & \quad P(-\,|\,H)=0.01\\[10pt] P(-\,|\,H^c)=99\%=0.99 & \quad P(+\,|\,H^c)=0.01\\[10pt] P(H)=1/5000 & \quad P(H^c)=1-\dfrac{1}{5000}\end{array}</div>
    </div>
   </div>
  </div>
@@ -204,13 +204,13 @@
  <div class="ex">
   <div class="panel">
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">HOME EXERCISE · PROBLEM 2.1.6</p></div>
-   <p class="gx">In the general population, one person in 5000 carries HIV. A test for HIV returns either <span class="hlg">a positive (+)</span> or <span class="hlg">a negative (−)</span> result, and <span class="hlg">the test is right 99% of the time.</span> Find <i>P</i>[− | <i>H</i>] → 0.01, the probability that a person who carries the virus tests negative. Find <i>P</i>[<i>H</i> | +], the probability that a person picked at random carries the virus when the test is positive.</p>
-   <p class="q" style="margin-top:18px"><i>P</i>(<i>H</i>ᶜ | +) = ? &nbsp;&nbsp; <i>P</i>(<i>H</i> | −) = ? &nbsp;&nbsp; <i>P</i>(<i>H</i>ᶜ | −) = ?</p>
+   <p class="gx" style="font-size:28px;line-height:1.3">In the general population, one person in 5000 carries HIV. A test for HIV returns either <span class="hlg">a positive (+)</span> or <span class="hlg">a negative (−)</span> result, and <span class="hlg">the test is right 99% of the time.</span> Find <i>P</i>[− | <i>H</i>] → 0.01, the probability that a person who carries the virus tests negative. Find <i>P</i>[<i>H</i> | +], the probability that a person picked at random carries the virus when the test is positive.</p>
+   <p class="q" style="font-size:28px;line-height:1.3;margin-top:2px"><i>P</i>(<i>H</i>ᶜ | +) = ? &nbsp;&nbsp; <i>P</i>(<i>H</i> | −) = ? &nbsp;&nbsp; <i>P</i>(<i>H</i>ᶜ | −) = ?</p>
   </div>
   <div class="solv">
-   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(H\,|\,+) = \frac{\overbrace{P(+\,|\,H)}^{\B{0.99}}\;\overbrace{P(H)}^{\B{1/5000}}}{P(+)}</div></div></div>
-   <div class="nstep f" style="margin-top:18px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">\begin{aligned}P(+) &= \underbrace{P(+\,|\,H)}_{\B{0.99}}\underbrace{P(H)}_{\B{1/5000}}\\ &\quad + \underbrace{P(+\,|\,H^c)}_{\B{0.01}}\underbrace{P(H^c)}_{\B{1-1/5000}}\\ &= \R{0.010196}\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">P(H\,|\,+) = \frac{0.000198}{0.010196} \approx \R{0.0194}</div><p class="ann" style="margin-top:6px">a positive test still leaves about a 2% chance of carrying the virus</p></div></div>
+   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:41px;margin:0">P(H\,|\,+) = \frac{\overbrace{P(+\,|\,H)}^{\B{0.99}}\;\overbrace{P(H)}^{\B{1/5000}}}{P(+)}</div></div></div>
+   <div class="nstep f" style="margin-top:2px"><span class="n">2</span><div><div class="M" style="font-size:37px;margin:0">\begin{aligned}P(+) &= \underbrace{P(+\,|\,H)}_{\B{0.99}}\underbrace{P(H)}_{\B{1/5000}}\\ &\quad + \underbrace{P(+\,|\,H^c)}_{\B{0.01}}\underbrace{P(H^c)}_{\B{1-1/5000}}\\ &= \R{0.010196}\end{aligned}</div></div></div>
+   <div class="nstep f" style="margin-top:2px"><span class="n">3</span><div><div class="M" style="font-size:39px;margin:0">P(H\,|\,+) = \frac{0.000198}{0.010196} \approx \R{0.0194}</div><p class="ann" style="margin-top:2px">a positive test still leaves about a 2% chance of carrying the virus</p></div></div>
   </div>
  </div>
  <aside>Notes p.17. The remaining parts are home exercise.</aside>
@@ -347,14 +347,14 @@
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXTRA EXAMPLE</p></div>
    <p class="gx">Toss <span class="hlg">two fair coins</span>: <i>S</i> = {HH, HT, TH, TT}, all equally likely.</p>
    <p class="gx" style="margin-top:10px"><i>H</i><sub>1</sub> = {first coin heads},<br><i>H</i><sub>2</sub> = {second coin heads},<br><i>D</i> = {the two coins differ}.</p>
-   <p class="q on" style="margin-top:18px"><b>(a)</b> Are <i>H</i><sub>1</sub> and <i>D</i> independent?</p>
+   <p class="q on" style="margin-top:12px"><b>(a)</b> Are <i>H</i><sub>1</sub> and <i>D</i> independent?</p>
    <p class="q"><b>(b)</b> Does <i>P</i>(<i>H</i><sub>1</sub> ∩ <i>H</i><sub>2</sub> ∩ <i>D</i>) = <i>P</i>(<i>H</i><sub>1</sub>)<i>P</i>(<i>H</i><sub>2</sub>)<i>P</i>(<i>D</i>)?</p>
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
    <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Equally likely outcomes</p><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(H_1)&=\frac{|\{HH,HT\}|}{4}=\frac12\\ P(D)&=\frac{|\{HT,TH\}|}{4}=\frac12\end{aligned}</div></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Check the independence condition</p><div class="M" style="font-size:44px;margin:0">P(H_1\cap D)=\frac{|\{HT\}|}{4}=\frac14=\frac12\cdot\frac12</div></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">The same count gives H<sub>2</sub>, D and H<sub>1</sub>, H<sub>2</sub> independent</p><div class="M" style="font-size:44px;margin:0">\R{H_1\text{ and }D\text{ are independent}}</div></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Check the independence condition</p><div class="M" style="font-size:44px;margin:0">P(H_1\cap D)=\frac{|\{HT\}|}{4}=\frac14=\frac12\cdot\frac12</div></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">The same count gives H<sub>2</sub>, D and H<sub>1</sub>, H<sub>2</sub> independent</p><div class="M" style="font-size:44px;margin:0">\R{H_1\text{ and }D\text{ are independent}}</div></div></div>
   </div>
  </div>
  <aside>Extra example, added. Each pair of the three events is independent.</aside>
@@ -475,7 +475,7 @@
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">P(A)=\frac{\left|\begin{array}{c}\{(1,5),(2,4),(3,3),\\(4,2),(5,1)\}\end{array}\right|}{\underbrace{|\{(1,1),(1,2),\ldots,(6,6)\}|}_{\B{|S|=36}}}=\frac{5}{36}</div></div></div>
+   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(A)=\frac{\left|\begin{array}{c}\{(1,5),(2,4),(3,3),\\(4,2),(5,1)\}\end{array}\right|}{\underbrace{|\{(1,1),(1,2),\ldots,(6,6)\}|}_{\B{|S|=36}}}=\frac{5}{36}</div></div></div>
   </div>
  </div>
  <aside>Notes p.19, part (a): P(A) by counting.</aside>
@@ -493,7 +493,7 @@
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:54px;margin:0">\begin{aligned}P(C)&=\frac{\left|\begin{array}{c}\{(4,1),(4,2),(4,3),\\(4,4),(4,5),(4,6)\}\end{array}\right|}{\underbrace{|\{(1,1),(1,2),\ldots,(6,6)\}|}_{\B{|S|=36}}}\\ &=\frac{6}{36}=\frac{1}{6}\end{aligned}</div></div></div>
+   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:52px;margin:0">\begin{aligned}P(C)&=\frac{\left|\begin{array}{c}\{(4,1),(4,2),(4,3),\\(4,4),(4,5),(4,6)\}\end{array}\right|}{\underbrace{|\{(1,1),(1,2),\ldots,(6,6)\}|}_{\B{|S|=36}}}\\ &=\frac{6}{36}=\frac{1}{6}\end{aligned}</div></div></div>
   </div>
  </div>
  <aside>Notes p.19, part (a): P(C) by counting.</aside>
@@ -521,15 +521,15 @@
   <div class="panel">
    <div class="ph"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1C2A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Open book icon" style="flex:none"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5V19c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5z"/><path d="M12 6v13.5"/></svg><p class="gt">EXAMPLE</p></div>
    <p class="gx">We roll <span class="hlg">two fair 6-sided dice</span>. Define the events</p>
-   <p class="gx" style="margin-top:10px"><i>A</i> = {the two rolls add up to 6},<br><i>B</i> = {the two rolls add up to 7},<br><i>C</i> = {the first die shows 4}.</p>
+   <p class="gx" style="margin-top:6px"><i>A</i> = {the two rolls add up to 6},<br><i>B</i> = {the two rolls add up to 7},<br><i>C</i> = {the first die shows 4}.</p>
    <p class="q on"><b>(a)</b> Decide whether <i>A</i> and <i>C</i> are independent.</p>
    <p class="q"><b>(b)</b> Decide whether <i>B</i> and <i>C</i> are independent.</p>
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)</p></div>
-   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(A\cap C)=\frac{|\{(4,2)\}|}{\underbrace{|\{(1,1),(1,2),\ldots,(6,6)\}|}_{\B{|S|=36}}}=\frac{1}{36}</div><div class="M" style="font-size:46px;margin:0;margin-top:14px">P(A\,|\,C)=\frac{1}{6}\;\ne\;P(A)=\frac{5}{36}</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\begin{aligned}P(A\cap C)&\overset{?}{=}P(A)\,P(C)\\ \frac{1}{36}\;&\R{\overset{?}{\ne}}\;\frac{5}{36}\cdot\frac{1}{6}\end{aligned}</div></div></div>
-   <p class="lead f" style="margin-top:16px;font-size:42px"><span class="m">\R{A}</span><span class="term"> and </span><span class="m">\R{C}</span><span class="term"> are not independent.</span></p>
+   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0">P(A\cap C)=\frac{|\{(4,2)\}|}{\underbrace{|\{(1,1),(1,2),\ldots,(6,6)\}|}_{\B{|S|=36}}}=\frac{1}{36}</div><div class="M" style="font-size:44px;margin:0;margin-top:6px">P(A\,|\,C)=\frac{1}{6}\;\ne\;P(A)=\frac{5}{36}</div></div></div>
+   <div class="nstep f" style="margin-top:6px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\begin{aligned}P(A\cap C)&\overset{?}{=}P(A)\,P(C)\\ \frac{1}{36}\;&\R{\overset{?}{\ne}}\;\frac{5}{36}\cdot\frac{1}{6}\end{aligned}</div></div></div>
+   <p class="lead f" style="margin-top:6px;font-size:42px"><span class="m">\R{A}</span><span class="term"> and </span><span class="m">\R{C}</span><span class="term"> are not independent.</span></p>
   </div>
  </div>
  <aside>Notes p.21, part (a).</aside>
@@ -566,7 +566,7 @@
   </div>
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (b)</p></div>
-   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(B\cap C)=\frac{|\{(4,3)\}|}{\underbrace{|\{(1,1),(1,2),\ldots,(6,6)\}|}_{\B{|S|=36}}}=\frac{1}{36}</div></div></div>
+   <div class="nstep"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">P(B\cap C)=\frac{|\{(4,3)\}|}{\underbrace{|\{(1,1),(1,2),\ldots,(6,6)\}|}_{\B{|S|=36}}}=\frac{1}{36}</div></div></div>
    <div class="nstep f" style="margin-top:44px"><span class="n">2</span><div><div class="M" style="font-size:54px;margin:0">\underbrace{P(B\,|\,C)}_{\B{1/6}}=\underbrace{P(B)}_{\B{1/6}}</div></div></div>
   </div>
  </div>

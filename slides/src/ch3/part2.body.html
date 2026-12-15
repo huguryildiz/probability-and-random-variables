@@ -99,9 +99,9 @@
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Bernoulli, Geometric, Binomial and Pascal</p></div><h2>The geometric PMF is valid</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
  <div class="stage">
 <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">p_X(x)=p\,(1-p)^{x-1}\ge0\quad\text{for }x=1,2,\ldots</div><p class="ann" style="margin-top:6px">property (1): p and 1 − p are positive</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x=1}^{\infty}p\,(1-p)^{x-1}=p\sum_{k=0}^{\infty}(1-p)^{k}</div><p class="ann" style="margin-top:6px">substitute k = x − 1, and take the constant p out of the sum</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\sum_{k=0}^{\infty}r^{k}=\frac{1}{1-r}\quad(|r|&lt;1)</div><p class="ann" style="margin-top:6px">geometric series with r = 1 − p, and 0 &lt; 1 − p &lt; 1</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">p\cdot\frac{1}{1-(1-p)}=p\cdot\frac1p=\R{1}</div><p class="ann" style="margin-top:6px">property (2) holds: the geometric PMF is valid</p></div></div>
+<div class="nstep f" style="margin-top:6px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x=1}^{\infty}p\,(1-p)^{x-1}=p\sum_{k=0}^{\infty}(1-p)^{k}</div><p class="ann" style="margin-top:6px">substitute k = x − 1, and take the constant p out of the sum</p></div></div>
+<div class="nstep f" style="margin-top:6px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\sum_{k=0}^{\infty}r^{k}=\frac{1}{1-r}\quad(|r|&lt;1)</div><p class="ann" style="margin-top:6px">geometric series with r = 1 − p, and 0 &lt; 1 − p &lt; 1</p></div></div>
+<div class="nstep f" style="margin-top:6px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">p\cdot\frac{1}{1-(1-p)}=p\cdot\frac1p=\R{1}</div><p class="ann" style="margin-top:6px">property (2) holds: the geometric PMF is valid</p></div></div>
  </div>
  <aside>Derivation, added.</aside>
 </section>
@@ -209,8 +209,8 @@
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION</p></div>
    <div class="nstep f" style="margin-top:0px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">\underline{H}\ \underline{T}\ \underline{H}\ \underline{T}\ \underline{H}\ \underline{H}\ \boxed{H}\ \to\ X=7</div><p class="ann" style="margin-top:6px">one of the orders with the 5th head on toss 7</p></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0">\underbrace{\binom64}_{\B{\substack{\text{out of 6 previous}\\ \text{tries pick 4 heads}}}}\ \underbrace{p^{4}(1-p)^{2}}_{\B{\substack{4\text{ heads}\\ +\,2\text{ tails}}}}\ \underbrace{p}_{\B{\substack{5^{\text{th}}\text{ head in}\\ \text{the last try}}}}</div><p class="ann" style="margin-top:6px">(6 choose 4) = 6·5·4!/(2!·4!) = 15</p></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0">p_X(x)=\begin{cases}\binom{x-1}{4}p^{5}(1-p)^{x-5}, &amp; \R{x\ge5}\\ 0, &amp; \text{o.w.}\end{cases}</div><p class="ann" style="margin-top:6px">Pascal(5, p)</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">5</span><div><div class="M" style="font-size:42px;margin:0">\underbrace{\binom64}_{\B{\substack{\text{out of 6 previous}\\ \text{tries pick 4 heads}}}}\ \underbrace{p^{4}(1-p)^{2}}_{\B{\substack{4\text{ heads}\\ +\,2\text{ tails}}}}\ \underbrace{p}_{\B{\substack{5^{\text{th}}\text{ head in}\\ \text{the last try}}}}</div><p class="ann" style="margin-top:6px">(6 choose 4) = 6·5·4!/(2!·4!) = 15</p></div></div>
+   <div class="nstep f" style="margin-top:12px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0">p_X(x)=\begin{cases}\binom{x-1}{4}p^{5}(1-p)^{x-5}, &amp; \R{x\ge5}\\ 0, &amp; \text{o.w.}\end{cases}</div><p class="ann" style="margin-top:6px">Pascal(5, p)</p></div></div>
   </div>
  </div>
  <aside>Notes p.30.</aside>
@@ -220,9 +220,9 @@
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Bernoulli, Geometric, Binomial and Pascal</p></div><h2>The Pascal PMF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
  <div class="stage">
 <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">\{X=x\}=\{k-1\text{ successes in the first }x-1\text{ tries}\}\cap\{\text{success on try }x\}</div><p class="ann" style="margin-top:6px">the k-th success comes exactly on try x</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">P(k-1\text{ successes in }x-1\text{ tries})=\binom{x-1}{k-1}p^{k-1}(1-p)^{x-k}</div><p class="ann" style="margin-top:6px">binomial PMF with n = x − 1 tries and k − 1 successes</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">p_X(x)=\binom{x-1}{k-1}p^{k-1}(1-p)^{x-k}\cdot p=\R{\binom{x-1}{k-1}p^{k}(1-p)^{x-k}}</div><p class="ann" style="margin-top:6px">the tries are independent, so the two probabilities multiply; x ≥ k</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">k=1:\ \ \binom{x-1}{0}p\,(1-p)^{x-1}=p\,(1-p)^{x-1}</div><p class="ann" style="margin-top:6px">this is the geometric PMF, as the notes state</p></div></div>
+<div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">P(k-1\text{ successes in }x-1\text{ tries})=\binom{x-1}{k-1}p^{k-1}(1-p)^{x-k}</div><p class="ann" style="margin-top:6px">binomial PMF with n = x − 1 tries and k − 1 successes</p></div></div>
+<div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">p_X(x)=\binom{x-1}{k-1}p^{k-1}(1-p)^{x-k}\cdot p=\R{\binom{x-1}{k-1}p^{k}(1-p)^{x-k}}</div><p class="ann" style="margin-top:6px">the tries are independent, so the two probabilities multiply; x ≥ k</p></div></div>
+<div class="nstep f" style="margin-top:14px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">k=1:\ \ \binom{x-1}{0}p\,(1-p)^{x-1}=p\,(1-p)^{x-1}</div><p class="ann" style="margin-top:6px">this is the geometric PMF, as the notes state</p></div></div>
  </div>
  <aside>Derivation, added.</aside>
 </section>
@@ -238,8 +238,8 @@
   <div class="solv">
    <div class="srow"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Check icon"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg><p>SOLUTION (a)–(c)</p></div>
    <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">X\sim\text{Binom}(n=6,\ p=\tfrac14)</div><p class="ann" style="margin-top:6px">6 independent tries, success = correct guess with probability 1/4</p></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(X=2)&amp;=\binom62\Big(\tfrac14\Big)^{2}\Big(\tfrac34\Big)^{4}\\&amp;=15\cdot\tfrac{1}{16}\cdot\tfrac{81}{256}=\R{0.2966}\end{aligned}</div><p class="ann" style="margin-top:6px">= 1215/4096</p></div></div>
-   <div class="nstep f" style="margin-top:24px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(X\ge1)&amp;=1-P(X=0)=1-\Big(\tfrac34\Big)^{6}\\&amp;=1-0.1780=\R{0.8220}\end{aligned}</div><p class="ann" style="margin-top:6px">complement: at least one correct</p></div></div>
+   <div class="nstep f" style="margin-top:10px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(X=2)&amp;=\binom62\Big(\tfrac14\Big)^{2}\Big(\tfrac34\Big)^{4}\\&amp;=15\cdot\tfrac{1}{16}\cdot\tfrac{81}{256}=\R{0.2966}\end{aligned}</div><p class="ann" style="margin-top:6px">= 1215/4096</p></div></div>
+   <div class="nstep f" style="margin-top:10px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\begin{aligned}P(X\ge1)&amp;=1-P(X=0)=1-\Big(\tfrac34\Big)^{6}\\&amp;=1-0.1780=\R{0.8220}\end{aligned}</div><p class="ann" style="margin-top:6px">complement: at least one correct</p></div></div>
   </div>
  </div>
  <aside>Extra example, added.</aside>
