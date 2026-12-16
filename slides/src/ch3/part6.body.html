@@ -103,16 +103,6 @@
  <aside>Notes p.45. The side box repeats the margin checks with the values 10, 20, 30.</aside>
 </section>
 
-<section class="slide" data-p="45">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Variance and Moments</p></div><h2>Properties (2)–(5) of the variance</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">aX+b-E[aX+b]=aX+b-(a\mu_X+b)=a\,(X-\mu_X)</div><p class="ann" style="margin-top:6px">Theorem 2: the shift b cancels</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\text{Var}(aX+b)=E\big[a^{2}(X-\mu_X)^{2}\big]=\R{a^{2}\,\text{Var}(X)}</div><p class="ann" style="margin-top:6px">definition of the variance, then Theorem 2 takes a² out: this is (5)</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">a=1:\ \text{Var}(X+b)=\text{Var}(X)\qquad b=0:\ \text{Var}(aX)=a^{2}\text{Var}(X)</div><p class="ann" style="margin-top:6px">(2) and (4) are special cases of (5)</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">\text{Var}(a)=E\big[(a-a)^{2}\big]=0</div><p class="ann" style="margin-top:6px">(3): a constant equals its mean, so every deviation is 0</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide" data-p="46">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Variance and Moments</p></div><h2>Moments</h2><p class="st">E[X<sup>n</sup>] for n = 1, 2, …</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -159,69 +149,11 @@
  <aside>Notes p.47.</aside>
 </section>
 
-<section class="slide" data-p="47">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Variance and Moments</p></div><h2>Mean and variance of Bernoulli (p)</h2><p class="st">Derivation · from the table</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">E[X]=0\cdot(1-p)+1\cdot p=\R{p}</div><p class="ann" style="margin-top:6px">definition of E[X] over the two values</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">E[X^{2}]=0^{2}\cdot(1-p)+1^{2}\cdot p=p</div><p class="ann" style="margin-top:6px">second moment: X² = X when X is 0 or 1</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\text{Var}[X]=E[X^{2}]-(E[X])^{2}=p-p^{2}=\R{p(1-p)}</div><p class="ann" style="margin-top:6px">property (1) of the variance</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="47">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Variance and Moments</p></div><h2>Mean and variance of Geometric (p)</h2><p class="st">Derivation · from the table</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:34px;margin:0">\sum_{x=1}^{\infty}x\,q^{x-1}=\frac{1}{(1-q)^{2}},\qquad \sum_{x=2}^{\infty}x(x-1)\,q^{x-2}=\frac{2}{(1-q)^{3}}</div><p class="ann" style="margin-top:4px">q = 1 − p: differentiate Σ q<sup>x</sup> = 1/(1 − q) once and twice</p></div></div>
-<div class="nstep f" style="margin-top:4px"><span class="n">2</span><div><div class="M" style="font-size:34px;margin:0">E[X]=\sum_{x=1}^{\infty}x\,p\,q^{x-1}=\frac{p}{p^{2}}=\R{\frac1p}</div><p class="ann" style="margin-top:4px">1 − q = p</p></div></div>
-<div class="nstep f" style="margin-top:4px"><span class="n">3</span><div><div class="M" style="font-size:34px;margin:0">E[X(X-1)]=p\,q\sum_{x=2}^{\infty}x(x-1)\,q^{x-2}=\frac{2pq}{p^{3}}=\frac{2q}{p^{2}}</div><p class="ann" style="margin-top:4px">take p q out of the sum</p></div></div>
-<div class="nstep f" style="margin-top:4px"><span class="n">4</span><div><div class="M" style="font-size:36px;margin:0">\text{Var}[X]=E[X(X-1)]+E[X]-(E[X])^{2}=\frac{2q+p-1}{p^{2}}=\R{\frac{1-p}{p^{2}}}</div><p class="ann" style="margin-top:4px">E[X²] = E[X(X−1)] + E[X], then property (1); 2q + p − 1 = q</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="47">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Variance and Moments</p></div><h2>Mean and variance of Binomial (n, p)</h2><p class="st">Derivation · from the table</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0">x\binom{n}{x}=n\binom{n-1}{x-1},\qquad x(x-1)\binom{n}{x}=n(n-1)\binom{n-2}{x-2}</div><p class="ann" style="margin-top:6px">write the binomial coefficients with factorials and cancel</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0">E[X]=np\sum_{x=1}^{n}\binom{n-1}{x-1}p^{x-1}(1-p)^{n-x}=np\,(p+1-p)^{n-1}=\R{np}</div><p class="ann" style="margin-top:6px">binomial theorem: the sum is 1</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0">E[X(X-1)]=n(n-1)p^{2}\sum_{x=2}^{n}\binom{n-2}{x-2}p^{x-2}(1-p)^{n-x}=n(n-1)p^{2}</div><p class="ann" style="margin-top:6px">the same step with n − 2 (n ≥ 2; for n = 1, X(X−1) = 0)</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:38px;margin:0">\text{Var}[X]=n(n-1)p^{2}+np-n^{2}p^{2}=np-np^{2}=\R{np(1-p)}</div><p class="ann" style="margin-top:6px">Var = E[X(X−1)] + E[X] − (E[X])²</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="47">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Variance and Moments</p></div><h2>Mean and variance of Pascal (k, p)</h2><p class="st">Derivation · from the table</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0">x\binom{x-1}{k-1}=k\binom{x}{k},\qquad x(x+1)\binom{x-1}{k-1}=k(k+1)\binom{x+1}{k+1}</div><p class="ann" style="margin-top:6px">factorials again: x!/((k−1)!(x−k)!) = k · x!/(k!(x−k)!)</p></div></div>
-<div class="nstep f" style="margin-top:6px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0">E[X]=\frac{k}{p}\sum_{x\ge k}\binom{x}{k}p^{k+1}(1-p)^{x-k}=\R{\frac{k}{p}}</div><p class="ann" style="margin-top:6px">with x′ = x + 1 the sum is the PMF of Pascal(k + 1, p), so it equals 1</p></div></div>
-<div class="nstep f" style="margin-top:6px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0">E[X(X+1)]=\frac{k(k+1)}{p^{2}}\sum_{x\ge k}\binom{x+1}{k+1}p^{k+2}(1-p)^{x-k}=\frac{k(k+1)}{p^{2}}</div><p class="ann" style="margin-top:6px">the summand is the PMF of Pascal(k + 2, p) at x + 2, so the sum equals 1</p></div></div>
-<div class="nstep f" style="margin-top:6px"><span class="n">4</span><div><div class="M" style="font-size:38px;margin:0">\text{Var}[X]=\frac{k(k+1)}{p^{2}}-\frac{k}{p}-\frac{k^{2}}{p^{2}}=\frac{k-kp}{p^{2}}=\R{\frac{k(1-p)}{p^{2}}}</div><p class="ann" style="margin-top:6px">E[X²] = E[X(X+1)] − E[X], then property (1)</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="47">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Variance and Moments</p></div><h2>Mean and variance of Discrete Uniform (k, l)</h2><p class="st">Derivation · from the table</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">Y=X-k\ \text{ is uniform on }\{0,1,\ldots,m\},\qquad m=l-k</div><p class="ann" style="margin-top:6px">shift the values so that they start at 0</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0">E[Y]=\frac{1}{m+1}\cdot\frac{m(m+1)}{2}=\frac m2\ \Rightarrow\ E[X]=k+\frac{l-k}{2}=\R{\frac{k+l}{2}}</div><p class="ann" style="margin-top:6px">1 + 2 + … + m = m(m+1)/2, then Theorem 2</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0">E[Y^{2}]=\frac{1}{m+1}\cdot\frac{m(m+1)(2m+1)}{6}=\frac{m(2m+1)}{6}</div><p class="ann" style="margin-top:6px">1² + 2² + … + m² = m(m+1)(2m+1)/6</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:38px;margin:0">\text{Var}[X]=\text{Var}[Y]=\frac{m(2m+1)}{6}-\frac{m^{2}}{4}=\frac{m(m+2)}{12}=\R{\frac{(l-k)(l-k+2)}{12}}</div><p class="ann" style="margin-top:6px">property (2): a shift does not change the variance</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="47">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Variance and Moments</p></div><h2>Mean and variance of Poisson (α)</h2><p class="st">Derivation · from the table</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0">E[X]=\sum_{x=1}^{\infty}x\,\frac{\alpha^{x}e^{-\alpha}}{x!}=\alpha\sum_{x=1}^{\infty}\frac{\alpha^{x-1}e^{-\alpha}}{(x-1)!}=\R{\alpha}</div><p class="ann" style="margin-top:6px">x/x! = 1/(x − 1)!, and the sum is a Poisson PMF summed over all values</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0">E[X(X-1)]=\alpha^{2}\sum_{x=2}^{\infty}\frac{\alpha^{x-2}e^{-\alpha}}{(x-2)!}=\alpha^{2}</div><p class="ann" style="margin-top:6px">the same step twice</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0">\text{Var}[X]=E[X(X-1)]+E[X]-(E[X])^{2}=\alpha^{2}+\alpha-\alpha^{2}=\R{\alpha}</div><p class="ann" style="margin-top:6px">the mean and the variance of a Poisson RV are equal</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="47">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Variance and Moments</p></div><h2>Phones purchased by three customers</h2><p class="st">Quiz 3.8 · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

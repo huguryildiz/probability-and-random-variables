@@ -38,16 +38,6 @@
  <aside>Notes p.123.</aside>
 </section>
 
-<section class="slide" data-p="123">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditional Expected Value Given an Event</p></div><h2>Expected value over a partition</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0;">E[X]=\sum_x x\,p_X(x)=\sum_x x\sum_{i=1}^{m}p_{X|B_i}(x)\,P(B_i)</div><p class="ann" style="margin-top:6px">total probability for the PMF (Section 1)</p></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">=\sum_{i=1}^{m}P(B_i)\sum_x x\,p_{X|B_i}(x)</div><p class="ann" style="margin-top:6px">swap the sum over i (finitely many terms) with the sum over x, assuming E[|X|] &lt; ∞; P(B<sub>i</sub>) does not depend on x</p></div></div>
-   <div class="nstep f" style="margin-top:16px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0;">=\R{\sum_{i=1}^{m}E[X\,|\,B_i]\,P(B_i)}</div><p class="ann" style="margin-top:6px">the inner sum is E[X | B<sub>i</sub>] by definition; for a PDF replace sums over x by integrals</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide" data-p="123–124">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditional Expected Value Given an Event</p></div><h2>Conditional variance</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -60,16 +50,6 @@
  <aside>Notes p.123–124.</aside>
 </section>
 
-<section class="slide" data-p="124">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditional Expected Value Given an Event</p></div><h2>Conditional variance</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0;">\mathrm{Var}(X|B)=E\big[X^2-2\mu_{X|B}X+\mu_{X|B}^2\,\big|\,B\big]</div><p class="ann" style="margin-top:6px">expand the square; μ<sub>X|B</sub> = E[X | B] is a number</p></div></div>
-   <div class="nstep f" style="margin-top:40px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0;">=E[X^2|B]-2\mu_{X|B}\,E[X|B]+\mu_{X|B}^2</div><p class="ann" style="margin-top:6px">E[· | B] is a sum (or integral) against p<sub>X|B</sub>, so it is linear and constants come out</p></div></div>
-   <div class="nstep f" style="margin-top:40px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0;">=E[X^2|B]-2\mu_{X|B}^2+\mu_{X|B}^2=\R{E[X^2|B]-\mu_{X|B}^2}</div><p class="ann" style="margin-top:6px">E[X | B] = μ<sub>X|B</sub></p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="124">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditional Expected Value Given an Event</p></div><h2>Packets of a Web page, continued</h2><p class="st">Quiz 7.2 (A) · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

@@ -45,19 +45,6 @@
  <aside>Notes p.15, part (c), second probability. Part (d) is not solved in the notes.</aside>
 </section>
 
-<section class="slide" data-p="15">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Bayes’ Rule</p></div><h2>Complement rule for conditional probability</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <p class="lead" style="font-size:40px;margin:0 0 26px">For any event <span class="m">B</span> with <span class="m">P(B)&gt;0</span>: &nbsp;<span class="m">P(A^c\,|\,B)=1-P(A\,|\,B)</span></p>
-  <div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">A and A<sup>c</sup> split B into two disjoint pieces</p><div class="M" style="font-size:46px;margin:0">B=(A\cap B)\cup(A^c\cap B),\qquad (A\cap B)\cap(A^c\cap B)=\emptyset</div></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Axiom 3: probabilities of disjoint events add</p><div class="M" style="font-size:46px;margin:0">P(B)=P(A\cap B)+P(A^c\cap B)</div></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">Divide by P(B) &gt; 0; definition of conditional probability</p><div class="M" style="font-size:46px;margin:0">1=\frac{P(A\cap B)}{P(B)}+\frac{P(A^c\cap B)}{P(B)}=P(A\,|\,B)+P(A^c\,|\,B)</div></div></div>
-   <div class="nstep f" style="margin-top:12px"><span class="n">4</span><div><p class="ann" style="margin:0 0 6px">Rearrange</p><div class="M" style="font-size:46px;margin:0">\R{P(A^c\,|\,B)=1-P(A\,|\,B)}</div></div></div>
-  </div>
- </div>
- <aside>Derivation, added. Justifies P(X=1 | Y=0) = 1 − 0.61 on the previous slide.</aside>
-</section>
 
 
 
@@ -222,33 +209,7 @@
  <aside>Notes p.18.</aside>
 </section>
 
-<section class="slide" data-p="18">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Independence of A and Bᶜ</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <p class="lead" style="font-size:40px;margin:0 0 26px">If <span class="m">A</span> and <span class="m">B</span> are independent, then <span class="m">A</span> and <span class="m">B^c</span> are independent.</p>
-  <div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">B and B<sup>c</sup> split A into two disjoint pieces</p><div class="M" style="font-size:46px;margin:0">A=(A\cap B)\cup(A\cap B^c),\qquad (A\cap B)\cap(A\cap B^c)=\emptyset</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Axiom 3</p><div class="M" style="font-size:46px;margin:0">P(A)=P(A\cap B)+P(A\cap B^c)</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">Independence: P(A ∩ B) = P(A) P(B)</p><div class="M" style="font-size:46px;margin:0">P(A\cap B^c)=P(A)-P(A)\,P(B)</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><p class="ann" style="margin:0 0 6px">Complement rule: P(B<sup>c</sup>) = 1 − P(B)</p><div class="M" style="font-size:46px;margin:0">=P(A)\,\bigl(1-P(B)\bigr)=\R{P(A)\,P(B^c)}</div></div></div>
-  </div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="18">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Independence of Aᶜ and Bᶜ</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <p class="lead" style="font-size:40px;margin:0 0 26px">If <span class="m">A</span> and <span class="m">B</span> are independent, then <span class="m">A^c</span> and <span class="m">B^c</span> are independent.</p>
-  <div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">De Morgan’s law, then the complement rule</p><div class="M" style="font-size:46px;margin:0">P(A^c\cap B^c)=P\bigl((A\cup B)^c\bigr)=1-P(A\cup B)</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</p><div class="M" style="font-size:46px;margin:0">=1-P(A)-P(B)+P(A\cap B)</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">Independence</p><div class="M" style="font-size:46px;margin:0">=1-P(A)-P(B)+P(A)\,P(B)</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><p class="ann" style="margin:0 0 6px">Factor; complement rule twice</p><div class="M" style="font-size:46px;margin:0">=\bigl(1-P(A)\bigr)\bigl(1-P(B)\bigr)=\R{P(A^c)\,P(B^c)}</div></div></div>
-  </div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide" data-p="18">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Disjoint events and independence</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -265,19 +226,6 @@
  <aside>Notes p.18.</aside>
 </section>
 
-<section class="slide" data-p="18">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Independence is symmetric</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <p class="lead" style="font-size:40px;margin:0 0 26px">Let <span class="m">P(A)&gt;0</span>, <span class="m">P(B)&gt;0</span>. If <span class="m">P(A)=P(A\,|\,B)</span>, then <span class="m">P(B)=P(B\,|\,A)</span>.</p>
-  <div>
-   <div class="nstep f"><span class="n">1</span><div><p class="ann" style="margin:0 0 6px">Definition of conditional probability</p><div class="M" style="font-size:46px;margin:0">P(A\cap B)=P(A\,|\,B)\,P(B)</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><p class="ann" style="margin:0 0 6px">Assumption P(A | B) = P(A)</p><div class="M" style="font-size:46px;margin:0">=P(A)\,P(B)</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><p class="ann" style="margin:0 0 6px">Definition of conditional probability, P(A) &gt; 0</p><div class="M" style="font-size:46px;margin:0">P(B\,|\,A)=\frac{P(A\cap B)}{P(A)}=\frac{P(A)\,P(B)}{P(A)}</div></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><p class="ann" style="margin:0 0 6px">Cancel P(A)</p><div class="M" style="font-size:46px;margin:0">\R{P(B\,|\,A)=P(B)}</div></div></div>
-  </div>
- </div>
- <aside>Derivation, added. Justifies the implication at the top of the previous slide.</aside>
-</section>
 
 <section class="slide" data-p="18">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Independence of Events</p></div><h2>Disjoint events are dependent</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

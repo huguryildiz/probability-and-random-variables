@@ -30,16 +30,6 @@
  <aside>Notes p.31.</aside>
 </section>
 
-<section class="slide" data-p="31">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>The uniform PMF value</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">S_X=\{k,\,k+1,\,\ldots,\,l\}\ \text{has}\ l-k+1\ \text{values}</div><p class="ann" style="margin-top:6px">count the integers from k to l, both ends included</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">p_X(k)=p_X(k+1)=\cdots=p_X(l)=c</div><p class="ann" style="margin-top:6px">equally likely values: one common probability c</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x=k}^{l}p_X(x)=(l-k+1)\,c=1</div><p class="ann" style="margin-top:6px">validity of the PMF</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">c=\R{\frac{1}{l-k+1}}\qquad (k,l)=(5,9):\ \ c=\tfrac15</div><p class="ann" style="margin-top:6px">solve for c</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide" data-p="31–32">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>(6) Poisson (α) random variable</h2><p class="st">Counts of arrivals; x starts at 0</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -70,16 +60,6 @@
  <aside>Notes p.32.</aside>
 </section>
 
-<section class="slide" data-p="31–32">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>The Poisson PMF is valid</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">p_X(x)=\alpha^{x}\frac{e^{-\alpha}}{x!}\ge0</div><p class="ann" style="margin-top:6px">α &gt; 0, so every term is positive</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x=0}^{\infty}\alpha^{x}\frac{e^{-\alpha}}{x!}=e^{-\alpha}\sum_{x=0}^{\infty}\frac{\alpha^{x}}{x!}</div><p class="ann" style="margin-top:6px">e<sup>−α</sup> does not depend on x</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">\sum_{x=0}^{\infty}\frac{\alpha^{x}}{x!}=e^{\alpha}</div><p class="ann" style="margin-top:6px">Taylor series of the exponential function</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">e^{-\alpha}\,e^{\alpha}=\R{1}</div><p class="ann" style="margin-top:6px">property (2) holds: the Poisson PMF is valid</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="32">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Uniform and Poisson Random Variables</p></div><h2>Hits at a website</h2><p class="st">Example 3.13 · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

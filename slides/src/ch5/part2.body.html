@@ -42,17 +42,6 @@
  <aside>Notes p.81. The joint PDF and its four properties.</aside>
 </section>
 
-<section class="slide" data-p="81">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF and PDF of Continuous RVs</p></div><h2>Joint PDF from the joint CDF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0;">F_{X,Y}(x,y)=\int_{-\infty}^{y}\Big[\int_{-\infty}^{x}f_{X,Y}(u,v)\,du\Big]dv</div><p class="ann" style="margin-top:6px">definition of the joint CDF, written as an outer integral over v</p></div></div>
-   <div class="nstep f" style="margin-top:4px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0;">\frac{\partial F_{X,Y}}{\partial y}=\int_{-\infty}^{x}f_{X,Y}(u,y)\,du</div><p class="ann" style="margin-top:6px">fundamental theorem of calculus in y: the outer integral’s integrand at v = y</p></div></div>
-   <div class="nstep f" style="margin-top:4px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0;">\frac{\partial^2 F_{X,Y}}{\partial x\,\partial y}=\R{f_{X,Y}(x,y)}</div><p class="ann" style="margin-top:6px">the same theorem again, now in x</p></div></div>
-   <div class="nstep f" style="margin-top:4px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0;">\int_{-\infty}^{\infty}\!\int_{-\infty}^{\infty}f_{X,Y}\,dx\,dy=F_{X,Y}(\infty,\infty)=\R{1}</div><p class="ann" style="margin-top:6px">property (3) of the PDF is property (4) of the joint CDF</p></div></div>
-
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="81–82">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF and PDF of Continuous RVs</p></div><h2>A uniform joint PDF on a rectangle</h2><p class="st">Example · the constant c</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -233,17 +222,6 @@
  <aside>Notes p.87.</aside>
 </section>
 
-<section class="slide" data-p="87">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Marginal PDFs</p></div><h2>Marginal PDF from the joint PDF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0;">F_X(x)=F_{X,Y}(x,\infty)=\int_{-\infty}^{x}\Big[\int_{-\infty}^{\infty}f_{X,Y}(u,v)\,dv\Big]du</div><p class="ann" style="margin-top:6px">property (2) of the joint CDF, with the order of integration swapped</p></div></div>
-   <div class="nstep f" style="margin-top:8px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">f_X(x)=\frac{d}{dx}F_X(x)</div><p class="ann" style="margin-top:6px">one RV: the PDF is the derivative of the CDF</p></div></div>
-   <div class="nstep f" style="margin-top:8px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0;">f_X(x)=\R{\int_{-\infty}^{\infty}f_{X,Y}(x,v)\,dv}</div><p class="ann" style="margin-top:6px">fundamental theorem of calculus: the bracket at u = x</p></div></div>
-   <div class="nstep f" style="margin-top:8px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0;">f_Y(y)=\R{\int_{-\infty}^{\infty}f_{X,Y}(u,y)\,du}</div><p class="ann" style="margin-top:6px">the same steps with F<sub>Y</sub>(y) = F<sub>X,Y</sub>(∞, y)</p></div></div>
-
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="87">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Marginal PDFs</p></div><h2>Marginal PDFs on a parabolic region</h2><p class="st">Example · <i>f<sub>X</sub></i>(<i>x</i>)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

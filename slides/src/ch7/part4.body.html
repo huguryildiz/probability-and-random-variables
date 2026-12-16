@@ -43,16 +43,6 @@
  <aside>Notes p.129.</aside>
 </section>
 
-<section class="slide" data-p="129">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditioning by a Random Variable</p></div><h2>Conditional PMF given Y = y</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0;">p_{X|Y}(x|y)=P(X=x\,|\,Y=y)=\dfrac{P(\{X=x\}\cap\{Y=y\})}{P(Y=y)}</div><p class="ann" style="margin-top:6px">definition of conditional probability with B = {Y = y}, P(B) = p<sub>Y</sub>(y) &gt; 0</p></div></div>
-   <div class="nstep f" style="margin-top:40px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0;">=\R{\dfrac{p_{X,Y}(x,y)}{p_Y(y)}}</div><p class="ann" style="margin-top:6px">the joint PMF is P(X = x, Y = y)</p></div></div>
-   <div class="nstep f" style="margin-top:40px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0;">\Rightarrow\ \R{p_{X,Y}(x,y)=p_{X|Y}(x|y)\,p_Y(y)}=p_{Y|X}(y|x)\,p_X(x)</div><p class="ann" style="margin-top:6px">multiply both sides by p<sub>Y</sub>(y); the same steps with the roles of X and Y swapped give the second form</p></div></div>
- </div>
- <aside>Derivation, added. The continuous forms are taken as the definition of the conditional PDF.</aside>
-</section>
 
 <section class="slide" data-p="130">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditioning by a Random Variable</p></div><h2>If X and Y are independent</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -72,16 +62,6 @@
  <aside>Notes p.130.</aside>
 </section>
 
-<section class="slide" data-p="130">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditioning by a Random Variable</p></div><h2>Conditional PMF of independent variables</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:50px;margin:0;">p_{X|Y}(x|y)=\dfrac{p_{X,Y}(x,y)}{p_Y(y)}</div><p class="ann" style="margin-top:6px">conditional PMF given Y = y</p></div></div>
-   <div class="nstep f" style="margin-top:40px"><span class="n">2</span><div><div class="M" style="font-size:50px;margin:0;">=\dfrac{p_X(x)\,p_Y(y)}{p_Y(y)}=\R{p_X(x)}</div><p class="ann" style="margin-top:6px">independence (Ch. 5): the joint PMF is the product of the marginals</p></div></div>
-   <div class="nstep f" style="margin-top:40px"><span class="n">3</span><div><div class="M" style="font-size:50px;margin:0;">f_{X|Y}(x|y)=\dfrac{f_X(x)\,f_Y(y)}{f_Y(y)}=\R{f_X(x)}</div><p class="ann" style="margin-top:6px">same steps with PDFs; knowing Y = y does not change the model of X</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="130">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditioning by a Random Variable</p></div><h2>A joint PMF from a conditional model</h2><p class="st">Quiz 7.4 (A) · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

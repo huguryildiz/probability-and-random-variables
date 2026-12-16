@@ -106,17 +106,6 @@
  <aside>Notes p.77. In (7) the green quadrant of (x1, y1) lies inside the yellow quadrant of (x2, y2).</aside>
 </section>
 
-<section class="slide" data-p="77">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint CDF</p></div><h2>Properties (2)–(7) of the joint CDF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0;">\{Y&lt;\infty\}=S\ \Rightarrow\ F_{X,Y}(x,\infty)=P(\{X\le x\}\cap S)=\R{F_X(x)}</div><p class="ann" style="margin-top:6px">every outcome has a finite Y; intersecting with S changes nothing (property 2; property 3 is the same with X and Y swapped)</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">F_{X,Y}(\infty,\infty)=P(S)=\R{1}</div><p class="ann" style="margin-top:6px">both events hold for every outcome; axiom 2: P(S) = 1 (property 4)</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0;">\{Y&lt;-\infty\}=\emptyset\ \Rightarrow\ F_{X,Y}(x,-\infty)=P(\emptyset)=\R{0}</div><p class="ann" style="margin-top:6px">no outcome has Y below −∞ (property 5; property 6 the same way)</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0;">\begin{aligned}&amp;A=\{X\le x_1,Y\le y_1\}\subset B=\{X\le x_2,Y\le y_2\}\\ &amp;\Rightarrow\ P(B)=P(A)+\underbrace{P(B\setminus A)}_{\B{\ge 0}}\ \R{\ge P(A)}\end{aligned}</div><p class="ann" style="margin-top:6px">A and B∖A are disjoint, so axiom 3 adds them; axiom 1 makes P(B∖A) ≥ 0 (property 7)</p></div></div>
-
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 
 
@@ -165,17 +154,6 @@
  <aside>Notes p.78.</aside>
 </section>
 
-<section class="slide" data-p="78">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Marginal PMF from the joint PMF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0;">\{X=x\}=\bigcup_{y\in S_Y}\{X=x,\ Y=y\}</div><p class="ann" style="margin-top:6px">every outcome with X = x has exactly one value of Y</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0;">\{X=x,Y=y_1\}\cap\{X=x,Y=y_2\}=\emptyset,\ \ y_1\ne y_2</div><p class="ann" style="margin-top:6px">Y cannot take two values at once: the pieces are disjoint</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0;">p_X(x)=P(X=x)=\R{\sum_{y\in S_Y}p_{X,Y}(x,y)}</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint events (p<sub>Y</sub> is the same with X and Y swapped)</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0;">\sum_{x}p_X(x)=\sum_{y}\sum_{x}p_{X,Y}(x,y)=1</div><p class="ann" style="margin-top:6px">the events {X = x} partition S, so their probabilities add to P(S) = 1</p></div></div>
-
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="78">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Joint PMF</p></div><h2>Two circuit tests</h2><p class="st">Example · tree diagram</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

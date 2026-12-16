@@ -111,16 +111,6 @@
  <aside>Notes p.90.</aside>
 </section>
 
-<section class="slide" data-p="90">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Linearity of expectation for two RVs</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0;">E[aX+bY]=\sum_x\sum_y(ax+by)\,p_{X,Y}(x,y)</div><p class="ann" style="margin-top:6px">the discrete formula with g(x, y) = ax + by</p></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0;">=a\sum_x x\underbrace{\sum_y p_{X,Y}(x,y)}_{\B{p_X(x)}}+b\sum_y y\underbrace{\sum_x p_{X,Y}(x,y)}_{\B{p_Y(y)}}</div><p class="ann" style="margin-top:6px">split the sum; the inner sums are the marginal PMFs</p></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0;">=\R{a\,E[X]+b\,E[Y]}</div><p class="ann" style="margin-top:6px">the same holds with integrals in the continuous case; no independence is needed</p></div></div>
-
- </div>
- <aside>Derivation, added. Used in the covariance derivation of the next section.</aside>
-</section>
 
 <section class="slide tint" data-p="90–91">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Expected Value of a Function of Two RVs</p></div><h2>Web page transmission time</h2><p class="st">Example · the transmission time</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -269,17 +259,6 @@
  <aside>Notes p.94.</aside>
 </section>
 
-<section class="slide" data-p="94">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Variance of a sum</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0;">\text{Var}(X+Y)=E\big[\big((X+Y)-(\mu_X+\mu_Y)\big)^2\big]</div><p class="ann" style="margin-top:6px">definition of variance; E[X + Y] = μ<sub>X</sub> + μ<sub>Y</sub> by linearity</p></div></div>
-   <div class="nstep f" style="margin-top:18px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0;">=E\big[(X-\mu_X)^2+(Y-\mu_Y)^2+2(X-\mu_X)(Y-\mu_Y)\big]</div><p class="ann" style="margin-top:6px">regroup and expand the square (a + b)²</p></div></div>
-   <div class="nstep f" style="margin-top:18px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0;">=\R{\text{Var}(X)+\text{Var}(Y)+2\,\text{Cov}(X,Y)}</div><p class="ann" style="margin-top:6px">linearity of expectation, term by term</p></div></div>
-   <div class="nstep f" style="margin-top:18px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0;">\text{Cov}(X,Y)=0\ \Rightarrow\ \text{Var}(X+Y)=\text{Var}(X)+\text{Var}(Y)</div><p class="ann" style="margin-top:6px">for uncorrelated (and so for independent) X and Y</p></div></div>
-
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide" data-p="95">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance of a random variable with itself</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -397,17 +376,6 @@
  <aside>Notes p.97. Cov(X, Y) = 0, but one cell already breaks the product rule.</aside>
 </section>
 
-<section class="slide" data-p="93">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Linear relation gives ρ = ±1</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0;">Y=aX+b\ \Rightarrow\ \mu_Y=a\mu_X+b,\quad Y-\mu_Y=a(X-\mu_X)</div><p class="ann" style="margin-top:6px">linearity of expectation</p></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0;">\text{Cov}(X,Y)=E[(X-\mu_X)\,a(X-\mu_X)]=a\,\text{Var}(X)</div><p class="ann" style="margin-top:6px">definition of covariance</p></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0;">\text{Var}(Y)=E[a^2(X-\mu_X)^2]=a^2\,\text{Var}(X)</div><p class="ann" style="margin-top:6px">definition of variance</p></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0;">\rho_{X,Y}=\frac{a\,\text{Var}(X)}{\sqrt{\text{Var}(X)\,a^2\,\text{Var}(X)}}=\frac{a}{|a|}=\R{\pm1}</div><p class="ann" style="margin-top:6px">+1 when a &gt; 0, −1 when a &lt; 0 (a ≠ 0, Var(X) &gt; 0)</p></div></div>
-
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="98">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 5 &nbsp;|&nbsp; Multiple Random Variables</p><p class="eb">Covariance, Correlation and Independence</p></div><h2>Covariance from a joint PMF</h2><p class="st">Example · parts (a) and (b)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

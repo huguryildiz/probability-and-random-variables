@@ -30,17 +30,6 @@
  <aside>Notes p.111: differentiate under the outer integral.</aside>
 </section>
 
-<section class="slide" data-p="111">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Differentiating the inner integral</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0px 0 0">G(w)=\int_{-\infty}^{w-x}f_{X,Y}(x,y)\,dy</div><p class="ann" style="margin-top:6px">fix x; the inner integral is a function of w through its upper limit only</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\frac{d}{dw}G(w)=f_{X,Y}(x,\,w-x)\cdot\frac{d}{dw}(w-x)</div><p class="ann" style="margin-top:6px">fundamental theorem of calculus with the chain rule</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\frac{d}{dw}(w-x)=1\ \Rightarrow\ \frac{d}{dw}G(w)=\R{f_{X,Y}(x,\,w-x)}</div><p class="ann" style="margin-top:6px">x is a constant inside the outer integral</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0px 0 0">f_W(w)=\int_{-\infty}^{\infty}f_{X,Y}(x,\,w-x)\,dx</div><p class="ann" style="margin-top:6px">put this back under the outer integral over x</p></div></div>
-
- </div>
- <aside>Derivation, added: the brace step of the previous slide.</aside>
-</section>
 
 <section class="slide tint" data-p="112">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum over a triangle</h2><p class="st">Example 6.11 · range and CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -190,17 +179,6 @@
  <aside>Notes p.116.</aside>
 </section>
 
-<section class="slide" data-p="115–116">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two exponentials</h2><p class="st">Derivation · the integral and the checks</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0px 0 0">\int_0^{w-x}2e^{-2y}\,dy=1-e^{-2(w-x)}</div><p class="ann" style="margin-top:6px">inner integral: the exponential CDF at w − x</p></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0px 0 0">F_W(w)=\int_0^w3e^{-3x}\,dx-3e^{-2w}\int_0^w e^{-x}\,dx=(1-e^{-3w})-3e^{-2w}(1-e^{-w})</div><p class="ann" style="margin-top:6px">e<sup>−3x</sup>e<sup>−2(w−x)</sup> = e<sup>−2w</sup>e<sup>−x</sup></p></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0px 0 0">F_W(w)=1-e^{-3w}-3e^{-2w}+3e^{-3w}=\R{1+2e^{-3w}-3e^{-2w}}</div><p class="ann" style="margin-top:6px">collect the e<sup>−3w</sup> terms</p></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0px 0 0">F_W(0)=1+2-3=0\ \checkmark,\qquad \int_0^\infty 6(e^{-2w}-e^{-3w})\,dw=6\left(\tfrac12-\tfrac13\right)=1\ \checkmark</div><p class="ann" style="margin-top:6px">the continuity and validity checks the notes ask for</p></div></div>
-
- </div>
- <aside>Derivation, added: the integral and the two checks.</aside>
-</section>
 
 <section class="slide" data-p="116">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">PDF of the Sum of Two Random Variables</p></div><h2>Sum of two exponentials</h2><p class="st">Quiz 6.5 · CDF and PDF of W</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

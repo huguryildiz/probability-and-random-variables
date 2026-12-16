@@ -29,14 +29,6 @@
  <aside>Notes p.59.</aside>
 </section>
 
-<section class="slide" data-p="59">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>The exponential PDF is valid</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">\lambda\,e^{-\lambda x}&gt;0\ \text{ for } x\ge 0</div><p class="ann" style="margin-top:4px">λ &gt; 0 and the exponential is positive: property (1)</p></div></div>
-  <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">\int_0^{\infty}\lambda\,e^{-\lambda x}\,dx=\lambda\Big[-\tfrac{1}{\lambda}e^{-\lambda x}\Big]_0^{\infty}=-\big[0-1\big]=\R{1}</div><p class="ann" style="margin-top:4px">e<sup>−λx</sup> → 0 as x → ∞ because λ &gt; 0: property (3)</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide" data-p="60">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>CDF of X</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -76,25 +68,7 @@
  <aside>Notes p.61.</aside>
 </section>
 
-<section class="slide" data-p="61">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>E[X] = 1/λ by integration by parts</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\int u\,dv=uv-\int v\,du,\qquad u=x,\quad dv=\lambda e^{-\lambda x}dx\ \Rightarrow\ v=-e^{-\lambda x}</div><p class="ann" style="margin-top:4px">integration by parts</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">E[X]=\Big[-x\,e^{-\lambda x}\Big]_0^{\infty}+\int_0^{\infty}e^{-\lambda x}\,dx</div><p class="ann" style="margin-top:4px">−∫ v du = +∫ e<sup>−λx</sup> dx</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">=0+\Big[-\tfrac{1}{\lambda}e^{-\lambda x}\Big]_0^{\infty}=\R{\frac{1}{\lambda}}</div><p class="ann" style="margin-top:4px">x e<sup>−λx</sup> → 0 as x → ∞ and is 0 at x = 0</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="61">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Var(X) = 1/λ²</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">E[X^2]=\int_0^{\infty}x^2\lambda e^{-\lambda x}dx=\Big[-x^2e^{-\lambda x}\Big]_0^{\infty}+\int_0^{\infty}2x\,e^{-\lambda x}dx</div><p class="ann" style="margin-top:4px">integration by parts with u = x², v = −e<sup>−λx</sup></p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">=0+\frac{2}{\lambda}\underbrace{\int_0^{\infty}x\,\lambda e^{-\lambda x}dx}_{E[X]=1/\lambda}=\frac{2}{\lambda^2}</div><p class="ann" style="margin-top:4px">multiply and divide by λ to get back E[X]</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">\mathrm{Var}(X)=\frac{2}{\lambda^2}-\Big(\frac{1}{\lambda}\Big)^2=\R{\frac{1}{\lambda^2}}</div><p class="ann" style="margin-top:4px">Var(X) = E[X²] − (E[X])²</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="61">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Exponential RVs</p></div><h2>Problem 4.5.4: variance 25</h2><p class="st">Example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

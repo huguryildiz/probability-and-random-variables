@@ -236,27 +236,7 @@
  <aside>Notes p.4.</aside>
 </section>
 
-<section class="slide" data-p="4">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Properties of the Set Operations</p></div><h2>De Morgan’s rule, first law</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">x\in(A\cup B)^c\iff x\notin A\cup B</div><p class="ann" style="margin-top:6px">definition of the complement</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\iff x\notin A\ \text{ and }\ x\notin B</div><p class="ann" style="margin-top:6px">x is in A ∪ B when it is in A OR in B, so it is in neither</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">\iff x\in A^c\ \text{ and }\ x\in B^c</div><p class="ann" style="margin-top:6px">definition of the complement, used twice</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">\iff x\in A^c\cap B^c\ \Longrightarrow\ \R{(A\cup B)^c=A^c\cap B^c}</div><p class="ann" style="margin-top:6px">definition of the intersection; each side is a subset of the other, so they are equal (6)</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="4">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Properties of the Set Operations</p></div><h2>De Morgan’s rule, second law</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <p class="lead" style="font-size:40px">Use the first law, which is already shown.</p>
-   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">(A^c\cup B^c)^c=(A^c)^c\cap(B^c)^c</div><p class="ann" style="margin-top:6px">first law, with A<sup>c</sup> and B<sup>c</sup> in place of A and B</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">=A\cap B</div><p class="ann" style="margin-top:6px">(E<sup>c</sup>)<sup>c</sup> = E: taking the complement twice gives back the set</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">A^c\cup B^c=(A\cap B)^c\ \Longrightarrow\ \R{(A\cap B)^c=A^c\cup B^c}</div><p class="ann" style="margin-top:6px">take the complement of both sides of steps 1–2</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 
 
@@ -330,16 +310,6 @@
  <aside>Notes p.5.</aside>
 </section>
 
-<section class="slide" data-p="5">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Extension to m disjoint sets</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">D_k=A_1\cup A_2\cup\cdots\cup A_k,\qquad k=1,\ldots,m</div><p class="ann" style="margin-top:6px">name the union of the first k sets</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">D_k\cap A_{k+1}=(A_1\cap A_{k+1})\cup\cdots\cup(A_k\cap A_{k+1})=\emptyset</div><p class="ann" style="margin-top:6px">distributivity, then A<sub>i</sub> ∩ A<sub>j</sub> = ∅ for i ≠ j</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">P(D_{k+1})=P(D_k\cup A_{k+1})=P(D_k)+P(A_{k+1})</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets (A ∩ B = ∅ ⇒ P(A ∪ B) = P(A) + P(B))</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">P(A)=P(D_m)=P(D_{m-1})+P(A_m)=\cdots=\R{P(A_1)+\cdots+P(A_m)}</div><p class="ann" style="margin-top:6px">apply step 3 for k = m−1, m−2, …, 1</p></div></div>
- </div>
- <aside>Derivation, added. Built from axiom 3 for two disjoint sets.</aside>
-</section>
 
 <section class="slide" data-p="6">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorems that follow from the axioms</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -355,65 +325,10 @@
  <aside>Notes p.6.</aside>
 </section>
 
-<section class="slide" data-p="6">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Complement rule</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">S=A\cup A^c</div><p class="ann" style="margin-top:6px">every outcome is either in A or not in A</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">A\cap A^c=\emptyset</div><p class="ann" style="margin-top:6px">definition of the complement: no outcome is in both</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(S)=P(A)+P(A^c)</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets (steps 1–2)</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">1=P(A)+P(A^c)\ \Longrightarrow\ \R{P(A^c)=1-P(A)}</div><p class="ann" style="margin-top:6px">axiom 2: P(S) = 1</p></div></div>
- </div>
- <aside>Derivation, added. Uses only axioms 2 and 3.</aside>
-</section>
 
-<section class="slide" data-p="6">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorem 2: P(A) ≤ 1</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:20px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(A)=1-P(A^c)</div><p class="ann" style="margin-top:6px">complement rule</p></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">P(A^c)\ge 0</div><p class="ann" style="margin-top:6px">axiom 1, applied to the event A<sup>c</sup></p></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(A)=1-\underbrace{P(A^c)}_{\ge 0}\le 1\ \Longrightarrow\ \R{P(A)\le 1}</div><p class="ann" style="margin-top:6px">subtracting a non-negative number from 1 gives at most 1</p></div></div>
-  <div style="margin-top:20px"><div class="tbox green f"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Light bulb icon"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p>Worth keeping</p></div><div class="tbody"><p>With axiom 1: <span class="m">0\le P(A)\le 1</span> for every event <span class="m">A</span>.</p></div></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="6">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorem 3: P(∅) = 0</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <p class="lead" style="font-size:40px">The null event never occurs; the axioms give it probability zero.</p>
-   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">\emptyset=S^c</div><p class="ann" style="margin-top:6px">S holds every outcome, so no outcome lies outside it</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">P(\emptyset)=P(S^c)=1-P(S)</div><p class="ann" style="margin-top:6px">complement rule with A = S</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">=1-1=\R{0}</div><p class="ann" style="margin-top:6px">axiom 2: P(S) = 1</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="6">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorem 4: union of two events</h2><p class="st">Derivation · part 1</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <div style="display:grid;grid-template-columns:1fr 470px;gap:50px;align-items:center">
-  <div>
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">A\cup B=A\cup(A^c\cap B),\quad A\cap(A^c\cap B)=\emptyset</div><p class="ann" style="margin-top:6px">split A ∪ B into A and the shaded part of B outside A</p></div></div>
-   <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">P(A\cup B)=P(A)+P(A^c\cap B)</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets</p></div></div>
-   <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">B=(A\cap B)\cup(A^c\cap B),\quad\text{disjoint}</div><p class="ann" style="margin-top:6px">split B into the part inside A and the part outside A</p></div></div>
-   <div class="nstep f" style="margin-top:28px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">P(A^c\cap B)=P(B)-P(A\cap B)</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets on step 3, then move P(A ∩ B) across</p></div></div>
-  </div>
-  <svg class="venn" width="470" height="320" viewBox="0 0 260 177" aria-label="Venn diagram: A and B overlap; the part of B outside A, A complement intersect B, is shaded"><defs><mask id="x1-acb"><rect width="260" height="177" fill="#fff"/><circle cx="100" cy="95" r="56" fill="#000"/></mask></defs><circle class="rg" cx="160" cy="95" r="56" mask="url(#x1-acb)"/><circle class="o" cx="100" cy="95" r="56"/><circle class="o" cx="160" cy="95" r="56"/><text x="40" y="30">A</text><text x="206" y="30">B</text><text x="166" y="172" style="font-size:19px">A<tspan dy="-8" style="font-size:16px">c</tspan><tspan dy="8"> ∩ B</tspan></text></svg>
-  </div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="6">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Theorem 4: union of two events</h2><p class="st">Derivation · part 2</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:20px"><span class="n">5</span><div><div class="M" style="font-size:46px;margin:0">P(A\cup B)=P(A)+P(B)-P(A\cap B)</div><p class="ann" style="margin-top:6px">put step 4 into step 2</p></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">6</span><div><div class="M" style="font-size:46px;margin:0">P(A\cap B)\ge 0</div><p class="ann" style="margin-top:6px">axiom 1</p></div></div>
-   <div class="nstep f" style="margin-top:20px"><span class="n">7</span><div><div class="M" style="font-size:46px;margin:0">\R{P(A\cup B)\le P(A)+P(B)}</div><p class="ann" style="margin-top:6px">dropping the term −P(A ∩ B) ≤ 0 cannot make the right side smaller</p></div></div>
-  <div style="margin-top:20px"><div class="tbox green f"><div class="tab"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Light bulb icon"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><p>Worth keeping</p></div><div class="tbody"><p>If <span class="m">A\cap B=\emptyset</span>, step 5 gives back axiom 3: <span class="m">P(A\cup B)=P(A)+P(B)</span>.</p></div></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 
 
@@ -437,27 +352,7 @@
  <aside>Notes p.6.</aside>
 </section>
 
-<section class="slide" data-p="6">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Subset rule</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:36px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">A\subset B\ \Longrightarrow\ B=A\cup(A^c\cap B)</div><p class="ann" style="margin-top:6px">B is A plus the part of B outside A</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">A\cap(A^c\cap B)=\emptyset</div><p class="ann" style="margin-top:6px">no outcome is in both A and A<sup>c</sup></p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(B)=P(A)+P(A^c\cap B)</div><p class="ann" style="margin-top:6px">axiom 3 for disjoint sets</p></div></div>
-   <div class="nstep f" style="margin-top:36px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">P(A^c\cap B)\ge 0\ \Longrightarrow\ \R{P(A)\le P(B)}</div><p class="ann" style="margin-top:6px">axiom 1</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="6">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Equal-likely outcomes</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:22px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">S=\{s_1\}\cup\{s_2\}\cup\cdots\cup\{s_n\},\quad\text{disjoint}</div><p class="ann" style="margin-top:6px">two different single outcomes share no element</p></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">1=P(S)=P(s_1)+P(s_2)+\cdots+P(s_n)</div><p class="ann" style="margin-top:6px">axiom 2, then the extension to m disjoint sets with m = n</p></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(s_i)=p\ \text{ for all } i\ \Longrightarrow\ 1=np\ \Longrightarrow\ \R{p=\dfrac{1}{n}}</div><p class="ann" style="margin-top:6px">equal-likely: every outcome has the same probability p</p></div></div>
-   <div class="nstep f" style="margin-top:22px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">P(A)=|A|\cdot\dfrac{1}{n}=\R{\dfrac{|A|}{|S|}}</div><p class="ann" style="margin-top:6px">extension again, over the |A| outcomes in A; used in the urn example</p></div></div>
- </div>
- <aside>Derivation, added. The last line is the rule the urn example uses.</aside>
-</section>
 
 <section class="slide tint" data-p="7">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">The Axioms of Probability</p></div><h2>Urn draw</h2><p class="st">Example · sample space and event A</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

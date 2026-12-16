@@ -48,16 +48,6 @@
  <aside>Notes p.51: the shaded area between x1 and x2 is the area up to x2 minus the area up to x1.</aside>
 </section>
 
-<section class="slide" data-p="50">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Properties (2)–(4) from f = dF/dx</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\int_{-\infty}^{x}f_X(u)\,du=\int_{-\infty}^{x}\frac{d}{du}F_X(u)\,du=F_X(x)-\underbrace{F_X(-\infty)}_{=0}</div><p class="ann" style="margin-top:4px">fundamental theorem of calculus; F<sub>X</sub>(−∞) = 0 gives property (2)</p></div></div>
-  <div class="nstep f" style="margin-top:10px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">\int_{-\infty}^{\infty}f_X(x)\,dx=F_X(\infty)=1</div><p class="ann" style="margin-top:4px">let x → ∞ in step 1; F<sub>X</sub>(∞) = 1 gives property (3)</p></div></div>
-  <div class="nstep f" style="margin-top:10px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">P(x_1\le X\le x_2)=F_X(x_2)-F_X(x_1)=\int_{x_1}^{x_2}f_X(x)\,dx</div><p class="ann" style="margin-top:4px">interval rule of section 1, then step 1 at x<sub>2</sub> and at x<sub>1</sub>: property (4)</p></div></div>
-  <div class="nstep f" style="margin-top:10px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">f_X(x)\ge 0</div><p class="ann" style="margin-top:4px">F<sub>X</sub> never decreases (a larger x adds events), so its slope is ≥ 0: property (1)</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="51">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Probability Density Function</p></div><h2>Problem 4.3.1: a linear PDF</h2><p class="st">Example · part (a)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

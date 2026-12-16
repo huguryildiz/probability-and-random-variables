@@ -55,37 +55,8 @@
  <aside>Notes p.55.</aside>
 </section>
 
-<section class="slide" data-p="55">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Expected value of aX + b</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">E[aX+b]=\int(ax+b)\,f_X(x)\,dx</div><p class="ann" style="margin-top:4px">E[g(X)] with g(x) = ax + b</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">=a\underbrace{\int x\,f_X(x)\,dx}_{E[X]}+b\underbrace{\int f_X(x)\,dx}_{=1}</div><p class="ann" style="margin-top:4px">the integral is linear; the PDF integrates to 1</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">\R{E[aX+b]=a\,E[X]+b}</div></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">E[X-\mu_X]=E[X]-\mu_X=\R{0}</div><p class="ann" style="margin-top:4px">step 3 with a = 1, b = −μ<sub>X</sub>, and μ<sub>X</sub> = E[X]: property (1)</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="55">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Variance = E[X²] − (E[X])²</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">(X-\mu_X)^2=X^2-2\mu_X X+\mu_X^2</div><p class="ann" style="margin-top:4px">expand the square; μ<sub>X</sub> is a constant</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">E[(X-\mu_X)^2]=E[X^2]-2\mu_X\,E[X]+\mu_X^2</div><p class="ann" style="margin-top:4px">expectation is linear (previous derivation)</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">=E[X^2]-2\mu_X^2+\mu_X^2=\R{E[X^2]-(E[X])^2}</div><p class="ann" style="margin-top:4px">E[X] = μ<sub>X</sub></p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="55">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Variance of aX + b</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">Y=aX+b\ \Rightarrow\ \mu_Y=a\mu_X+b,\quad Y-\mu_Y=a(X-\mu_X)</div><p class="ann" style="margin-top:4px">E[aX + b] = aE[X] + b; the constant b cancels</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\mathrm{Var}(Y)=E[a^2(X-\mu_X)^2]=a^2E[(X-\mu_X)^2]</div><p class="ann" style="margin-top:4px">definition of variance; a² is a constant</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">\R{\mathrm{Var}(aX+b)=a^2\,\mathrm{Var}(X)}</div><p class="ann" style="margin-top:4px">property (4); a = 1 gives (1), b = 0 gives (3)</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">\mathrm{Var}(a)=E[(a-a)^2]=\R{0}</div><p class="ann" style="margin-top:4px">a constant equals its own mean: property (2)</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide" data-p="56">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Expected Value and Variance</p></div><h2>Variance as an integral; the n-th moment</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

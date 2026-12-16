@@ -66,26 +66,7 @@
  <aside>Notes p.117. The two boxed formulas are highlighted in the notes.</aside>
 </section>
 
-<section class="slide" data-p="117">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditioning by an Event</p></div><h2>Conditional PMF given an event</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
 
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0;">p_{X|B}(x)=P(X=x\,|\,B)=\dfrac{P(\{X=x\}\cap B)}{P(B)}</div><p class="ann" style="margin-top:6px">definition of the conditional PMF, then P(A | B) = P(A ∩ B)/P(B)</p></div></div>
-   <div class="nstep f" style="margin-top:40px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0;">x\in B:\ \{X=x\}\cap B=\{X=x\}\ \Rightarrow\ p_{X|B}(x)=\R{\dfrac{p_X(x)}{P(B)}}</div><p class="ann" style="margin-top:6px">B is a set of values of X; the outcome X = x lies inside B</p></div></div>
-   <div class="nstep f" style="margin-top:40px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0;">x\notin B:\ \{X=x\}\cap B=\emptyset\ \Rightarrow\ p_{X|B}(x)=\R{0}</div><p class="ann" style="margin-top:6px">P(∅) = 0</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
-
-<section class="slide" data-p="117">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditioning by an Event</p></div><h2>Conditional PDF given an event</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0;">F_{X|B}(x)=\dfrac{P(\{X\le x\}\cap B)}{P(B)}=\dfrac{1}{P(B)}\int_{u\le x,\ u\in B} f_X(u)\,du</div><p class="ann" style="margin-top:6px">definition of the conditional CDF; the event is the set of values u ≤ x that lie in B</p></div></div>
-   <div class="nstep f" style="margin-top:40px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0;">f_{X|B}(x)=\dfrac{d}{dx}F_{X|B}(x)=\begin{cases}\R{\dfrac{f_X(x)}{P(B)}}, &amp; x\in B\\[4pt] \R{0}, &amp; x\notin B\end{cases}</div><p class="ann" style="margin-top:6px">derivative of an integral with respect to its upper limit; at x ∉ B the integrand adds nothing</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 
 
@@ -102,17 +83,6 @@
  <aside>Notes p.117–118. The two formulas are highlighted in the notes.</aside>
 </section>
 
-<section class="slide" data-p="118">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditioning by an Event</p></div><h2>Total probability for random variables</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage" style="">
-
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:38px;margin:0;">\{X=x\}=\bigcup_{i=1}^{m}\big(\{X=x\}\cap B_i\big)</div><p class="ann" style="margin-top:6px">B<sub>1</sub>, …, B<sub>m</sub> partition S, so the pieces are disjoint and cover {X = x}</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">2</span><div><div class="M" style="font-size:38px;margin:0;">p_X(x)=\sum_{i=1}^{m}P\big(\{X=x\}\cap B_i\big)</div><p class="ann" style="margin-top:6px">axiom 3: the probability of a disjoint union is the sum</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">3</span><div><div class="M" style="font-size:38px;margin:0;">=\sum_{i=1}^{m}P(X=x\,|\,B_i)\,P(B_i)=\R{\sum_{i=1}^{m}p_{X|B_i}(x)\,P(B_i)}</div><p class="ann" style="margin-top:6px">P(A ∩ B<sub>i</sub>) = P(A | B<sub>i</sub>) P(B<sub>i</sub>)</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">4</span><div><div class="M" style="font-size:38px;margin:0;">F_X(x)=\sum_i F_{X|B_i}(x)\,P(B_i)\ \xrightarrow{\ d/dx\ }\ \R{f_X(x)=\sum_i f_{X|B_i}(x)\,P(B_i)}</div><p class="ann" style="margin-top:6px">same steps with the event {X ≤ x}, then differentiate</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="118">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 7 &nbsp;|&nbsp; Conditional Probability Models</p><p class="eb">Conditioning by an Event</p></div><h2>Years of life and blood pressure</h2><p class="st">Example 7.6 · conditional PMFs</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

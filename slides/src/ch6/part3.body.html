@@ -55,17 +55,6 @@
  <aside>Notes p.107: work with the complement, min &gt; w means both &gt; w.</aside>
 </section>
 
-<section class="slide" data-p="107">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Max and min of independent X and Y</h2><p class="st">Derivation · independent X and Y</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">f_{X,Y}(x,y)=f_X(x)\,f_Y(y)</div><p class="ann" style="margin-top:6px">independent X and Y: the joint PDF factors</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0px 0 0">F_{\max}(w)=P(X\le w)\,P(Y\le w)=\R{F_X(w)\,F_Y(w)}</div><p class="ann" style="margin-top:6px">max theorem: the double integral splits into two single integrals</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0px 0 0">P(X&gt;w\,\cap\,Y&gt;w)=P(X&gt;w)\,P(Y&gt;w)=[1-F_X(w)]\,[1-F_Y(w)]</div><p class="ann" style="margin-top:6px">the same split for the event in the min theorem</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0px 0 0">F_{\min}(w)=\R{1-[1-F_X(w)]\,[1-F_Y(w)]}</div><p class="ann" style="margin-top:6px">min theorem: F = 1 − P(both &gt; w)</p></div></div>
-
- </div>
- <aside>Derivation, added: the two theorems when X and Y are independent.</aside>
-</section>
 
 <section class="slide tint" data-p="107–108">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a rectangle</h2><p class="st">Example 6.9 · range of W</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -151,17 +140,6 @@
  <aside>Notes p.109: the CDF and PDF of W.</aside>
 </section>
 
-<section class="slide" data-p="108–109">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Maximum over a rectangle</h2><p class="st">Derivation · continuity and validity checks</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0px 0 0">w=3:\quad \frac{3^2}{15}=\frac{9}{15}=\frac35,\qquad \frac{3}{5}=\frac35</div><p class="ann" style="margin-top:6px">continuity at w = 3: both pieces give 3/5</p></div></div>
-   <div class="nstep f" style="margin-top:8px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0px 0 0">w=0:\ \frac{0}{15}=0,\qquad w=5:\ \frac{5}{5}=1</div><p class="ann" style="margin-top:6px">the CDF joins 0 and 1 at the ends of the range</p></div></div>
-   <div class="nstep f" style="margin-top:8px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0px 0 0">\int_0^3\frac{2w}{15}\,dw=\left[\frac{w^2}{15}\right]_0^3=\frac{9}{15},\qquad \int_3^5\frac15\,dw=\frac25</div></div></div>
-   <div class="nstep f" style="margin-top:8px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0px 0 0">\int f_W(w)\,dw=\frac{9}{15}+\frac{6}{15}=\R{1}\ \checkmark</div><p class="ann" style="margin-top:6px">the PDF is valid</p></div></div>
-
- </div>
- <aside>Derivation, added: the continuity and validity checks the notes ask for.</aside>
-</section>
 
 <section class="slide tint" data-p="109">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Ratio of two RVs</h2><p class="st">Example 6.10 · setting up the CDF</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -210,17 +188,6 @@
  <aside>Notes p.110.</aside>
 </section>
 
-<section class="slide" data-p="110">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Ratio of two RVs</h2><p class="st">Derivation · the outer integral</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:40px;margin:0px 0 0">F_W(w)=\int_0^\infty\lambda e^{-\lambda x}\,dx-\int_0^\infty\lambda e^{-(\lambda+\mu w)x}\,dx</div><p class="ann" style="margin-top:6px">expand λe<sup>−λx</sup>(1 − e<sup>−μwx</sup>) into two terms</p></div></div>
-   <div class="nstep f" style="margin-top:4px"><span class="n">2</span><div><div class="M" style="font-size:40px;margin:0px 0 0">\int_0^\infty\lambda e^{-\lambda x}\,dx=1,\qquad \int_0^\infty\lambda e^{-(\lambda+\mu w)x}\,dx=\frac{\lambda}{\lambda+\mu w}</div><p class="ann" style="margin-top:6px">an exponential PDF integrates to 1; ∫<sub>0</sub><sup>∞</sup> e<sup>−cx</sup>dx = 1/c with c = λ + μw &gt; 0</p></div></div>
-   <div class="nstep f" style="margin-top:4px"><span class="n">3</span><div><div class="M" style="font-size:40px;margin:0px 0 0">F_W(w)=\R{1-\frac{\lambda}{\lambda+\mu w}},\qquad F_W(0)=1-1=0,\quad \lim_{w\to\infty}F_W(w)=1</div><p class="ann" style="margin-top:6px">continuity at w = 0 and the right limit at ∞</p></div></div>
-   <div class="nstep f" style="margin-top:4px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0px 0 0">f_W(w)=\frac{d}{dw}\left[-\lambda(\lambda+\mu w)^{-1}\right]=\R{\frac{\lambda\mu}{(\lambda+\mu w)^2}}</div><p class="ann" style="margin-top:6px">chain rule: the derivative of (λ + μw) is μ</p></div></div>
-
- </div>
- <aside>Derivation, added: the outer integral the notes skip.</aside>
-</section>
 
 <section class="slide" data-p="110">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Continuous Functions of Two Continuous RVs</p></div><h2>Ratio of two RVs</h2><p class="st">Example 6.10 · λ = 10, μ = 40</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

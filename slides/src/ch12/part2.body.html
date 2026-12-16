@@ -15,46 +15,9 @@
  <aside>Notes p.8. The permutation formula from the previous page, then n choose k.</aside>
 </section>
 
-<section class="slide" data-p="8">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Permutation of n objects</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">\text{place }1:\ \ n\ \text{choices}</div><p class="ann" style="margin-top:6px">any of the <i>n</i> objects can go first</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">\text{place }2:\ \ n-1\ \text{choices}</div><p class="ann" style="margin-top:6px">one object is already used, so <i>n</i> − 1 are left</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\text{place }n:\ \ 1\ \text{choice}</div><p class="ann" style="margin-top:6px">each place uses up one more object; only one is left for the last place</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">4</span><div><div class="M" style="font-size:48px;margin:0">\text{orders}=n\,(n-1)\,(n-2)\cdots 1=\R{n!}</div><p class="ann" style="margin-top:6px">multiplication principle: choices made one after another multiply; for <i>n</i> = 3, 3·2·1 = 6</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="8">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Ordered selections of k from n</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:52px;margin:0">\underbrace{n}_{\B{\text{1st}}}\,\underbrace{(n-1)}_{\B{\text{2nd}}}\,\cdots\,\underbrace{(n-k+1)}_{\B{k\text{th}}}</div><p class="ann" style="margin-top:6px">multiplication principle, as for <i>n</i>!, but stop after <i>k</i> places</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">=\dfrac{n\,(n-1)\cdots(n-k+1)\cdot(n-k)!}{(n-k)!}</div><p class="ann" style="margin-top:6px">multiply and divide by (<i>n</i> − <i>k</i>)! = (<i>n</i> − <i>k</i>)(<i>n</i> − <i>k</i> − 1)⋯1</p></div></div>
-   <div class="nstep f" style="margin-top:26px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">=\R{\dfrac{n!}{(n-k)!}}</div><p class="ann" style="margin-top:6px">the numerator is now the full product <i>n</i>(<i>n</i> − 1)⋯1 = <i>n</i>!; check: <i>n</i> = 5, <i>k</i> = 2 gives 5·4 = 20 = 120/6</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="8">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Number of combinations</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:48px;margin:0">\text{ordered selections of }k\text{ from }n=\dfrac{n!}{(n-k)!}</div><p class="ann" style="margin-top:6px">previous result: order matters here</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:48px;margin:0">\dfrac{n!}{(n-k)!}=\binom{n}{k}\times k!</div><p class="ann" style="margin-top:6px">build each ordered selection in two stages: pick the set of <i>k</i> objects, then arrange it in <i>k</i>! ways (permutation rule)</p></div></div>
-   <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:48px;margin:0">\binom{n}{k}=\dfrac{n!}{(n-k)!}\cdot\dfrac{1}{k!}=\R{\dfrac{n!}{k!\,(n-k)!}}</div><p class="ann" style="margin-top:6px">divide both sides by <i>k</i>!: every unordered set was counted <i>k</i>! times</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
-<section class="slide" data-p="8">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Counting Methods</p></div><h2>Symmetry of n choose k</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">\binom{n}{n-k}=\dfrac{n!}{(n-k)!\,\big(n-(n-k)\big)!}</div><p class="ann" style="margin-top:6px">combination formula with <i>k</i> replaced by <i>n</i> − <i>k</i></p></div></div>
-   <div class="nstep f" style="margin-top:18px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">=\dfrac{n!}{(n-k)!\,k!}=\R{\binom{n}{k}}</div><p class="ann" style="margin-top:6px">simplify <i>n</i> − (<i>n</i> − <i>k</i>) = <i>k</i>; the two factors in the denominator only swap places</p></div></div>
-   <div class="nstep f" style="margin-top:18px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">\binom{52}{47}=\binom{52}{5}=2\,598\,960</div><p class="ann" style="margin-top:6px">meaning: choosing the <i>k</i> objects to keep is the same as choosing the <i>n</i> − <i>k</i> to leave out</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 
 
@@ -317,16 +280,6 @@
  <aside>Notes p.11. The two product forms are equal because A ∩ B = B ∩ A.</aside>
 </section>
 
-<section class="slide" data-p="11">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Conditional Probability</p></div><h2>Conditional probability and the multiplication rule</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:44px;margin:0">P(A\,|\,B)=\dfrac{|A\cap B|}{|B|}</div><p class="ann" style="margin-top:6px">once <i>B</i> is known, <i>B</i> is the new sample space; with equally likely outcomes, count the outcomes of <i>A</i> inside <i>B</i></p></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">2</span><div><div class="M" style="font-size:44px;margin:0">=\dfrac{|A\cap B|\,/\,|S|}{|B|\,/\,|S|}</div><p class="ann" style="margin-top:6px">divide numerator and denominator by |<i>S</i>|</p></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">3</span><div><div class="M" style="font-size:44px;margin:0">=\R{\dfrac{P(A\cap B)}{P(B)}}</div><p class="ann" style="margin-top:6px">equally likely outcomes: <i>P</i>(<i>E</i>) = |<i>E</i>| / |<i>S</i>|; this ratio is taken as the definition for any <i>P</i> with <i>P</i>(<i>B</i>) ≠ 0</p></div></div>
-   <div class="nstep f" style="margin-top:14px"><span class="n">4</span><div><div class="M" style="font-size:44px;margin:0">P(A\cap B)=\R{P(A\,|\,B)\,P(B)}=P(B\,|\,A)\,P(A)</div><p class="ann" style="margin-top:6px">multiply both sides by <i>P</i>(<i>B</i>); swap <i>A</i> and <i>B</i> (needs <i>P</i>(<i>A</i>) &gt; 0 and <i>P</i>(<i>B</i>) &gt; 0)</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="11">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 1–2 &nbsp;|&nbsp; Basic Concepts of Probability Theory</p><p class="eb">Conditional Probability</p></div><h2>Urn draw</h2><p class="st">Example · P(A | B)</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

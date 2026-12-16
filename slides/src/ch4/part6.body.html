@@ -141,15 +141,6 @@
  <aside>Notes p.70. Side note: the middle area x between −z and z is 2Φ(z) − 1.</aside>
 </section>
 
-<section class="slide" data-p="70">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Gaussian RVs</p></div><h2>Φ(−z) = 1 − Φ(z)</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">f_Z(-u)=\frac{1}{\sqrt{2\pi}}e^{-\frac{(-u)^2}{2}}=f_Z(u)</div><p class="ann" style="margin-top:4px">the standard normal PDF is symmetric about 0</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">\Phi(-z)=\int_{-\infty}^{-z}f_Z(u)\,du=\int_{z}^{\infty}f_Z(v)\,dv=P(Z&gt;z)=Q(z)</div><p class="ann" style="margin-top:4px">substitute v = −u: the left tail below −z is the mirror of the right tail above z</p></div></div>
-  <div class="nstep f" style="margin-top:28px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">P(Z&gt;z)=1-P(Z\le z)\ \Rightarrow\ \R{\Phi(-z)=Q(z)=1-\Phi(z)}</div><p class="ann" style="margin-top:4px">complement rule</p></div></div>
- </div>
- <aside>Derivation, added. It also shows Q(z) = 1 − Φ(z).</aside>
-</section>
 
 <section class="slide" data-p="70">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Gaussian RVs</p></div><h2>Theorem: X = σZ + μ</h2><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -192,16 +183,6 @@
  <aside>Notes p.71. The purple 0.135 is the band between μ + σ and μ + 2σ, rounded to 0.14 in blue.</aside>
 </section>
 
-<section class="slide" data-p="71">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Gaussian RVs</p></div><h2>The 68–95–99.7 rule from the table</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-  <div class="nstep f"><span class="n">1</span><div><div class="M" style="font-size:46px;margin:0">P(\mu-k\sigma&lt;X&lt;\mu+k\sigma)=\Phi(k)-\Phi(-k)=2\Phi(k)-1</div><p class="ann" style="margin-top:4px">interval theorem with a = μ − kσ, b = μ + kσ; then Φ(−k) = 1 − Φ(k)</p></div></div>
-  <div class="nstep f" style="margin-top:30px"><span class="n">2</span><div><div class="M" style="font-size:46px;margin:0">k=1:\ 2(0.8413)-1=\R{0.6826}</div><p class="ann" style="margin-top:4px">Φ(1.00) = 0.8413 from the table</p></div></div>
-  <div class="nstep f" style="margin-top:30px"><span class="n">3</span><div><div class="M" style="font-size:46px;margin:0">k=2:\ 2(0.97725)-1=\R{0.9545}</div><p class="ann" style="margin-top:4px">Φ(2.00) = 0.97725</p></div></div>
-  <div class="nstep f" style="margin-top:30px"><span class="n">4</span><div><div class="M" style="font-size:46px;margin:0">k=3:\ 2(1-1.35\cdot10^{-3})-1=\R{0.9973}</div><p class="ann" style="margin-top:4px">Φ(3.00) = 1 − Q(3.00), Q(3.00) = 1.35·10<sup>−3</sup></p></div></div>
- </div>
- <aside>Derivation, added. These are the 68%, 95% and 99.7% of the empirical analysis.</aside>
-</section>
 
 <section class="slide tint" data-p="71">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 4 &nbsp;|&nbsp; Continuous Random Variables</p><p class="eb">Gaussian RVs</p></div><h2>P(−1 &lt; Y &lt; 1) for N(0, σ = 2)</h2><p class="st">Example</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>

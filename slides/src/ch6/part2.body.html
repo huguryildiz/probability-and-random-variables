@@ -215,17 +215,6 @@
  <aside>Notes p.106: the CDF and PDF of W. The PDF is drawn up to 2.5 as in the notes.</aside>
 </section>
 
-<section class="slide" data-p="105–106">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 6 &nbsp;|&nbsp; Probability Models of Derived Random Variables</p><p class="eb">Functions Yielding Continuous RVs</p></div><h2>Square of a uniform RV</h2><p class="st">Derivation · continuity and validity checks</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-   <div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\lim_{w\to 1}\frac{\sqrt{w}}{2}=\frac12,\qquad \lim_{w\to 1}\frac{\sqrt{w}+1}{4}=\frac{2}{4}=\frac12</div><p class="ann" style="margin-top:6px">continuity at w = 1: both pieces meet at 1/2</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0px 0 0">F_W(0)=\frac{0}{2}=0,\qquad F_W(9)=\frac{3+1}{4}=1</div><p class="ann" style="margin-top:6px">continuity at w = 0 and w = 9: the CDF joins 0 and 1</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\int_0^1\frac{dw}{4\sqrt{w}}=\left[\frac{\sqrt{w}}{2}\right]_0^1=\frac12,\qquad \int_1^9\frac{dw}{8\sqrt{w}}=\left[\frac{\sqrt{w}}{4}\right]_1^9=\frac{3-1}{4}=\frac12</div><p class="ann" style="margin-top:6px">antiderivative of 1/√w is 2√w</p></div></div>
-   <div class="nstep f" style="margin-top:6px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0px 0 0">\int f_W(w)\,dw=\frac12+\frac12=\R{1}\ \checkmark</div><p class="ann" style="margin-top:6px">the PDF is valid</p></div></div>
-
- </div>
- <aside>Derivation, added: the continuity and validity checks the notes ask for.</aside>
-</section>
 
 
 

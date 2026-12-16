@@ -43,16 +43,6 @@
  <aside>Notes p.36. The number line: X ≤ b minus X ≤ a leaves a &lt; X ≤ b (open at a, closed at b).</aside>
 </section>
 
-<section class="slide" data-p="36">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Interval probability from the CDF</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">\{X\le b\}=\{X\le a\}\cup\{a&lt;X\le b\},\qquad b\ge a</div><p class="ann" style="margin-top:6px">split the values up to b at the point a</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">\{X\le a\}\cap\{a&lt;X\le b\}=\emptyset</div><p class="ann" style="margin-top:6px">a value cannot be both ≤ a and &gt; a</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">P(X\le b)=P(X\le a)+P(a&lt;X\le b)</div><p class="ann" style="margin-top:6px">Axiom 3: probabilities of disjoint events add</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:40px;margin:0">F_X(b)=F_X(a)+P(a&lt;X\le b)\ \Rightarrow\ \R{P(a&lt;X\le b)=F_X(b)-F_X(a)}</div><p class="ann" style="margin-top:6px">the definition F<sub>X</sub>(x) = P(X ≤ x), then rearrange</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="36–37">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>CDF of the free-throw points</h2><p class="st">Example 3.15 · x &lt; 1</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
@@ -129,16 +119,6 @@
  <aside>Notes p.38.</aside>
 </section>
 
-<section class="slide" data-p="38">
- <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>Geometric sum formula</h2><p class="st">Derivation</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
- <div class="stage">
-<div class="nstep f" style="margin-top:0px"><span class="n">1</span><div><div class="M" style="font-size:42px;margin:0">S=r^{a}+r^{a+1}+\cdots+r^{b}</div><p class="ann" style="margin-top:6px">the sum to find</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">2</span><div><div class="M" style="font-size:42px;margin:0">rS=r^{a+1}+r^{a+2}+\cdots+r^{b+1}</div><p class="ann" style="margin-top:6px">multiply every term by r</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">3</span><div><div class="M" style="font-size:42px;margin:0">S-rS=r^{a}-r^{b+1}</div><p class="ann" style="margin-top:6px">all middle terms cancel</p></div></div>
-<div class="nstep f" style="margin-top:20px"><span class="n">4</span><div><div class="M" style="font-size:42px;margin:0">S=\R{\frac{r^{a}-r^{b+1}}{1-r}}\qquad(r\ne1)</div><p class="ann" style="margin-top:6px">divide by 1 − r; with |r| &lt; 1 and b → ∞, r<sup>b+1</sup> → 0</p></div></div>
- </div>
- <aside>Derivation, added.</aside>
-</section>
 
 <section class="slide tint" data-p="38">
  <div class="hd"><div class="crumb"><p>EE 304 &nbsp;|&nbsp; Ch. 3 &nbsp;|&nbsp; Discrete Random Variables</p><p class="eb">Cumulative Distribution Function</p></div><h2>CDF of a geometric random variable</h2><p class="st">Example · the closed form</p><svg class="rule" width="1664" height="8" aria-label="Title rule"><rect y="3" width="1664" height="2" fill="#D5D9E6"/><rect width="180" height="8" fill="#C8102E"/></svg></div>
