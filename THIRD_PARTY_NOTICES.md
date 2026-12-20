@@ -16,7 +16,7 @@ Copyright (c) 2013–2020 Khan Academy and other contributors.
 The MIT license text is included in `LICENSE` and applies to this component
 under its original copyright notice.
 
-## Radiant Shaders, “Murmuration”
+## Radiant Shaders, “Luminous Silt”
 
 The hero background of the public page, `web/backdrop.js`, is adapted from the upstream shader for
 this course. What was changed is written at the top of that file.
