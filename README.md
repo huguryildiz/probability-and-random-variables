@@ -185,6 +185,10 @@ The content is written from the course's own handwritten lecture notes and its p
 following the order of the textbook. The textbook is cited by section and is never quoted, reproduced
 or redistributed.
 
+**Reference textbook**
+
+- R. D. Yates and D. J. Goodman, *Probability and Stochastic Processes: A Friendly Introduction for Electrical and Computer Engineers*, 3rd ed., International Student Version. Wiley, 2015.
+
 ## Citing
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25146757.svg)](https://doi.org/10.5281/zenodo.25146757)
