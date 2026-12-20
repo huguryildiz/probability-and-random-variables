@@ -1,436 +1,213 @@
 /* ==========================================================================
    web/backdrop.js — the cover page's backdrop.
 
-   Radiant Shaders #41, "Signal Decay".
+   Radiant Shaders, "Murmuration".
 
-       Copyright (c) Paul Bakaus — https://github.com/pbakaus/radiant
-       Released under the MIT licence. This notice travels with the code, which
-       is where the licence asks for it.
+     MIT License. Copyright (c) 2025 Paul Bakaus.
+     Permission is hereby granted, free of charge, to any person obtaining a
+     copy of this software and associated documentation files (the "Software"),
+     to deal in the Software without restriction, including without limitation
+     the rights to use, copy, modify, merge, publish, distribute, sublicense,
+     and/or sell copies of the Software, and to permit persons to whom the
+     Software is furnished to do so, subject to the following conditions:
+     The above copyright notice and this permission notice shall be included in
+     all copies or substantial portions of the Software.
+     THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+     IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+     FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+     THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+     LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+     FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+     DEALINGS IN THE SOFTWARE.
 
-   Ten tracks of clean waveforms, each degrading along its length — phase
-   distortion, clipping, quantisation, and finally noise. On this cover it
-   stands for the course's subject: a trace that can be predicted at one end
-   and is random at the other.
+   A flock of birds, each following three local rules (keep apart, match
+   your neighbours' heading, stay near them) with a random wind on top. No
+   bird is told the shape of the flock, yet one appears, with density waves
+   running through it. Many random parts, one predictable whole: the idea
+   this course builds up to.
 
-   The code is the Signals and Systems cover's, line for line; only this
-   comment differs. It sits behind the left of the pinned stage, masked out towards the
-   figure and blended into the page by CSS (`#backdrop` in `index.html`).
-
-   Changed from the original: the trace colours are the signal tints (cyan
-   the clean signal, amber the channel at work, slate what is left when it
-   has gone). The standalone page's postMessage parameter channel is gone.
-   One fragment shader, no dependency. It renders at 0.6 of CSS resolution and
-   30 frames a second, starts after the page has loaded, pauses when the tab is
-   hidden or the canvas is off screen, and draws one still frame under reduced
-   motion.
+   Changed from the original: the dark palette only, with the birds in the
+   course tints (cyan and amber) on the cover's page colour. The flock is
+   smaller and kept to the left of the stage, where the CSS mask (`#backdrop`
+   in `index.html`) lets it show, and it starts from a fixed seed, so the
+   still frame is the same on every visit. Mouse input, the travelling
+   impulses, the twilight sky and the standalone page's postMessage parameter
+   channel are gone. Canvas 2D, no dependency. It draws at 30 frames a
+   second, starts after the page has loaded, pauses when the tab is hidden or
+   the canvas is off screen, and draws one still frame under reduced motion.
    ========================================================================== */
 (function () {
   var canvas = document.getElementById('backdrop');
   if (!canvas) return;
   var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ctx = canvas.getContext('2d');
+  if (!ctx) return;
 
-  var gl = canvas.getContext('webgl', { alpha: false, antialias: false, preserveDrawingBuffer: false });
-  if (!gl) return;
+  // the flock and its three rules
+  var COUNT = 1100, MAX_SPEED = 240, MIN_SPEED = 80;
+  var SEP_R = 14, NEI_R = 50, SEP_W = 350, ALI_W = 5.0, COH_W = 0.3;
+  // the wind: scale of its pattern and its strength
+  var WIND_SCALE = 0.0003, WIND_STRENGTH = 120;
+  // neighbour grid, and how much of the last frame is kept as a trail
+  var CELL = 55, CAP = 40, TRAIL_ALPHA = 0.085;
+  // the share of the width the flock lives in
+  var REGION = 0.45;
 
-  var vertSrc = [
-    'attribute vec2 a_pos;',
-    'void main() { gl_Position = vec4(a_pos, 0.0, 1.0); }'
-  ].join('\n');
+  // a seeded generator, so the flock starts the same way each visit
+  var seed = 20260921;
+  function rand() { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }
 
-  var fragSrc = [
-    'precision highp float;',
-    'uniform float u_time;',
-    'uniform vec2 u_res;',
-    'uniform float u_signalSpeed;',
-    'uniform float u_decayIntensity;',
-    'uniform vec2 u_mouse;',
-    '',
-    '#define PI 3.14159265',
-    '#define TAU 6.28318530',
-    '#define NUM_TRACKS 10',
-    '#define NUM_HARMONICS 6',
-    '',
-    '// ── Hash ──',
-    'float hash(vec2 p) {',
-    '  vec3 p3 = fract(vec3(p.xyx) * 0.1031);',
-    '  p3 += dot(p3, p3.yzx + 33.33);',
-    '  return fract((p3.x + p3.y) * p3.z);',
-    '}',
-    '',
-    '// ── Value noise ──',
-    'float vnoise(vec2 p) {',
-    '  vec2 i = floor(p);',
-    '  vec2 f = fract(p);',
-    '  f = f * f * (3.0 - 2.0 * f);',
-    '  float a = hash(i);',
-    '  float b = hash(i + vec2(1.0, 0.0));',
-    '  float c = hash(i + vec2(0.0, 1.0));',
-    '  float d = hash(i + vec2(1.0, 1.0));',
-    '  return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);',
-    '}',
-    '',
-    '// ── FBM ──',
-    'float fbm(vec2 p) {',
-    '  float f = 0.0, a = 0.5;',
-    '  for (int i = 0; i < 5; i++) {',
-    '    f += a * vnoise(p);',
-    '    p *= 2.07;',
-    '    a *= 0.5;',
-    '  }',
-    '  return f;',
-    '}',
-    '',
-    '// ── Soft clip (polynomial approximation of tanh) ──',
-    'float softClip(float x, float amt) {',
-    '  float k = mix(1.0, 5.0, amt);',
-    '  float kx = k * x;',
-    '  // rational approximation: tanh(x) ≈ x / (1 + |x| + 0.28 * x^2)',
-    '  float ax = abs(kx);',
-    '  return (kx / (1.0 + ax + 0.28 * kx * kx));',
-    '}',
-    '',
-    '// ── Hard clip ──',
-    'float hardClip(float x, float amt) {',
-    '  float th = mix(1.0, 0.2, amt);',
-    '  return clamp(x, -th, th) / max(th, 0.001);',
-    '}',
-    '',
-    '// ── Bit crush (quantize) ──',
-    'float bitCrush(float x, float amt) {',
-    '  float levels = mix(128.0, 3.0, amt * amt);',
-    '  return floor(x * levels + 0.5) / levels;',
-    '}',
-    '',
-    '// ── Compute one degraded harmonic ──',
-    '// freq: base frequency multiplier',
-    '// ph: phase offset',
-    '// amp: amplitude',
-    '// decay: 0=clean, 1=destroyed',
-    'float degradedWave(float x, float t, float freq, float ph, float amp, float decay) {',
-    '  float speed = u_signalSpeed;',
-    '  float phase = x * freq * TAU + ph + t * speed * (1.5 + freq * 0.2);',
-    '',
-    '  // Phase distortion (increases with decay)',
-    '  float pd = decay * decay * 2.0;',
-    '  phase += pd * sin(phase * 1.7 + t * 0.3) + pd * 0.4 * sin(phase * 3.1);',
-    '',
-    '  // FM synthesis — modulator riding on carrier',
-    '  float fm = decay * 1.2;',
-    '  float w = sin(phase + fm * sin(phase * 2.13 + t * 0.5));',
-    '',
-    '  // AM — beating patterns',
-    '  float am = 1.0 - decay * 0.35 * (0.5 + 0.5 * sin(x * 2.5 + t * speed * 1.3 + ph));',
-    '  w *= am;',
-    '',
-    '  // Progressive degradation chain',
-    '  // Soft clip: onset 0.1-0.4',
-    '  float sc = smoothstep(0.08, 0.35, decay);',
-    '  w = mix(w, softClip(w, sc), sc);',
-    '',
-    '  // Hard clip: onset 0.3-0.6',
-    '  float hc = smoothstep(0.25, 0.55, decay);',
-    '  w = mix(w, hardClip(w, hc), hc);',
-    '',
-    '  // Bit crush: onset 0.5-0.8',
-    '  float bc = smoothstep(0.45, 0.8, decay);',
-    '  w = mix(w, bitCrush(w, bc), bc);',
-    '',
-    '  // Noise injection: onset 0.4+',
-    '  float ni = smoothstep(0.35, 0.9, decay);',
-    '  float noise = (hash(vec2(x * 50.0 + ph, t * 7.0 + freq)) - 0.5) * 2.0;',
-    '  w = mix(w, w + noise * 0.4, ni);',
-    '',
-    '  return w * amp;',
-    '}',
-    '',
-    '// ── Full composite: 6 harmonics ──',
-    'float compositeWave(float x, float t, float decay) {',
-    '  float w = 0.0;',
-    '  // Harmonic 0: fundamental',
-    '  w += degradedWave(x, t, 1.0,   0.0,   0.32, decay);',
-    '  // Harmonic 1: golden ratio',
-    '  w += degradedWave(x, t, 1.618, 1.047, 0.26, decay);',
-    '  // Harmonic 2',
-    '  w += degradedWave(x, t, 2.414, 2.094, 0.20, decay);',
-    '  // Harmonic 3',
-    '  w += degradedWave(x, t, 3.302, 3.665, 0.16, decay);',
-    '  // Harmonic 4',
-    '  w += degradedWave(x, t, 4.236, 0.524, 0.12, decay);',
-    '  // Harmonic 5',
-    '  w += degradedWave(x, t, 5.879, 4.189, 0.09, decay);',
-    '  return w;',
-    '}',
-    '',
-    '// ── Glowing line SDF ──',
-    'float glowLine(float d, float w, float g) {',
-    '  float core = smoothstep(w, 0.0, abs(d));',
-    '  float bloom = exp(-abs(d) / max(g, 0.0001)) * 0.45;',
-    '  return core + bloom;',
-    '}',
-    '',
-    '// ── Glitch horizontal offset ──',
-    'float glitch(float y, float t, float decay) {',
-    '  float amt = smoothstep(0.3, 0.7, decay);',
-    '  float g1 = step(0.96, hash(vec2(floor(y * 60.0), floor(t * 4.0))));',
-    '  float g2 = step(0.93, hash(vec2(floor(y * 30.0), floor(t * 6.0 + 77.0))));',
-    '  float offset = g1 * (hash(vec2(y * 11.0, t * 3.0)) - 0.5) * 0.1;',
-    '  offset += g2 * (hash(vec2(y * 23.0, t * 5.0 + 50.0)) - 0.5) * 0.05;',
-    '  return offset * amt;',
-    '}',
-    '',
-    'void main() {',
-    '  vec2 uv = gl_FragCoord.xy / u_res;',
-    '  float ar = u_res.x / u_res.y;',
-    '  float t = u_time;',
-    '',
-    '',
-    '  // yNorm: 0 at top of screen, 1 at bottom',
-    '  // Mouse Y shifts the decay boundary — cursor high = all corrupted, low = all clean',
-    '  float yNorm = 1.0 - uv.y;',
-    '  float decayShift = 0.0;',
-    '  if (u_mouse.x > 0.0) {',
-    '    float mouseY = 1.0 - u_mouse.y / u_res.y;',
-    '    decayShift = (mouseY - 0.5) * 1.6;',
-    '  }',
-    '  float decay = clamp(pow(max(yNorm + decayShift, 0.0), 0.75) * u_decayIntensity, 0.0, 1.0);',
-    '',
-    '  // Glitch offset for this scanline',
-    '  float gOff = glitch(yNorm, t, decay);',
-    '',
-    '  // ── Accumulate waveform lines ──',
-    '  vec3 col = vec3(0.0);',
-    '',
-    '  // Color palette',
-    '  vec3 colClean    = vec3(0.31, 0.75, 0.81);  // cyan, the clean signal',
-    '  vec3 colDistort  = vec3(0.90, 0.70, 0.33);  // amber, the signal degrading',
-    '  vec3 colHot      = vec3(0.91, 0.96, 1.00);  // the hot core of a trace',
-    '  vec3 colNoise    = vec3(0.56, 0.72, 0.86);  // slate, what is left when it goes',
-    '',
-    '  // Each track is a horizontal band with a waveform line',
-    '  float trackH = 1.0 / float(NUM_TRACKS);',
-    '',
-    '  for (int i = 0; i < NUM_TRACKS; i++) {',
-    '    float fi = float(i);',
-    '    float trackCenter = (fi + 0.5) * trackH;',
-    '',
-    '    // This track s decay based on its vertical position',
-    '    float tYNorm = 1.0 - trackCenter;',
-    '    float tDecay = clamp(pow(tYNorm, 0.75) * u_decayIntensity, 0.0, 1.0);',
-    '',
-    '    // Frequency/phase offset per track (variety)',
-    '    float tOff = fi * 0.391;',
-    '',
-    '    // Horizontal position with glitch and mouse shift',
-    '    float x = (uv.x + gOff) * ar + tOff;',
-    '',
-    '    // Compute degraded composite waveform for this track',
-    '    float wave = compositeWave(x, t + fi * 0.17, tDecay);',
-    '',
-    '    // Map waveform to vertical position',
-    '    float ampScale = trackH * 0.38 * (1.0 + tDecay * 0.6);',
-    '    float waveY = trackCenter + wave * ampScale;',
-    '',
-    '    // SDF distance from pixel to waveform line',
-    '    float dist = uv.y - waveY;',
-    '',
-    '    // Line width: thin when clean, thicker when degraded',
-    '    float lw = mix(0.0006, 0.0025, tDecay);',
-    '    // Glow spread: tight when clean, diffuse when degraded',
-    '    float gw = mix(0.003, 0.014, tDecay * tDecay);',
-    '',
-    '    // ── Dash/fragment mask (chaos zone) ──',
-    '    float fragAmt = smoothstep(0.5, 0.85, tDecay);',
-    '    float dashMask = 1.0;',
-    '    float dashFreq = mix(25.0, 90.0, fragAmt);',
-    '    float dashSeed = hash(vec2(floor(x * dashFreq), fi + floor(t * 2.5)));',
-    '    dashMask = mix(1.0, step(0.28, dashSeed), fragAmt);',
-    '',
-    '    // Line intensity',
-    '    float line = glowLine(dist, lw, gw) * dashMask;',
-    '',
-    '    // ── Color for this track ──',
-    '    vec3 tCol = mix(colClean, colDistort, smoothstep(0.15, 0.5, tDecay));',
-    '    tCol = mix(tCol, colHot, smoothstep(0.45, 0.75, tDecay));',
-    '',
-    '    // ── Warm chromatic aberration (chaos zone) ──',
-    '    // Instead of full RGB split, shift between warm-red and warm-gold',
-    '    float chromaStr = smoothstep(0.45, 0.85, tDecay) * 0.008;',
-    '    vec3 lineCol = tCol * line;',
-    '',
-    '    if (chromaStr > 0.0001) {',
-    '      float xA = x + chromaStr * ar * 8.0;',
-    '      float xB = x - chromaStr * ar * 8.0;',
-    '      float waveA = compositeWave(xA, t + fi * 0.17, tDecay);',
-    '      float waveB = compositeWave(xB, t + fi * 0.17, tDecay);',
-    '      float waveYA = trackCenter + waveA * ampScale;',
-    '      float waveYB = trackCenter + waveB * ampScale;',
-    '      float lineA = glowLine(uv.y - waveYA, lw, gw) * dashMask;',
-    '      float lineBv = glowLine(uv.y - waveYB, lw, gw) * dashMask;',
-    '      // Warm-red channel and warm-gold channel',
-    '      vec3 warmA = vec3(1.0, 0.55, 0.25);  // copper-red',
-    '      vec3 warmB = vec3(1.0, 0.85, 0.4);   // warm gold',
-    '      float chromaMix = smoothstep(0.45, 0.85, tDecay);',
-    '      vec3 monoLine = tCol * line;',
-    '      vec3 chromaLine = warmA * lineA * 0.5 + warmB * lineBv * 0.35 + tCol * line * 0.3;',
-    '      lineCol = mix(monoLine, chromaLine, chromaMix);',
-    '    }',
-    '',
-    '    col += lineCol;',
-    '  }',
-    '',
-    '  // ── Noise floor (bottom 25%) ──',
-    '  float nfAmt = smoothstep(0.65, 1.0, yNorm) * u_decayIntensity;',
-    '  if (nfAmt > 0.001) {',
-    '    float n1 = fbm(gl_FragCoord.xy * 0.012 + vec2(t * 0.4, 0.0));',
-    '    float n2 = vnoise(gl_FragCoord.xy * vec2(0.25, 0.008) + vec2(t * 2.5, 0.0));',
-    '    // Horizontal scan-line banding',
-    '    float band = vnoise(vec2(t * 3.5, gl_FragCoord.y * 0.08)) * 0.5 + 0.5;',
-    '    float nf = n1 * 0.55 + n2 * 0.3 + band * 0.15;',
-    '',
-    '    // Ghost lines — faint echoes of the clean signal',
-    '    float ghostX = uv.x * ar;',
-    '    for (int gi = 0; gi < 3; gi++) {',
-    '      float gfi = float(gi);',
-    '      float gWave = compositeWave(ghostX + gfi * 0.5, t + gfi * 0.3, 0.0);',
-    '      float gCenter = 0.05 + gfi * 0.04;  // near the bottom',
-    '      float gLine = exp(-abs((1.0 - uv.y) - (0.88 + gfi * 0.03) - gWave * 0.015) * 250.0);',
-    '      nf += gLine * 0.12;',
-    '    }',
-    '',
-    '    // Warm noise with slight color variation',
-    '    vec3 nfCol = colNoise + vec3(-0.04, 0.02, 0.10) * vnoise(gl_FragCoord.xy * 0.05 + t);',
-    '    col += nfCol * nf * nfAmt * 0.7;',
-    '  }',
-    '',
-    '  // ── Warm ambient glow increasing with decay ──',
-    '  col += vec3(0.34, 0.24, 0.10) * decay * 0.018;',
-    '',
-    '  // ── Background: very subtle gradient (slightly warmer at bottom) ──',
-    '  vec3 bg = mix(vec3(0.016, 0.020, 0.059), vec3(0.026, 0.030, 0.072), yNorm);',
-    '  col += bg;',
-    '',
-    '  // ── Vignette ──',
-    '  vec2 vc = uv - 0.5;',
-    '  float vig = 1.0 - dot(vc * vec2(0.9, 0.55), vc * vec2(0.9, 0.55)) * 1.4;',
-    '  col *= clamp(0.45 + 0.55 * vig, 0.0, 1.0);',
-    '',
-    '  // ── Film grain ──',
-    '  float grain = (hash(gl_FragCoord.xy + fract(t * 0.07) * 137.0) - 0.5) * 0.022;',
-    '  col += grain;',
-    '',
-    '  // ── Tone map: gentle S-curve ──',
-    '  col = clamp(col, 0.0, 1.0);',
-    '  col = col * col * (3.0 - 2.0 * col);',
-    '',
-    '  gl_FragColor = vec4(col, 1.0);',
-    '}',
-  ].join('\n');
-
-  function compile(type, src) {
-    var s = gl.createShader(type);
-    gl.shaderSource(s, src);
-    gl.compileShader(s);
-    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
-      console.error('Shader compile error:', gl.getShaderInfoLog(s));
-    }
-    return s;
+  // smooth value noise for the wind and the drifting attractor
+  function hashN(x, y) { var n = Math.sin(x * 127.1 + y * 311.7 + 917.3) * 43758.5453; return n - Math.floor(n); }
+  function noise(x, y) {
+    var ix = Math.floor(x), iy = Math.floor(y), fx = x - ix, fy = y - iy;
+    fx = fx * fx * (3 - 2 * fx); fy = fy * fy * (3 - 2 * fy);
+    var a = hashN(ix, iy), b = hashN(ix + 1, iy), c = hashN(ix, iy + 1), d = hashN(ix + 1, iy + 1);
+    return a + (b - a) * fx + (c - a) * fy + (a - b - c + d) * fx * fy;
   }
+  function fbm(x, y) { return noise(x, y) * 0.65 + noise(x * 2.1, y * 2.1) * 0.25 + noise(x * 4.3, y * 4.3) * 0.1; }
 
-  var prog = gl.createProgram();
-  gl.attachShader(prog, compile(gl.VERTEX_SHADER, vertSrc));
-  gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, fragSrc));
-  gl.linkProgram(prog);
-  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
-    console.error('Program link error:', gl.getProgramInfoLog(prog));
-  }
-  gl.useProgram(prog);
-
-  var buf = gl.createBuffer();
-  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
-  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
-  var aPos = gl.getAttribLocation(prog, 'a_pos');
-  gl.enableVertexAttribArray(aPos);
-  gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
-
-  var uTime = gl.getUniformLocation(prog, 'u_time');
-  var uRes = gl.getUniformLocation(prog, 'u_res');
-  var uSignalSpeed = gl.getUniformLocation(prog, 'u_signalSpeed');
-  var uDecayIntensity = gl.getUniformLocation(prog, 'u_decayIntensity');
-  var uMouse = gl.getUniformLocation(prog, 'u_mouse');
-
-  var signalSpeedVal = 0.5;
-  var decayIntensityVal = 1.0;
-
-  var mouseXVal = -1, mouseYVal = -1;
-  canvas.addEventListener('mousemove', function(e) {
-    mouseXVal = e.clientX * dpr;
-    mouseYVal = (canvas.clientHeight - e.clientY) * dpr;
-  });
-  canvas.addEventListener('mouseleave', function() {
-    mouseXVal = -1; mouseYVal = -1;
-  });
-  canvas.addEventListener('touchstart', function(e) {
-    e.preventDefault();
-    var touch = e.touches[0];
-    mouseXVal = touch.clientX * dpr;
-    mouseYVal = (canvas.clientHeight - touch.clientY) * dpr;
-  }, { passive: false });
-  canvas.addEventListener('touchmove', function(e) {
-    e.preventDefault();
-    var touch = e.touches[0];
-    mouseXVal = touch.clientX * dpr;
-    mouseYVal = (canvas.clientHeight - touch.clientY) * dpr;
-  }, { passive: false });
-  canvas.addEventListener('touchend', function() {
-    mouseXVal = -1; mouseYVal = -1;
-  });
-
-  var dpr = 0.6;          // a texture at low opacity; full resolution buys nothing
-  var last = 0;
-  var needsResize = true;
-  var running = true;
+  var W = 0, H = 0, RW = 0, dpr = 1;
+  var px, py, pvx, pvy, pb;
+  var cols, rows, gcount, gdata;
+  var time = 0;
 
   function resize() {
-    needsResize = false;
-    var w = Math.round(canvas.clientWidth * dpr);
-    var h = Math.round(canvas.clientHeight * dpr);
-    if (canvas.width !== w || canvas.height !== h) {
-      canvas.width = w;
-      canvas.height = h;
-      gl.viewport(0, 0, w, h);
-      gl.uniform2f(uRes, canvas.width, canvas.height);
+    var oldRW = RW, oldH = H;
+    dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    W = canvas.clientWidth; H = canvas.clientHeight; RW = W * REGION;
+    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    cols = Math.ceil(RW / CELL) + 2; rows = Math.ceil(H / CELL) + 2;
+    gcount = new Int32Array(cols * rows); gdata = new Int32Array(cols * rows * CAP);
+    ctx.fillStyle = 'rgb(4, 5, 15)'; ctx.fillRect(0, 0, W, H);
+    // birds keep their place, scaled to the new region
+    if (px && oldRW > 0 && oldH > 0) for (var i = 0; i < COUNT; i++) { px[i] *= RW / oldRW; py[i] *= H / oldH; }
+  }
+
+  function init() {
+    px = new Float32Array(COUNT); py = new Float32Array(COUNT);
+    pvx = new Float32Array(COUNT); pvy = new Float32Array(COUNT); pb = new Float32Array(COUNT);
+    var cx = RW * 0.5, cy = H * 0.5;
+    for (var i = 0; i < COUNT; i++) {
+      var a = rand() * 6.2832, r = 20 + rand() * 120, d = rand() * 6.2832, s = MIN_SPEED + rand() * (MAX_SPEED - MIN_SPEED) * 0.35;
+      px[i] = cx + Math.cos(a) * r; py[i] = cy + Math.sin(a) * r;
+      pvx[i] = Math.cos(d) * s; pvy[i] = Math.sin(d) * s;
+      pb[i] = 0.45 + rand() * 0.55;
     }
   }
 
-  function render(now) {
-    if (!running) return;
-    if (!prefersReduced && now - last < 33) { requestAnimationFrame(render); return; }
-    last = now;
-    if (needsResize) resize();
-    var t = prefersReduced ? 0.0 : now * 0.001;
-    gl.uniform1f(uTime, t);
-    gl.uniform1f(uSignalSpeed, signalSpeedVal);
-    gl.uniform1f(uDecayIntensity, decayIntensityVal);
-    gl.uniform2f(uMouse, mouseXVal, mouseYVal);
-    gl.drawArrays(gl.TRIANGLES, 0, 3);
-    if (!prefersReduced) requestAnimationFrame(render);
+  // each bird goes into the cell it is in, for the neighbour search
+  function grid() {
+    gcount.fill(0);
+    for (var i = 0; i < COUNT; i++) {
+      var c = Math.min(cols - 1, Math.max(0, ((px[i] / CELL) | 0) + 1));
+      var r = Math.min(rows - 1, Math.max(0, ((py[i] / CELL) | 0) + 1));
+      var k = r * cols + c, n = gcount[k];
+      if (n < CAP) { gdata[k * CAP + n] = i; gcount[k] = n + 1; }
+    }
   }
 
+  function step(dt) {
+    time += dt * 1000;
+    grid();
+    var nR2 = NEI_R * NEI_R, sR2 = SEP_R * SEP_R, windT = time * 0.00007, i, j, k;
+    // the flock's centre, and a slowly wandering point it is drawn to
+    var fcx = 0, fcy = 0;
+    for (i = 0; i < COUNT; i++) { fcx += px[i]; fcy += py[i]; }
+    fcx /= COUNT; fcy /= COUNT;
+    var at = time * 0.00015, ax0 = RW * 0.15 + noise(at, 3.7) * RW * 0.7, ay0 = H * 0.15 + noise(7.1, at) * H * 0.7;
+    var maxDim = Math.max(RW, H), gAngle = noise(windT * 15, 0) * 6.2832;
+    for (i = 0; i < COUNT; i++) {
+      var x = px[i], y = py[i], vx = pvx[i], vy = pvy[i];
+      var c = Math.min(cols - 2, Math.max(1, ((x / CELL) | 0) + 1)), r = Math.min(rows - 2, Math.max(1, ((y / CELL) | 0) + 1));
+      var sx = 0, sy = 0, sn = 0, lx = 0, ly = 0, ln = 0, hx = 0, hy = 0;
+      // separation, alignment and cohesion from the birds in the nine cells around
+      for (var dc = -1; dc <= 1; dc++) for (var dr = -1; dr <= 1; dr++) {
+        var cell = (r + dr) * cols + (c + dc), n = gcount[cell], base = cell * CAP;
+        for (k = 0; k < n; k++) {
+          j = gdata[base + k]; if (j === i) continue;
+          var dx = px[j] - x, dy = py[j] - y, d2 = dx * dx + dy * dy;
+          if (d2 < sR2 && d2 > 0.1) { sx -= dx / d2; sy -= dy / d2; sn++; }
+          if (d2 < nR2) { lx += pvx[j]; ly += pvy[j]; hx += px[j]; hy += py[j]; ln++; }
+        }
+      }
+      var ax = 0, ay = 0;
+      if (sn) { ax += sx * SEP_W; ay += sy * SEP_W; }
+      if (ln) { ax += (lx / ln - vx) * ALI_W + (hx / ln - x) * COH_W * 0.5; ay += (ly / ln - vy) * ALI_W + (hy / ln - y) * COH_W * 0.5; }
+      // a pull back to the flock for birds far from it
+      var tx = fcx - x, ty = fcy - y, td = Math.sqrt(tx * tx + ty * ty);
+      if (td > 120) { var fs = (td - 120) / maxDim * 40 * COH_W; ax += tx / td * fs; ay += ty / td * fs; }
+      // the wandering attractor
+      tx = ax0 - x; ty = ay0 - y; td = Math.sqrt(tx * tx + ty * ty);
+      if (td > 10) { var as = 20 + Math.min(td * 0.05, 30); ax += tx / td * as; ay += ty / td * as; }
+      // the wind, the same everywhere plus a local turbulence
+      var wa = gAngle + fbm(x * WIND_SCALE, y * WIND_SCALE + windT * 3) * 1.5 - 0.75;
+      ax += Math.cos(wa) * WIND_STRENGTH; ay += Math.sin(wa) * WIND_STRENGTH;
+      // soft walls keep the flock in its region
+      var m = 100;
+      if (x < m) ax += (m - x) * 1.5; else if (x > RW - m) ax -= (x - RW + m) * 1.5;
+      if (y < m) ay += (m - y) * 1.5; else if (y > H - m) ay -= (y - H + m) * 1.5;
+      vx += ax * dt; vy += ay * dt;
+      var sp = Math.sqrt(vx * vx + vy * vy);
+      if (sp > MAX_SPEED) { vx *= MAX_SPEED / sp; vy *= MAX_SPEED / sp; }
+      else if (sp < MIN_SPEED && sp > 0.1) { vx *= MIN_SPEED / sp; vy *= MIN_SPEED / sp; }
+      px[i] = x + vx * dt; py[i] = y + vy * dt; pvx[i] = vx; pvy[i] = vy;
+    }
+  }
+
+  // birds drawn as short streaks along their heading: dim ones cyan, bright ones amber
+  function streaks(bright) {
+    ctx.beginPath();
+    for (var i = 0; i < COUNT; i++) {
+      if ((pb[i] >= 0.72) !== bright) continue;
+      var vx = pvx[i], vy = pvy[i], s2 = vx * vx + vy * vy;
+      if (s2 < 100) continue;
+      var s = Math.sqrt(s2), L = s / MAX_SPEED * 4.5;
+      ctx.moveTo(px[i] - vx / s * L, py[i] - vy / s * L);
+      ctx.lineTo(px[i] + vx / s * L * 0.3, py[i] + vy / s * L * 0.3);
+    }
+    ctx.stroke();
+  }
+  function draw(trail) {
+    ctx.fillStyle = 'rgba(4, 5, 15, ' + trail + ')';
+    ctx.fillRect(-1, -1, W + 2, H + 2);
+    ctx.lineCap = 'round';
+    ctx.strokeStyle = 'rgba(79, 190, 206, 0.55)'; ctx.lineWidth = 1.0; streaks(false);
+    ctx.strokeStyle = 'rgba(230, 179, 84, 0.75)'; ctx.lineWidth = 1.3; streaks(true);
+  }
+
+  var last = 0, prev = 0, running = true, needsResize = true, raf = 0;
+  function render(now) {
+    if (!running) return;
+    if (now - last < 33) { raf = requestAnimationFrame(render); return; }
+    if (needsResize) { resize(); needsResize = false; }
+    var dt = prev ? Math.min((now - prev) / 1000, 0.05) : 0.033;
+    prev = now; last = now;
+    step(dt); draw(TRAIL_ALPHA * 2);       // trails fade at the same rate per second at half the frame rate
+    raf = requestAnimationFrame(render);
+  }
+  // under reduced motion the flock is run on for three seconds out of sight, then drawn once
+  function still() { for (var k = 0; k < 90; k++) step(1 / 30); draw(1); }
   window.addEventListener('resize', function () {
     needsResize = true;
+    if (prefersReduced && px) { resize(); needsResize = false; draw(1); }
   });
 
   var onScreen = true;
   function wake() {
     var want = onScreen && !document.hidden;
-    if (want && !running) { running = true; requestAnimationFrame(render); }
-    else if (!want) running = false;
+    // one pending frame at a time: a pause cancels it, a resume asks for a fresh one
+    if (want && !running) { running = true; prev = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(render); }
+    else if (!want) { running = false; cancelAnimationFrame(raf); }
   }
 
   function start() {
-    resize();
-    requestAnimationFrame(render);
+    resize(); needsResize = false;
+    init();
     canvas.classList.add('is-on');
+    if (prefersReduced) { still(); return; }
+    raf = requestAnimationFrame(render);
     document.addEventListener('visibilitychange', wake);
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (e) { onScreen = e[0].isIntersecting; wake(); })
@@ -439,5 +216,4 @@
   }
   if (document.readyState === 'complete') start();
   else window.addEventListener('load', function () { setTimeout(start, 120); });
-
 })();
